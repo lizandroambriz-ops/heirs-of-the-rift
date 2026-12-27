@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="nome">Herdeiros das Fendas</string>
+  <color name="fundo">#ff1c1320</color>
+  <style name="Jogo" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+    <item name="android:windowBackground">@color/fundo</item>
+    <item name="android:colorPrimaryDark">@color/fundo</item>
+    <item name="android:navigationBarColor">@color/fundo</item>
+  </style>
+</resources>

@@ -447,7 +447,7 @@
   "t": "Voltar",
   "como": "inteira",
   "onde": "carta Onde queres começar?",
-  "n": 4
+  "n": 5
  },
  {
   "voz": "n",
@@ -8465,6 +8465,159 @@
   "k": "english",
   "t": "English",
   "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mudar de aparelho",
+  "t": "Mudar de aparelho",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "este aparelho é antigo de mais para fazer isto",
+  "t": "Este aparelho é antigo de mais para fazer isto.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "copiar o código",
+  "t": "Copiar o código",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "já está copiado",
+  "t": "Já está copiado!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "carrega no código e copia o",
+  "t": "Carrega no código e copia-o.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trazer um jogo",
+  "t": "Trazer um jogo",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "este código é o teu jogo",
+  "t": "Este código é o teu jogo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "copia o e cola o no outro aparelho",
+  "t": "Copia-o e cola-o no outro aparelho.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "aqui ainda não há nenhum jogo guardado",
+  "t": "Aqui ainda não há nenhum jogo guardado.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "podes trazer um de outro aparelho",
+  "t": "Podes trazer um de outro aparelho.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cola aqui o código do outro aparelho",
+  "t": "Cola aqui o código do outro aparelho.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trazer",
+  "t": "Trazer",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "este código não está certo",
+  "t": "Este código não está certo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "copia o outra vez do princípio ao fim",
+  "t": "Copia-o outra vez, do princípio ao fim.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o jogo já cá está",
+  "t": "O jogo já cá está!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "carrega em continuar para jogar",
+  "t": "Carrega em Continuar para jogar.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "boa",
+  "t": "Boa!",
+  "como": "inteira",
   "onde": "voo",
   "n": 1
  },

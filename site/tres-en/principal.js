@@ -20,6 +20,7 @@ import { ligaConta } from './nuvem3.js';
 import './praca3.js';
 import './comeco3.js';
 import './opcoes3.js';
+import './passa3.js';
 import { capa3 } from './capa3.js';
 import { passaPeso } from './peso3.js';
 import { passaSom } from './som3.js';

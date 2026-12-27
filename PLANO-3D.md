@@ -426,6 +426,18 @@ dentro) e ir logo para a fenda; buracos secretos com mistérios no polo e na mon
 - **Título:** saiu o «3D» do título da página, das notas e do nome do repositório (`heirs-of-the-rifts`; o nome no GitHub muda-se nas definições dele).
 - **Teste novo:** `teste/completo.cjs`. Joga com as gravações a sério, o que nenhum robô da história fazia. O relógio do robô deixou de tocar temporizadores já cancelados.
 
+## Etapa O (27-12-2026): a aplicação para o tablet
+
+Pedido: uma aplicação de Android para um tablet, sem internet e sem depender do Claude.
+- **O jogo já não vai buscar nada fora:** o three.js e as letras estão em `site/lib/`.
+- **A aplicação** (`android/`): uma página (WebView) com o `site/` todo lá dentro, no endereço `appassets.androidplatform.net`. **Não mudar esse endereço nem o nome `pt.herdeiros.fendas`**: os jogos guardados
+  pertencem-lhes. Não pede permissão nenhuma, nem a da internet. Voltar faz pausa; sair guarda. Faz-se com `android/faz.sh <versão>`, com um número maior de cada vez e sempre com a mesma chave, que está
+  com a família e nunca aqui.
+- **Mudar de aparelho** (`passa3.js`, nas Definições do início): o jogo guardado vira um código (`HF1.…`) que se copia e se cola no outro aparelho. O jogo que lá estava vai para «Outros jogos».
+- Sem o Claude, «Cada um no seu» não aparece. A dois joga-se no mesmo aparelho.
+- **Testado:** `teste/app.cjs` (os ficheiros tirados do .apk, sem internet, num ecrã de tablet), a história toda, voo, grutas de fogo, som, vozes, sete tamanhos de ecrã.
+- **Não testado:** um Android a sério. Aqui não há emulador: a casca em Java foi construída e assinada, mas nunca correu. Ver primeiro se abre, se o som toca e se a imagem é fluida.
+
 ### O que falta
 
 - Saber por quem joga se as grutas são fáceis ou difíceis de mais, e que outros segredos gostava de encontrar.

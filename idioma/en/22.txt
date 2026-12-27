@@ -172,3 +172,22 @@ Mergulha no remoinho!	Dive into the whirlpool!
 Entra pelo olho da tempestade!	Go in through the eye of the storm!
 Entra pela racha do coração!	Go in through the crack in the heart!
 Há um buraco secreto aqui perto. Procura bem!	There is a secret hole near here. Look closely!
+@tres/passa3.js
+Mudar de aparelho	Move to another device
+Este aparelho é antigo de mais para fazer isto.	This device is too old to do this.
+Copiar o código	Copy the code
+Já está copiado!	Copied!
+Carrega no código e copia-o.	Press on the code and copy it.
+Trazer um jogo	Bring a game
+Este código é o teu jogo. Copia-o e cola-o no outro aparelho.	This code is your game. Copy it and paste it on the other device.
+Aqui ainda não há nenhum jogo guardado. Podes trazer um de outro aparelho.	There is no saved game here yet. You can bring one from another device.
+Cola aqui o código do outro aparelho.	Paste the code from the other device here.
+Trazer	Bring it
+Este código não está certo. Copia-o outra vez, do princípio ao fim.	This code is not right. Copy it again, from start to finish.
+O jogo já cá está!	The game is here!
+Carrega em Continuar para jogar.	Press Continue to play.
+Código	Code
+Voltar	Back
+Boa!	Great!
+@tres/opcoes3.js
+Mudar de aparelho	Move to another device

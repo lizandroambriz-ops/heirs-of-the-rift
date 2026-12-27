@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sem a permissão INTERNET: o Android não deixa esta aplicação ligar-se a lado nenhum. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="pt.herdeiros.fendas">
+  <uses-feature android:glEsVersion="0x00030000" android:required="true" />
+  <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+  <supports-screens android:smallScreens="true" android:normalScreens="true" android:largeScreens="true" android:xlargeScreens="true" />
+  <application android:label="@string/nome" android:icon="@mipmap/ic" android:theme="@style/Jogo" android:allowBackup="true" android:hardwareAccelerated="true" android:largeHeap="true" android:isGame="true">
+    <activity android:name=".Jogo" android:exported="true" android:launchMode="singleTask" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection" android:windowSoftInputMode="adjustResize">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+  </application>
+</manifest>

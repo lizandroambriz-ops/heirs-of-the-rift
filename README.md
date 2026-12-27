@@ -4,7 +4,7 @@
 
 ## Play
 
-You need [Node.js](https://nodejs.org) and an internet connection, because three.js and the fonts come from the web. Playing needs no `npm install`.
+You need [Node.js](https://nodejs.org). Everything else is in this repository: no internet and no `npm install` needed to play.
 
 ```
 node servir.cjs
@@ -13,6 +13,10 @@ node servir.cjs
 Then open <http://localhost:8080>. The game is saved in the browser.
 
 Two players can share one device. Playing on **two devices** is switched off here, because it needs a connection that only exists when the game runs inside Claude.
+
+## Android app
+
+`android/faz.sh` packs the whole game into one Android app that works with no internet, no account and no permissions (Android 7 or newer). The commands are at the top of that file. To move a saved game between devices, open Settings and choose "Move to another device": it copies the game as a short code.
 
 ## What is where
 
@@ -24,6 +28,7 @@ Two players can share one device. Playing on **two devices** is switched off her
 | `base2d/` | A copy of the 2D game's rules, story and voices, which this game is built from |
 | `idioma/` | The English version: dictionary and translator |
 | `voz3/`, `som/` | How the voices and the music were made |
+| `android/` | The Android app: a small shell around `site/` |
 | `teste/`, `robos/` | Robots that play the game and check it. The 20 "children" in `robos/criancas/` are invented players, not real children |
 | `PLANO-3D.md` | The full notes: rules, map of the code, tests and history |
 
@@ -55,6 +60,6 @@ That runs the flight and the caves. `npm run test:full` plays the whole story, c
 
 ## Credits
 
-- 3D: [three.js](https://threejs.org) (MIT), loaded from a CDN. Fonts: Grenze and Grenze Gotisch (SIL OFL), loaded from Google Fonts.
+- 3D: [three.js](https://threejs.org) (MIT). Fonts: Grenze and Grenze Gotisch (SIL OFL). Both are in `site/lib/`; see `THIRD-PARTY.md`.
 - Flags: [country-flag-icons](https://gitlab.com/catamphetamine/country-flag-icons) (MIT, see `THIRD-PARTY.md`). Maps: made from [Natural Earth](https://www.naturalearthdata.com) (public domain).
 - Voices: made with Kokoro-82M (Apache 2.0). Music: made with samples from VSCO 2 CE and VCSL (CC0).

@@ -6,9 +6,6 @@
 <meta name="claude:search" content="Jogo de aventura medieval em 3D para crianças e família, em português e em inglês (escolhe-se no início), para telemóvel e computador, para uma ou duas pessoas. Vê-se o herói por trás, em 20 capítulos: luta com armas e poderes, transforma-se em dragão e resolve enigmas de lógica, matemática, cultura geral e da outra língua (inglês em português, português em inglês), com perguntas que se ajustam ao que já sabe. Há uma aldeia com muralha para plantar, construir e defender, uma Academia, oito fendas, ruínas e torneios, e voa-se num dragão por cima das ilhas. Pode ler tudo em voz alta para quem ainda não sabe ler. É um RPG de ação educativo em desenho animado. A 3D medieval action and learning game for children, playable in English or Portuguese.">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1c1320">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;800&family=Grenze:wght@500;700;800&display=swap">
 <link rel="stylesheet" href="estilo.css">
 <script>
 /* A língua: a que já se escolheu; quem já jogava continua em português; quem chega de novo começa na do aparelho, e escolhe no primeiro ecrã */
@@ -16,7 +13,7 @@
   let l = null; try { const v = JSON.parse(localStorage.getItem('herdeiros-3d-lingua')); l = v === 'pt' || v === 'en' ? v : localStorage.getItem('herdeiros-3d-2') ? 'pt' : null; } catch (x) { /* sem caixa */ }
   window.LINGUAS9 = ["pt","en"]; if (!l) l = /^pt/i.test((navigator.languages || [])[0] || navigator.language || 'pt') ? 'pt' : 'en'; if (!LINGUAS9.includes(l)) l = 'pt'; window.LINGUA9 = l; document.documentElement.lang = l;
   window.PASTA9 = l === 'en' ? 'tres-en/' : 'tres/'; window.JOGO9 = l === 'en' ? 'jogo.en.js' : 'jogo.js';
-  const pede = (rel, h) => { const k = document.createElement('link'); k.rel = rel; if (rel === 'preload') k.as = 'script'; k.href = h; document.head.append(k); }; pede('preload', JOGO9); for (const f of 'acao3 ajuda3 aldeia3 armas3 base bichos bichos2 bonecos capa3 cena3 cenario cenas3 ceu chao cinema3 coisas3 comeco3 desenhos3 destaque3 dia3 dois3 efeitos3 elenco erva3 espada3 estrada3 estudio3 fila formas gente grutas3 ilhas3 jornada3 leve3 lugares3 luz3 manto medida3 motor3 multidao3 mundo3 muralha3 nuvem3 olho3 opcoes3 palco3 pecas pergunta3 peso3 pos3 praca3 principal ritmo3 salto3 sobre som3 tropel tunel3 ultimos3 vida3 vista vivos voo3'.split(' ')) pede('modulepreload', PASTA9 + f + '.js');
+  const pede = (rel, h) => { const k = document.createElement('link'); k.rel = rel; if (rel === 'preload') k.as = 'script'; k.href = h; document.head.append(k); }; pede('preload', JOGO9); for (const f of 'acao3 ajuda3 aldeia3 armas3 base bichos bichos2 bonecos capa3 cena3 cenario cenas3 ceu chao cinema3 coisas3 comeco3 desenhos3 destaque3 dia3 dois3 efeitos3 elenco erva3 espada3 estrada3 estudio3 fila formas gente grutas3 ilhas3 jornada3 leve3 lugares3 luz3 manto medida3 motor3 multidao3 mundo3 muralha3 nuvem3 olho3 opcoes3 palco3 passa3 pecas pergunta3 peso3 pos3 praca3 principal ritmo3 salto3 sobre som3 tropel tunel3 ultimos3 vida3 vista vivos voo3'.split(' ')) pede('modulepreload', PASTA9 + f + '.js');
 }
 </script>
 </head>
@@ -81,7 +78,7 @@ if (window.LINGUA9 === 'en') {
   const D = {"t":{"Os Herdeiros das Fendas":"Heirs of the Rifts","Jogar":"Play","Força e Saber":"Strength and Knowledge","Jogar a dois":"Two players","Começar do princípio":"Start from the beginning","Como se joga":"How to play","Som: ligado":"Sound: on","Outros jogos":"Other games","Lê para mim":"Read to me","Quem és tu?":"Who are you?","O teu jogo continua onde estava. Só mudas de nome e de aspeto.":"Your game carries on where it was. You only change your name and your look.","O teu nome":"Your name","Personagem":"Character","Cor da roupa":"Colour of your clothes","Como és tu?":"What are you like?","Começar a aventura":"Start the adventure","Saltar":"Skip","Seguinte":"Next","Nível":"Level","faltam 100":"100 to go","Sair":"Leave","Recomeçar":"Start over","Dica (3)":"Hint (3)","Empate!":"A tie!","A abrir a fenda…":"Opening the rift…"},"a":{"A tua personagem":"Your character","Atacar":"Attack","Beber poção":"Drink potion","Beber água":"Drink water","Casa do Povo":"Village Hall","Comer":"Eat","Definições":"Settings","Esquivar":"Dodge","Jogo a dois":"Two-player game","Língua":"Language","Mapa e missões":"Map and missions","Mochila":"Bag","O jogo: Os Herdeiros das Fendas, em 3D":"The game: Heirs of the Rifts, in 3D","Os meus níveis":"My levels","Pausa":"Pause","Poder 1":"Power 1","Poder 2":"Power 2","Poder 3":"Power 3","Poção especial":"Special potion","Saltar":"Jump","Trocar de arma":"Change weapon","Vida":"Life","Espaço":"Space","Rato ou J":"Mouse or J"}}, anda = n => { for (const q of n.childNodes) if (q.nodeType === 3) { const t = q.data.trim(); if (D.t[t]) q.data = q.data.replace(t, D.t[t]); } else if (q.nodeType === 1 && q.tagName !== 'SCRIPT') { for (const a of ['aria-label', 'data-t']) { const v = q.getAttribute(a); if (v && D.a[v]) q.setAttribute(a, D.a[v]); } anda(q); } }; anda(document.body);
 }
 </script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.min.js"></script>
+<script src="lib/three.min.js"></script>
 <script>
 /* Se o primeiro sítio não responder, tenta outro. Se nada responder (sem internet, ou uma rede que bloqueia), diz o que se passa e deixa tentar outra vez */
 {
@@ -89,7 +86,7 @@ if (window.LINGUA9 === 'en') {
   const e = document.getElementById('espera'), falhou = () => { if (e.hidden || e.dataset.falhou) return; e.dataset.falhou = 1; document.getElementById('esperaT').textContent = tem3D() ? (en ? 'I couldn’t get the game. Check the internet and try again.' : 'Não consegui ir buscar o jogo. Vê se há internet e tenta outra vez.') : (en ? 'This device can’t show 3D games. Update the browser or try another device.' : 'Este aparelho não consegue mostrar jogos em 3D. Atualiza o navegador ou experimenta noutro aparelho.'); const b = document.createElement('button'); b.className = 'bt'; b.textContent = en ? 'Try again' : 'Tentar outra vez'; b.onclick = () => location.reload(); e.append(b); };
   const talvez = () => setTimeout(falhou, 1500), junta = (src, modulo, sim, nao) => { const s = document.createElement('script'); if (modulo) s.type = 'module'; s.onload = sim; s.onerror = nao; s.src = src; document.body.append(s); };
   /* primeiro as regras e a história (jogo.js ou jogo.en.js), depois a biblioteca do 3D, se ainda não veio, e no fim o mundo */
-  const joga = () => junta(window.PASTA9 + 'principal.js', true, null, falhou), segue = () => (window.THREE ? joga() : junta('https://unpkg.com/three@0.159.0/build/three.min.js', false, joga, falhou));
+  const joga = () => junta(window.PASTA9 + 'principal.js', true, null, falhou), segue = () => (window.THREE ? joga() : junta('lib/three.min.js?2', false, joga, falhou));
   addEventListener('error', ev => { if (!ev.target.tagName) talvez(); }); addEventListener('unhandledrejection', talvez); junta(window.JOGO9, false, segue, falhou);
 }
 </script>

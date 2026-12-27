@@ -7,3 +7,9 @@ __pycache__/
 idioma/textos_agora.json
 # a cópia das notas que vai com o artefacto: node oficina.cjs
 site/oficina/
+# a aplicação feita e as chaves nunca vão para o GitHub
+android/saida/
+*.p12
+*.jks
+*.keystore
+*.apk

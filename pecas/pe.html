@@ -5,7 +5,7 @@ if (window.LINGUA9 === 'en') {
   const D = /*PAGINA_EN*/, anda = n => { for (const q of n.childNodes) if (q.nodeType === 3) { const t = q.data.trim(); if (D.t[t]) q.data = q.data.replace(t, D.t[t]); } else if (q.nodeType === 1 && q.tagName !== 'SCRIPT') { for (const a of ['aria-label', 'data-t']) { const v = q.getAttribute(a); if (v && D.a[v]) q.setAttribute(a, D.a[v]); } anda(q); } }; anda(document.body);
 }
 </script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.min.js"></script>
+<script src="lib/three.min.js"></script>
 <script>
 /* Se o primeiro sítio não responder, tenta outro. Se nada responder (sem internet, ou uma rede que bloqueia), diz o que se passa e deixa tentar outra vez */
 {
@@ -13,7 +13,7 @@ if (window.LINGUA9 === 'en') {
   const e = document.getElementById('espera'), falhou = () => { if (e.hidden || e.dataset.falhou) return; e.dataset.falhou = 1; document.getElementById('esperaT').textContent = tem3D() ? (en ? 'I couldn’t get the game. Check the internet and try again.' : 'Não consegui ir buscar o jogo. Vê se há internet e tenta outra vez.') : (en ? 'This device can’t show 3D games. Update the browser or try another device.' : 'Este aparelho não consegue mostrar jogos em 3D. Atualiza o navegador ou experimenta noutro aparelho.'); const b = document.createElement('button'); b.className = 'bt'; b.textContent = en ? 'Try again' : 'Tentar outra vez'; b.onclick = () => location.reload(); e.append(b); };
   const talvez = () => setTimeout(falhou, 1500), junta = (src, modulo, sim, nao) => { const s = document.createElement('script'); if (modulo) s.type = 'module'; s.onload = sim; s.onerror = nao; s.src = src; document.body.append(s); };
   /* primeiro as regras e a história (jogo.js ou jogo.en.js), depois a biblioteca do 3D, se ainda não veio, e no fim o mundo */
-  const joga = () => junta(window.PASTA9 + 'principal.js', true, null, falhou), segue = () => (window.THREE ? joga() : junta('https://unpkg.com/three@0.159.0/build/three.min.js', false, joga, falhou));
+  const joga = () => junta(window.PASTA9 + 'principal.js', true, null, falhou), segue = () => (window.THREE ? joga() : junta('lib/three.min.js?2', false, joga, falhou));
   addEventListener('error', ev => { if (!ev.target.tagName) talvez(); }); addEventListener('unhandledrejection', talvez); junta(window.JOGO9, false, segue, falhou);
 }
 </script>
