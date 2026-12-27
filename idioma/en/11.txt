@@ -1,0 +1,240 @@
+11539	The Nameless Knight
+11541	Before we go, {N}, we want to show you where we come from.
+11542	Each of us was born above a country. There are nine countries, and in all of them people speak Portuguese.
+11543	Mine is the prettiest! No, wait. They all are!
+11545	Nine dragons, nine countries!
+11547	And nine answers! I'm sharpening my teeth already.
+11548	They live far away from each other, and still they all understand one another. That's what a language is for.
+11550	{N}... My tummy feels warm. And my back tickles!
+11552	Are you ill?
+11554	No. I think I'm growing again!
+11555	That night, at the top of the tower, Azrakh stood in front of the moon.
+11557	Look, {N}. Look closely!
+11558	And, for the first time, he opened his wings all the way.
+11560	They're HUGE!
+11562	Uau! O Azrakh sabe voar!
+11563	There's dragon blood in your family, {N}. That's why he chose your shadow.
+11565	I was the size of a cat. You never stopped learning, and I never stopped growing.
+11567	Shall we go for a ride? I promise I won't drop you!
+11569	Here is the Sea Rift! Down at the bottom is the first key to the Heart of the Rifts.
+11571	I can swim. More or less...
+11573	Eu sei nadar! O mar é a minha casa. Não tenhas medo!
+11575	Water?! I'll stay in your shadow, nice and dry. Bring me some salty answers!
+11577	Amanhã vai chover. Amanhã vai estar vento. Leva o casaco!
+11579	The second key is up there, above the clouds.
+11581	I have wings, and you have me. Let's go!
+11583	{N}! Letters came from the other six kingdoms. They're all afraid of Malakar.
+11585	But none of them wants to fight alone. And none of them trusts the others.
+11587	There is a way, and it's very old: the Tournament of the Seven Kingdoms. Seven kingdoms, seven champions.
+11589	The winner brings everyone together against Malakar. But nobody joins someone who knows nothing about their land.
+11591	Then I have to win with my sword and with my head.
+11593	Six kingdoms full of questions! This is the best day of my life.
+11595	Vamos! Para o Coliseu!
+11597	Welcome to the Tournament of the Seven Kingdoms! {N} plays for the Kingdom of the Sun, which is ours.
+11598	I'm Leonor, from the Kingdom of the Raven. Since the Baron left, the castle belongs to everyone.
+11599	Tarek, from the Kingdom of Fire. My forge never goes out.
+11600	Siku, from the Kingdom of Ice. It's so hot here!
+11601	Olá! Eu sou a Noa, do Reino do Mar.
+11602	Zephyr, from the Storms. I flew here!
+11603	And I'm Zola, from the Roots. Can you play kiela?
+11605	You choose the order, {N}. With each champion, first you play with your head, and only then with your sword.
+11607	Six champions, six wins! Only the final is left. Give me a minute, I'll be right back.
+11609	Onde está a Mestra Aurora? Ela não está aqui.
+11610	The doors opened. A knight in ancient armour came in, with the helmet closed.
+11611	That armour is older than my castle!
+11613	I PLAY FOR ALL THE KINGDOMS. WHOEVER WANTS TO WIN THE TOURNAMENT MUST BEAT ME.
+11615	Who are you?
+11617	BEAT ME, AND I WILL TELL YOU.
+11619	ENOUGH, ENOUGH! OH, MY BACK!
+11621	Hang on... I know that voice!
+11622	The knight took off the helmet. Inside was Mistress Aurora!
+11624	I won this tournament many, many years ago. I wanted to see if the new champion was better than me.
+11627	You were champion of the seven kingdoms, Mistress?!
+11629	I was. Me and my best friend, side by side. One day I'll tell you what happened to him.
+11630	Six kingdoms join hands with the Kingdom of the Sun!
+11632	Seven kingdoms together. Malakar had better watch out!
+11633	Where I come from, everyone plays kiela. It's a game of seeds, from the north of Angola.
+11634	Choose one of your pits with two seeds or more, and drop one in each pit that follows.
+11635	If the last one falls in a full pit, you keep going. And if it's in the front row, you catch mine! If you can't move, you lose.
+11636	You play really well! Now I want to see if you can fight too.
+11637	My roots have no strength left... You win!
+11638	The Kingdom of Roots is with you. And I'll leave the board here, so we can play again.
+11639	In the Kingdom of Ice everything is white. That's why I love flags so much: they have every colour!
+11640	If you know which countries they belong to, we're friends.
+11641	Very good! Now be careful: I slide, but I never fall.
+11642	Oops! I fell. That was the first time.
+11643	The Kingdom of Ice is with you. Can I take my coat off? I'm melting!
+11644	Around my forge people tell stories from the whole world. Dances, music, food...
+11645	How many do you know?
+11646	You know a lot! Let's see if you can take the heat of my hammer.
+11647	What a blow! Not even my hammer hits like that.
+11648	The Kingdom of Fire is with you. I'll make shields for everyone.
+11649	In our castle there's a map from floor to ceiling. I've learned all the capitals by heart.
+11650	How about you? How many do you know?
+11651	You know as much as a {king|queen}. Raise your sword!
+11652	I lost a fight and won a friend.
+11653	The Kingdom of the Raven is with you. Now our knights fight on the right side.
+11654	Olá! Eu sou do mar. De onde és?
+11656	Eu sou da... aldeia {V}!
+11657	Boa! Agora responde às minhas perguntas, por favor.
+11658	Muito bem! Agora lutamos. Estás {pronto|pronta}?
+11659	Ganhaste! Fico feliz por ti.
+11660	O Reino do Mar é teu amigo. Our boats are coming with us!
+11661	Up there we make tables for everything: who flew highest, who flew furthest, who fell the most...
+11662	Can you read the points in a table?
+11663	Good sums! Now catch me, if you can.
+11664	You caught me! Nobody has caught me since I was five.
+11665	The Kingdom of Storms is with you. We'll take care of the sky!
+11678	Suddenly, the whole sky turned pink.
+11680	{N}... YOU HAVE MY KEYS AND MY DRAGON. I AM COMING FOR THEM.
+11682	Malakar!
+11684	I don't belong to anyone! I'm with {N}!
+11686	He's going to attack first. But this time you're not alone.
+11687	The Raven's knights are already on their way.
+11688	And the Roots too! And Ice, and Fire, and the Sea, and the Storms.
+11690	Seven kingdoms on our wall! When you're ready, talk to me, Majesty.
+11692	The enemies are coming through all four gates at the same time. If one is short of people, they'll all get in there.
+11693	We have soldiers and water. But not enough to waste.
+11695	Then we have to share them out well. Give me the map of the wall.
+11697	Not one too many, not one too few! I've never seen sums done so well.
+11698	Every soldier in place. The wall is ready!
+11706	You'll help to mend what you broke. And you start in the kitchen.
+11710	{N}, listen. The Beast doesn't only give orders. Sometimes, at night, it cries. And it always says the same name: Aurora.
+11713	So it's true. {N}, the time has come to tell you everything.
+11715	Wait, {N}! You can't go in there without knowing the truth.
+11717	Come with me to the old school. It's important.
+11719	Do you remember my best friend? The one who won the Tournament of the Seven Kingdoms with me?
+11721	You said that one day you'd tell me what happened to him.
+11723	Today is the day. Under the ruins there's a very old school. That's where it all began.
+11725	{N}... I know this place. I don't know why, but I feel cold.
+11727	I'll go with you.
+11728	It was a classroom. The desks were still in place, covered in dust.
+11730	I haven't been in here for fifty years.
+11732	Look! There are little bits of light on the floor.
+11734	They're memories. When a shadow swallows someone, their memories fall, like crumbs.
+11736	Then let's pick them all up.
+11738	That's all four. Now take them to the mural, on the far wall.
+11740	A story only makes sense when it's in order.
+11741	The mural turned, and behind it was a mirror. But the mirror didn't show {N}'s face.
+11743	Who is this boy?
+11745	It's him. It's Malakar, on the day he closed his books.
+11747	If you touch the mirror, you'll see the last memory. Through his eyes.
+11749	Don't be afraid. I'm holding your shadow.
+11751	I have all the strength in the world. And I never have to study again!
+11753	YOU HAVE ALL THE STRENGTH. BUT YOU CANNOT ANSWER.
+11755	I knew it! I knew all of this... Why can't I read any more?!
+11757	BECAUSE YOU CLOSED THE BOOKS. NOW YOU ARE MINE.
+11759	Aurora... AURORA!
+11760	And the shadow closed over him.
+11762	He had all the strength in the world. And it wasn't enough.
+11764	The shadow grew and grew, until it was as big as a mountain. Today they call it the Rift Beast.
+11766	The Beast... is Malakar?!
+11768	It is. Nobody knows its real name any more. Only us.
+11770	Now I remember. I was born that night. I'm the little bit of him that still wanted to learn.
+11772	So that's why he wants you back.
+11774	If you ever stand before the Beast, remember its name. Maybe it will hear you.
+11775	Two names were carved in the wood of the desk: AURORA and MALAKAR.
+11777	Malakar went to this school?!
+11779	He was the best student in the class. And my best friend.
+11781	Aurora, hurry up! If you finish the sum, I'll show you a dragon's nest.
+11783	Just a minute! I still have the last one to do.
+11784	On the board there was a sum written in Roman numerals.
+11786	We wrote it. He taught me to read them in five minutes.
+11788	See? X is ten and V is five. It's easy, when someone explains it calmly.
+11790	You'll be the best teacher in the world!
+11791	Between the books on the shelf there was a note in Portuguese.
+11793	We used to write notes in Portuguese, so nobody else would understand.
+11795	Ontem éramos amigos. Hoje somos amigos.
+11797	E amanhã vamos ser amigos!
+11798	On the bench was a book closed with chains. Its cover was burnt.
+11800	It was that night. A shadow came to him and said: “Close the books, and I will give you all the strength in the world.”
+11802	And he said yes?
+11804	He did. And I hid a message inside his book. Did he ever read it?
+11806	Come back home. That's what I wrote to him.
+11808	He never opened the book...
+11810	No. He never opened another one.
+11812	Majesty! Before the Heart there are five smaller doors. And each one has a guardian!
+11814	Come and see. The way is on the map.
+11816	Majesty! A staircase has opened on the battlefield. Down there are five stone doors.
+11818	They're the Guardians' doors. They were made so that nobody could reach the Beast without being ready.
+11820	Each door has a guardian, and each guardian has a subject.
+11822	Cinco portas? Juntos conseguimos!
+11824	{N}... I had a peek. Darian is down there. He's crying.
+11826	Darian?! Let's go, now!
+11827	Behind the last door was Darian, on his knees. His hammer was throwing pink sparks.
+11829	Don't come near! The strength... it won't obey me any more!
+11831	I didn't come to fight you. I came to get you.
+11833	Estamos aqui, Darian!
+11835	RUN, {N}!
+11837	Chaos is controlling him! Tire him out, {N}, and I'll eat the rest.
+11838	Azrakh opened his mouth and swallowed all the Chaos, down to the last spark.
+11840	Burp! Excuse me.
+11842	{N}? Mira? Where am I?
+11844	Estás com os teus amigos.
+11846	I wanted to be the strongest. And I ended up alone.
+11848	Alone, never. We didn't give up on you.
+11850	I'm sorry. And... will you teach me the times tables? I never got the seven one.
+11852	I'll help! You get them right, and I eat.
+11854	Let's go, all three of us. Only one door left.
+11855	I GUARD THE DOOR OF LOGIC. IF YOU DO NOT THINK, YOU DO NOT PASS.
+11856	YOU THINK WELL AND YOU FIGHT WELL. PASS.
+11857	I GUARD THE DOOR OF NUMBERS. SHOW ME YOUR SUMS.
+11858	THE SUMS ARE RIGHT. PASS.
+11859	EU GUARDO A PORTA DAS PALAVRAS. MOSTRA-ME O QUE SABES.
+11860	MUITO BEM. PODES PASSAR.
+11861	I GUARD THE DOOR OF THE WORLD. DO YOU KNOW THE EARTH UNDER YOUR FEET?
+11862	YOU KNOW THE WORLD. PASS.
+11863	I GUARD THE LAST DOOR. I ALWAYS ASK ABOUT WHAT EACH PERSON NEEDS TO PRACTISE MOST.
+11864	AND YOU NEED TO PRACTISE {0}.
+11866	How do you know?!
+11867	I SEE EVERYTHING YOU HAVE LEARNED. AND IT IS A LOT.
+11868	YOU HAVE NO WEAK POINT LEFT. PASS.
+11870	This is it. We'll go with you to the door.
+11872	Somos uma equipa!
+11874	Remember everything you've learned, {N}. And remember his name.
+11876	And, whatever happens... remember me.
+11880	No. You have a name.
+11882	NOBODY KNOWS MY NAME!
+11884	Level 100. When I started, mine was 1. And I didn't come alone!
+11887	And I'm {0}. We're almost the same!
+11888	You studied so much that you don't even need us. But we'll help you anyway.
+11889	Three levels from each of us! There are nine of us. That's... lots!
+11893	I CAN'T... BE... BEATEN...
+11894	The Beast fell to its knees. In the middle of the shadow, someone was breathing softly.
+11896	{N}... now you choose how this ends.
+11907	Drag your finger left and right. Go through the gate that gives you more power!
+11908	Move with the arrows or the mouse. Go through the gate that gives you more power!
+11909	Round 1. How many can you beat?
+11910	Your soldiers gave you +{0} power!
+11911	Choose your gates well!
+11921	Right! ×2
+11922	It was {0}
+11925	Good choice!
+11926	Yes!
+11927	The best!
+11928	Strong!
+11929	Weak...
+11933	THE CROWD!
+11935	There are lots of them! Use your powers!
+11952	YOU WON!
+11975	Round {0}
+11977	Get ready...
+11986	Round {0} won!
+11987	{0}<p>You won {1} coins. The next crowd is stronger!</p>
+11988	Next round
+11990	Leave
+11992	You reached round {0}!
+11993	<p>You won {0} coins.{1}</p>
+11994	 Your record is {0} {1}.
+11995	round won
+11996	rounds won
+11997	Again
+12000	Crowd beaten!
+12001	{0}<div class="conta"><div>Your power<b>{1}</b></div><div>The most was<b>{2}</b></div></div><p>{3} You will hit {5} {4}% harder.</p>
+12002	Perfect sums!
+12004	You did it!
+12005	Face {0}
+12006	There were too many!
+12007	<p>Before each gate, do the sum in your head and choose the one that gives the biggest number. Save your powers for the crowd.</p><p>You didn't lose any levels.</p>
+12008	Try again
+12009	Change weapon or powers

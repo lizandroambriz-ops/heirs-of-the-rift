@@ -1,0 +1,50 @@
+{
+ "id": 9, "nome": "Kévin", "idade": 8,
+ "voltava_amanha": 5,
+ "melhor_momento": "(2/13) quando a espada acendeu outra vez e voltei a bater no monstro branco, os números a voar",
+ "pior_momento": "(2/11) a espada apagou-se sozinha no meio da luta e eu tinha de responder, fiquei chateado, sem espada não bato em ninguém",
+ "gostei": [
+  "(1/05) cheguei à aldeia e a luta começou logo, bati nos bonecos",
+  "(1/08) o Hello é Olá, sei isso logo, carrego e pronto",
+  "(2/09) a corrida das estrelas com o tempo a contar, quero apanhar todas"
+ ],
+ "aborreceu": [
+  "(1/06) o puzzle do quadro, a caixa da Ferreira tapa as peças e não li o que ela dizia",
+  "(1/13) nove mais nove, não sei de cabeça, adivinhei o 17",
+  "(2/03) o puzzle escuro, quase não se vê o desenho, faço ao calhas",
+  "(2/07) o mercado, muitos números e palavras, não percebo nada e fecho"
+ ],
+ "nao_percebi": [
+  "(2/07) o mercado: o que é Vender 33 e Melhorar 200, e porque tenho de guardar comida",
+  "(2/05) o botão Voar, está tapado pelo texto Venceste Tomás",
+  "(2/10) as setas com nomes pequenos, Raio de luz e baú, não sei para onde ir"
+ ],
+ "tres_desejos": [
+  "que o texto das falas fosse mais curto e maior, salto tudo porque é muito",
+  "que a espada não apagasse sozinha no meio da luta, ou avisasse antes",
+  "que houvesse menos botões ao mesmo tempo no ecrã, há demasiados"
+ ],
+ "aprendi": [
+  "2 vezes 2 é 4 e 9 mais 9 eu ainda não sei de cabeça",
+  "depois de quinta-feira vem sexta-feira",
+  "Angola fica em África"
+ ],
+ "perguntas": {"matematica": "difíceis", "ingles": "fáceis", "cultura": "boas", "logica": "boas"},
+ "perguntas_seguidas": 3,
+ "luta": "muita", "falas": "muitas", "menus": "muitos",
+ "espada_apaga": "cedo",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/06", "o_que": "a caixa de fala da Ferreira fica por cima das peças do puzzle e o texto fica tapado", "gravidade": 2, "ideia": "pôr a fala fora da área das peças, ou subir o puzzle"},
+     {"ecra": "2/03", "o_que": "o puzzle está quase todo escuro, a imagem de referência quase não se vê, cores vermelhas sobre preto", "gravidade": 2, "ideia": "mais brilho e contraste na imagem de referência e nas peças"},
+     {"ecra": "2/05", "o_que": "a faixa de texto Venceste Tomás tapa o botão Voar", "gravidade": 2, "ideia": "a faixa deve aparecer noutro sítio ou sair sozinha ao fim de poucos segundos"},
+     {"ecra": "2/07", "o_que": "o mercado é uma parede de números e palavras (Vender 33 mais 83, Melhorar 200) sem explicação", "gravidade": 3, "ideia": "mostrar só o que o jogador precisa, com ícone e uma frase curta"},
+     {"ecra": "2/11", "o_que": "a espada apaga com o banner O tempo parou no meio da luta e a criança não percebe porque", "gravidade": 3, "ideia": "avisar antes de apagar e nunca apagar durante um combate sem explicação"}
+   ],
+   "mudancas": [
+     "A espada não pode apagar no meio de um combate sem aviso: a criança que salta tudo perde o fio à luta e larga o jogo. Motivo: foi o momento que mais a desligou no dia 2.",
+     "Puzzles com imagem de referência clara e peças grandes: no puzzle escuro a criança faz ao calhas e não aprende nada. Motivo: aprender sem frustração, o puzzle tem de se ver.",
+     "Contas com ajuda visual (grupos, dedos ou barras) quando a criança erra: o 9 mais 9 é adivinhação para quem está fraco em contas. Motivo: é aqui que o jogo podia ensinar de verdade."
+   ]
+ }
+}

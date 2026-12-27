@@ -1,0 +1,174 @@
+@1i-licoes.js
+Inglês	English
+{0} × 5 = {1}, e {2} × {3} = {4}. Junta os dois: {5}.	{0} × 5 = {1}, and {2} × {3} = {4}. Put them together: {5}.
+{0} ÷ {1} = {2}, porque {3} × {4} = {5}.	{0} ÷ {1} = {2}, because {3} × {4} = {5}.
+{0} × {1} = {2}. Por isso, {3} ÷ {4} = {5}.	{0} × {1} = {2}. So {3} ÷ {4} = {5}.
+{0} × 3 = {1}, mais {2} = {3}.	{0} × 3 = {1}, plus {2} = {3}.
+@7d-jogos.js
+:Europa	Europe
+@7i-licoes.js
+:Brasil	Brazil
+@tres/espada3.js
+de fogo	Fire
+de água	Water
+de gelo	Ice
+de terra	Earth
+de raio	Lightning
+de luz	Light
+O fogo	Fire
+A água	Water
+O gelo	Ice
+A terra	Earth
+O raio	Lightning
+A luz	Light
+o fogo	fire
+a água	water
+o gelo	ice
+a terra	earth
+o raio	lightning
+a sombra	shadow
+Qual é o maior inimigo do fogo?	What is the greatest enemy of fire?
+Qual é o maior inimigo da água?	What is the greatest enemy of water?
+Qual é o maior inimigo do gelo?	What is the greatest enemy of ice?
+Qual é o maior inimigo da terra?	What is the greatest enemy of earth?
+Qual é o maior inimigo do raio?	What is the greatest enemy of lightning?
+Qual é o maior inimigo da sombra?	What is the greatest enemy of shadow?
+A tua espada agora é de fogo!	Your sword is now a fire sword!
+A tua espada agora é de água!	Your sword is now a water sword!
+A tua espada agora é de gelo!	Your sword is now an ice sword!
+A tua espada agora é de terra!	Your sword is now an earth sword!
+A tua espada agora é de raio!	Your sword is now a lightning sword!
+A tua espada agora é de luz!	Your sword is now a light sword!
+O gelo derrete, vira água e apaga o fogo.	Ice melts, turns into water and puts out the fire.
+Espada {0}: nível {1}!	{0} sword: level {1}!
+{0} não vence {1}.	{0} does not beat {1}.
+<b class="mal">Quase!</b> {0} Tenta outra vez.	<b class="mal">Almost!</b> {0} Try again.
+<b class="bom">Certo! +10 moedas.</b>	<b class="bom">Right! +10 coins.</b>
+A tua espada fica do elemento que escolheres.	Your sword takes the element you choose.
+Tenta outra vez.	Try again.
+Certo! +10 moedas.	Right! +10 coins.
+@tres/grutas3.js
+Segredo do Polo	Secret of the Pole
+Pum, pum, pum! Quem faz este barulho?	Boom, boom, boom! Who is making this noise?
+Pegadas redondas, do tamanho de uma roda!	Round footprints, as big as a wheel!
+Pelos castanhos e compridos no gelo...	Long brown hair on the ice...
+Quem vive aqui?	Who lives here?
+Um mamute	A mammoth
+Um pinguim	A penguin
+Um leão	A lion
+Os pinguins vivem no outro polo, no sul.	Penguins live at the other pole, in the south.
+O leão gosta de calor.	Lions like the heat.
+Um mamute bebé! Os mamutes viveram no tempo do gelo.	A baby mammoth! Mammoths lived in the Ice Age.
+Eram primos dos elefantes, com pelo comprido para o frio.	They were cousins of the elephants, with long hair for the cold.
+Agora o teu dragão deixa um rasto de neve!	Now your dragon leaves a trail of snow!
+Neve	Snow
+Segredo da Montanha	Secret of the Mountain
+Alguém assobia lá no fundo...	Someone is whistling down there...
+Pegadas de pés descalços, e são enormes!	Bare footprints, and they are huge!
+Um cachecol vermelho! Quem o perdeu?	A red scarf! Who lost it?
+De quem é o cachecol?	Whose scarf is it?
+Do Iéti	The Yeti's
+Do camelo	The camel's
+Do tubarão	The shark's
+O camelo vive no deserto.	Camels live in the desert.
+O tubarão vive no mar.	Sharks live in the sea.
+É o Iéti! Nas histórias, ele vive nos Himalaias.	It is the Yeti! In the stories, he lives in the Himalayas.
+Os Himalaias são as montanhas mais altas do mundo.	The Himalayas are the highest mountains in the world.
+Ele deu um cachecol ao teu dragão!	He gave your dragon a scarf!
+Cachecol	Scarf
+Segredo da Cascata	Secret of the Waterfall
+Cheira a papel velho e a mar.	It smells of old paper and the sea.
+Há setas riscadas na pedra.	There are arrows carved in the rock.
+Um X vermelho! Os piratas marcam assim o lugar.	A red X! That is how pirates mark the spot.
+O que está aqui escondido?	What is hidden here?
+Um mapa	A map
+Um sapato	A shoe
+Um bolo	A cake
+Um sapato não tem setas.	A shoe has no arrows.
+Um bolo não dura tantos anos.	A cake does not last that many years.
+Um mapa do tesouro! Nos mapas, o norte costuma ficar em cima.	A treasure map! On maps, north is usually at the top.
+Este mapa mostra onde estão as estrelas do céu.	This map shows where the stars of the sky are.
+Segue as setas douradas: elas levam-te às estrelas!	Follow the golden arrows: they lead you to the stars!
+Mapa	Map
+Segredo do Trovão	Secret of the Thunder
+Zás! Primeiro vê-se a luz...	Zap! First you see the light...
+Bum! E só depois se ouve o som.	Boom! And only then you hear the sound.
+A luz é muito mais rápida do que o som.	Light is much faster than sound.
+Quem faz o trovão?	What makes thunder?
+O relâmpago	Lightning
+A Lua	The Moon
+O mar	The sea
+A Lua não faz barulho.	The Moon makes no noise.
+O mar faz ondas, não faz trovões.	The sea makes waves, not thunder.
+O trovão é o barulho do relâmpago!	Thunder is the noise of the lightning!
+O relâmpago aquece o ar tão depressa que ele estala.	Lightning heats the air so fast that it cracks.
+Agora o teu dragão deixa um rasto de faíscas!	Now your dragon leaves a trail of sparks!
+Faíscas	Sparks
+Segredo do Poço	Secret of the Well
+Conchinhas! Há conchas por todo o lado.	Little shells! There are shells everywhere.
+Vieram da ilha de Luanda, há muitos anos.	They came from Luanda Island, many years ago.
+No Reino do Kongo, toda a gente as queria.	In the Kingdom of Kongo, everybody wanted them.
+Para que serviam as conchas?	What were the shells for?
+Eram dinheiro	They were money
+Eram sapatos	They were shoes
+Eram sopa	They were soup
+São pequeninas demais para um pé.	They are far too small for a foot.
+As conchas são duras: ninguém as comia.	Shells are hard: nobody ate them.
+O zimbo! Estas conchas eram o dinheiro do Reino do Kongo.	The zimbo! These shells were the money of the Kingdom of Kongo.
+Com zimbos comprava-se comida, panos e sal.	With zimbos, people bought food, cloth and salt.
+Agora o teu dragão deixa um rasto de conchas!	Now your dragon leaves a trail of shells!
+Conchas	Shells
+Segredo do Mar	Secret of the Sea
+Ouves? Alguém canta no fundo do mar.	Can you hear it? Someone is singing at the bottom of the sea.
+As pessoas atiram-lhe presentes para a água.	People throw presents for her into the water.
+Ela protege os pescadores de Luanda.	She protects the fishermen of Luanda.
+Quem canta aqui?	Who is singing here?
+A Kianda	Kianda
+Um pirata	A pirate
+Um tubarão	A shark
+Um pirata não protege os pescadores.	A pirate does not protect fishermen.
+Os tubarões não cantam.	Sharks do not sing.
+É a Kianda, o espírito do mar nas histórias de Angola!	It is Kianda, the spirit of the sea in the stories of Angola!
+Todos os anos há uma festa para ela na Ilha de Luanda.	Every year there is a party for her on Luanda Island.
+Agora o teu dragão deixa um rasto de bolhas!	Now your dragon leaves a trail of bubbles!
+Bolhas	Bubbles
+Descobriste todos os segredos! O teu dragão deixa um arco-íris!	You found all the secrets! Your dragon leaves a rainbow!
+A toca da árvore! Segue as moedas.	The hollow in the tree! Follow the coins.
+A gruta de gelo! Desvia-te das colunas.	The ice cave! Dodge the pillars.
+Estás dentro do vulcão! Foge da lava!	You are inside the volcano! Keep away from the lava!
+O portão do castelo! Cuidado com as bolas de ferro.	The castle gate! Watch out for the iron balls.
+Por dentro da torre! Segue as moedas.	Inside the tower! Follow the coins.
+O remoinho levou-te para o fundo do mar!	The whirlpool took you to the bottom of the sea!
+O olho da tempestade! Foge dos raios!	The eye of the storm! Keep away from the lightning!
+Por dentro do Coração! Voa com coragem!	Inside the Heart! Fly with courage!
+Um buraco secreto! O que haverá aqui?	A secret hole! What could be in here?
+Cospe fogo para abrir caminho!	Breathe fire to clear the way!
+Voa para o buraco da resposta certa!	Fly to the hole with the right answer!
+Quase! Tenta outra vez.	Almost! Try again.
+O dragão descansou um bocadinho. Vamos outra vez!	The dragon had a little rest. Let's go again!
+A fenda está mesmo ali. Voa para dentro!	The rift is right there. Fly in!
+Voo perfeito! +20 moedas	Perfect flight! +20 coins
++60 moedas	+60 coins
+Certo!	Right!
+@tres/ilhas3.js
+Polo Norte	North Pole
+@tres/voo3.js
+Segredos {0}/{1}\nEstrelas {2}/{3}	Secrets {0}/{1}\nStars {2}/{3}
+Nenhum	None
+Arco-íris	Rainbow
+Arrasta o dedo para te desviares. Carrega na chama para cuspires fogo.	Drag your finger to dodge. Press the flame to breathe fire.
+Desvia-te com WASD ou com as setas. Fogo: espaço. Turbo: Shift.	Dodge with WASD or the arrow keys. Fire: space. Turbo: Shift.
+<div class="conta"><div>Segredos<b>{0}/{1}</b></div><div>Estrelas<b>{2}/{3}</b></div></div>{4}<p>{5}</p>	<div class="conta"><div>Secrets<b>{0}/{1}</b></div><div>Stars<b>{2}/{3}</b></div></div>{4}<p>{5}</p>
+<p class="mTit">Rasto do dragão</p><div class="rasto3">{0}</div>	<p class="mTit">Dragon trail</p><div class="rasto3">{0}</div>
+Rasto do dragão	Dragon trail
+Sair da gruta	Leave the cave
+Explora à vontade! Procura as entradas das ilhas e os buracos secretos.	Explore as you like! Look for the ways into the islands and the secret holes.
+Entra pela toca da árvore!	Go in through the hollow in the tree!
+Entra pela gruta de gelo!	Go in through the ice cave!
+Entra pelo buraco do vulcão!	Go in through the hole in the volcano!
+Entra pelo portão!	Go in through the gate!
+Entra pela porta da torre!	Go in through the tower door!
+Mergulha no remoinho!	Dive into the whirlpool!
+Entra pelo olho da tempestade!	Go in through the eye of the storm!
+Entra pela racha do coração!	Go in through the crack in the heart!
+Há um buraco secreto aqui perto. Procura bem!	There is a secret hole near here. Look closely!

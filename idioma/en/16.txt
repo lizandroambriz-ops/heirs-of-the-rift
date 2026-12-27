@@ -1,0 +1,218 @@
+13825	<b>Chapter {0}</b><span>{1}</span>
+13837	Write a name or tap an idea.
+13839	Change the name
+13840	What is the village called?
+13841	<canvas class="placa9" id="cRetrato" width="560" height="216"></canvas><input id="cNome" type="text" maxlength="16" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Write the name here" aria-label="Village name"><p class="mTit2">Or choose an idea</p><div class="nomes"></div><p class="avisoN" role="status"></p>
+13842	This is the name!
+13843	Leave it as it is
+13851	Other ideas
+13857	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>{N} gave the village this name.</p>
+13863	Follow the yellow arrows: Grandma Kiesse, Bia and Tomás need you!
+13864	Grandma's harvest
+13865	Portuguese with Bia
+13866	Who does what?
+13875	Great! Still to visit: {0}.
+13882	A letter came!
+13883	<canvas class="retrato" id="cRetrato" width="440" height="280"></canvas><p class="fala">“{N}, the sky is full of rifts, and there are not enough grown-ups left to close them. It is the heirs' turn. Come and take the Academy exam! Bring your sword, and bring your brain.”</p><p>Signed: <b>Mistress Aurora</b></p>
+13884	Go to the Academy
+13885	I'll go later
+13886	The way to the Academy starts at the east gate. It's on the map too!
+13892	The Wooden Dummy is waiting for you, in the middle of the arena!
+13893	Exam: {0} of 5 tests done. Follow the arrows!
+13894	You can train in the rooms and race on Golias's track.
+13897	Five tests, in any order you like. The arrows show you where they are!
+13899	Find the pairs and spot the odd one out.
+13900	Five sums, adding and taking away, up to 20.
+13901	A chat with Mira. She only speaks Portuguese!
+13902	The days, the months and the seasons of the year.
+13903	Sums up to 20
+13904	A chat with Mira
+13905	Days, months and seasons
+13907	{0} room
+13908	{0} test
+13909	You already passed this test. Do you want to practise a little more?
+13911	Start the test
+13912	Leave the room
+13920	Never mind. You can try again whenever you like.
+13925	Logic test: The Odd One Out
+13929	Logic test: The Pairs
+13936	{0}: test done!
+13937	Go to the middle of the arena to fight the Wooden Dummy!
+13938	Only one test left!
+13939	You have done {0} of 5 tests.
+13942	Golias's track
+13943	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>Catch the eight flags in order, as fast as you can.</p>{0}
+13944	<div class="conta"><div>Your record<b>{0} s</b></div></div>
+13957	DUMMY READY? {N} READY? FIGHT!
+13961	<p>{0}</p><p>You didn't lose any points.</p>
+13963	Rest for a bit
+13969	Azrakh is going with you!
+13970	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><ul class="listaA"><li>He lives in your shadow and eats your right answers.</li><li>The more you learn, the longer you can stay a dragon.</li><li>Darian and Mira can go with you too. Choose one in your bag!</li></ul>
+13972	You can go into the Root Rift now. Go back to the village!
+13973	Go back to the village whenever you like.
+13990	Azrakh ate your right answer! The more you learn, the more he helps you.
+13991	Look at that shadow!
+13992	It has eyes!
+13993	Eek! It moved!
+13994	Don't get close!
+13997	Olá, {N}!
+14000	GOLIAS TRAINS!
+14001	RUN, {N}!
+14003	{N}! Over here!
+14004	Want to fight?
+14005	Look at my hammer!
+14007	Hello, Azrakh!
+14011	Follow the flags in number order. The bags push you!
+14013	Finish!
+14015	Oops!
+14019	{0} seconds! {1} +3 coins
+14020	That's a new record!
+14021	Your record is {0}.
+14025	TIME'S UP! Never mind. Now GOLIAS gives you more time. AGAIN?
+14044	The Tournament is over!
+14053	<p>{0}You're playing against <b>{1}</b>, level {2}. One fight and five {3} questions.</p>
+14059	When you want to play, talk to Mistress Aurora.
+14064	You won the fight!
+14065	You lost the fight
+14066	<div class="placarG"><b>{0}</b><i>to</i><b>{1}</b></div><p>{2}</p>{3}<p>Five questions. You both answer at the same time, and there's no clock.</p>
+14067	But it's not over yet. Now it's your brain's turn!
+14068	It's not over yet! You can level the score in the brain duel.
+14069	Start the brain duel
+14071	Brain duel
+14074	One each!
+14075	<div class="placarG"><b>1</b><i>to</i><b>1</b></div><p>The brain duel ended {0} to {1}. {2}</p><p class="premio">Let's settle it Wild West style!</p>
+14076	You won the questions, and the other player won the fight.
+14077	You won the fight, and the other player won the questions.
+14082	You can repeat the round as many times as you like.
+14085	You're through!
+14086	CHAMPION!
+14087	You won {0} coins!
+14093	You're a Warrior!
+14094	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>You're not an Apprentice any more. You won your first champion's cape and 60 coins.</p><p class="premio">{0}</p>
+14095	And there are people in the village who need you!
+14096	Warriors can go into the Ice Rift!
+14097	The cape goes everywhere with you!
+14103	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>Today is the Apprentices' Tournament! {0}</p>
+14104	You have passed {0}.
+14105	one round
+14106	two rounds
+14107	Eight students, and only one wins.
+14108	Go to the tournament
+14109	Train in the rooms
+14117	The tournament is at the Academy. The way starts at the east gate, or use the map!
+14118	There are people in the village waiting for you. Follow the yellow arrows!
+14119	The Academy exam is waiting for you. The way starts at the east gate.
+14121	The Root Rift is to the north. Take your best weapon!
+14122	Help {0}.
+14124	Pass the Academy exam. The way starts at the east gate.
+14125	Close the Root Rift, to the north.
+14126	Win the Apprentices' Tournament, at the Academy.
+14163	Dummy
+14169	Roots
+14172	Flags {0}/8 · {1} s
+14175	Last test!
+14176	Exam {0}/5
+14181	Great Coliseum
+14186	Friendly kingdoms {0}/6
+14187	Coliseum
+14188	Ruins of the Guardians
+14191	Clock {0}/{1}
+14192	Room {0} of 5
+14193	Guardians
+14194	Door
+14195	Still standing: {0}
+14196	Opponents: {0}
+14205	Wall of statues
+14206	Door of three eyes
+14207	Come in!
+14209	Come on!
+14213	Fight!
+14215	{0} is out!
+14218	{0} fell! Stand next to {1} to help.~
+14223	Back on your feet!
+14226	{0} beat {1}!
+14227	Someone
+14229	Floor {0} done!
+14230	You're still standing!
+14231	Your team won!
+14238	Step on the hour stone. Then step on the minute stone.
+14239	Now the minutes!
+14240	{0} minutes: count in fives, starting from the 12.
+14241	With no minutes, the big hand stays on the 12.
+14242	Look for the green stone. {0}: first {1}, then {2}.
+14243	You stepped on {0}. Let's try again: {1}. Hours first!
+14247	Mira said: {0}
+14248	Not that way! Listen to Mira again.
+14249	Go slowly. Mira tells you which way to go.
+14251	Espera means wait. Don't move!
+14254	Oh, não!
+14257	Muito bem!
+14263	Chapter {0} done!
+14264	<p class="premio">New rank: {0}</p>
+14272	Follow the yellow arrows: four people are waiting for you.
+14286	Grandma's plan
+14288	The market stall
+14289	Mira's shop
+14290	The compass
+14293	Four gates!
+14294	<canvas class="retrato" id="cRetrato" width="440" height="300"></canvas><p>Four groups of bandits are coming, one for each gate. The Guard shouts which side they're on, and you run there.</p>
+14300	Talk to the Guard, to the south, when you're ready.
+14303	norte
+14304	leste
+14305	sul
+14306	oeste
+14308	Portão {0}!
+14309	The Guard shouts: “{0}!”
+14313	The village is still standing!
+14314	<p>You saved {0} of {1} houses. +40 coins.</p>{2}
+14315	<p>And now you have your first worker: a <b>Sower</b>, who plants the garden even when you're not here.</p>
+14320	The Three Friends
+14331	Your team won!
+14332	The final
+14333	The semi-final
+14338	<i>against</i>{0}
+14339	<p>The door to the ruins is open for you.</p>
+14340	<p>{0}Level {1}. Three against three, and then the clues for three.</p>
+14341	Go down to the ruins
+14342	Back to the village
+14355	Your team fell. But the others are getting tired too!
+14367	Clues for three
+14368	<p>You only get through if you put the three clues together. Do you want to go on?</p>
+14370	Come back later
+14374	You're in the final!
+14379	Go to the door of three eyes.
+14380	Go to the middle of the clock.
+14381	Go to the wall of statues.
+14382	Go to the middle when you're all ready.
+14387	Olha à volta!
+14388	O que vês?
+14389	Nós conseguimos!
+14390	Come on, come on!
+14391	It smells old in here.
+14392	Is it much further?
+14395	The door is still waiting for you.
+14397	The door of three eyes
+14399	The statues can wait. They've waited a hundred years already!
+14403	The statues
+14405	The Stone Guardians
+14406	<canvas class="retrato" id="cRetrato" width="520" height="320"></canvas><p>Three guardians, level {0}. Darian and Mira fight with you. If one of them falls, go and help them up!</p>
+14414	The Guardians are still standing. But they're starting to crack!
+14418	Guardians' Medal!
+14419	<p>{0}</p><p>+60 coins and two powers of your choice.</p>
+14420	The gate of Raven Castle only lets Guardians in. And you are one!
+14421	The oldest doors in the kingdom say: ONLY GUARDIANS MAY ENTER. And you are one!
+14422	you are one!
+14423	you are one!
+14427	Still to do: {0}. Follow the yellow arrows!
+14428	Talk to the Guard and defend the four gates.
+14432	Go to the Great Coliseum. It's on the map, or past the Academy!
+14433	The team tournament is at the Great Coliseum. It's on the map!
+14434	The ruins of the Guardians are waiting for you. They're on the map!
+14436	Ruins
+14437	Win the team tournament, at the Great Coliseum.
+14438	Get through the five rooms in the ruins of the Guardians.
+14439	The way now goes through the Academy. Take the exam first!
+14441	The Academy is on the map, or just past the east gate.
+14446	Where are you going?
+14447	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>Chapter {0}: <b>{1}</b></p>
+14449	of the Guardians

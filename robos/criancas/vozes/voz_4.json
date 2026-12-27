@@ -1,0 +1,47 @@
+{
+ "id": 4, "nome": "Djamila", "idade": 6,
+ "voltava_amanha": 4,
+ "melhor_momento": "(1/09) Disse Olá no Hello e a Bia ainda me deu cinco moedas.",
+ "pior_momento": "(2/07) O ovo outra vez, e a mensagem da avó tapa a primeira resposta. Já não quero.",
+ "gostei": [
+  "(1/04) A aldeia e o dragão vermelho a voar com o boneco",
+  "(1/15) Contar as bolinhas para fazer 8 mais 5",
+  "(2/02) Ganhar ao chefe, o ecrã fica branco cheio de moedas",
+  "(2/04) O poder novo, fico gigante e bato com o dobro"
+ ],
+ "aborreceu": [
+  "(1/05) O quadro das peças pequenas, não percebi onde encaixam e desisti",
+  "(2/03) A caixa da avó tapa as duas primeiras opções",
+  "(2/07) O ovo outra vez, com a mensagem por cima da primeira opção",
+  "(2/09) O mesmo ovo pela terceira vez"
+ ],
+ "nao_percebi": [
+  "(2/05) Porque há uma cadeira ao lado de Levar os móveis",
+  "(2/11) A ordem da borboleta, a mensagem tapa a primeira",
+  "(1/13) Os pares: não sei o que virar primeiro"
+ ],
+ "tres_desejos": [
+  "Que a avó não tape as respostas, que as deixe ver todas",
+  "Menos o mesmo enigma do ovo, mais perguntas novas de contas",
+  "Mais lutas com o dragão, mais coisas para contar"
+ ],
+ "aprendi": ["Hello é Olá", "8 mais 5 é 13"],
+ "perguntas": {"matematica": "fáceis", "ingles": "difíceis", "cultura": "boas", "logica": "boas"},
+ "perguntas_seguidas": 3,
+ "luta": "boa", "falas": "muitas", "menus": "poucos",
+ "espada_apaga": "não vi",
+ "adulto": {
+  "problemas": [
+   {"ecra": "2/03", "o_que": "A caixa de fala da Avó tapa a primeira e a segunda opção do enigma do ovo, e só se lê a parte de baixo.", "gravidade": 3, "ideia": "Pôr a fala do NPC noutro sítio, ou só depois de a criança responder; nunca por cima das opções."},
+   {"ecra": "2/07", "o_que": "O aviso Não faz mal tapa a primeira opção (Tirar a casca) sem a deixar ler.", "gravidade": 3, "ideia": "Mostrar os avisos no topo, fora da área das respostas, ou por um tempo curto."},
+   {"ecra": "2/03 a 2/09", "o_que": "O mesmo enigma do ovo cozido aparece três vezes, sempre com a ordem baralhada, e a criança desiste sempre.", "gravidade": 3, "ideia": "Não repetir o enigma depois de desistir; trocá-lo por outro, ou guardar a ordem certa."},
+   {"ecra": "1/06", "o_que": "Peças do quadro da Ferreira muito pequenas, sem contorno a mostrar onde encaixam.", "gravidade": 2, "ideia": "Peças maiores e com uma sombra ou pista de encaixe."},
+   {"ecra": "2/05", "o_que": "Um ícone de cadeira aparece ao lado de Levar os móveis e não se percebe o que quer dizer.", "gravidade": 1, "ideia": "Usar ícones que expliquem a resposta, ou tirar o ícone."}
+  ],
+  "mudancas": [
+   "1. Enigmas de ordenar com todas as opções visíveis e um sinal quando um passo está certo. A criança desistiu de quatro, e são eles que ensinam os ciclos (ovo, lagarta, casulo, borboleta); sem ver a ordem não aprende nada.",
+   "2. Não repetir o mesmo enigma logo a seguir. Ela acerta em contas e inglês e a repetição do ovo é o que a faz largar; com perguntas novas aguentava mais tempo.",
+   "3. Avisos e falas do NPC fora da área das respostas. A caixa da avó tapa as opções e a criança perde a pergunta, e é a primeira coisa que a aborrece."
+  ]
+ }
+}

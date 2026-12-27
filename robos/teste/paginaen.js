@@ -1,0 +1,19 @@
+/* Corre dentro da página inglesa, a pedido do nav.js e do ver.cjs: .ptC9 e .ptI9 são o textContent e o innerText passados para português */
+window.montaPT9 = pares => {
+  const seg = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), alt = s => s.replace(/\{([^{}|]*)\|([^{}|]*)\}/g, '$1'), exato = new Map(), modelos = [], memo = new Map(), CORTE = /\$\{\d+\}|\{[NV]\}|\{[^{}|]*\|[^{}|]*\}/g;
+  for (const [e, p] of pares) { if (/\$\{\d+\}|\{[NV]\}|\{[^{}|]*\|[^{}|]*\}/.test(e)) modelos.push([e, p, null]); else if (!exato.has(e)) exato.set(e, alt(p)); }
+  const faz = m => { const nomes = []; let i = 0, s = '^'; for (const x of m[0].matchAll(CORTE)) { s += seg(m[0].slice(i, x.index)); if (/\|/.test(x[0]) && x[0][0] === '{') s += '(?:' + x[0].slice(1, -1).split('|').map(seg).join('|') + ')'; else { s += '([\\s\\S]*?)'; nomes.push(x[0]); } i = x.index + x[0].length; } m[2] = [new RegExp(s + seg(m[0].slice(i)) + '$'), nomes]; return m[2]; };
+  const paraPT = s => {
+    if (!s) return s; const t = s.replace(/\u2060/g, ''), c = t.trim(); if (!/[A-Za-z]{2}/.test(c) || c.length > 700) return t; if (memo.has(c)) return t.replace(c, () => memo.get(c)); let r = exato.get(c);
+    if (r === undefined) for (const m of modelos) { const fixo = m[0].replace(CORTE, ''); if (fixo.replace(/[^A-Za-z]/g, '').length < 3 || fixo.length > c.length + 4) continue; const [re, nomes] = m[2] || faz(m), x = re.exec(c); if (x) { let k = 0; const v = {}; for (const n of nomes) v[n] = v[n] === undefined ? x[++k] : (k++, v[n]); r = alt(m[1]).replace(/\$\{\d+\}|\{[NV]\}/g, n => (v[n] === undefined ? '' : n[0] === '$' ? paraPT(v[n]) : v[n])); break; } }
+    if (r === undefined) { const x = /^(.*[^\s✓])(\s*✓)$/.exec(c); if (x) r = paraPT(x[1]) + x[2]; } if (r === undefined) r = c; memo.set(c, r); return t.replace(c, () => r);
+  };
+  window.paraPT9 = paraPT; for (const [n, o] of [['ptC9', 'textContent'], ['ptI9', 'innerText']]) Object.defineProperty(Node.prototype, n, { configurable: true, get() { const v = this[o]; return typeof v === 'string' ? paraPT(v) : v; } });
+};
+/* A espia: guarda tudo o que se escreve na página, no desenho e na voz */
+window.montaEspia9 = () => {
+  let novos9 = []; const T = window.ESPIA9 = new Map(), manda9 = window.despejaE9 = () => { if (novos9.length && window.guardaE9) { window.guardaE9(novos9); novos9 = []; } }, poe = (t, onde) => { t = String(t).replace(/\u2060/g, '').replace(/\s+/g, ' ').trim(); if (t.length > 1 && /[A-Za-zÀ-ú]{2}/.test(t) && !T.has(t)) { let e9 = ''; try { e9 = estado + ' ' + (document.getElementById('cTitulo') ? document.getElementById('cTitulo').textContent : '') + ' ' + (enigma ? 'enigma ' + enigma.tipo : ''); } catch (x) { /* ainda a abrir */ } T.set(t, onde + ' | ' + e9); novos9.push([t, onde + ' | ' + e9]); if (novos9.length > 30) manda9(); } };
+  const NAO = /^(SCRIPT|STYLE)$/, ve = n => { if (n.nodeType === 3) { if (n.parentNode && !NAO.test(n.parentNode.tagName)) poe(n.data, 'texto'); return; } if (n.nodeType !== 1 || NAO.test(n.tagName)) return; for (const a of ['aria-label', 'placeholder', 'title', 'data-t']) if (n.hasAttribute(a)) poe(n.getAttribute(a), a); for (const q of n.childNodes) ve(q); };
+  const comeca = () => { ve(document.body); new MutationObserver(l => { for (const m of l) { if (m.type === 'characterData') ve(m.target); else if (m.type === 'attributes') { const v = m.target.getAttribute(m.attributeName); if (v) poe(v, m.attributeName); } else for (const n of m.addedNodes) ve(n); } }).observe(document.body, { childList: true, characterData: true, subtree: true, attributes: true, attributeFilter: ['aria-label', 'placeholder', 'title', 'data-t'] }); }; if (document.body) comeca(); else addEventListener('DOMContentLoaded', comeca);
+  for (const P of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (P) { const f0 = P.prototype.fillText; P.prototype.fillText = function (t, ...a) { poe(t, 'desenho'); return f0.call(this, t, ...a); }; }
+};

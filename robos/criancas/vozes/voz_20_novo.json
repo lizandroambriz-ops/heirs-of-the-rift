@@ -1,0 +1,49 @@
+{
+ "id": 20, "nome": "Carla", "idade": 12,
+ "voltava_amanha": 5,
+ "melhor_momento": "No dia 2, quando ganhei a luta e apareceu o nome da Besta, Malakar, com moedas e poderes para escolher (2/09)",
+ "pior_momento": "No dia 1, a memoria das cartas: tinha tudo virado e nao via nenhuma pista para encontrar os pares (1/11)",
+ "gostei": [
+  "Ir logo para a espada e para a luta, que e onde se anda depressa (1/05)",
+  "A aldeia a ser atacada, quero ver o que acontece a seguir (1/05)",
+  "O mural do tempo por ordem de seculos, isso ate sei fazer (2/08)"
+ ],
+ "aborreceu": [
+  "Ter de dizer a idade outra vez no dia 2, se ja disse (2/02)",
+  "Conversas e cenas com letra pequena, e tive de carregar em Saltar (1/04 e 1/10)",
+  "Puzzle de pecas tao pequenas que mal se veem, e muito tempo a arrastar (1/06)",
+  "Os numeros da luta a aparecerem uns em cima dos outros (2/12)"
+ ],
+ "nao_percebi": [
+  "Nove paises: a pergunta fala deles mas no ecra nao aparece nenhum (1/15)",
+  "O intruso: a coroa vermelha ou as luazinhas pequenas? As duas parecem diferentes (1/12)",
+  "Quadro de giz com X+V=XV e a frase Ha cinquenta que fica por acabar no ecra (2/03)",
+  "O Brechas 0/4 e a palavra Contas no canto, nao sei o que sao (1/16)"
+ ],
+ "tres_desejos": [
+  "Poder ver a cara da minha personagem, que vai sempre de costas",
+  "Saltar as conversas de uma vez, sem ter de carregar em Seguinte",
+  "Perguntas de ingles com imagens, que e o que eu gosto"
+ ],
+ "aprendi": ["Quase nada de novo. Mansa Musa no seculo XIV e Gutenberg no seculo XV (2/08) eram coisas que nao sabia de cor"],
+ "perguntas": {"matematica": "fáceis", "ingles": "fáceis", "cultura": "boas", "logica": "difíceis"},
+ "perguntas_seguidas": 3,
+ "luta": "boa", "falas": "muitas", "menus": "poucos",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/05", "o_que": "O boneco aparece sempre de costas, a cara da personagem nunca se ve", "gravidade": 2, "ideia": "Mostrar a personagem de frente no menu e durante a luta"},
+     {"ecra": "2/02", "o_que": "A pergunta da idade volta no dia 2, mesmo ja respondida no dia 1", "gravidade": 2, "ideia": "Guardar a idade no perfil e perguntar so uma vez"},
+     {"ecra": "1/06", "o_que": "Pecas de puzzle pequenas e verdes muito parecidas, dificeis de distinguir no telemovel", "gravidade": 2, "ideia": "Pecas maiores e contorno mais forte"},
+     {"ecra": "1/12", "o_que": "O intruso tem duas respostas possiveis: a cor (coroa vermelha) e o tamanho (luazinhas pequenas)", "gravidade": 2, "ideia": "Mudar uma figura para haver so uma resposta certa"},
+     {"ecra": "1/15", "o_que": "A pergunta fala de nove paises e nenhum aparece no ecra, so as siglas", "gravidade": 2, "ideia": "Mostrar as bandeiras ou os nomes dos nove paises"},
+     {"ecra": "2/12", "o_que": "Numeros de dano e cura sobrepostos, ilegiveis", "gravidade": 2, "ideia": "Separar os numeros no ecra ou mostrar so o total"},
+     {"ecra": "1/16", "o_que": "O texto Contas e pequeno e no canto, e Brechas 0/4 nao tem explicacao", "gravidade": 1, "ideia": "Explicar na primeira vez ou aumentar a letra"}
+   ],
+   "mudancas": [
+     "1. Deixar saltar cenas e conversas com um toque, sem perder nada: a Carla saltou quase tudo, e cada cena que se prende e uma pergunta a menos. Motivo: impaciente, e aqui que ela desliga",
+     "2. Mostrar a personagem de frente e deixar a crianca escolher a cara: ela quer ser a personagem e agora nao a ve. Motivo: identidade prende mais do que um menu",
+     "3. Fechar as perguntas: uma so resposta certa e tudo o que e preciso estar no ecra (nove paises, o intruso). Motivo: aprende quando a resposta fecha e larga quando nao fecha"
+   ]
+ }
+}

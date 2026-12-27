@@ -1,0 +1,379 @@
+10723	Olá, {N}! Fruta fresca, só hoje!
+10724	Está um dia lindo!
+10725	Tem cuidado lá fora, {meu amigo|minha amiga}.
+10726	És muito {corajoso|corajosa}, {N}!
+10727	Tenho orgulho em ti!
+10728	O mar está calmo hoje. Vamos pescar!
+10729	Vejo os teus dragões da minha loja!
+10730	Conseguiste! Salvaste-nos a todos!
+10731	Shall we race again on Golias's track one of these days?
+10732	Thank you for not giving up on me.
+10734	Brrr! It's so cold. If you want company, choose me in your bag.
+10736	Está muito frio! Veste o casaco!
+10738	She said: it's very cold, put on your coat.
+10740	I smell ice... and the five times table!
+10742	Nice and warm! It smells of lava and sums.
+10744	O fogo é quente. O gelo é frio.
+10746	Hot and cold: they're opposites! Good one, Mira.
+10748	Less talking and more hammer. Let's go!
+10750	{N}, the book of your story has grown! Now it has twenty chapters.
+10752	There are new chapters in the middle. They weren't there when you passed by, but you can play them whenever you like.
+10754	More chapters? More answers to eat!
+10756	Wait, {N}! For what's coming next, you can't go alone.
+10758	First, come and take the Academy exam. That's where you'll meet your companions!
+10760	Look who's back! And with a champion's cape!
+10762	The cape is lovely, my {boy|girl}. But a cape doesn't fill anyone's tummy.
+10764	Look who it is! Our hero!
+10766	The flowers are lovely, my {boy|girl}. But flowers don't fill anyone's tummy.
+10768	And there's worse. The bandits heard about our crops. They're going to attack all four gates!
+10770	Then first we get the village back on its feet. And then we defend it, all together!
+10772	I'll help with the hitting. The thinking part is yours.
+10774	Four people need you: Grandma Kiesse, Tomás, Mira and the Guard. Go in any order you like.
+10776	You can't rush a field. Everything has its turn! Will you help me put the plan in order?
+10778	The market opens today, and people are coming from everywhere! I get all mixed up with prices and change. Will you stay with me at the stall?
+10780	Bem-vind{o|a} à minha loja! O que queres comprar?
+10782	Mira opened a shop! And she only speaks Portuguese. Let's go shopping.
+10784	When the bell rings, I'll shout which side they're coming from: north, south, east or west.
+10786	If you don't know the compass points, you run to the wrong gate! Come on, let's practise.
+10788	Dig, plant, water, pick. If you plan, you don't get twice as tired! Take some seeds for the garden.
+10790	Not one coin too many, not one too few! Here: it's your share of the day.
+10792	Obrigada por comprares aqui! Toma um presente.
+10794	Presente means gift!
+10796	Very good! When I face north, east is on my right. I won't get it wrong again!
+10798	And I had the wall mended. Now it will last longer.
+10801	The bell! {N}, they're coming!
+10803	There are four groups, one for each gate. I shout the side, and you run there!
+10805	Leave one or two for me!
+10807	For our village!
+10809	Four gates, four groups... and the village is still standing!
+10811	Warm bread for everyone!
+10813	See, {N}? It wasn't just the sword. It was the plan, it was the sums, it was the words, and it was knowing where north is.
+10815	And it was the answers! Such tasty answers!
+10817	The way to the Ice Rift is clear. But be careful: someone lives there who never misses a shot.
+10819	Wait, {N}! Bandits are coming, and the village isn't ready yet.
+10821	Follow the yellow arrows. People need you!
+10823	Halt, {N}! The bandits are coming. Talk to me when you're ready to defend the gates.
+10827	I went to have a look. There are old letters on the gate. They say: ONLY GUARDIANS MAY ENTER.
+10829	And how does anyone become a Guardian?
+10831	There is a very old test, in the ruins under the Academy. But nobody can do it alone: it takes three.
+10833	Three? Me, you and Mira! What a team!
+10839	The castle gate won't open, {N}. It says: ONLY GUARDIANS MAY ENTER.
+10841	First take the Guardians' Test, with Darian and Mira. The way is through the Academy, or on the map.
+10843	Welcome to the Great Coliseum! Only the best team can go down into the Guardians' ruins.
+10845	It's a tournament of three against three. First the fight, and then the clues for three. If you don't talk to your team, you lose.
+10847	Talk? I hit, and that's it.
+10849	Somos uma equipa! Juntos!
+10851	Together! That's what she said.
+10852	We are the Lightning Bolts! Before you notice us, we've already gone by!
+10854	Then you'll meet the hammer on the way.
+10855	We are the Rocks. Nobody pushes us around!
+10857	GOLITO WANTS POPCORN TOO!
+10859	Are you from Golias's family?
+10861	GOLITO IS THE TINIEST ONE IN THE FAMILY!
+10862	Wow! You three move like one.
+10864	You won the fight. Now, the clues for three!
+10865	Even rocks get tired. Congratulations!
+10867	Now for the thinking. Each of you sees a different clue: put the three together!
+10869	Bom trabalho, equipa!
+10871	The clues were boring. But the fight was good!
+10873	We have a team! {N}, Darian and Mira: the door to the ruins is open for you.
+10875	I smell dust... and very, very old questions. Yum!
+10876	Under the Academy there was a staircase. Nobody had gone down it for a hundred years.
+10878	Olha! Três olhos na porta.
+10880	Three eyes, and three holes in the wall. One for each of us.
+10882	I only see a stone with drawings. Where do I hit it?
+10884	You don't hit it, Darian. Each of us says what we see, and we work it out together.
+10886	A huge clock on the floor!
+10888	Que horas são?
+10890	Time to get out of here. This is boring.
+10892	Go to the middle! First step on the hour stone and then on the minute stone.
+10893	Four statues were looking at them: a pharaoh, a Greek goddess and two kings of Kongo.
+10895	They ask questions. We have to know who they were!
+10897	Questions, questions, always questions! This is for people who aren't strong.
+10899	Espera, Darian. Espera!
+10900	They fell into the deepest room of the ruins. It was pitch dark.
+10902	Sorry... I only wanted to help.
+10904	Are you all right? Then everything is fine. Mira! Where are you?
+10906	Estou aqui em cima! Tenho uma lanterna. Vejo o caminho!
+10908	She can see the way from up there. I'll do what she says!
+10910	Ouve-me. Vai devagar!
+10911	At the end of the corridor, three statues opened their eyes.
+10913	NOBODY HAS COME THIS FAR FOR A HUNDRED YEARS.
+10915	STRENGTH, MIND AND FRIENDS. SHOW US ALL THREE!
+10917	Estamos prontos!
+10919	At last! This is my part!
+10921	It worked! But it took so long...
+10924	The stones turned, and the door opened with a crash.
+10926	Another door? How many are there?!
+10928	ENOUGH! I'm sick of thinking. I'll open this my way!
+10930	Darian, no! Wait!
+10931	The hammer hit the wall. The statues shook, and the floor opened.
+10933	Cuidado!
+10935	Conseguiste! Muito bem!
+10937	It was you, Mira. I only listened.
+10939	She saved us. Just with words...
+10941	YOU PASSED. STRENGTH WITHOUT THINKING BREAKS WALLS. STRENGTH WITH THINKING OPENS DOORS.
+10943	TAKE THE GUARDIANS' MEDAL, {N}. IT OPENS THE CASTLE GATE.
+10945	What about me? I fought too!
+10947	YOU TRIED TO BREAK THE DOOR. YOU ARE NOT READY YET.
+10948	Darian said nothing. He turned his back and walked away alone.
+10950	He's sad. And angry. I smell smoke...
+10964	<small>You pay</small><b>{0}</b>
+11008	Which is the flag of {0}?
+11015	Words from Another Land
+11017	The Stone that Knows Everything
+11019	The Plan
+11032	Not yet. What comes right after?
+11033	That isn't the first one. Where do you start?
+11041	Clues for Three
+11042	Tap each one to hear their clue. Then choose the right stone.
+11048	You
+11058	Now choose the stone that fits all three clues.
+11061	Clue: 
+11067	Listen to the three clues first!
+11071	All three clues match!
+11074	It was the green stone. {0}
+11075	Stone {0}
+11106	Está do lado esquerdo.
+11107	Está do lado direito.
+11108	Está em cima.
+11109	Está em baixo.
+11110	It has {0}!
+11111	It has no {0}!
+11112	It is not {0}!
+11114	É {0}.
+11115	Não é {0}.
+11116	Não tem {0}.
+11117	Vejo {0}.
+11118	It has only one shape.
+11119	It has {0} shapes.
+11122	It has fewer than two shapes.
+11123	It has more than one shape.
+11124	The number of shapes is odd.
+11125	The number of shapes is even.
+11126	The one you chose does not fit the clue {0}.
+11127	from Darian
+11128	from Mira
+11129	you saw
+11130	How do you plant corn? Tap in the right order.
+11131	Dig the soil
+11132	Put in the seeds
+11134	Water them
+11135	Pick the corn
+11137	First you prepare the soil. At the end, you pick!
+11138	How do you make bread?
+11139	Pick the wheat
+11140	Make flour
+11141	Knead the dough
+11142	Bake it in the oven
+11144	From wheat to flour, and from flour to bread.
+11145	How do you wash your hands?
+11146	Turn on the tap
+11147	Put on soap
+11148	Rub well
+11149	Dry with the towel
+11150	Now they're clean!
+11151	How do you build a house?
+11152	Dig the foundations
+11153	Put up the walls
+11154	Put on the roof
+11155	Paint the door
+11156	Bring the furniture
+11158	A house always starts at the bottom.
+11159	How do you sell tomatoes at the market?
+11160	Pick the tomatoes
+11161	Wash the tomatoes
+11162	Put them in the basket
+11163	Take them to the market
+11165	Get the coins
+11166	If you plan, you sell better.
+11167	How do you make a boiled egg?
+11168	Get the egg
+11170	Put water in the pan
+11171	Light the fire
+11172	Wait for it to boil
+11173	Take off the shell
+11174	The shell only comes off at the end.
+11175	How is a butterfly born?
+11176	An egg on a leaf
+11177	A hungry caterpillar
+11178	A closed cocoon
+11179	The cocoon opens
+11180	The butterfly flies
+11182	It is called metamorphosis.
+11183	How does cheese get to the table?
+11184	The cow eats grass
+11186	The cow is milked
+11187	The milk turns thick
+11188	It goes into a mould
+11189	It is cut into slices
+11191	No grass, no cheese!
+11192	How do you send a letter?
+11193	Think what to say
+11194	Write the letter
+11195	Put it in the envelope
+11196	Stick on the stamp
+11197	Take it to the post office
+11198	And then you just wait for the answer.
+11199	Message in Code
+11201	Each picture is a letter. Which word is it?
+11202	Each number is the letter's place in the alphabet. Which word is it?
+11203	Each letter moved one place forward. Move it one place back!
+11223	Look for the same picture in the key, up there.
+11224	{0} is the letter {1}.
+11225	{1} comes before {0}.
+11226	Not that one. Look at the key!
+11233	The word is {0}!
+11234	Letter 
+11235	The Suspects
+11236	Read the three clues. Who is it?
+11246	It all fits!
+11249	It can't be that one. The clue says: “{0}”
+11250	{0} cloak, with {1}, {2}
+11251	True or False
+11264	The spy
+11271	Wait, {N}! There's a spy in our village. You can't leave it alone now.
+11273	First, we find out who it is. Then, the castle!
+11275	Psst! {N}! Someone is following our shadow. And our shadow is me!
+11277	Who's there?!
+11278	A hooded figure ran off between the trees. A piece of paper was left on the ground.
+11280	Olha! Uma mensagem! Mas não consigo lê-la.
+11282	Me neither... It's in code! Let's crack it.
+11284	I know this sign. It belongs to the Seven Abysses. They give the bandits their orders.
+11286	And they have a spy in our village! I saw him last night.
+11288	Quem era ele? Onde estava? Porquê?
+11290	Who, where and why. That's it, Mira! Let's talk to the Guard.
+11292	Yesterday lots of people in cloaks came into the village. Only one is the spy.
+11294	I have clues. And Mira saw something too. Help me put it all together!
+11296	All right, all right! You caught me. I only carry messages!
+11298	Messages from whom?
+11300	From the Seven. They meet under the old bridge. Here's the key to the entrance.
+11302	But be careful with the watchers. Their lanterns see everything!
+11304	What about Darian? Nobody has seen him for days.
+11306	He'll come back, Bia. He always comes back.
+11307	Under the old bridge there was a staircase. Down below, the torches burned pink.
+11309	Shhh! The watchers have lanterns. If the light catches you, you go back.
+11311	Then I'll go from pillar to pillar, like a shadow.
+11313	I know all about that!
+11315	A door with three locks.
+11317	The first one has numbers, the second one is in Portuguese, and the third one has a map. What a feast!
+11318	It was a round room. In the middle, a table. And around the table, seven chairs.
+11320	Six belong to someone. And the seventh... has my name on it.
+11322	Welcome, {N}. We were waiting for you.
+11324	Look who it is! My head still hurts.
+11326	I never miss a shot. With you, I missed. That means something.
+11328	Arrr! A table for seven won't stand with six.
+11330	Zap! Sit down quickly, I don't like waiting.
+11332	The seventh chair is yours. Bring your Chaos dragon, and Malakar will give you all the strength in the world.
+11334	And what does he want in return?
+11336	Just a little thing: that you never open a book again.
+11338	NEVER AGAIN?! And what would I eat?!
+11340	Don't even think about it! That chair smells of smoke.
+11342	You're right. What was I thinking!
+11344	No. Strength without thinking is just chaos.
+11346	What a pity. Then the chair will go to someone else. There's always someone sick of studying...
+11347	The six stood up and disappeared into the rift. The door slammed shut.
+11349	I SEE EVERYTHING. AND I SEE YOU.
+11351	MY EYE... SO TIRED... I HAVE NOT SLEPT FOR A HUNDRED YEARS...
+11352	The mask fell off. And out of the cloak came a tiny owl, which fell asleep right there.
+11354	Poor thing! It was just sleepy.
+11356	Olha! Há um mapa na mesa!
+11358	It's the map of the seven kingdoms! Now I know where everything is.
+11360	But the seventh chair is still empty. Who is going to sit in it?
+11361	The letters on the gate lit up, one by one: ONLY GUARDIANS MAY ENTER.
+11363	I have the medal.
+11364	And the gate opened, slowly, with a creak.
+11366	Um castelo a sério! Espero que o rei não esteja em casa.
+11368	It smells of rusty crowns. And division sums!
+11370	Wait, {N}! Before the tower, I need your help at the Coliseum.
+11372	Something very strange happened there.
+11374	{N}! Today is the Great Coliseum Tournament. Eight go in, and only one is left standing. It's called the Survival Tournament.
+11376	But we have a problem. Last night, someone opened the Coliseum gate and let a shadow in.
+11378	I saw it! It had pink eyes!
+11380	These students were there. But one of them is always lying. If you find out who, we'll know the truth.
+11381	All right, I'll tell you! I lied because I was scared.
+11382	It was Darian who opened the gate.
+11384	Darian?! It can't be!
+11386	O Darian? Não! Ele é nosso amigo. Estou tão triste.
+11388	He'll be in the tournament, {N}. Go there, and see with your own eyes.
+11390	Eight fighters, everyone for themselves! If you fall, you're out. At the end there are questions, and right answers make you stronger.
+11392	Hello, {N}. I don't need companions any more.
+11394	Darian! We looked for you everywhere!
+11396	Everyone told me: study, wait, think. Malakar only said one word to me: take.
+11398	Darian, por favor! Volta!
+11400	Let the fight begin.
+11402	Two left! {N} and Darian!
+11404	Just the two of us. Like always.
+11406	That strength isn't yours, Darian.
+11408	IT'S MINE NOW!
+11410	It's Chaos! I can smell it from here. Let me eat some answers first!
+11412	How... how can you still beat me?!
+11414	Because I don't fight alone. Come back with us, Darian.
+11416	Por favor, volta para casa. Somos teus amigos.
+11418	Friends? You always win. And I always come second!
+11420	I don't want to beat you. I want you back!
+11421	For a moment, his eyes were brown again.
+11423	{N}... it's too late. The seventh chair... is already mine.
+11424	A rift opened behind him. And Darian disappeared.
+11426	Lamento muito, {N}.
+11428	He looked at me, Mira. Our friend is still in there.
+11430	Gulp! I swallowed a bit of the Chaos he was carrying. I feel... weird. I feel... BIGGER!
+11432	Here it is. The Dragon Tower.
+11434	A tua mãe e o teu pai estão lá em cima. Vai, {N}!
+11436	Three locks, three puzzles. Let me eat the first one!
+11437	1 seed
+11438	{0} seeds
+11440	Choose one of your pits with 2 or more seeds. One falls into each pit that follows.
+11441	The other side
+11449	{0} with {1}
+11450	Pit 
+11451	on the other side
+11452	Your pit
+11468	You caught {0}!
+11469	{0} caught {1} {2}.
+11476	The bell rang! You have {0}. You won!
+11477	You won! The other side can't play any more.
+11479	The bell rang! {0} has more seeds.
+11480	You have no pit with 2 seeds left. This time you lost.
+11481	It's your turn!
+11482	{0} is thinking...
+11497	North
+11498	East
+11499	South
+11500	West
+11501	The Four Gates
+11506	Left to share: <b>{0}</b> {1}
+11507	Everything is shared out!
+11521	Take one from the {0} gate
+11523	Put one more on the {0} gate
+11529	Done!
+11533	There's enough for everyone, and nothing is left over!
+11536	{0} gate: {1}
+@7i-licoes.js
+vermelha	red
+red	vermelha
+azul	blue
+blue	azul
+amarela	yellow
+yellow	amarela
+verde	green
+green	verde
+roxa	purple
+purple	roxa
+estrelas	stars
+stars	estrelas
+luas	moons
+moons	luas
+coroas	crowns
+crowns	coroas
+hearts	corações
+gotas	drops
+drops	gotas
+cruzes	crosses
+crosses	cruzes
+duas	two
+@7e-missoes.js
+cinco	five
+@7l-kiela.js
+tua	of yours
+tuas	of yours

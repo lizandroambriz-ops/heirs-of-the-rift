@@ -1,0 +1,188 @@
+12807	Gate
+12808	Broken gate!
+12809	{0} gate
+12813	{N}, protector of the village
+12832	Village Hall: {0} people
+12833	They eat {0} a minute. There are <b>{1}</b> in the barn. {2}
+12836	Plant more, or hire someone to plant!
+12837	That's plenty!
+12838	The well gives water to <b>{0} people</b>, and there are {1} of you. {2}
+12839	Make the well bigger!
+12840	There is <b>{0}</b>. Go to anyone with a red cross.
+12841	sick person
+12842	sick people
+12843	Nobody is sick. Great!
+12844	There are <b>{0} beds</b> for {1} people. {2}
+12845	There's room for more people!
+12846	Build a new house, so more people can come.
+12847	Help anyone who asks, throw parties and take care of the garden. That keeps everyone happy!
+12848	The weakest side is the <b>{0}</b>: defence {1}. The bandits have {2}.
+12851	<div class="povoT"><canvas width="112" height="112"></canvas><div><b>{0}</b><i class="barraD"><i style="width:{1}%;background:{2}"></i></i><span>{3}{4} people · {5} without a job</span></div></div><div class="cuida6">{6}</div><p class="mTxt2 {7}" role="status">{8}</p>
+12854	Collect {0}
+12855	The safe is empty
+12857	+{0}! The people pay a little every minute.
+12859	Rebuild ({0})
+12860	Workers
+12866	Throw a party
+12879	You have <b>{0}</b> and <b>{1}</b> without a job.
+12882	Already working!
+12885	You have enough
+12886	Not yet
+12887	Not enough people: build more houses
+12888	Hire for {0}
+12891	{0}: off to work!
+12894	New house
+12895	It gives <b>3 beds</b>. With empty beds and happy people, new people come to the village.
+12896	A new house! Three more beds.
+12897	Bigger well
+12898	Now it gives water to {0} people. Next, to <b>{1}</b>.
+12899	The well is bigger: there's water for everyone!
+12900	Garden
+12901	{0} People get happier, every day.
+12902	Flower beds and a bench.
+12903	A real fountain, with trees.
+12904	A bigger fountain, with a star.
+12905	A statue of you, with your sword in the air!
+12906	Lights and golden stone around the statue.
+12908	The people made a statue of you!
+12909	The garden looks lovely!
+12914	Complete!
+12915	It's complete
+12916	Build for {0}
+12923	Throw a party
+12924	<canvas class="retrato larga" id="cRetrato" width="560" height="260"></canvas><p>Music, food and dancing for the whole village. Happiness goes up a lot!</p><div class="conta"><div>Coins<b>{0}</b>you have {1}</div><div>Food<b>{2}</b>you have {3}</div></div>
+12925	They're still tired from the last one
+12927	Start the party!
+12939	<b class="mal">Bandits are coming from the {0}, in {1}!</b>
+12942	{0} all the way around the village!
+12944	More archers? Upgrade the wall
+12945	Towers full
+12946	Not enough people: build houses
+12947	Archer: {0}
+12948	Archer, {0} side ({1})
+12951	You hired an archer for the {0} side!
+12953	Repair: {0}
+12954	Repair everything ({0})
+12956	The wall is as good as new!
+12958	Practise defending the {0} side
+12963	<div class="forteG"><div class="plano"><canvas width="640" height="356"></canvas>{0}</div><div class="forteT"><p class="topoL"><b>{1}</b>. On the {2} side: {3}</p>\n      <div class="conta versus"><div class="{4}">Defence<b>{5}</b></div><div>Bandits<b>{6}</b></div></div><p class="mTxt2 {7}" role="status">{8}</p></div></div>
+12966	{0}, {1} of {2}
+12967	the wall is destroyed
+12968	the wall is whole
+12969	{0}% standing
+12972	open!
+12976	Wall {0} + archers {1} + soldiers {2}{3} = <b>{4}</b>. {5}
+12977	 + friends {0}
+12978	<b class="bom">It will hold!</b>
+12979	<b class="mal">You need {0} more.</b> Make this side stronger!
+12987	A neighbour's house
+12990	{0}: it's standing again!
+12991	There {0} left to rebuild.
+12992	is 1 house
+12993	are {0} houses
+12994	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>The bandits destroyed {0}</p>
+12995	this house. The people who live here have nowhere to sleep!
+12996	this building. It won't work until you rebuild it.
+12997	Rebuild for {0}
+12998	Put the pieces together, for free
+13001	Rebuild
+13008	Everything is rebuilt!
+13011	<p>The bandits destroyed {0}.</p><div class="atalhos dois">{1}</div>
+13014	Everything: {0}
+13015	Rebuild everything for {0}
+13016	The village is whole again!
+13021	Hello, {N}! I'm hungry. Do you have {0} for me?
+13024	a banana
+13025	some cassava
+13026	some {0}
+13027	It's so hot! Can I have a sip of water from your bottle?
+13028	I don't feel well... My tummy hurts.
+13029	Atchoo! I think I caught a cold.
+13030	I have a fever. Can you help me?
+13031	You know so much. Explain something to me!
+13032	I bet you don't know this one!
+13033	Will you help me with my homework?
+13042	Thank you, {N}!
+13043	Thank you, {N}!
+13044	You're the best!
+13061	A question
+13069	<b class="bom">Right!</b>
+13070	<b class="mal">Almost!</b> The answer is {0}.
+13072	I learned that from you!
+13073	Now I know!
+13075	Give {0} (you have {1})
+13076	You don't have any of that
+13077	Give {0} instead
+13079	Give water (you have {0} sips)
+13080	Your bottle is empty
+13082	I feel better already!
+13083	Buy medicine ({0})
+13087	 The well is in the middle of the village.
+13092	Feeling sick
+13093	A favour
+13095	The fortress held!
+13096	The village was attacked!
+13097	<p>They came from the <b>{0}</b> side while you were away.</p><div class="conta versus"><div class="{1}">Defence<b>{2}</b></div><div>Bandits<b>{3}</b></div></div><p>{4}</p>
+13100	Not one house burned. There are <b>{0}</b> more in the safe!
+13101	They destroyed: <b>{0}</b>.{1}{2}
+13102	 And they took {0} from the safe.
+13103	 But the bricklayer has already rebuilt everything!
+13105	See the fortress
+13108	Make the fortress stronger
+13110	Later
+13115	The garden is all planted! Now you just wait for it to grow.
+13116	You don't have enough coins for {0} seeds. Corn is free!
+13120	Do you want to plant something else? Choose the seeds in the Garden hut.
+13122	Walk over the empty soil to plant. Corn takes 45 seconds to grow!
+13123	Seeds: {0}
+13125	The people are hungry! Fill the barn: plant, pick and store food.
+13127	Someone got sick. Look for the red cross and bring fruit or medicine.
+13129	New people came to the village! Now there are {0}.
+13131	Someone left, because they were sad. Now there are {0}.
+13133	The bricklayer rebuilt: {0}!
+13135	The village will be attacked from the {0}! Defence {1}, bandits {2}. {3}
+13136	The fortress should hold.
+13137	The fortress is weak!
+13139	Bandits from the {0}!
+13140	The guard saw bandits to the {0}! They get here in {1}. Prepare the fortress!
+13143	In the village, the bandits destroyed {0}. When you get back, rebuild!
+13146	The fortress held off the attack! The village is fine.
+13149	Party!
+13151	La la la!
+13153	What a party! The whole village is dancing.
+13156	Good morning, {N}!
+13157	The village looks lovely!
+13158	I like living here!
+13161	Hello, {N}.
+13162	There's not much food...
+13163	It could be better...
+13164	I'm afraid of the bandits.
+13166	I'm sad...
+13167	We need you!
+13168	I'm hungry.
+13171	A white balloon means someone needs a favour. Get close and press HELP!
+13176	The Baron smashed the gate!
+13177	They broke the gate!
+13179	From all sides!
+13180	They're coming from all sides!
+13181	Watch out: they're coming from the {0}, at the same time!
+13184	Anyone with a torch doesn't fight: they run to the houses. Catch those first!
+13187	They're coming from the {0}! {1}
+13188	Defend the gate, so they can't get in.
+13189	The wall is in ruins: run to the houses!
+13191	To arms!
+13193	They destroyed: {0}!
+13196	You saved {0} of {1} houses: +{2} coins.{3}
+13197	+{0} coins. {1}: look for the hammer and rebuild!
+13198	One house was destroyed
+13199	{0} houses were destroyed
+13200	Go into the Fire Rift and find out where Inês is.
+13203	They ran away! But some houses were destroyed...
+13204	Not one house burned, and the wall is almost whole! What a win!
+13205	Not one house burned! But the wall needs mending.
+13207	Let's rebuild everything. And make the fortress stronger!
+13208	Nobody hurts my people.
+13209	Nobody gets past here.
+13210	 And you won a power!
+13211	 They took {0}.
+13215	The Village Hall is open! You got {0} coins to start with. Tap the little face, next to the coins, to see how the people are.

@@ -1,0 +1,462 @@
+3	Luanda, Icolo e Bengo and Bengo
+11	Cuando and Cubango
+15	Moxico and Moxico Leste
+20	Africa
+21	Europe
+22	Asia
+23	Oceania
+24	Antarctica
+25	America
+26	Fire
+27	Water
+28	Ice
+29	Earth
+30	Lightning
+31	Shadow
+32	Light
+47	Water puts out fire.
+50	Fire burns plants.
+53	Fire melts ice.
+56	Earth swallows lightning.
+59	Lightning runs through water.
+62	Light drives shadows away.
+95	Root Rift
+106	Big Axe
+111	Old Trunk
+118	Iron Sword
+120	Ice Rift
+131	Cold Arrow
+137	Mammoth King
+143	Ice Sword
+146	Fire Rift
+157	Gunpowder
+163	Lava Golem
+169	Fire Sword
+172	Raven Castle
+183	The Devourer
+190	Baron Raven
+196	King's Sword
+199	Dragon Tower
+205	Nameless Dragon
+215	Sea Rift
+225	Captain Fin
+231	Kraken
+239	Sword of the Tides
+242	Storm Rift
+252	Captain Thunder
+258	Storm Titan
+266	Thunder Sword
+269	Heart of the Rifts
+275	The Rift Beast
+350	Dad's Sword
+407	Thorns
+409	Thorns shoot out of the ground around you.
+410	Frost Wave
+412	Freezes the enemies near you.
+413	Fireballs
+415	Fireballs chase the enemies.
+416	Thunder
+418	Lightning strikes every enemy.
+419	Invincible
+421	For 3 seconds nothing can hurt you, and whoever touches you goes flying.
+422	Hurricane
+423	A hurricane pulls the enemies in and spins them round.
+424	Twins
+425	Two twins of you fight by your side.
+426	Giant
+427	You grow huge and hit twice as hard.
+428	Stop Time
+429	Everyone stops, except you.
+430	Heart of Gold
+431	You get back almost half your life.
+432	Star Shower
+434	Stars fall on the enemies.
+435	Dragon Breath
+437	You breathe fire, like a dragon.
+438	Add It Up
+439	Each hit in a row is stronger than the last: 1 more, 2 more, 3 more...
+440	Turn into a Dragon
+441	You turn into a real dragon, with three dragon powers!
+442	Breath
+443	Roar
+444	Dive
+464	Sword
+466	Fast and sharp. It also breaks their shots.
+467	Spark Pistol
+471	Eight shots in a row, from far away. Then it reloads by itself.
+472	Solve the Blacksmith's puzzle.
+473	Giant Axe
+476	Heavy and slow, but it hits everyone and breaks shields.
+477	Beat Big Axe.
+478	Boomerang
+481	It goes and comes back, and hits each enemy twice.
+482	Beat Rosa in the arena.
+483	Ice Bow
+487	The arrow goes through the enemies and slows them down.
+488	Beat Cold Arrow.
+489	Hand Cannon
+493	One huge shot that explodes. It takes a while to reload.
+494	Beat Gunpowder.
+509	Luís's House
+510	Maximum life: {0}
+511	Forge
+512	Your hits are {0}% stronger
+513	The blacksmith sharpens your sword
+514	Inês's Potion Shop
+515	You carry {0} potions. Each one heals {1}
+516	Fortress
+517	Tomás, the baker
+520	Nuno, the hunter
+524	Rosa, the sailor
+528	Golias, the giant
+532	Mistress Aurora
+536	The Masked One
+545	half of {0}
+546	1/{0} of {1}
+547	{0}% of {1}
+548	{0}/{1} of {2}
+557	bean
+558	beans
+569	bottle of milk
+570	bottles of milk
+572	piece of meat
+573	pieces of meat
+578	loaf of bread
+579	loaves of bread
+592	The garden grows faster
+593	Bakes bread for the village
+594	The animals give more
+595	Brings meat from the hunt
+596	Brings fish from the sea
+597	Building work costs less
+598	School gives more coins
+599	The soldiers fight better
+600	Finds lost coins
+601	Weapons cost less
+614	Strength Potion
+615	For 20 seconds you hit much harder.
+616	Speed Potion
+617	For 20 seconds you walk and attack faster.
+618	Stone Potion
+619	For 20 seconds you only take half the damage.
+620	Energy Potion
+621	For 25 seconds your powers come back twice as fast.
+622	Dragon Potion
+623	Turn into a dragon right away, with no waiting, and for longer!
+627	Thorn Whip
+630	It reaches very far and catches several enemies at once.
+631	Buy it at the Weapon Shop.
+632	Sea Trident
+635	Three points of water. The third hit is very strong.
+637	Fire Wand
+641	The flames chase the enemies by themselves.
+642	Buy it at the Weapon Shop.
+643	Thunder Hammer
+646	Every blow sends out sparks that jump to the enemies nearby.
+648	Vegetable Garden
+649	{0} beds to plant
+650	There are no garden beds yet
+651	Farm
+652	Room for {0} animals
+653	There are no animals yet
+654	Market
+655	You sell for {0}
+656	the normal price
+657	25% more
+658	50% more
+659	There is nowhere to sell yet
+660	Weapon Shop
+661	There are no weapons for sale yet
+662	Two weapons for sale
+663	Three weapons for sale
+664	All the weapons for sale
+665	Barracks
+666	Room for {0} soldiers
+667	There are no soldiers yet
+668	School
+669	Each game gives {0}
+670	the normal coins
+671	25% more coins
+672	50% more coins
+673	Teacher Nzinga has no classroom yet
+674	Potion House
+675	You carry {0} life potions. {1}
+676	Strength and Speed Potions are for sale
+677	More potions: Stone and Energy
+678	There is the Dragon Potion too
+679	Each one heals 
+697	Village {boy|girl}
+698	Village helper
+699	Friend of the people
+700	Knight of the village
+701	Captain of the village
+702	Protector of the village
+703	{King|Queen}
+705	Grandma's seeds
+710	Bread for everyone
+715	Bia's drawing
+720	The goats ran away
+725	Three different lessons
+730	A proper army
+734	The big hunt
+739	The lost pearls
+744	Golias's challenge
+748	Iron from the rift
+754	Who ate the cake?
+758	The letter in Portuguese
+762	The family dinner
+766	Dad's wall
+786	Shoots arrows from far away.
+788	She is fast and never stops attacking.
+790	He is slow, but he hits hard and pushes enemies away.
+793	Slowly heals you during the fight.
+795	Hits with a hammer and is afraid of nobody.
+797	She is quick with the oar. And she talks to you in Portuguese!
+857	Call the Dragons
+858	Your dragon friends fly past and burn the enemies.
+859	Infinity
+860	For a few seconds, your other powers need no rest. Only turning into a dragon does not count.
+861	Captain's Anchor
+864	Super heavy! It sweeps away everything around you.
+865	Beat Captain Fin.
+866	Lightning Spear
+870	It flies in a straight line and goes through every enemy.
+871	Beat Captain Thunder.
+872	{0}Maximum life: {1}
+873	The {king|queen}'s palace! 
+875	{King's Palace|Queen's Palace}
+876	{N}'s House
+878	Sun
+882	Spirit
+891	I breathe cold, like snow.
+892	Snow
+893	Flake
+894	Glacier
+896	I can see everything in the dark.
+897	Night
+898	Ravenling
+901	I'm the smallest. But I roar very loud!
+902	Flame
+903	Pepper
+904	Ember
+905	Spark
+908	Shoots lightning at the enemies, without stopping.
+909	Pebble
+912	Throws stones that make enemies dizzy and, now and then, protects you from a hit.
+913	Eight
+916	Always changes to the right element. And your powers come back faster.
+918	The {king|queen}'s army
+921	A feast for nine
+925	The dragon school
+929	The singing shells
+933	Thunder stones
+1116	The opposite of “{0}”
+1117	“{0}” in English
+1118	“{0}” in Portuguese
+1119	Capital of Angola
+1122	Lisbon
+1124	Capital of Portugal
+1129	Angola's continent
+1134	Days in a week
+1135	Months in a year
+1136	Who makes honey
+1137	Bee
+1138	Fly
+1139	Ant
+1140	Spider
+1141	The biggest animal
+1142	Whale
+1143	Elephant
+1144	Giraffe
+1145	Lion
+1146	Angola's money
+1149	Dollar
+1151	Capital of Mozambique
+1156	Capital of Brazil
+1161	Capital of France
+1163	Rome
+1165	London
+1166	Capital of Spain
+1171	Brazil's continent
+1176	Legs on a spider
+1177	The red planet
+1178	Mars
+1179	Venus
+1180	Jupiter
+1181	Saturn
+1182	The fastest animal
+1183	Cheetah
+1186	Horse
+1187	Capital of Cape Verde
+1192	Capital of England
+1197	Capital of Italy
+1199	Milan
+1200	Athens
+1202	The biggest ocean
+1203	Pacific
+1204	Atlantic
+1205	Indian
+1206	Arctic
+1207	The biggest planet
+1212	Sides of a hexagon
+1213	Kalandula Falls: which province
+1218	Queen of Ndongo
+1220	Cleopatra
+1221	Isabella
+1222	Victoria
+1223	Capital of Egypt
+1227	Algiers
+1228	Capital of Japan
+1229	Tokyo
+1230	Beijing
+1231	Seoul
+1233	Capital of Kenya
+1237	Accra
+1238	Capital of Namibia
+1240	Lusaka
+1242	Pretoria
+1243	The biggest hot desert
+1244	Sahara
+1248	Angola's highest mountain
+1250	Everest
+1253	The highest mountain
+1258	Angola's independence
+1259	Egypt's river
+1260	Nile
+1263	Tagus
+1264	Capital of Zambia
+1269	Capital of Australia
+1270	Canberra
+1274	Capital of Canada
+1275	Ottawa
+1279	Painted the Mona Lisa
+1284	The biggest country in the world
+1285	Russia
+1287	Canada
+1288	Brazil
+1289	The country with the most people
+1290	India
+1294	The metal that is liquid
+1295	Mercury
+1296	Iron
+1297	Silver
+1298	Copper
+1299	The biggest organ in the body
+1300	Skin
+1301	Heart
+1302	Liver
+1303	Brain
+1314	Multiples of {0}
+1321	Strength
+1322	Fight! Every enemy you beat gives points.
+1323	Logic
+1324	Puzzles and memory games give points.
+1325	Maths
+1326	Sums, sequences and scales give points.
+1327	Portuguese
+1328	Portuguese games and cracks give points.
+1329	World knowledge
+1330	Countries, flags, provinces and questions give points.
+1331	Village
+1332	Build, help people and recruit soldiers.
+1351	level {0}
+1429	Blue
+1430	Red
+1431	Green
+1432	Purple
+1433	Orange
+1434	Black
+1435	Brave
+1437	Not afraid of anything.
+1438	Clever
+1440	Finds out every trick.
+1441	Neat
+1443	Does sums without fingers.
+1444	Chatty
+1446	Talks to everyone, even in Portuguese.
+1447	Kind
+1449	Helps anyone in need.
+1450	Curious
+1452	Wants to know everything about the world.
+1460	Broken sticks
+1461	Stick fence
+1462	Wooden wall
+1463	Stone wall
+1464	High wall
+1465	Royal fortress
+1467	. Defence {0}, with {1} archer{2} on each side
+1468	: bandits get in everywhere
+1471	Sower
+1472	Plants the empty beds, even when you are away.
+1473	First you need a vegetable garden.
+1474	Picker
+1475	Picks what is ripe and takes it to the barn.
+1477	Seller
+1478	Sells what is left over in the barn. The money goes into the safe.
+1479	First you need a market.
+1480	Animal keeper
+1481	Looks after the animals and stores the eggs, milk and meat.
+1482	First you need a farm.
+1483	Nurse
+1484	Heals the people who fall ill.
+1485	Builder
+1486	Mends the wall and rebuilds houses, for free. But it takes time!
+1487	First you need a wall.
+1488	Food
+1490	Health
+1491	Houses
+1492	Joy
+1493	Defence
+1494	Very sad
+1495	Worried
+1496	Happy
+1497	Very happy
+1548	Hands for the fields
+1552	A house for everyone
+1555	The four sides
+1559	Caring for people in need
+1563	A village party
+1566	New Dawn
+1567	Strong Earth
+1568	Dragon Valley
+1570	Rising Sun
+1571	High Stone
+1572	Baobab
+1573	Moon Harbour
+1574	Star Mountain
+1575	Good Hope
+1576	Royal Palanca
+1577	Clear River
+1578	Dragon's Nest
+1579	Flower of Cuanza
+1580	Courage Village
+1581	Blue Hills
+1582	the village
+1584	The Day of the Rift
+1585	The Academy
+1586	The Root Rift
+1587	The Apprentices' Tournament
+1588	The Village Stands Again
+1589	The Ice Rift
+1590	The Fire Rift
+1591	The Guardians' Test
+1592	The Seven Abysses
+1593	Raven Castle
+1594	Darian's Betrayal
+1595	The Dragon Tower
+1596	Azrakh Awakens
+1597	The Sea Rift
+1598	The Storm Rift
+1599	The Tournament of the Seven Kingdoms
+1600	The War of the Seven Kingdoms
+1601	Malakar's Truth
+1602	The Guardians' Challenge
+1603	The Last Guardian
+1607	Apprentice
+1608	Warrior
+1609	Elite
+1610	Champion
+1611	Legendary
+1644	Quarter-final
+1645	Semi-final
+1646	Final

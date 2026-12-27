@@ -1,0 +1,37 @@
+@1i-licoes.js
+{0} × {1} = {2}. E {3} − {4} = {5}.	{0} × {1} = {2}. And {3} − {4} = {5}.
+{0} ÷ {1} = {2}, e {3} × {4} = {5}.	{0} ÷ {1} = {2}, and {3} × {4} = {5}.
+{0} ÷ {1} = {2} e {3} ÷ {4} = {5}.	{0} ÷ {1} = {2} and {3} ÷ {4} = {5}.
+{0} × {1} = {2}, e {3} − {4} = {5}.	{0} × {1} = {2}, and {3} − {4} = {5}.
+{0} + {1} = {2}, e {3} − {4} = {5}.	{0} + {1} = {2}, and {3} − {4} = {5}.
+{0} + {1} = {2}, e {3} ÷ {4} = {5}.	{0} + {1} = {2}, and {3} ÷ {4} = {5}.
+@3c-elementos.js
+ e 	 and 
+@7b-enigmas.js
+É 1×1, 2×2, 3×3, 4×4...	It's 1×1, 2×2, 3×3, 4×4...
+@7d-jogos.js
+{0} ÷ {1} = {2}, e {3} × {4} = {5}.	{0} ÷ {1} = {2}, and {3} × {4} = {5}.
+É {0}.	It's {0}.
+@7e-missoes.js
+ e $1	 and $1
+@7i-licoes.js
+É {0}!	It is {0}!
+@7m-reinos.js
+E é.	And you are.
+@8b-aldeia.js
+ e 	 and 
+, e {0} − {1} = {2}	, and {0} − {1} = {2}
+@8i-vila.js
+A {0}!	From the {0}!
+@8f-dois.js
+ a 	 to 
+@8o-ultimos.js
+andar	floor
+andares	floors
+@8-jogo.js
+primeira	first
+segunda	second
+duas	two
+três	three
+ligado	on
+desligado	off

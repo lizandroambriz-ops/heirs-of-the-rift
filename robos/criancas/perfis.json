@@ -1,0 +1,22 @@
+[
+ {"id":1,"nome":"Zeca","idade":5,"jeito":"acao","ler":-0.3,"mate":0.1,"ing":0,"log":0,"cult":0,"mao":0},
+ {"id":2,"nome":"Lua","idade":5,"jeito":"cuidadosa","ler":0,"mate":0,"ing":0.4,"log":0.3,"cult":0,"mao":-0.2,"f":1},
+ {"id":3,"nome":"Tomás","idade":6,"jeito":"impaciente","ler":-0.4,"mate":-0.2,"ing":0,"log":0,"cult":0,"mao":0.3},
+ {"id":4,"nome":"Djamila","idade":6,"jeito":"curiosa","ler":0.4,"mate":0.2,"ing":0.3,"log":0.2,"cult":0.5,"mao":0,"f":1},
+ {"id":5,"nome":"Rui","idade":6,"jeito":"acao","ler":0,"mate":0.3,"ing":-0.2,"log":0,"cult":0,"mao":0.2},
+ {"id":6,"nome":"Sara","idade":7,"jeito":"historias","ler":0.6,"mate":-0.3,"ing":0.2,"log":0,"cult":0.4,"mao":-0.3,"f":1},
+ {"id":7,"nome":"Edson","idade":7,"jeito":"acao","ler":-0.5,"mate":0,"ing":0,"log":0,"cult":-0.2,"mao":0.5},
+ {"id":8,"nome":"Leonor","idade":7,"jeito":"pensa","ler":0.5,"mate":0.7,"ing":0,"log":0.8,"cult":0.2,"mao":-0.1,"f":1},
+ {"id":9,"nome":"Kévin","idade":8,"jeito":"impaciente","ler":-0.6,"mate":-0.4,"ing":0.5,"log":-0.2,"cult":0,"mao":0.6},
+ {"id":10,"nome":"Marta","idade":8,"jeito":"cuidadosa","ler":0.3,"mate":0,"ing":0,"log":0,"cult":0.3,"mao":-0.4,"f":1},
+ {"id":11,"nome":"Paulo","idade":8,"jeito":"competitivo","ler":0,"mate":0.5,"ing":-0.3,"log":0.3,"cult":0,"mao":0.4},
+ {"id":12,"nome":"Yara","idade":9,"jeito":"curiosa","ler":0.5,"mate":0,"ing":0.4,"log":0.3,"cult":0.8,"mao":0,"f":1},
+ {"id":13,"nome":"Duarte","idade":9,"jeito":"acao","ler":-0.3,"mate":-0.5,"ing":0.6,"log":0,"cult":-0.3,"mao":0.8},
+ {"id":14,"nome":"Sofia","idade":9,"jeito":"pensa","ler":0.6,"mate":1.0,"ing":0.3,"log":1.0,"cult":0.4,"mao":-0.2,"f":1},
+ {"id":15,"nome":"Hélder","idade":10,"jeito":"competitivo","ler":0,"mate":0.2,"ing":0.4,"log":0,"cult":0,"mao":0.7},
+ {"id":16,"nome":"Joana","idade":10,"jeito":"historias","ler":0.8,"mate":-0.4,"ing":0.5,"log":0,"cult":0.7,"mao":-0.3,"f":1},
+ {"id":17,"nome":"Nelson","idade":11,"jeito":"acao","ler":-0.4,"mate":0,"ing":0.7,"log":0,"cult":0,"mao":1.0},
+ {"id":18,"nome":"Lara","idade":11,"jeito":"curiosa","ler":0.5,"mate":0.3,"ing":0.5,"log":0.5,"cult":0.6,"mao":0.1,"f":1},
+ {"id":19,"nome":"Adão","idade":12,"jeito":"competitivo","ler":0,"mate":0.5,"ing":0.8,"log":0.4,"cult":0.3,"mao":1.0},
+ {"id":20,"nome":"Carla","idade":12,"jeito":"impaciente","ler":0.2,"mate":0,"ing":0.6,"log":0.2,"cult":0.2,"mao":0.3,"f":1}
+]

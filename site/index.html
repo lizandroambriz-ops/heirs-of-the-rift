@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<title>Os Herdeiros das Fendas 3D</title>
+<meta name="claude:search" content="Jogo de aventura medieval em 3D para crianças e família, em português e em inglês (escolhe-se no início), para telemóvel e computador, para uma ou duas pessoas. Vê-se o herói por trás, em 20 capítulos: luta com armas e poderes, transforma-se em dragão e resolve enigmas de lógica, matemática, cultura geral e da outra língua (inglês em português, português em inglês), com perguntas que se ajustam ao que já sabe. Há uma aldeia com muralha para plantar, construir e defender, uma Academia, oito fendas, ruínas e torneios, e voa-se num dragão por cima das ilhas. Pode ler tudo em voz alta para quem ainda não sabe ler. É um RPG de ação educativo em desenho animado. A 3D medieval action and learning game for children, playable in English or Portuguese.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1c1320">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;800&family=Grenze:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<script>
+/* A língua: a que já se escolheu; quem já jogava continua em português; quem chega de novo começa na do aparelho, e escolhe no primeiro ecrã */
+{
+  let l = null; try { const v = JSON.parse(localStorage.getItem('herdeiros-3d-lingua')); l = v === 'pt' || v === 'en' ? v : localStorage.getItem('herdeiros-3d-2') ? 'pt' : null; } catch (x) { /* sem caixa */ }
+  window.LINGUAS9 = ["pt","en"]; if (!l) l = /^pt/i.test((navigator.languages || [])[0] || navigator.language || 'pt') ? 'pt' : 'en'; if (!LINGUAS9.includes(l)) l = 'pt'; window.LINGUA9 = l; document.documentElement.lang = l;
+  window.PASTA9 = l === 'en' ? 'tres-en/' : 'tres/'; window.JOGO9 = l === 'en' ? 'jogo.en.js' : 'jogo.js';
+  const pede = (rel, h) => { const k = document.createElement('link'); k.rel = rel; if (rel === 'preload') k.as = 'script'; k.href = h; document.head.append(k); }; pede('preload', JOGO9); for (const f of 'acao3 ajuda3 aldeia3 armas3 base bichos bichos2 bonecos capa3 cena3 cenario cenas3 ceu chao cinema3 coisas3 comeco3 desenhos3 destaque3 dia3 dois3 efeitos3 elenco erva3 espada3 estrada3 estudio3 fila formas gente grutas3 ilhas3 jornada3 leve3 lugares3 luz3 manto medida3 motor3 multidao3 mundo3 muralha3 nuvem3 olho3 opcoes3 palco3 pecas pergunta3 peso3 pos3 praca3 principal ritmo3 salto3 sobre som3 tropel tunel3 ultimos3 vida3 vista vivos voo3'.split(' ')) pede('modulepreload', PASTA9 + f + '.js');
+}
+</script>
+</head>
+
+<body>
+<canvas id="mundo3" aria-hidden="true"></canvas>
+<canvas id="tela" role="img" aria-label="O jogo: Os Herdeiros das Fendas, em 3D"></canvas>
+
+<section id="capa">
+  <div id="capaC"><div id="bLing" role="group" aria-label="Língua" hidden></div><button id="bDefs" aria-label="Definições"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6v7M24 35v7M6 24h7M35 24h7M11.3 11.3l5 5M31.7 31.7l5 5M36.7 11.3l-5 5M16.3 31.7l-5 5" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="24" cy="24" r="10.5" fill="none" stroke="#fff" stroke-width="6.5"/></svg></button></div>
+  <h1 id="capaT">Os Herdeiros das Fendas</h1>
+  <button class="bt" id="bComeca">Jogar</button><div id="capaL" hidden></div><p id="capaQ" hidden></p>
+  <div id="capaV" hidden><p id="capaS">Força e Saber</p><div class="linha dupla"><button class="bt outro" id="bDois">Jogar a dois</button></div>
+  <div class="linha"><button class="fio" id="bDeNovo" hidden>Começar do princípio</button><button class="fio" id="bAjuda">Como se joga</button><button class="fio" id="bSom1">Som: ligado</button><button class="fio" id="bConta" hidden>Outros jogos</button><button id="bVoz" hidden><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 18 H15 L27 8 V40 L15 30 H6Z" fill="#fff" stroke="#1c1320" stroke-width="3" stroke-linejoin="round"/><path class="ondaV" d="M33 16 C37 20 37 28 33 32 M38 11 C45 18 45 30 38 37" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/></svg><span id="bVozT">Lê para mim</span></button><claude-share></claude-share></div></div>
+</section>
+
+<section id="heroi" hidden aria-labelledby="heTitulo"><div>
+  <h2 id="heTitulo">Quem és tu?</h2><canvas id="hePalco" width="440" height="362" role="img" aria-label="A tua personagem"></canvas><p id="heAntigo" hidden>O teu jogo continua onde estava. Só mudas de nome e de aspeto.</p>
+  <label for="heNome">O teu nome</label><input id="heNome" type="text" maxlength="12" autocomplete="off" autocapitalize="words" spellcheck="false">
+  <p class="mTit">Personagem</p><div id="hePers"></div><p class="mTit">Cor da roupa</p><div id="heCores"></div><p class="mTit">Como és tu?</p><div id="heFeitio"></div><p id="heTxt" aria-live="polite"></p><div class="pe"><button class="bt" id="heVai">Começar a aventura</button></div>
+</div></section>
+<section id="historia" hidden><p id="hTexto" aria-live="polite"></p><div><button class="fio" id="bSalta">Saltar</button><button class="bt" id="bSegue">Seguinte</button></div></section>
+
+<div id="hud" hidden>
+  <div class="topo"><button class="flamula" id="bNiveis" aria-label="Os meus níveis"><span>Nível</span><b id="hNivel">1</b><i class="barraN" id="hBarraN"></i><small id="hFalta">faltam 100</small></button>
+    <div class="estado"><div class="barra" id="hVida" role="img" aria-label="Vida"><b id="hVidaN">100/100</b></div><div class="corpoH" id="hCorpo" hidden><button id="bFome" class="corpoB" aria-label="Comer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.6 14.4 5 19M5 19l-2-.4M5 19l.4 2" stroke="#1c1320" stroke-width="6.4" stroke-linecap="round"/><path d="M8.6 9.6C8.6 4.4 14 1.4 18.4 3.4c4.4 2 4.6 8 .8 10.8-3.2 2.4-7.4 2-9.2.2-1.2-1.2-1.4-3-1.4-4.8Z" fill="#e8772e" stroke="#1c1320" stroke-width="2.4"/><path d="M9.6 14.4 5 19M5 19l-2-.4M5 19l.4 2" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M12 6.6c1.2-1.6 3-2 4.4-1.6" stroke="#ffc08a" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg><i></i></button><button id="bSede" class="corpoB" aria-label="Beber água"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C16.6 8.2 19.6 11.6 19.6 15.4a7.6 7.6 0 0 1-15.2 0C4.4 11.6 7.4 8.2 12 2Z" fill="#4fb8f5" stroke="#1c1320" stroke-width="2.4" stroke-linejoin="round"/><path d="M8 15c0 2 1.2 3.6 3 4" stroke="#dff6ff" stroke-width="2" stroke-linecap="round" fill="none"/></svg><i></i></button></div><div class="linhaH"><span id="hMoedas">0</span><button id="bPovo" hidden aria-label="Casa do Povo"><canvas width="56" height="56"></canvas><b id="nPovo">0</b></button><span id="hObj" hidden></span></div></div></div>
+  <button id="bPausa" aria-label="Pausa"></button>
+  <button id="bMochila" aria-label="Mochila"><canvas width="92" height="92"></canvas></button>
+  <button id="bMapa" aria-label="Mapa e missões" hidden><canvas width="92" height="92"></canvas></button>
+  <div id="chefe" hidden><span id="cfEl"></span><span id="cfNome"></span><div class="barra" id="cfBarra"></div></div>
+  <div id="pergunta" role="status" hidden></div>
+  <p id="dica" role="status"></p>
+  <div id="ganho" role="status"></div>
+  <div class="acoes">
+    <button id="bAtaca" data-t="Rato ou J" aria-label="Atacar"><canvas width="148" height="148"></canvas><span></span></button>
+    <button id="bSaltar" data-t="Espaço" aria-label="Saltar"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8 L52 30 H40 V44 H24 V30 H12 Z" fill="#fff" stroke="#1c1320" stroke-width="4" stroke-linejoin="round"/><path d="M16 54 Q32 47 48 54" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg></button>
+    <button id="bEsquiva" data-t="Shift" aria-label="Esquivar"><canvas width="128" height="128"></canvas></button>
+    <button id="bP0" class="pod" data-t="1" aria-label="Poder 1" hidden><canvas width="116" height="116"></canvas><span></span></button>
+    <button id="bP1" class="pod" data-t="2" aria-label="Poder 2" hidden><canvas width="116" height="116"></canvas><span></span></button>
+    <button id="bP2" class="pod" data-t="3" aria-label="Poder 3" hidden><canvas width="116" height="116"></canvas><span></span></button>
+    <button id="bPocao" data-t="Q" aria-label="Beber poção"><canvas width="116" height="116"></canvas><i id="hPocoes">1</i></button>
+    <button id="bPocE" data-t="E" aria-label="Poção especial" hidden><canvas width="96" height="96"></canvas><i id="nPocE">1</i></button>
+    <button id="bTroca" data-t="R" aria-label="Trocar de arma" hidden><canvas width="84" height="84"></canvas></button>
+  </div>
+</div>
+
+<section id="dois" hidden aria-label="Jogo a dois"><div class="lado" id="lado0"></div><div class="lado" id="lado1"></div><button id="d2Pausa" aria-label="Pausa"></button></section>
+
+<div id="dialogo" hidden><div><canvas id="dRosto" width="264" height="352"></canvas><strong id="dNome" aria-hidden="true"></strong><p id="dTxt" aria-hidden="true"><span id="dDito"></span><i id="dResto"></i></p><p id="dLer" aria-live="polite"></p></div></div>
+
+<div id="fundo" hidden><section id="cartao" role="dialog" aria-modal="true" aria-labelledby="cTitulo"></section></div>
+
+<div id="enigma" hidden role="dialog" aria-modal="true" aria-labelledby="eTitulo"><div id="eTopo"><h2 id="eTitulo"></h2><div id="ePontos" role="img"></div><p id="eTexto"></p></div><div id="eMesa"></div><div id="eAviso" role="status"></div><div id="eBotoes"><button class="fio" id="eSair">Sair</button><button class="fio" id="eRecomeca">Recomeçar</button><button class="fio" id="eDica">Dica (3)</button></div></div>
+
+<div id="capit" hidden aria-live="polite"></div>
+
+<div id="duelo" hidden><h2 id="dTitulo">Empate!</h2><strong id="dGrito" aria-live="assertive"></strong><p id="dTexto"></p></div>
+<div id="espera"><h1>Os Herdeiros das Fendas</h1><p id="esperaT">A abrir a fenda…</p></div>
+<script>
+/* O que está escrito na página, em inglês (idioma/pagina_en.json) */
+if (window.LINGUA9 === 'en') {
+  const D = {"t":{"Os Herdeiros das Fendas":"Heirs of the Rifts","Jogar":"Play","Força e Saber":"Strength and Knowledge","Jogar a dois":"Two players","Começar do princípio":"Start from the beginning","Como se joga":"How to play","Som: ligado":"Sound: on","Outros jogos":"Other games","Lê para mim":"Read to me","Quem és tu?":"Who are you?","O teu jogo continua onde estava. Só mudas de nome e de aspeto.":"Your game carries on where it was. You only change your name and your look.","O teu nome":"Your name","Personagem":"Character","Cor da roupa":"Colour of your clothes","Como és tu?":"What are you like?","Começar a aventura":"Start the adventure","Saltar":"Skip","Seguinte":"Next","Nível":"Level","faltam 100":"100 to go","Sair":"Leave","Recomeçar":"Start over","Dica (3)":"Hint (3)","Empate!":"A tie!","A abrir a fenda…":"Opening the rift…"},"a":{"A tua personagem":"Your character","Atacar":"Attack","Beber poção":"Drink potion","Beber água":"Drink water","Casa do Povo":"Village Hall","Comer":"Eat","Definições":"Settings","Esquivar":"Dodge","Jogo a dois":"Two-player game","Língua":"Language","Mapa e missões":"Map and missions","Mochila":"Bag","O jogo: Os Herdeiros das Fendas, em 3D":"The game: Heirs of the Rifts, in 3D","Os meus níveis":"My levels","Pausa":"Pause","Poder 1":"Power 1","Poder 2":"Power 2","Poder 3":"Power 3","Poção especial":"Special potion","Saltar":"Jump","Trocar de arma":"Change weapon","Vida":"Life","Espaço":"Space","Rato ou J":"Mouse or J"}}, anda = n => { for (const q of n.childNodes) if (q.nodeType === 3) { const t = q.data.trim(); if (D.t[t]) q.data = q.data.replace(t, D.t[t]); } else if (q.nodeType === 1 && q.tagName !== 'SCRIPT') { for (const a of ['aria-label', 'data-t']) { const v = q.getAttribute(a); if (v && D.a[v]) q.setAttribute(a, D.a[v]); } anda(q); } }; anda(document.body);
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.min.js"></script>
+<script>
+/* Se o primeiro sítio não responder, tenta outro. Se nada responder (sem internet, ou uma rede que bloqueia), diz o que se passa e deixa tentar outra vez */
+{
+  const en = window.LINGUA9 === 'en', tem3D = () => { try { const c = document.createElement('canvas').getContext('webgl2'); if (!c) return false; const x = c.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); return true; } catch (x) { return false; } };
+  const e = document.getElementById('espera'), falhou = () => { if (e.hidden || e.dataset.falhou) return; e.dataset.falhou = 1; document.getElementById('esperaT').textContent = tem3D() ? (en ? 'I couldn’t get the game. Check the internet and try again.' : 'Não consegui ir buscar o jogo. Vê se há internet e tenta outra vez.') : (en ? 'This device can’t show 3D games. Update the browser or try another device.' : 'Este aparelho não consegue mostrar jogos em 3D. Atualiza o navegador ou experimenta noutro aparelho.'); const b = document.createElement('button'); b.className = 'bt'; b.textContent = en ? 'Try again' : 'Tentar outra vez'; b.onclick = () => location.reload(); e.append(b); };
+  const talvez = () => setTimeout(falhou, 1500), junta = (src, modulo, sim, nao) => { const s = document.createElement('script'); if (modulo) s.type = 'module'; s.onload = sim; s.onerror = nao; s.src = src; document.body.append(s); };
+  /* primeiro as regras e a história (jogo.js ou jogo.en.js), depois a biblioteca do 3D, se ainda não veio, e no fim o mundo */
+  const joga = () => junta(window.PASTA9 + 'principal.js', true, null, falhou), segue = () => (window.THREE ? joga() : junta('https://unpkg.com/three@0.159.0/build/three.min.js', false, joga, falhou));
+  addEventListener('error', ev => { if (!ev.target.tagName) talvez(); }); addEventListener('unhandledrejection', talvez); junta(window.JOGO9, false, segue, falhou);
+}
+</script>
+</body>
+</html>

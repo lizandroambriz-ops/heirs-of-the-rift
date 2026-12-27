@@ -1,0 +1,28 @@
+{
+ "id": 14, "nome": "Sofia", "idade": 9,
+ "voltava_amanha": 6,
+ "melhor_momento": "(1/05) O quadro da Ferreira: montar o puzzle da rua e da noite foi fixe, as peças pequenas mas dá para ver o desenho",
+ "pior_momento": "(2/11) O escudo do Coliseu: pede uma palavra em português, mas os botões de baixo são números e não percebi onde se toca",
+ "gostei": ["Os enigmas de contas e de lógica, o intruso e o 8 mais 5 (1/11, 1/12)", "O quadro da Ferreira, a montar as peças (1/05)", "As ilhas a flutuar no ar, com as pedras a voar (1/09)", "Ver o dragão vermelho e as luzes na luta do Coliseu (2/07)"],
+ "aborreceu": ["O menu dos Trabalhadores, com moedas e botões cinzentos, não sei para que serve (2/03)", "Andar 179 segundos sem nada a acontecer, só a andar (2/14)", "A história a sair devagar, à espera para carregar Seguinte (1/03)"],
+ "nao_percebi": ["Os números a saltar na luta e o que é a Força nível 14 (1/04, 2/08)", "O escudo do Coliseu e a palavra surprised em português (2/11)", "Em que capítulo estou e o que aconteceu antes, porque o ecrã diz capítulo 12 sem explicar (2/13)"],
+ "tres_desejos": ["Perguntas com a palavra e as opções por cima do escudo, como as outras perguntas", "Menos botões ao mesmo tempo na luta, com nomes que um miúdo percebe", "Mais puzzles de lógica e de contas, que é o que eu sei fazer"],
+ "aprendi": ["Ball é bola, hello é olá e obrigado é thank you (1/07, 1/08, 2/02)", "Um terço de 12 é 4 (2/10)"],
+ "perguntas": {"matematica": "fáceis", "ingles": "boas", "cultura": "não vi", "logica": "boas"},
+ "perguntas_seguidas": 6,
+ "luta": "boa", "falas": "boas", "menus": "muitos",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "2/03", "o_que": "Menu Trabalhadores com 520 moedas, botões cinzentos e a palavra Já tens que chegue sem explicar o que ganha", "gravidade": 3, "ideia": "Mostrar só uma tarefa de cada vez e dizer o que cada uma dá"},
+     {"ecra": "2/11", "o_que": "Escudo pede uma palavra em português, mas o que se vê em baixo são números de ataque; não há sinal de onde se responde", "gravidade": 3, "ideia": "Pôr as opções do escudo por cima do cristal, com o mesmo estilo dos cartões de pergunta"},
+     {"ecra": "2/14", "o_que": "Andar 179 segundos seguidos entre sítios sem nada a acontecer", "gravidade": 2, "ideia": "Encurtar o caminho ou pôr um encontro pelo meio"},
+     {"ecra": "1/04", "o_que": "Números Nível 2 faltam 100 e a barra de vida no canto sem legenda", "gravidade": 1, "ideia": "Uma linha de texto na primeira vez a explicar o que é o nível"}
+   ],
+   "mudancas": [
+     "Perguntas com opções grandes e sem texto a mais, como Quem guarda o portão (1/08): é o que prende, porque ela consegue acertar e sente que avança",
+     "Tirar ou explicar os menus e botões que só dão números (2/03, 2/11): é o que a faz largar ou parar, porque não sabe o que fazer",
+     "Encurtar o andar entre sítios (2/14): é onde ela perde atenção, e é nos enigmas que aprende"
+   ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2, "nome": "Lua", "idade": 5,
+ "voltava_amanha": 4,
+ "melhor_momento": "Ganhei a primeira luta do torneio, um a zero, e fiquei contente com a espada (2/06)",
+ "pior_momento": "Perdi a luta contra o Darian, a vida ficou a zero e cai. Tive medo de perder tudo (2/12)",
+ "gostei": [
+  "O dragao vermelho a voar com o menino, logo no ecra inicial (1/01)",
+  "Contar as bolinhas ate dez e acertar, que eu consigo (1/15)",
+  "A ponte no ceu com as pedras a voar, e bonito (1/11)",
+  "A cara da Bia e da Avo Kiesse, parecem simpaticas (1/07)"
+ ],
+ "aborreceu": [
+  "A aldeia cheia de letras pequenas que nao consigo ler, Torre dos Enigmas e Andar (2/04)",
+  "Perguntas de ingles em que erro tres seguidas e fico triste (1/09)",
+  "As cartas viradas para baixo, nao sei onde esta cada par (1/12)",
+  "O quadro com muitas caixinhas do torneio, nao percebo para que e (2/05)"
+ ],
+ "nao_percebi": [
+  "A palavra Sleep e a frase do Velho Oeste no duelo (2/08, 2/10)",
+  "O que e basquetebol e voleibol, nunca ouvi falar (2/13, 2/14)",
+  "Quem e a Mei e de onde e a Serra Azul (2/01)",
+  "Porque e que os numeros descem de dois em dois (2/02)"
+ ],
+ "tres_desejos": [
+  "Letras grandes e uma voz que me diga o que fazer em portugues",
+  "Nao perder a vida tao depressa, e mais moedas para comprar pocoes",
+  "Um botao para saltar as perguntas dificeis sem ficar triste"
+ ],
+ "aprendi": ["Nada de novo que eu tenha a certeza. Reforcou contar ate dez com bolinhas (1/15)"],
+ "perguntas": {"matematica": "difíceis (contar tomates e 8 mais 2 fáceis; sequências difíceis)", "ingles": "difíceis (três erradas seguidas; Hello e Olá sabia)", "cultura": "difíceis (basquetebol e voleibol, não sei)", "logica": "boas (o intruso); difíceis (os pares de cartas)"},
+ "perguntas_seguidas": 3,
+ "luta": "boa", "falas": "poucas", "menus": "muitos",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "2/04", "o_que": "Na aldeia, as etiquetas Torre dos Enigmas, Andar e Voar sao pequenas e misturadas com as casas e as personagens. Uma crianca que nao le nao percebe nenhuma", "gravidade": 2, "ideia": "Pôr so icones nos sitios do mapa, e o nome so quando o jogador carrega"},
+     {"ecra": "1/09", "o_que": "A Bia fala em ingles e o balao de texto mostra o ingles e a traducao ao mesmo tempo, com dois baloes a sobrepor-se no ecra", "gravidade": 2, "ideia": "Uma lingua de cada vez, e a traducao so depois de uma pausa ou em voz"},
+     {"ecra": "2/08", "o_que": "No ecra Um a um, o texto Tu ganhaste a luta e a frase Resolve-se a Velho Oeste sao pequenos, e a frase final nao faz sentido em portugues", "gravidade": 2, "ideia": "Titulo curto, uma frase clara, e rever a gramatica do texto"},
+     {"ecra": "2/10", "o_que": "O duelo de ingles mostra so figuras com a palavra Sleep! em ingles, sem ajuda. Uma crianca de cinco anos sem leitura nao tem pista da palavra", "gravidade": 2, "ideia": "Dizer a palavra em voz e mostrar a figura certa com um som"}
+   ],
+   "mudancas": [
+     "1. Voz a ler as perguntas e os textos em portugues, com o icone por cima. A Lua so ouve e olha para as figuras, e o jogo ainda depende do texto para quase tudo. Motivo: e o que a deixa presa e a faz tentar sem medo",
+     "2. Menos texto no mapa e nos cartoes (aldeia, torneio, quadros). Poucos sitios com nome, grandes e claros. Motivo: ela perde tempo a tentar ler e fica aborrecida",
+     "3. Depois de tres erradas seguidas, dar uma pista gratis em vez de a deixar a sofrer sozinha. Motivo: tem medo de perder, por isso larga; uma pista mantem-na a tentar e a aprender"
+   ]
+ }
+}

@@ -1,0 +1,1958 @@
+{
+"1": {
+"id": 1,
+"nome": "Zeca",
+"idade": 5,
+"voltava_amanha": 4,
+"melhor_momento": "(2/07) Acendeu a espada outra vez! Ja tenho forca e vou ao cogumelo roxo",
+"pior_momento": "(2/11) Caio outra vez em cima de uns espinhos castanhos e o nivel desce para 7",
+"gostei": [
+"(1/01) O dragao vermelho a voar, com o menino la em cima",
+"(1/04) A luta na aldeia: a espada grande e a luz, e os bonecos batem sozinhos",
+"(2/10) Levantei-me e subi para nivel 8"
+],
+"aborreceu": [
+"(1/05) O puzzle das casinhas, chato, quero lutar",
+"(1/10 a 1/12) A mesma pergunta do Hello outra vez, ja errei e fico chateado",
+"(2/05) A capital de Mocambique, nao sei nada disso",
+"(2/09 a 2/12) Caio muito e fico com vida a zero"
+],
+"nao_percebi": [
+"(2/04) A espada apagou-se e nao sei porque",
+"(1/03) A historia, letras grandes que nao leio",
+"(2/13) 18 mais 15, so conto ate 10"
+],
+"tres_desejos": [
+"Mais luta e menos perguntas, sobretudo as que nao leio",
+"Uma voz a dizer as perguntas e as letras, para eu nao ter de ler",
+"Que eu nao caisse tanto nos espinhos e nos monstros verdes"
+],
+"aprendi": [
+"quase nada; hello quer dizer ola, mas isso ja sabia"
+],
+"perguntas": {
+"matematica": "difíceis",
+"ingles": "difíceis",
+"cultura": "difíceis",
+"logica": "não vi"
+},
+"perguntas_seguidas": 3,
+"luta": "boa",
+"falas": "muitas",
+"menus": "muitos",
+"espada_apaga": "cedo",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/02",
+"o_que": "O campo do nome tem Luís em cinzento como se fosse para escrever; o titulo Quem es tu? e as etiquetas sao letras pequenas",
+"gravidade": 1,
+"ideia": "Um botao Deixar como esta, ou ícone de boneco em vez de campo de texto"
+},
+{
+"ecra": "1/03",
+"o_que": "Texto da historia em letra pequena num bloco escuro sobre um fundo escuro; a criança não lê e não há figura a explicar",
+"gravidade": 2,
+"ideia": "Voz a ler a frase e um desenho grande que mostre o Zeca e a mãe e o pai"
+},
+{
+"ecra": "1/10",
+"o_que": "A pergunta Hello repete-se com as opções baralhadas e o feedback não diz qual era a certa",
+"gravidade": 3,
+"ideia": "Mostrar a resposta certa a verde e não voltar a pôr a mesma pergunta logo a seguir"
+},
+{
+"ecra": "2/04",
+"o_que": "A frase A espada apagou-se e Faltam 5 selos aparecem em letra pequena e azul sobre o cenário verde-azul, quase sem leitura",
+"gravidade": 3,
+"ideia": "Ícone de espada apagada e uma frase curta em letra grande, com voz"
+},
+{
+"ecra": "2/11",
+"o_que": "Os espinhos castanhos quase se confundem com a erva e o boneco cai nelas sem aviso",
+"gravidade": 2,
+"ideia": "Espinhos em cor de perigo, com contorno, e um aviso antes do passo"
+}
+],
+"mudancas": [
+"Voz a ler as perguntas e os textos, porque a criança de 5 anos não lê; sem isto o jogo fica só para adivinhar e ela desiste",
+"Perguntas com figuras para quem não lê, e menos perguntas seguidas antes de deixar lutar; o Hello repetido quebra o ritmo e aborrece",
+"Quedas e espada apagada com aviso claro e menos frequentes, para o jeito acao não perder a vontade de lutar"
+]
+}
+},
+"10": {
+"id": 10,
+"nome": "Marta",
+"idade": 8,
+"voltava_amanha": 3,
+"melhor_momento": "Dia 1 (ecrã 10-11): a prova de lógica com o intruso. A viola não é parte do corpo e eu sabia. Acertei (dia 1, ecrã 11)",
+"pior_momento": "Dia 2 (ecrã 12-14): três puzzles de pistas seguidos, com bonecos e bolinhas, e não percebi como se ouvem as pistas. Larguei o jogo (dia 2, ecrã 14)",
+"gostei": [
+"A aldeia e o dragão vermelho, são bonitos (dia 1, ecrã 4)",
+"Perguntas de contas e inglês com figuras, sei responder (dia 1, ecrã 6 e 12)",
+"Lutar contra os bonecos e ganhar, fico contente (dia 2, ecrã 6)"
+],
+"aborreceu": [
+"Caixa de fala a tapar a imagem do puzzle do quadro (dia 1, ecrã 5)",
+"Puzzles de pistas, não sei o que dizem (dia 2, ecrã 7, 10, 12, 13)",
+"Muito texto e muitos ecrãs de história seguidos (dia 1, ecrã 3)"
+],
+"nao_percebi": [
+"Como se ouvem as pistas, não vejo texto (dia 2, ecrã 7)",
+"O que é a Academia e porque estou ali (dia 1, ecrã 9)",
+"A frase cortada Por baixo da Academi (dia 2, ecrã 11)"
+],
+"tres_desejos": [
+"Que as pistas viessem escritas no ecrã, além de ouvir",
+"Que a caixa de fala não tapasse o desenho do puzzle",
+"Que o jogo me dissesse quando respondo bem ou mal"
+],
+"aprendi": [
+"Dias da semana, depois de segunda vem terça (dia 1, ecrã 14)",
+"Olá quer dizer hello (dia 1, ecrã 7)"
+],
+"perguntas": {
+"matematica": "boas",
+"ingles": "boas",
+"cultura": "não vi",
+"logica": "fáceis"
+},
+"perguntas_seguidas": 4,
+"luta": "boa",
+"falas": "muitas",
+"menus": "bons",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/05",
+"o_que": "A caixa de fala tapa a imagem de referência do puzzle do quadro, não se vê como deve ficar",
+"gravidade": 2,
+"ideia": "Pôr a fala numa faixa fora da área do puzzle ou deixar a imagem visível"
+},
+{
+"ecra": "2/07",
+"o_que": "As pistas são só um ícone com reticências, sem texto. Não se percebe que é preciso tocar para ouvir",
+"gravidade": 3,
+"ideia": "Mostrar a pista escrita por baixo de cada personagem e um ícone de som"
+},
+{
+"ecra": "2/11",
+"o_que": "Texto da fala cortado: Por baixo da Academi",
+"gravidade": 2,
+"ideia": "Ajustar a caixa de texto ao tamanho da palavra"
+},
+{
+"ecra": "2/13",
+"o_que": "Depois de desistir, o puzzle reinicia com outro desenho sem aviso",
+"gravidade": 2,
+"ideia": "Dizer no ecrã que a equipa desistiu e o puzzle mudou"
+}
+],
+"mudancas": [
+"Pistas de puzzle escritas e não só sonoras: a criança de 8 anos lê bem, mas o jogo não lhe dá a informação no ecrã, e é aí que ela larga (dia 2, ecrã 14)",
+"Feedback imediato nas perguntas: depois de três respostas erradas em inglês não se percebe o que correu mal, e isso aborrece (dia 1, ecrã 14)",
+"Menos histórias de texto seguido no início: a primeira cena leva dois ecrãs de texto antes de haver jogo (dia 1, ecrã 3)"
+]
+}
+},
+"11": {
+"id": 11,
+"nome": "Paulo",
+"idade": 8,
+"voltava_amanha": 6,
+"melhor_momento": "(2/09) A pirâmide: vi que a pedra dourada era quatro mais sete, carreguei no onze e acertei. (1/06) As bananas, quatro, fácil.",
+"pior_momento": "(2/02 e 2/04) A mensagem em código: letras pequenas e muitas, não percebi logo o que fazer. Desisti duas vezes.",
+"gostei": [
+"As contas e a pirâmide, aí é só fazer as somas e ganho",
+"Os cartões de luta, a Onda Gelada e o Virar Dragão, quero ser dragão (2/07 e 2/12)",
+"Subir de nível, cheguei ao 48 e ao 51, números altos"
+],
+"aborreceu": [
+"(2/02 e 2/04) A mensagem em código, demora e não sei por onde começar",
+"(2/06) O mapa de Angola, os nomes são pequenos e tapam-se uns aos outros",
+"(1/05) Muitas peças do quadro para montar sem saber onde vão"
+],
+"nao_percebi": [
+"(2/02) O que é uma casa para trás na mensagem em código",
+"(2/13) As setas do plano do dragão, são pequenas e não percebi logo o que fazer",
+"(1/08) A quem é que se responde, só há figuras e não há nome"
+],
+"tres_desejos": [
+"Que as peças e os mapas tivessem o sítio certo mostrado, com a sombra onde vai cada uma",
+"Mais jogo e menos enigmas seguidos, quero lutar mais vezes",
+"Ganhar mais coisas quando acerto, para ter números altos"
+],
+"aprendi": [
+"Somas simples (7+2 e 4+7) e o que é um intruso num grupo",
+"Hello quer dizer Olá, e Thank you é obrigada"
+],
+"perguntas": {
+"matematica": "boas",
+"ingles": "difíceis",
+"cultura": "não vi",
+"logica": "boas"
+},
+"perguntas_seguidas": 4,
+"luta": "boa",
+"falas": "boas",
+"menus": "muitos",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/05",
+"o_que": "Peças de puzzle pequenas e sem sombra do sítio onde vão, ficam dúvidas",
+"gravidade": 2,
+"ideia": "Mostrar o contorno ou a sombra da peça no sítio certo, ou começar com menos peças"
+},
+{
+"ecra": "1/08",
+"o_que": "Pergunta sobre quem faz o pão com só figuras e sem nomes por baixo",
+"gravidade": 2,
+"ideia": "Pôr o nome por baixo de cada figura"
+},
+{
+"ecra": "2/02",
+"o_que": "Mensagem em código com letras pequenas e a instrução é longa; não se percebe o primeiro passo",
+"gravidade": 3,
+"ideia": "Mostrar um exemplo feito com a primeira letra e uma seta, e dar uma dica visível logo"
+},
+{
+"ecra": "2/06",
+"o_que": "Nomes das províncias pequenos e tapados uns pelos outros (Cuanza Norte, Cuando Cubango, Luanda, Icolo e Bengo)",
+"gravidade": 3,
+"ideia": "Aumentar o mapa ou pôr etiquetas com linha para fora do mapa"
+},
+{
+"ecra": "2/08",
+"o_que": "Canos cinzentos em fundo roxo, pouco contraste; é difícil ver onde a água passa",
+"gravidade": 2,
+"ideia": "Dar mais contraste e mostrar o caminho da água a azul"
+},
+{
+"ecra": "2/13",
+"o_que": "Setas do plano pequenas no fundo da tela e grelha com muitos quadrados",
+"gravidade": 2,
+"ideia": "Setas maiores e uma linha a mostrar o caminho quando se carrega em Vai"
+}
+],
+"mudancas": [
+"Puzzles com instrução curta e exemplo feito antes de desafiar (cifra, mapa, plano do dragão): esta criança desiste de quem não percebe logo o que fazer, e desistiu da cifra duas vezes",
+"Nomes e setas maiores e com contraste (mapa, canos, plano): tem 8 anos e lê bem mas perde-se quando o texto é pequeno",
+"Mais luta e recompensa visível quando acerta, com números altos (níveis, pontos): é competitiva e quer ver o número subir"
+]
+}
+},
+"12": {
+"id": 12,
+"nome": "Yara",
+"idade": 9,
+"voltava_amanha": 6,
+"melhor_momento": "dia 1 (1/12): a conta 8 mais 5 com as bolinhas, percebi logo e fiquei contente",
+"pior_momento": "dia 2 (2/03): o mapa de Angola, os nomes estavam pequenos e tapados, nao via onde ia cada peca",
+"gostei": [
+"dia 1 (1/06): os tomates, contei um a um e acertei",
+"dia 1 (1/07): hello e ola, ingles facil",
+"dia 2 (2/02): a balanca, duas estrelas pesam 8 logo uma e 4",
+"dia 2 (2/13): o padrao das figuras, as colunas tinham a mesma cor"
+],
+"aborreceu": [
+"dia 1 (1/05): o quadro da Ferreira, as pecas pequenas e a fala tapava a imagem",
+"dia 2 (2/03): o mapa, nomes pequenos e tapados",
+"dia 2 (2/05): a piramide, as contas nao batem e fiquei sem saber"
+],
+"nao_percebi": [
+"dia 2 (2/05): a piramide, a regra das pedras nao bate com os numeros",
+"dia 2 (2/04): os canos, nao percebo para que serve a agua da torneira",
+"dia 2 (2/08): o plano do dragao, os circulos verdes tapam o caminho e nao sei por onde ele passa"
+],
+"tres_desejos": [
+"Deixar escrever o meu nome, a Yara, em vez de escolher um boneco com outro nome",
+"Puzzles com pecas grandes e a imagem de referencia sempre a vista",
+"Regras escritas bem claras, sobretudo na piramide"
+],
+"aprendi": [],
+"perguntas": {
+"matematica": "boas",
+"ingles": "fáceis",
+"cultura": "fáceis",
+"logica": "boas"
+},
+"perguntas_seguidas": 8,
+"luta": "pouca",
+"falas": "boas",
+"menus": "bons",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/05",
+"o_que": "a fala da Ferreira tapa a parte de cima do quadro que se tem de montar",
+"gravidade": 2,
+"ideia": "pôr a fala pequena no fundo ou por baixo das pecas"
+},
+{
+"ecra": "2/03",
+"o_que": "nomes das provincias pequenos e sobrepostos (Cuanza Norte e Cuanza Sul, Namibe cortado, Luanda cortado)",
+"gravidade": 3,
+"ideia": "mapa maior ou zoom, e mostrar o nome ao passar a peca"
+},
+{
+"ecra": "2/05",
+"o_que": "a regra do enunciado (cada pedra e a soma das duas de baixo) nao bate com os numeros visiveis, por exemplo 9 nao e 17 mais 5",
+"gravidade": 3,
+"ideia": "validar os dados do puzzle antes de publicar e escrever a regra com um exemplo"
+},
+{
+"ecra": "2/04",
+"o_que": "canos sem explicacao do que e a torneira e a fonte, e tiles pequenos",
+"gravidade": 2,
+"ideia": "um exemplo resolvido ou uma dica animada no primeiro canto"
+},
+{
+"ecra": "2/08",
+"o_que": "circulos verdes parecem obstaculos e nao se percebe se sao arvores, buracos ou caminho",
+"gravidade": 2,
+"ideia": "legenda no canto ou cores distintas para caminho e obstaculo"
+}
+],
+"mudancas": [
+"1. Deixar a criança escrever o nome e ver-se como personagem: é a primeira coisa que ela quer e prende-a ao jogo",
+"2. Puzzles com peças grandes e imagem de referência visível: a frustração corta a aprendizagem mais do que a dificuldade",
+"3. Validar e explicar as regras dos puzzles (pirâmide, mapa): se a regra não bate, ela desiste e não aprende nada"
+]
+}
+},
+"13": {
+"id": 13,
+"nome": "Duarte",
+"idade": 9,
+"voltava_amanha": 6,
+"melhor_momento": "Virar dragao no coliseu e bater nos inimigos com o publico a ver (2/04). Finalmente luta a serio",
+"pior_momento": "As pistas para tres (2/05 e 2/09): os ... nao mudam, ninguem me diz o que fazer, carreguei numa pedra as cegas (2/10)",
+"gostei": [
+"Ser um dragao vermelho a voar e a lutar (1/01 e 2/04)",
+"Chegar ao nivel 6 e ganhar um bonecao (1/15)",
+"Ingles facil, o Hello era so Ola (1/07 e 1/13)",
+"Lutar no coliseu com a multidao (2/04 a 2/08)"
+],
+"aborreceu": [
+"Puzzle das pecas do quadro, arrastar uma a uma e chato (1/05)",
+"Pistas para tres, os ... nunca mudam e nao sei o que fazer (2/05, 2/09, 2/12)",
+"Andar na Academia sem nada a acontecer, so a olhar para o cristal (1/09)",
+"Jogo da memoria de pares, virar cartas uma a uma demora (1/10)"
+],
+"nao_percebi": [
+"O relatorio da fortaleza diz Nivel 1 e logo a seguir aparece Nivel 43 com o ecra todo branco (2/02 e 2/03)",
+"A frase do relogio tem a palavra Errado tapada, e nao percebo as horas (2/13)",
+"A frase das ruinas corta, Por baixo da Academi, e nao acaba (2/11)",
+"Os botoes e as etiquetas dos mapas sao pequenos, Bau e Memoria mal se leem (1/16)"
+],
+"tres_desejos": [
+"Dizer logo o que fazer nas pistas, e mostrar a pista sem ter de tocar em coisas que nao mudam",
+"Mais lutas de dragao e menos puzzles de pecas",
+"Botao de ataque grande com o nome Atacar sempre visivel, no coliseu nao tinha nome"
+],
+"aprendi": [
+"Hello e Ola e Thank you e obrigado, palavras de ingles do dia a dia (1/07 e 1/13)"
+],
+"perguntas": {
+"matematica": "boas",
+"ingles": "fáceis",
+"cultura": "difíceis",
+"logica": "boas"
+},
+"perguntas_seguidas": 4,
+"luta": "boa",
+"falas": "boas",
+"menus": "bons",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/05",
+"o_que": "pecas de puzzle pequenas e apertadas, a dica da Ferreira fica por cima das pecas",
+"gravidade": 2,
+"ideia": "pecas maiores e encaixe com ajuda visivel ao primeiro erro"
+},
+{
+"ecra": "2/05",
+"o_que": "as pistas aparecem so com ... e nada diz que se tem de tocar; o texto de instrucao e pequeno e lido a custo",
+"gravidade": 3,
+"ideia": "mostrar a pista logo, com icone de toque e frase curta"
+},
+{
+"ecra": "2/02",
+"o_que": "o relatorio diz Nivel 1 e o ecra seguinte diz Nivel 43; a criança nao percebe o salto",
+"gravidade": 2,
+"ideia": "usar um so numero de nivel em todo o jogo"
+},
+{
+"ecra": "2/11",
+"o_que": "frase cortada na caixa de dialogo: Por baixo da Academi",
+"gravidade": 2,
+"ideia": "quebra de linha automatica e caixa que cresce com o texto"
+},
+{
+"ecra": "2/13",
+"o_que": "a palavra Errado fica tapada pela frase do relogio",
+"gravidade": 2,
+"ideia": "tirar o aviso de cima do relogio ou mover para baixo"
+}
+],
+"mudancas": [
+"Pistas com instrucao clara e pista visivel logo, porque e aqui que ele larga e deixa de aprender (2/05 a 2/12)",
+"Mais combate e poder de dragao e menos puzzles de pecas, porque quer bater ja e o jogo recompensa a luta (1/05, 2/04)",
+"Textos curtos e grandes nas caixas de dialogo e nos mapas, porque le devagar e as frases cortadas quebram a historia (2/11, 1/16)"
+]
+}
+},
+"14": {
+"id": 14,
+"nome": "Sofia",
+"idade": 9,
+"voltava_amanha": 6,
+"melhor_momento": "(1/05) O quadro da Ferreira: montar o puzzle da rua e da noite foi fixe, as peças pequenas mas dá para ver o desenho",
+"pior_momento": "(2/11) O escudo do Coliseu: pede uma palavra em português, mas os botões de baixo são números e não percebi onde se toca",
+"gostei": [
+"Os enigmas de contas e de lógica, o intruso e o 8 mais 5 (1/11, 1/12)",
+"O quadro da Ferreira, a montar as peças (1/05)",
+"As ilhas a flutuar no ar, com as pedras a voar (1/09)",
+"Ver o dragão vermelho e as luzes na luta do Coliseu (2/07)"
+],
+"aborreceu": [
+"O menu dos Trabalhadores, com moedas e botões cinzentos, não sei para que serve (2/03)",
+"Andar 179 segundos sem nada a acontecer, só a andar (2/14)",
+"A história a sair devagar, à espera para carregar Seguinte (1/03)"
+],
+"nao_percebi": [
+"Os números a saltar na luta e o que é a Força nível 14 (1/04, 2/08)",
+"O escudo do Coliseu e a palavra surprised em português (2/11)",
+"Em que capítulo estou e o que aconteceu antes, porque o ecrã diz capítulo 12 sem explicar (2/13)"
+],
+"tres_desejos": [
+"Perguntas com a palavra e as opções por cima do escudo, como as outras perguntas",
+"Menos botões ao mesmo tempo na luta, com nomes que um miúdo percebe",
+"Mais puzzles de lógica e de contas, que é o que eu sei fazer"
+],
+"aprendi": [
+"Ball é bola, hello é olá e obrigado é thank you (1/07, 1/08, 2/02)",
+"Um terço de 12 é 4 (2/10)"
+],
+"perguntas": {
+"matematica": "fáceis",
+"ingles": "boas",
+"cultura": "não vi",
+"logica": "boas"
+},
+"perguntas_seguidas": 6,
+"luta": "boa",
+"falas": "boas",
+"menus": "muitos",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "2/03",
+"o_que": "Menu Trabalhadores com 520 moedas, botões cinzentos e a palavra Já tens que chegue sem explicar o que ganha",
+"gravidade": 3,
+"ideia": "Mostrar só uma tarefa de cada vez e dizer o que cada uma dá"
+},
+{
+"ecra": "2/11",
+"o_que": "Escudo pede uma palavra em português, mas o que se vê em baixo são números de ataque; não há sinal de onde se responde",
+"gravidade": 3,
+"ideia": "Pôr as opções do escudo por cima do cristal, com o mesmo estilo dos cartões de pergunta"
+},
+{
+"ecra": "2/14",
+"o_que": "Andar 179 segundos seguidos entre sítios sem nada a acontecer",
+"gravidade": 2,
+"ideia": "Encurtar o caminho ou pôr um encontro pelo meio"
+},
+{
+"ecra": "1/04",
+"o_que": "Números Nível 2 faltam 100 e a barra de vida no canto sem legenda",
+"gravidade": 1,
+"ideia": "Uma linha de texto na primeira vez a explicar o que é o nível"
+}
+],
+"mudancas": [
+"Perguntas com opções grandes e sem texto a mais, como Quem guarda o portão (1/08): é o que prende, porque ela consegue acertar e sente que avança",
+"Tirar ou explicar os menus e botões que só dão números (2/03, 2/11): é o que a faz largar ou parar, porque não sabe o que fazer",
+"Encurtar o andar entre sítios (2/14): é onde ela perde atenção, e é nos enigmas que aprende"
+]
+}
+},
+"15": {
+"id": 15,
+"nome": "Hélder",
+"idade": 10,
+"voltava_amanha": 6,
+"melhor_momento": "Ganhei o chefe e subi para o nível 6, a espada a bater a sério, fixe (1/15)",
+"pior_momento": "A pirâmide tem a conta errada, 9 e 12 não dão 6, e o tabuleiro do dragão tem bolinhas verdes que não percebo (2/09 e 2/12)",
+"gostei": [
+"Lutar e ganhar o chefe, com os números a subir (1/15)",
+"Os ovos e o inglês, sei tudo, é fácil (1/06 e 1/07)",
+"Fazer 47 com 9, 6 e 7, esta é a minha, conta rápida (2/13)",
+"A arma nova, o bumerangue, bate duas vezes (2/05)"
+],
+"aborreceu": [
+"Muito tempo a andar pela quinta sem lutar, nada acontece (2/03 e 2/04)",
+"Os canos, mexo e mexo sem saber o que é para fazer (2/08)",
+"O quartel com refeições e soldados, é tudo chato de ler (2/02)",
+"Os puzzles de olhar muito, o plano do dragão demora e não sei se ganho (2/12)"
+],
+"nao_percebi": [
+"O que é o nível 61 e faltam 53, de quê? Os números não dizem nada (2/02)",
+"Falta 81 de quê, no nível 6? (1/15)",
+"Os nomes do mapa de Angola estão misturados em cima, não consigo ler (2/07)",
+"A pirâmide: a pedra dourada tem 6 e 6 por baixo, mas as de baixo não batem certo (2/09)"
+],
+"tres_desejos": [
+"Menos andar sem fazer nada, e mais luta quando estou a jogar",
+"Dizer em palavras curtas o que é o nível e o que falta, e porquê subi tanto de repente",
+"Um ranking para ver quem tem mais pontos, para ganhar a sério contra os outros"
+],
+"aprendi": [
+"Quase nada de novo: já sabia as coisas de inglês, os dias e as contas. Só confirmei o que já sabia"
+],
+"perguntas": {
+"matematica": "fáceis",
+"ingles": "fáceis",
+"cultura": "fáceis",
+"logica": "boas"
+},
+"perguntas_seguidas": 3,
+"luta": "pouca",
+"falas": "muitas",
+"menus": "muitos",
+"espada_apaga": "tarde",
+"adulto": {
+"problemas": [
+{
+"ecra": "2/07",
+"o_que": "Os nomes das províncias do canto noroeste (Luanda, Icolo e Bengo, Cuanza Norte, Zaire) estão tão pequenos e encavalitados que não se lêem, e os nomes partidos em duas linhas (Luanda, e Bengo) confundem",
+"gravidade": 3,
+"ideia": "Mapa maior ou zoom ao arrastar, e cada peça com o nome inteiro numa linha"
+},
+{
+"ecra": "2/09",
+"o_que": "A pirâmide não cumpre a regra que escreve: 9 mais 12 dá 21, não 6. A criança não consegue confiar no enunciado",
+"gravidade": 3,
+"ideia": "Gerar a pirâmide a partir da regra, ou corrigir os números antes de publicar"
+},
+{
+"ecra": "2/12",
+"o_que": "O tabuleiro do dragão tem bolinhas verdes sem explicação (paredes? sítios?) e as setas são pequenas. O texto diz escreve o plano e depois toca na seta",
+"gravidade": 3,
+"ideia": "Legenda no ecrã para as bolinhas verdes e setas maiores; alinhar o texto com o gesto que se pede"
+},
+{
+"ecra": "2/02",
+"o_que": "Quartel com 241 refeições, Melhorar (230) e O quartel está cheio: texto denso e números sem unidade. Também o salto de nível 8 no dia 1 para 61 no dia 2 não se explica",
+"gravidade": 2,
+"ideia": "Uma frase curta por ecrã e uma explicação de porque o nível subiu entre capítulos"
+},
+{
+"ecra": "1/09",
+"o_que": "Ecrã da Escola com Agora e Depois, e Dá 32 pontos de Aldeia. A palavra pontos não chega para perceber o que ganho",
+"gravidade": 2,
+"ideia": "Mostrar o ganho em ícones e cores, com um exemplo"
+},
+{
+"ecra": "1/04",
+"o_que": "Nível 2 faltam 100 sem unidade no canto",
+"gravidade": 2,
+"ideia": "Escrever faltam 100 de XP, ou mostrar a barra com o número"
+},
+{
+"ecra": "2/03",
+"o_que": "Os nomes flutuantes (Torre, ajuda, Tratado) estão cortados na borda e sobrepostos aos edifícios",
+"gravidade": 2,
+"ideia": "Afastar as etiquetas dos edifícios e não as cortar no ecrã"
+},
+{
+"ecra": "1/08",
+"o_que": "As figuras das opções são pequenas, parecidas e sem nome; a pergunta exige reconhecer personagens",
+"gravidade": 2,
+"ideia": "Pôr o nome por baixo de cada figura"
+},
+{
+"ecra": "2/05",
+"o_que": "O bumerangue parece uma meia amarela",
+"gravidade": 1,
+"ideia": "Desenhar a arma mais reconhecível ou acrescentar o nome do objeto no ecrã"
+}
+],
+"mudancas": [
+"Cortar o tempo de andar sem nada a acontecer: a criança competitiva larga quando passa minutos sem luta nem número a subir (2/03 e 2/04, 38 segundos a andar num só ecrã); pôr um combate ou um objetivo visível a cada minuto",
+"Explicar o nível e o que falta em palavras curtas, com unidade, e mostrar porque subiu tanto entre dias (de 8 para 61): é o número que a prende e hoje é um número sem sentido",
+"Puzzles com regra verificável e legível: pirâmide com soma certa, mapa com nomes inteiros, dragão com legenda; sem regra clara a criança adivinha e larga, e aprende menos do que o jogo promete"
+]
+}
+},
+"16": {
+"id": 16,
+"nome": "Joana",
+"idade": 10,
+"voltava_amanha": 5,
+"melhor_momento": "(2/09) o dragao vermelho a cuspir fogo, a bater com as garras. Ganhei ao vigia antes e isto era a luta a serio",
+"pior_momento": "(2/12) o mapa de Angola: muitas provincias, nomes pequenos e pecas para arrastar. Desisti de pensar",
+"gostei": [
+"As personagens e a historia da Joana, que sou eu",
+"As perguntas de ingles, o Hello e o night foram faceis",
+"A luta contra o chefe, subir de nivel e ganhar moedas"
+],
+"aborreceu": [
+"(2/12) mapa de Angola, arrastar tudo com nomes pequenos",
+"(2/13) canos, pecas pequenas e nao se ve para onde vai a agua",
+"(1/09) menu da escola, muito texto e nao percebo o depois"
+],
+"nao_percebi": [
+"(2/03) quem e o espiao: a pista do amarelo e nenhum boneco e amarelo",
+"(2/02) mensagem em codigo: so percebi que tinha de voltar uma letra para tras",
+"(1/15) os botoes da luta sem texto, bota, seta e relogio"
+],
+"tres_desejos": [
+"Deixar-me escrever o meu nome e ouvi-lo na historia",
+"Menos perguntas seguidas, meter uma luta entre elas",
+"Uma frase curta a dizer o que faz cada botao"
+],
+"aprendi": [
+"Pouco. Confirmei o que ja sabia: dias da semana depois de quinta, night e noite"
+],
+"perguntas": {
+"matematica": "boas",
+"ingles": "fáceis",
+"cultura": "difíceis",
+"logica": "boas"
+},
+"perguntas_seguidas": 5,
+"luta": "boa",
+"falas": "boas",
+"menus": "muitos",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "2/03",
+"o_que": "pista em ingles sem traducao, 'o homem de amarelo', e nenhum boneco e amarelo; restam tres bonecos quase iguais",
+"gravidade": 3,
+"ideia": "por a pista em portugues e a cor certa na imagem; uma so resposta possivel"
+},
+{
+"ecra": "2/12",
+"o_que": "mapa de Angola com 18 pecas e nomes minusculos (Cabinda, Zaire, Luanda) sem ajuda visual",
+"gravidade": 2,
+"ideia": "menos pecas por puzzle, nomes maiores, a peca certa a brilhar quando se pega nela"
+},
+{
+"ecra": "2/13",
+"o_que": "canos pequenos, torneira e fonte nos cantos, sem sinal de sentido da agua",
+"gravidade": 2,
+"ideia": "mostrar a agua a correr na primeira peca e um tamanho de tabuleiro maior"
+},
+{
+"ecra": "1/09",
+"o_que": "menu da escola com bloco de texto longo ('Agora / Depois / Cada jogo da as moedas normais')",
+"gravidade": 2,
+"ideia": "uma frase e um botao, tirar a coluna do meio"
+},
+{
+"ecra": "1/15",
+"o_que": "botoes da luta so com icone (bota, seta, relogio), sem rotulo",
+"gravidade": 2,
+"ideia": "rotulo curto por baixo de cada botao, pelo menos na primeira vez"
+}
+],
+"mudancas": [
+"Rotulos curtos nos botoes de luta (saltar, atacar, parar o tempo): e a parte que mais a prende e onde ela perde mais tempo a adivinhar o que cada icone faz",
+"Intercalar uma luta entre enigmas seguidos: ao quinto enigma seguido ela quer bater, e e ai que deixa de aprender",
+"Deixar escrever o nome e usar esse nome nas frases da historia: e o que mais gosta (as personagens) e torna a leitura mais pessoal"
+]
+}
+},
+"17": {
+"id": 17,
+"nome": "Nelson",
+"idade": 11,
+"voltava_amanha": 6,
+"melhor_momento": "(1/15) ganhei o chefe da academia e subi para o nivel 6, senti-me forte; e (2/12) venci a Mestra Aurora e os numeros a saltar sao fixes",
+"pior_momento": "(2/07) carreguei em atacar e abriu um mercado cheio de texto e moedas, nao percebi nada e perdi tempo",
+"gostei": [
+"bater nos bonecos e ver os numeros a saltar",
+"o dragao roxo a lutar ao meu lado",
+"subir de nivel depressa"
+],
+"aborreceu": [
+"(1/03) a historia e so ler, chata, quero lutar",
+"(1/05) o puzzle das pecas pequenas, arrastar no telemovel e chato",
+"(1/10) a memoria com cartas viradas, lenta",
+"(2/05) o que desapareceu, nem vi a coisa antes"
+],
+"nao_percebi": [
+"(2/09) o N 1:10 vermelho, nao sei o que e",
+"(2/04) o mapa de Africa sem nomes nos paises, nem sei onde e a Namibia",
+"(2/03) a palavra com silabas, a imagem parece uma coisa castanha e nao percebi bem o que era"
+],
+"tres_desejos": [
+"menos texto e mais luta, sem ler tanto",
+"carregar em atacar nao abrir o mercado",
+"nomes grandes no mapa e uma explicacao do que e o N vermelho"
+],
+"aprendi": [
+"hello quer dizer ola e my name is quer dizer chamo-me"
+],
+"perguntas": {
+"matematica": "faceis",
+"ingles": "boas",
+"cultura": "dificeis",
+"logica": "dificeis"
+},
+"perguntas_seguidas": 3,
+"luta": "boa",
+"falas": "muitas",
+"menus": "muitos",
+"espada_apaga": "tarde",
+"adulto": {
+"problemas": [
+{
+"ecra": "2/04",
+"o_que": "mapa de Africa com os paises sem nome, so uma etiqueta no topo",
+"gravidade": 3,
+"ideia": "mostrar o nome do pais quando se toca, ou etiquetas no mapa"
+},
+{
+"ecra": "2/05",
+"o_que": "pergunta do que desapareceu: a imagem mostra o que sobrou, nao o que faltava",
+"gravidade": 3,
+"ideia": "mostrar as figuras antes e tapa-las, ou fazer outra pergunta"
+},
+{
+"ecra": "2/07",
+"o_que": "carregar em Atacar abriu o Mercado (repetiu em 2/10) sem nenhum aviso",
+"gravidade": 2,
+"ideia": "o botao de luta fica so para lutar; o mercado so abre a pedido"
+},
+{
+"ecra": "2/09",
+"o_que": "rotulo vermelho N 1:10 sem explicacao",
+"gravidade": 2,
+"ideia": "uma palavra clara, por exemplo Noite em 1:10"
+},
+{
+"ecra": "1/05",
+"o_que": "pecas de puzzle pequenas e com pouco contraste",
+"gravidade": 2,
+"ideia": "pecas maiores e a zona de chegada marcada"
+}
+],
+"mudancas": [
+"1. Menos texto antes da luta: a historia e as perguntas de leitura sao o que mais o faz parar; quer bater ja e so le por obrigacao",
+"2. O botao de luta nao pode abrir menus: o que o prende e bater e subir de nivel, e o mercado com contas tira-o da luta",
+"3. Nomes e pistas claras no mapa e nos rotulos: ele adivinha em vez de perceber, e assim nao aprende geografia nem o que sao as coisas"
+]
+}
+},
+"18": {
+"id": 18,
+"nome": "Lara",
+"idade": 11,
+"voltava_amanha": 6,
+"melhor_momento": "(2/08) o meu dragao roxo abriu as asas e cresceu comigo, fiquei contente",
+"pior_momento": "(2/12) outra vez os canos, ja vi este e so rodo peças",
+"gostei": [
+"(1/04) um dragao vermelho com um menino em cima, quero ver o que faz",
+"(1/15) ganhei o chefe da academia, quero mais",
+"(2/07) a bandeira de Timor-Leste, sei logo, e facil",
+"(2/08) o dragao roxo abriu as asas"
+],
+"aborreceu": [
+"(2/12) os canos outra vez, ja vi este, nao tenho vontade de o fazer",
+"(2/13) o quebra-cabeças e tudo escuro, as peças sao quase iguais",
+"(2/04) as setas sao pequenas e nao sei quantas casas o dragao anda"
+],
+"nao_percebi": [
+"(2/02) o nivel 68 e as cartas, nao percebo como subi tanto",
+"(2/06) nao vejo bem a barba do detetive, nao tenho a certeza da resposta",
+"(1/05) o quadro da ferreira, nao sei se tenho de pôr todas as peças"
+],
+"tres_desejos": [
+"mais tipos de puzzle diferentes, sem repetir canos e pecas seguidas",
+"letras e figuras maiores, com contraste, para ver as pistas",
+"um mapa ou lista de onde estou e o que falta fazer"
+],
+"aprendi": [],
+"perguntas": {
+"matematica": "fáceis",
+"ingles": "fáceis",
+"cultura": "fáceis",
+"logica": "boas"
+},
+"perguntas_seguidas": 5,
+"luta": "pouca",
+"falas": "boas",
+"menus": "bons",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "2/04",
+"o_que": "setas pequenas no tabuleiro do dragao, sem numero de casas, dificil de ler a primeira vez",
+"gravidade": 2,
+"ideia": "setas maiores e uma legenda com o numero de passos"
+},
+{
+"ecra": "2/06",
+"o_que": "figuras pequenas no puzzle do detetive, a barba quase nao se ve e a pista fica tapada pelo dragao",
+"gravidade": 2,
+"ideia": "retrato maior e pista fora da zona do dragao"
+},
+{
+"ecra": "2/13",
+"o_que": "quebra-cabeças escuro, pecas quase iguais, pouco contraste",
+"gravidade": 2,
+"ideia": "mais contraste e pecas com cor ou forma mais distinta"
+},
+{
+"ecra": "2/02",
+"o_que": "nivel 68 no canto sem explicacao, o jogo sobe de nivel sem mostrar porque",
+"gravidade": 2,
+"ideia": "uma linha a dizer o que fez subir o nivel"
+}
+],
+"mudancas": [
+"1. Variar os enigmas: a Lara aguenta bem as perguntas mas os canos e os quebra-cabeças repetidos fazem-na largar. Mais tipos diferentes prendem mais e mantêm a curiosidade.",
+"2. Tornar as pistas legiveis: setas, barbas e pecas pequenas obrigam a adivinhar, e quem adivinha deixa de aprender. Maior contraste e tamanho dão a resposta a quem olha com atencao.",
+"3. Explicar o progresso: nivel 68 aparece sem razao. Uma curiosa quer perceber o caminho, e so assim o nivel vira motivo para continuar em vez de ruido."
+]
+}
+},
+"19": {
+"id": 19,
+"nome": "Adão",
+"idade": 12,
+"voltava_amanha": 6,
+"melhor_momento": "(1/15) Ganhei o chefe da Academia e subi de nível, o boneco fica forte e eu também",
+"pior_momento": "(2/11) Apareceu uma conta no meio da luta, 3/5 de 10, e não vi onde carregar na resposta",
+"gostei": [
+"Os dragões a arder na luta do coliseu, o rugido e os golpes grandes (2/06 e 2/09)",
+"As perguntas de inglês fáceis, Hello e Thank you, respondo logo (1/07 e 2/08)",
+"A ponte de madeira e as pedras a voar, parece um sítio a sério (1/09)"
+],
+"aborreceu": [
+"Contar maçãs é de criança, três maçãs, nem pensei (1/06)",
+"A Kiela com as sementes, não percebo as setas e não sei o que fazer (2/10)",
+"O boneco ganha sempre, nunca se perde nada, fica sem graça (2/12)",
+"Os cartões de reino e de escolha de amigos antes da luta, muito texto para pouca coisa (2/04 e 2/07)"
+],
+"nao_percebi": [
+"Porque é que o nível passa de 9 para 95 e tenho 4251 moedas (2/04)",
+"Onde respondo à conta 3/5 de 10 dentro da luta, só vejo números nos botões (2/11)",
+"Para que servem os botões com números 1, 3, 4 e 5 (1/16 e 2/12)",
+"Porque é que a Senhora diz «Bem-vindos ao To» e a frase fica cortada (2/02)"
+],
+"tres_desejos": [
+"Que eu possa perder às vezes, senão o boneco ganha sempre e fica sem piada",
+"Nomes nos botões de poder, os números não dizem nada",
+"Perguntas mais difíceis quando já ganhei muito, para não ser tudo fácil"
+],
+"aprendi": [
+"Inglês: Hello é olá, Thank you é obrigado, Greece é Grécia (1/07, 1/08, 2/08)",
+"Depois de sábado vem domingo (1/14)",
+"Flamenco é de Espanha (2/05). Lusaka na Zâmbia não tenho a certeza se aprendi ou se adivinhei (2/03)"
+],
+"perguntas": {
+"matematica": "fáceis",
+"ingles": "fáceis",
+"cultura": "boas",
+"logica": "boas"
+},
+"perguntas_seguidas": 4,
+"luta": "boa",
+"falas": "boas",
+"menus": "bons",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "2/02",
+"o_que": "A fala da Mestra Aurora fica cortada em «Bem-vindos ao To», sem o resto da frase",
+"gravidade": 2,
+"ideia": "Acabar a frase antes de mostrar a seta de seguinte, ou um tipo de letra que caiba"
+},
+{
+"ecra": "2/04",
+"o_que": "Aparece Nível 95 e 4251 moedas sem explicação, quando no dia 1 estava no nível 9",
+"gravidade": 2,
+"ideia": "Um aviso ao saltar de capítulo: o que mudou e porquê"
+},
+{
+"ecra": "2/10",
+"o_que": "A regra da Kiela está em letra pequena e as setas quase não se veem no tabuleiro",
+"gravidade": 2,
+"ideia": "Tutorial de três passos com seta animada na primeira vez"
+},
+{
+"ecra": "2/11",
+"o_que": "Pergunta de 3/5 de 10 dentro da luta com a bolha do escudo, sem botões de resposta visíveis, só números de poderes",
+"gravidade": 3,
+"ideia": "Mostrar as opções na própria bolha ou pausar a luta com um cartão de resposta"
+},
+{
+"ecra": "1/16",
+"o_que": "Botões de poder só com números (3, 1, 4, 5) e ícones sem nome",
+"gravidade": 2,
+"ideia": "Nome curto por baixo de cada botão"
+},
+{
+"ecra": "2/14",
+"o_que": "Os quatro portões mostra «Por dividir: 6 soldados» sem indicar que metade de 18 são 9",
+"gravidade": 1,
+"ideia": "Marcar a metade logo no enunciado com uma barra de progresso"
+},
+{
+"ecra": "1/05",
+"o_que": "Peças do quadro da Ferreira pequenas para arrastar no telemóvel",
+"gravidade": 1,
+"ideia": "Aumentar a área de toque das peças e ampliar a grelha"
+}
+],
+"mudancas": [
+"Explicar cada tipo de enigma novo com um exemplo de dez segundos antes de o pôr dentro da luta, porque é aí que ela deixa de perceber e desiste (Kiela 2/10 e conta 2/11). Motivo: a luta é o que a prende, e um enigma incompreensível interrompe-a",
+"Dar derrotas de vez em quando e um placar de respostas certas, porque a criança é competitiva e o boneco ganha sempre (1/15, 2/12). Motivo: sem risco a vitória não vale nada, e um placar dá-lhe um número para bater",
+"Subir a dificuldade das perguntas com o nível, em vez de manter as contas fáceis (maçãs 1/06, 7+5 1/12). Motivo: ela acerta quase tudo e aborrece-se; com perguntas mais difíceis a aprendizagem acontece, em vez de só confirmar o que já sabe"
+]
+}
+},
+"1_novo": {
+"id": 1,
+"nome": "Zeca",
+"idade": 5,
+"voltava_amanha": 3,
+"melhor_momento": "(1/07) As cenouras: conto com o dedo, um dois tres quatro, e acerto. Sinto que sei.",
+"pior_momento": "(2/10) Caio, o javali leva-me 41 pontos e eu nao percebo porque. Caio outra vez logo a seguir (2/11).",
+"gostei": [
+"(1/07) Contar as cenouras e os tomates com o dedo, e as figuras sao faceis de acertar",
+"(1/05) A Ferreira a pedir ajuda e a aldeia a ser atacada, quero lutar ja",
+"(1/16) Quando ganhei o chefe e apareceram as 2 respostas certas",
+"(2/08) A espada acendeu e fui a bater nos bandidos"
+],
+"aborreceu": [
+"(2/10) Caio e um javali leva-me 41 pontos, nao posso fazer nada",
+"(2/11) Caio outra vez, com o mesmo javali a levar pontos",
+"(2/13) Uma gosma leva-me 45 pontos. Ja nao quero jogar isto, nao e justo",
+"(1/12) O intruso so tem palavras escritas, nao consigo ler"
+],
+"nao_percebi": [
+"(2/07) Dois em ingles: nao sei qual dos cristais e o dois",
+"(2/09) O anel vermelho e a onda: nao sei o que tenho de fazer",
+"(1/06) O quadro: as pecas tapam o texto da Ferreira",
+"(2/04) O botao amarelo Fechar 7: nao sei o que faz"
+],
+"tres_desejos": [
+"Nao me deixar cair duas ou tres vezes seguidas sem tempo para recuperar a vida",
+"Pôr figuras ao lado das palavras, para eu contar e escolher sem ler",
+"Um ecra so de contar ate 5, com as coisas desenhadas"
+],
+"aprendi": [
+"Contar ate 5 com coisas desenhadas (4 cenouras, 5 tomates), com os dedos",
+"Vi as figuras de milk (garrafa) e egg (ovo) e escolhi pela imagem; nao tenho a certeza de que fique a palavra"
+],
+"perguntas": {
+"matematica": "fáceis",
+"ingles": "difíceis",
+"cultura": "fáceis",
+"logica": "difíceis"
+},
+"perguntas_seguidas": 3,
+"luta": "muita",
+"falas": "boas",
+"menus": "muitos",
+"espada_apaga": "cedo",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/06",
+"o_que": "As pecas do puzzle do quadro tapam o texto da Ferreira, que nao se le nem se ouve bem",
+"gravidade": 2,
+"ideia": "Tirar as pecas de cima da fala ou subir a caixa de texto"
+},
+{
+"ecra": "1/12",
+"o_que": "Opcoes so com palavras (borracha, caderno, comboio, regua) para um menino de 5 anos que nao le",
+"gravidade": 2,
+"ideia": "Pôr uma figura ao lado de cada palavra"
+},
+{
+"ecra": "2/04",
+"o_que": "Botao amarelo grande Fechar 7 sem sentido claro para uma crianca",
+"gravidade": 1,
+"ideia": "Rotulo com icone e palavra que explique a acao"
+},
+{
+"ecra": "2/07",
+"o_que": "Desafio Dois em ingles so com cristais escritos two, cat e green; sem figura do numero 2",
+"gravidade": 3,
+"ideia": "Mostrar 2 dedos ou 2 bolas no cristal, e a palavra por baixo"
+},
+{
+"ecra": "2/09",
+"o_que": "Puzzle no chao (onda) sem instrucao visivel, so um anel vermelho e a fala sobre monstros que lutam",
+"gravidade": 2,
+"ideia": "Uma frase curta com imagem a mostrar o gesto a fazer"
+},
+{
+"ecra": "2/10",
+"o_que": "Caidas seguidas (2/10, 2/11, 2/13): cada queda tira 40 a 45 pontos e o bau nao compensa",
+"gravidade": 3,
+"ideia": "Dar vida minima ao levantar e uma pausa antes de voltar a lutar"
+}
+],
+"mudancas": [
+"Acabar com a sequencia de quedas: a crianca de 5 anos perde a vida sem perceber porque, e larga o jogo (2/13 gosma, gosto 2). Vida minima ao levantar e uma pausa de dois ou tres segundos, pelo motivo de ser aqui que ela desiste.",
+"Trocar as palavras por figuras nos enigmas de ler (cristais de ingles, o intruso, as opcoes com texto). A Bia ja usa imagens e funciona; o resto obriga a ler e ela nao consegue, pelo que o aprender fica so na adivinha.",
+"Dar um modo para 5 anos com contas ate 5 e figuras grandes. As cenouras e os tomates sao as perguntas que ela acerta e gosta; se houver mais destas, aprende mais do que com o ingles."
+]
+}
+},
+"2": {
+"id": 2,
+"nome": "Lua",
+"idade": 5,
+"voltava_amanha": 4,
+"melhor_momento": "Ganhei a primeira luta do torneio, um a zero, e fiquei contente com a espada (2/06)",
+"pior_momento": "Perdi a luta contra o Darian, a vida ficou a zero e cai. Tive medo de perder tudo (2/12)",
+"gostei": [
+"O dragao vermelho a voar com o menino, logo no ecra inicial (1/01)",
+"Contar as bolinhas ate dez e acertar, que eu consigo (1/15)",
+"A ponte no ceu com as pedras a voar, e bonito (1/11)",
+"A cara da Bia e da Avo Kiesse, parecem simpaticas (1/07)"
+],
+"aborreceu": [
+"A aldeia cheia de letras pequenas que nao consigo ler, Torre dos Enigmas e Andar (2/04)",
+"Perguntas de ingles em que erro tres seguidas e fico triste (1/09)",
+"As cartas viradas para baixo, nao sei onde esta cada par (1/12)",
+"O quadro com muitas caixinhas do torneio, nao percebo para que e (2/05)"
+],
+"nao_percebi": [
+"A palavra Sleep e a frase do Velho Oeste no duelo (2/08, 2/10)",
+"O que e basquetebol e voleibol, nunca ouvi falar (2/13, 2/14)",
+"Quem e a Mei e de onde e a Serra Azul (2/01)",
+"Porque e que os numeros descem de dois em dois (2/02)"
+],
+"tres_desejos": [
+"Letras grandes e uma voz que me diga o que fazer em portugues",
+"Nao perder a vida tao depressa, e mais moedas para comprar pocoes",
+"Um botao para saltar as perguntas dificeis sem ficar triste"
+],
+"aprendi": [
+"Nada de novo que eu tenha a certeza. Reforcou contar ate dez com bolinhas (1/15)"
+],
+"perguntas": {
+"matematica": "difíceis (contar tomates e 8 mais 2 fáceis; sequências difíceis)",
+"ingles": "difíceis (três erradas seguidas; Hello e Olá sabia)",
+"cultura": "difíceis (basquetebol e voleibol, não sei)",
+"logica": "boas (o intruso); difíceis (os pares de cartas)"
+},
+"perguntas_seguidas": 3,
+"luta": "boa",
+"falas": "poucas",
+"menus": "muitos",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "2/04",
+"o_que": "Na aldeia, as etiquetas Torre dos Enigmas, Andar e Voar sao pequenas e misturadas com as casas e as personagens. Uma crianca que nao le nao percebe nenhuma",
+"gravidade": 2,
+"ideia": "Pôr so icones nos sitios do mapa, e o nome so quando o jogador carrega"
+},
+{
+"ecra": "1/09",
+"o_que": "A Bia fala em ingles e o balao de texto mostra o ingles e a traducao ao mesmo tempo, com dois baloes a sobrepor-se no ecra",
+"gravidade": 2,
+"ideia": "Uma lingua de cada vez, e a traducao so depois de uma pausa ou em voz"
+},
+{
+"ecra": "2/08",
+"o_que": "No ecra Um a um, o texto Tu ganhaste a luta e a frase Resolve-se a Velho Oeste sao pequenos, e a frase final nao faz sentido em portugues",
+"gravidade": 2,
+"ideia": "Titulo curto, uma frase clara, e rever a gramatica do texto"
+},
+{
+"ecra": "2/10",
+"o_que": "O duelo de ingles mostra so figuras com a palavra Sleep! em ingles, sem ajuda. Uma crianca de cinco anos sem leitura nao tem pista da palavra",
+"gravidade": 2,
+"ideia": "Dizer a palavra em voz e mostrar a figura certa com um som"
+}
+],
+"mudancas": [
+"1. Voz a ler as perguntas e os textos em portugues, com o icone por cima. A Lua so ouve e olha para as figuras, e o jogo ainda depende do texto para quase tudo. Motivo: e o que a deixa presa e a faz tentar sem medo",
+"2. Menos texto no mapa e nos cartoes (aldeia, torneio, quadros). Poucos sitios com nome, grandes e claros. Motivo: ela perde tempo a tentar ler e fica aborrecida",
+"3. Depois de tres erradas seguidas, dar uma pista gratis em vez de a deixar a sofrer sozinha. Motivo: tem medo de perder, por isso larga; uma pista mantem-na a tentar e a aprender"
+]
+}
+},
+"20": {
+"id": 20,
+"nome": "Carla",
+"idade": 12,
+"voltava_amanha": 4,
+"melhor_momento": "Ganhei o guardiao e o dragao vermelho e bonito, a luta foi rapida (2/12). Tambem gostei de ganhar o chefe no fim do dia 1 (1/15)",
+"pior_momento": "O puzzle de letras trocadas, nao percebo logo o que e para fazer e quero passar (2/06)",
+"gostei": [
+"A luta anda sozinha e e rapida, nao preciso de fazer nada (1/04)",
+"As bananas e a conta de mais e menos sao faceis, respondo logo (1/06, 2/13)",
+"Ganhar o chefe e bom (1/15)"
+],
+"aborreceu": [
+"Texto com letra pequena e a historia a demorar, carrego em Saltar (1/03)",
+"Puzzle de pecas, ja o fiz e e chato, as pecas pequenas estao sobrepostas (2/09)",
+"Ordenar os seculos com texto comprido (2/07)",
+"Jogo de memoria com cartas viradas, tenho de lembrar e quero acabar (1/10)"
+],
+"nao_percebi": [
+"Onde vai cada peca do quadro, nao se ve bem (1/05)",
+"O que fazer com as letras trocadas (2/06)",
+"Qual e o intruso quando ha duas coisas parecidas (2/11)"
+],
+"tres_desejos": [
+"Um botao de saltar o puzzle quando ja percebi",
+"Menos conversa antes da luta, e as falas mais curtas",
+"Mostrar um exemplo antes dos puzzles dificeis"
+],
+"aprendi": [
+"century quer dizer seculo, hello quer dizer ola (2/05, 1/07)",
+"XXIX e 29, numeros romanos (2/04)"
+],
+"perguntas": {
+"matematica": "boas",
+"ingles": "boas",
+"cultura": "boas",
+"logica": "boas"
+},
+"perguntas_seguidas": 5,
+"luta": "boa",
+"falas": "muitas",
+"menus": "bons",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/03",
+"o_que": "Texto da historia sobre fundo escuro, letra pequena e botoes Saltar e Seguinte pouco visiveis",
+"gravidade": 2,
+"ideia": "Texto maior, mais contraste e um Saltar mais visivel"
+},
+{
+"ecra": "1/05",
+"o_que": "Puzzle de pecas pequenas e sobrepostas, nao se ve onde cada peca encaixa",
+"gravidade": 2,
+"ideia": "Mostrar o contorno do sitio de cada peca ou um fantasma da imagem"
+},
+{
+"ecra": "1/16",
+"o_que": "Cristais da espada vazios e sem explicacao clara do que acende a espada",
+"gravidade": 2,
+"ideia": "Uma linha a dizer o que fazer ao lado dos cristais"
+},
+{
+"ecra": "2/06",
+"o_que": "Puzzle de letras trocadas com uma frase curta e sem exemplo",
+"gravidade": 3,
+"ideia": "Resolver uma letra como exemplo antes de pedir o resto"
+},
+{
+"ecra": "2/07",
+"o_que": "Ordenar seculos com frases longas, a data esta escondida no meio do texto",
+"gravidade": 2,
+"ideia": "Pôr o numero do seculo em destaque e encurtar as frases"
+},
+{
+"ecra": "2/11",
+"o_que": "Intruso ambiguo: ha tres coroas, duas estrelas roxas e uma verde, a regra nao e unica",
+"gravidade": 3,
+"ideia": "Desenhar so uma diferenca de cada vez"
+}
+],
+"mudancas": [
+"Deixar saltar textos e cenas com um toque (a Carla salta tudo o que pode; cada toque de texto parado e perda de interesse, 1/03, 2/02)",
+"Dar um exemplo resolvido antes dos puzzles de arrastar e de letras (ela desiste de puzzles sem perceber o que fazer, 2/06, 1/05)",
+"Encurtar a conversa antes das lutas e dos chefes, porque e o que mais a faz largar o jogo (2/05 a 2/08)"
+]
+}
+},
+"20_novo": {
+"id": 20,
+"nome": "Carla",
+"idade": 12,
+"voltava_amanha": 5,
+"melhor_momento": "No dia 2, quando ganhei a luta e apareceu o nome da Besta, Malakar, com moedas e poderes para escolher (2/09)",
+"pior_momento": "No dia 1, a memoria das cartas: tinha tudo virado e nao via nenhuma pista para encontrar os pares (1/11)",
+"gostei": [
+"Ir logo para a espada e para a luta, que e onde se anda depressa (1/05)",
+"A aldeia a ser atacada, quero ver o que acontece a seguir (1/05)",
+"O mural do tempo por ordem de seculos, isso ate sei fazer (2/08)"
+],
+"aborreceu": [
+"Ter de dizer a idade outra vez no dia 2, se ja disse (2/02)",
+"Conversas e cenas com letra pequena, e tive de carregar em Saltar (1/04 e 1/10)",
+"Puzzle de pecas tao pequenas que mal se veem, e muito tempo a arrastar (1/06)",
+"Os numeros da luta a aparecerem uns em cima dos outros (2/12)"
+],
+"nao_percebi": [
+"Nove paises: a pergunta fala deles mas no ecra nao aparece nenhum (1/15)",
+"O intruso: a coroa vermelha ou as luazinhas pequenas? As duas parecem diferentes (1/12)",
+"Quadro de giz com X+V=XV e a frase Ha cinquenta que fica por acabar no ecra (2/03)",
+"O Brechas 0/4 e a palavra Contas no canto, nao sei o que sao (1/16)"
+],
+"tres_desejos": [
+"Poder ver a cara da minha personagem, que vai sempre de costas",
+"Saltar as conversas de uma vez, sem ter de carregar em Seguinte",
+"Perguntas de ingles com imagens, que e o que eu gosto"
+],
+"aprendi": [
+"Quase nada de novo. Mansa Musa no seculo XIV e Gutenberg no seculo XV (2/08) eram coisas que nao sabia de cor"
+],
+"perguntas": {
+"matematica": "fáceis",
+"ingles": "fáceis",
+"cultura": "boas",
+"logica": "difíceis"
+},
+"perguntas_seguidas": 3,
+"luta": "boa",
+"falas": "muitas",
+"menus": "poucos",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/05",
+"o_que": "O boneco aparece sempre de costas, a cara da personagem nunca se ve",
+"gravidade": 2,
+"ideia": "Mostrar a personagem de frente no menu e durante a luta"
+},
+{
+"ecra": "2/02",
+"o_que": "A pergunta da idade volta no dia 2, mesmo ja respondida no dia 1",
+"gravidade": 2,
+"ideia": "Guardar a idade no perfil e perguntar so uma vez"
+},
+{
+"ecra": "1/06",
+"o_que": "Pecas de puzzle pequenas e verdes muito parecidas, dificeis de distinguir no telemovel",
+"gravidade": 2,
+"ideia": "Pecas maiores e contorno mais forte"
+},
+{
+"ecra": "1/12",
+"o_que": "O intruso tem duas respostas possiveis: a cor (coroa vermelha) e o tamanho (luazinhas pequenas)",
+"gravidade": 2,
+"ideia": "Mudar uma figura para haver so uma resposta certa"
+},
+{
+"ecra": "1/15",
+"o_que": "A pergunta fala de nove paises e nenhum aparece no ecra, so as siglas",
+"gravidade": 2,
+"ideia": "Mostrar as bandeiras ou os nomes dos nove paises"
+},
+{
+"ecra": "2/12",
+"o_que": "Numeros de dano e cura sobrepostos, ilegiveis",
+"gravidade": 2,
+"ideia": "Separar os numeros no ecra ou mostrar so o total"
+},
+{
+"ecra": "1/16",
+"o_que": "O texto Contas e pequeno e no canto, e Brechas 0/4 nao tem explicacao",
+"gravidade": 1,
+"ideia": "Explicar na primeira vez ou aumentar a letra"
+}
+],
+"mudancas": [
+"1. Deixar saltar cenas e conversas com um toque, sem perder nada: a Carla saltou quase tudo, e cada cena que se prende e uma pergunta a menos. Motivo: impaciente, e aqui que ela desliga",
+"2. Mostrar a personagem de frente e deixar a crianca escolher a cara: ela quer ser a personagem e agora nao a ve. Motivo: identidade prende mais do que um menu",
+"3. Fechar as perguntas: uma so resposta certa e tudo o que e preciso estar no ecra (nove paises, o intruso). Motivo: aprende quando a resposta fecha e larga quando nao fecha"
+]
+}
+},
+"3": {
+"id": 3,
+"nome": "Tomás",
+"idade": 6,
+"voltava_amanha": 4,
+"melhor_momento": "(2/07) a espada acendeu e a luta ficou a sério, bati no bicho e subi de nível (2/08 e 2/11)",
+"pior_momento": "(2/12) quarenta menos doze é grande demais, chutei, caí no 4 vezes 2 (2/13) e perdi metade da força",
+"gostei": [
+"A espada a brilhar e a bater nos bichos (2/07)",
+"Os bonecos com a espada grande e as moedas do inimigo dourado (2/10)",
+"Quando acertei as cenouras, eram quatro e fui logo (1/07)"
+],
+"aborreceu": [
+"Muita história para ler, saltei tudo logo no princípio (1/03)",
+"Os quadros e quebra-cabeças onde não sei o que fazer, desisti do quadro (1/05 e 1/06)",
+"Contas grandes, nove mais seis e quarenta menos doze, perdi vida (1/14 e 2/12)",
+"Palavras de inglês compridas, não consigo ler coelho (2/04)"
+],
+"nao_percebi": [
+"Porque é que a espada se apaga (2/03)",
+"Os círculos vermelhos no chão, não sei se me batem (2/09)",
+"Para onde vão as setas amarelas (1/06)"
+],
+"tres_desejos": [
+"Poder escrever o meu nome, a Tomás do padeiro tem o meu nome",
+"Menos texto e mais figuras para ver o que se passa",
+"Lutar mais e ler menos"
+],
+"aprendi": [],
+"perguntas": {
+"matematica": "difíceis",
+"ingles": "difíceis",
+"cultura": "difíceis",
+"logica": "boas"
+},
+"perguntas_seguidas": 3,
+"luta": "boa",
+"falas": "poucas",
+"menus": "bons",
+"espada_apaga": "cedo",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/03",
+"o_que": "texto da história em letra pequena sobre fundo escuro, a criança salta tudo",
+"gravidade": 2,
+"ideia": "ler em voz alta e cortar para frases de poucas palavras"
+},
+{
+"ecra": "1/05",
+"o_que": "quadro de peças pequenas sem dizer como encaixar; a criança não percebe e desiste",
+"gravidade": 2,
+"ideia": "uma frase com exemplo de encaixe antes de começar"
+},
+{
+"ecra": "1/14",
+"o_que": "soma de 9 mais 6 com bolinhas pequenas e números grandes ao lado, demasiado para 6 anos",
+"gravidade": 1,
+"ideia": "somas até 10 primeiro, depois até 20"
+},
+{
+"ecra": "2/03",
+"o_que": "aviso A espada apagou-se grande mas sem dizer porquê nem o que fazer",
+"gravidade": 2,
+"ideia": "ícone e frase curta com o motivo e o passo seguinte"
+},
+{
+"ecra": "2/09",
+"o_que": "anéis vermelhos no chão sem legenda do que fazem ao boneco",
+"gravidade": 2,
+"ideia": "pintar a zona de perigo e escrever evita a dúvida"
+},
+{
+"ecra": "2/12",
+"o_que": "subtração 40 menos 12 com números em cristais pequenos, não há ajuda visível",
+"gravidade": 2,
+"ideia": "usar dica visível ou números até 10 nesta fase"
+}
+],
+"mudancas": [
+"Enigmas sem opções com uma frase do que fazer e um exemplo, porque ela desiste quando não percebe a regra (1/05, 2/09): é o que mais a faria aprender sem largar o jogo",
+"Menos texto e mais voz: a história lida em voz alta e frases de poucas palavras, porque salta tudo e não lê bem (1/03, 2/04): aprende inglês e português sem ter de ler",
+"Contas por degraus de idade: somas até 10 antes de 20 e subtração simples antes de 40 menos 12, porque ao errar cai e perde metade da força (2/12, 2/13): errar custa demasiado para quem chuta"
+]
+}
+},
+"4": {
+"id": 4,
+"nome": "Djamila",
+"idade": 6,
+"voltava_amanha": 4,
+"melhor_momento": "(1/09) Disse Olá no Hello e a Bia ainda me deu cinco moedas.",
+"pior_momento": "(2/07) O ovo outra vez, e a mensagem da avó tapa a primeira resposta. Já não quero.",
+"gostei": [
+"(1/04) A aldeia e o dragão vermelho a voar com o boneco",
+"(1/15) Contar as bolinhas para fazer 8 mais 5",
+"(2/02) Ganhar ao chefe, o ecrã fica branco cheio de moedas",
+"(2/04) O poder novo, fico gigante e bato com o dobro"
+],
+"aborreceu": [
+"(1/05) O quadro das peças pequenas, não percebi onde encaixam e desisti",
+"(2/03) A caixa da avó tapa as duas primeiras opções",
+"(2/07) O ovo outra vez, com a mensagem por cima da primeira opção",
+"(2/09) O mesmo ovo pela terceira vez"
+],
+"nao_percebi": [
+"(2/05) Porque há uma cadeira ao lado de Levar os móveis",
+"(2/11) A ordem da borboleta, a mensagem tapa a primeira",
+"(1/13) Os pares: não sei o que virar primeiro"
+],
+"tres_desejos": [
+"Que a avó não tape as respostas, que as deixe ver todas",
+"Menos o mesmo enigma do ovo, mais perguntas novas de contas",
+"Mais lutas com o dragão, mais coisas para contar"
+],
+"aprendi": [
+"Hello é Olá",
+"8 mais 5 é 13"
+],
+"perguntas": {
+"matematica": "fáceis",
+"ingles": "difíceis",
+"cultura": "boas",
+"logica": "boas"
+},
+"perguntas_seguidas": 3,
+"luta": "boa",
+"falas": "muitas",
+"menus": "poucos",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "2/03",
+"o_que": "A caixa de fala da Avó tapa a primeira e a segunda opção do enigma do ovo, e só se lê a parte de baixo.",
+"gravidade": 3,
+"ideia": "Pôr a fala do NPC noutro sítio, ou só depois de a criança responder; nunca por cima das opções."
+},
+{
+"ecra": "2/07",
+"o_que": "O aviso Não faz mal tapa a primeira opção (Tirar a casca) sem a deixar ler.",
+"gravidade": 3,
+"ideia": "Mostrar os avisos no topo, fora da área das respostas, ou por um tempo curto."
+},
+{
+"ecra": "2/03 a 2/09",
+"o_que": "O mesmo enigma do ovo cozido aparece três vezes, sempre com a ordem baralhada, e a criança desiste sempre.",
+"gravidade": 3,
+"ideia": "Não repetir o enigma depois de desistir; trocá-lo por outro, ou guardar a ordem certa."
+},
+{
+"ecra": "1/06",
+"o_que": "Peças do quadro da Ferreira muito pequenas, sem contorno a mostrar onde encaixam.",
+"gravidade": 2,
+"ideia": "Peças maiores e com uma sombra ou pista de encaixe."
+},
+{
+"ecra": "2/05",
+"o_que": "Um ícone de cadeira aparece ao lado de Levar os móveis e não se percebe o que quer dizer.",
+"gravidade": 1,
+"ideia": "Usar ícones que expliquem a resposta, ou tirar o ícone."
+}
+],
+"mudancas": [
+"1. Enigmas de ordenar com todas as opções visíveis e um sinal quando um passo está certo. A criança desistiu de quatro, e são eles que ensinam os ciclos (ovo, lagarta, casulo, borboleta); sem ver a ordem não aprende nada.",
+"2. Não repetir o mesmo enigma logo a seguir. Ela acerta em contas e inglês e a repetição do ovo é o que a faz largar; com perguntas novas aguentava mais tempo.",
+"3. Avisos e falas do NPC fora da área das respostas. A caixa da avó tapa as opções e a criança perde a pergunta, e é a primeira coisa que a aborrece."
+]
+}
+},
+"5": {
+"id": 5,
+"nome": "Rui",
+"idade": 6,
+"voltava_amanha": 7,
+"melhor_momento": "Dia 2, ecra 2/08: ganhei ao aluno no torneio e o dragao bateu forte, isto e o que eu quero",
+"pior_momento": "Dia 1, ecra 1/10: a carta com um texto enorme, nao consigo ler tudo e so quero ir lutar",
+"gostei": [
+"Bater nos bonecos com o dragao vermelho, e o botao da espada e grande e cor de vermelho (1/04 e 2/08)",
+"Ganhar os chefes e ver o numero a subir (2/11)",
+"Os desenhos das cartas com a Mira e a Bia (1/15)"
+],
+"aborreceu": [
+"A carta comprida, o texto e enorme e tenho de esperar (1/10)",
+"Os puzzles de cartas para virar, demora muito e nao quero ficar aqui (1/12)",
+"A conversa em ingles da Mira, nao percebo nada (1/16)"
+],
+"nao_percebi": [
+"Quem ensina os enigmas: as opcoes so tem bonecos sem nome, escolhi a avo ao calhas (1/09)",
+"Os quadradinhos da Torre dos Enigmas, nao sei o que tenho de fazer (2/03)",
+"A sequencia com numeros a mais e a regra de mais seis, nao vi (2/09)"
+],
+"tres_desejos": [
+"Menos texto grande, com a voz a ler e mais desenhos",
+"Nomes nos bonecos das perguntas e traducao logo ao lado do ingles",
+"Mais lutas e menos enigmas entre elas"
+],
+"aprendi": [
+"Os numeros sobem de tres em tres (2/02), e que hello quer dizer ola (1/08)"
+],
+"perguntas": {
+"matematica": "boas",
+"ingles": "difíceis",
+"cultura": "difíceis",
+"logica": "boas"
+},
+"perguntas_seguidas": 3,
+"luta": "muita",
+"falas": "muitas",
+"menus": "muitos",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/05",
+"o_que": "A fala da Ferreira tapa o quadro que tenho de montar, e as peças sao pequenas",
+"gravidade": 2,
+"ideia": "Mover o balao para o topo ou pequeno, e deixar ver o quadro inteiro"
+},
+{
+"ecra": "1/09",
+"o_que": "As quatro opcoes sao so bonecos sem nome, a pergunta quem ensina nao tem resposta clara para uma crianca de 6 anos",
+"gravidade": 2,
+"ideia": "Pôr o nome por baixo de cada boneco, ou ler a pergunta em voz alta"
+},
+{
+"ecra": "1/10",
+"o_que": "Carta com texto comprido em letra pequena, uma crianca de 6 anos nao le as oito linhas",
+"gravidade": 3,
+"ideia": "Resumir a carta em duas frases e falar a parte principal em voz alta"
+},
+{
+"ecra": "1/16",
+"o_que": "Pergunta em ingles sem traducao; a explicacao so aparece depois de errar",
+"gravidade": 2,
+"ideia": "Mostrar a traducao logo ao lado da frase em ingles"
+},
+{
+"ecra": "2/02",
+"o_que": "Sequencia com numeros extra em volta, a regra de mais tres fica escondida",
+"gravidade": 2,
+"ideia": "Mostrar so a sequencia e dar uma dica visual para criancas de 6 anos"
+},
+{
+"ecra": "2/03",
+"o_que": "A grelha de quadradinhos da Torre nao diz o que faz, e um texto pequeno em cima",
+"gravidade": 2,
+"ideia": "Legenda curta por cima da grelha, por exemplo andar 8 de 54"
+}
+],
+"mudancas": [
+"1. Textos mais curtos e com voz, porque a crianca le devagar e quer lutar: cartas, falas e explicacoes com mais de duas linhas tiram-na do ritmo (o que mais prende e a luta, e e isso que aprende a ler a espada e os botoes)",
+"2. Os enigmas com bonecos ou ingles precisam de nome e traducao sempre visiveis, porque a crianca erra e nao percebe porque errou; hoje so aprende a adivinhar",
+"3. Menos enigmas seguidos antes de voltar a lutar; a crianca aguenta tres e depois quer bater, e os puzzles de memoria e de pecas sao os que mais demoram sem prender"
+]
+}
+},
+"6": {
+"id": 6,
+"nome": "Sara",
+"idade": 7,
+"voltava_amanha": 6,
+"melhor_momento": "(2/14) a Rosa dos Ventos: acertei o Nordeste e apareceu Muito bem, fiquei contente (tambem (1/16) quando subi para o nivel 6)",
+"pior_momento": "(2/05) o aviso Nao faz mal tapou a primeira resposta da pergunta da carta, nao consegui ler e tive de adivinhar",
+"gostei": [
+"o dragao vermelho a voar e a lutar (1/02 e 2/02)",
+"contar as bananas, sete, e acertei (1/07)",
+"a Mira a falar ingles e a dar presentes (2/10)"
+],
+"aborreceu": [
+"o quadro das pecas pequenas, nao via o que era (1/05)",
+"as perguntas de contas com muitas bolinhas, tinha de contar tudo (1/14)",
+"o aviso Nao faz mal a tapar as perguntas (2/05 e 2/07)"
+],
+"nao_percebi": [
+"a Escola com Agora e Depois e as 35 moedas, nao sei se pago (1/10 e 1/11)",
+"o troco da banca, a Avo falava por cima e o texto ficou tapado (2/07)",
+"o ecra das cartas de memoria, nao sabia o que ganhava (1/12)"
+],
+"tres_desejos": [
+"que os avisos nao tapem as perguntas nem as respostas",
+"letras maiores nas perguntas de contas e de ingles",
+"que as contas tenham desenhos a ajudar, como as bananas"
+],
+"aprendi": [
+"Olá quer dizer Hello (1/08)",
+"meat quer dizer carne (2/09)",
+"sete mais cinco e doze, com a ajuda das bolinhas (1/14)"
+],
+"perguntas": {
+"matematica": "difíceis",
+"ingles": "boas",
+"cultura": "difíceis",
+"logica": "boas"
+},
+"perguntas_seguidas": 4,
+"luta": "boa",
+"falas": "boas",
+"menus": "bons",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/05",
+"o_que": "o quadro de pecas pequenas, a imagem de referencia e pequena e a Ferreira fala por cima",
+"gravidade": 2,
+"ideia": "imagem de referencia maior e pecas maiores"
+},
+{
+"ecra": "2/05",
+"o_que": "o aviso Nao faz mal tapa a primeira opcao da pergunta",
+"gravidade": 3,
+"ideia": "tirar os avisos da area das respostas enquanto ha pergunta"
+},
+{
+"ecra": "2/07",
+"o_que": "a fala da Avo tapa o texto da pergunta do troco",
+"gravidade": 3,
+"ideia": "a fala sai durante a pergunta ou fica em baixo"
+},
+{
+"ecra": "1/10",
+"o_que": "o cartao da Escola mostra Agora e Depois sem dizer o que se ganha, e o botao diz Construir por 35 moedas",
+"gravidade": 2,
+"ideia": "uma frase a dizer o que a escola da"
+}
+],
+"mudancas": [
+"Perguntas de contas com ajuda visual (desenhos a contar, como as bananas): e o que a fez acertar e querer continuar, e onde ela mais aprende contas",
+"Avisos que nao tapam perguntas nem respostas: ela perdeu-se em dois ecras por causa disto e isso faz largar o jogo",
+"Menos perguntas seguidas antes de uma luta ou de uma cena: ao fim de quatro perguntas seguidas ela queria lutar, e as perguntas erradas seguidas tiram-lhe a vontade"
+]
+}
+},
+"7": {
+"id": 7,
+"nome": "Edson",
+"idade": 7,
+"voltava_amanha": 3,
+"melhor_momento": "Ver a aldeia a ser atacada e pegar logo na espada vermelha (1/04)",
+"pior_momento": "O mesmo puzzle da Bia outra vez, e outra, e outra, sem sair do sitio (2/06)",
+"gostei": [
+"Os bonecos a atacar e a espada vermelha, bati logo (1/04)",
+"Correr atras das bandeiras, ja tinha cinco (1/15)",
+"Ganhar o nivel e vencer o chefe no fim do dia (1/16)",
+"As cenouras e as bolinhas, eram faceis de contar (1/06 e 1/12)"
+],
+"aborreceu": [
+"Puzzles com pecas pequenas, nao via onde encaixavam (1/05 e 2/02)",
+"Muito texto na escola, nao li tudo e nao percebi (1/09)",
+"Jogo dos pares, demorado, eu queria lutar (1/10)",
+"O puzzle da Bia sempre igual, larguei (2/06)"
+],
+"nao_percebi": [
+"Nao sei se acertei ou errei, o ecra nao diz (1/08)",
+"O dia da semana e depois ele diz que errei tres seguidas em cultura (1/14 e 1/15)",
+"Quem e o Mei de Serra Azul no ecra inicial (2/01)",
+"Porque a Bia me manda outra vez o mesmo puzzle (2/03)"
+],
+"tres_desejos": [
+"Mais luta e menos texto",
+"Que o puzzle nao volte sempre igual",
+"Letras maiores para eu ler"
+],
+"aprendi": [
+"Hello quer dizer Olá (1/07)",
+"Contar bolinhas ate 12 (1/12)"
+],
+"perguntas": {
+"matematica": "boas",
+"ingles": "boas",
+"cultura": "difíceis",
+"logica": "boas"
+},
+"perguntas_seguidas": 3,
+"luta": "boa",
+"falas": "muitas",
+"menus": "muitos",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/02",
+"o_que": "Cores da roupa sem nome, so bolinhas; o campo do nome tem Luís em cinzento e parece preenchido",
+"gravidade": 1,
+"ideia": "Pôr o nome da cor por baixo de cada bola"
+},
+{
+"ecra": "1/09",
+"o_que": "Texto da escola em letra pequena e longa, com as moedas e os pontos escondidos",
+"gravidade": 2,
+"ideia": "Frases curtas e letra maior, uma ideia por ecra"
+},
+{
+"ecra": "1/15",
+"o_que": "Pedido das bandeiras em letra pequena; o botao vermelho muda de espada para pistola sem aviso",
+"gravidade": 1,
+"ideia": "Mostrar o que o botao faz por palavra e manter o mesmo icone"
+},
+{
+"ecra": "2/01",
+"o_que": "Aparece Mei de Serra Azul no ecra de continuar, um nome que nao e o da criança",
+"gravidade": 2,
+"ideia": "Mostrar o nome e o capitulo de quem esta a jogar"
+},
+{
+"ecra": "2/03",
+"o_que": "Quando se desiste de um puzzle, ele volta igual a cada conversa com a Bia; a frase Quando quiseres volta a falar com a Bia e pequena",
+"gravidade": 3,
+"ideia": "Depois de desistir, deixar avancar a historia sem repetir o mesmo puzzle"
+},
+{
+"ecra": "2/02",
+"o_que": "Pecas pequenas com o desenho pouco visivel, sem pista visual de onde encaixam",
+"gravidade": 2,
+"ideia": "Pecas maiores e encaixe a mostrar a cor ou um contorno"
+}
+],
+"mudancas": [
+"Tirar o loop do puzzle da Bia: foi o que fez a criança largar o jogo (2/06); o desafio tem de avancar, nao repetir",
+"Dizer logo se a resposta esta certa ou errada e mostrar a certa: sem isso a criança nao aprende nada com os erros (1/08 e 1/14)",
+"Puzzles com pecas grandes e textos curtos com letra maior: a criança le mal e salta o que nao consegue ler (1/09 e 1/05)"
+]
+}
+},
+"8": {
+"id": 8,
+"nome": "Leonor",
+"idade": 7,
+"voltava_amanha": 5,
+"melhor_momento": "(2/03) quando ganhei a luta com o dragao e apareceu o +19, e o boneco ficou com a vida cheia",
+"pior_momento": "(2/06) o mapa de Angola: tinha nomes muito pequenos e nao conseguia ler, por isso desisti",
+"gostei": [
+"as lutas com a espada e o dragao vermelho (2/02, 2/03)",
+"os enigmas com bolinhas e bananas, consigo contar (1/06, 2/12)",
+"a Mira a dizer o nome dela em ingles, percebi o Hello (1/13)"
+],
+"aborreceu": [
+"(2/07) o mercado: muitas palavras, moedas e numeros, nao me apetece ler",
+"(2/11) o quartel: letra pequena e muitos numeros, voltei atras",
+"(2/06) o mapa de Angola: letras minusculas e muitas peças"
+],
+"nao_percebi": [
+"(1/09) a Academia: nao percebi para onde tinha de ir",
+"(2/08) para que serve comer e beber agua, nao disse nada sobre isso",
+"(2/12) 4 vezes ? igual a 28, a tabuada do 4 ainda nao sei"
+],
+"tres_desejos": [
+"letra maior nos textos e nos menus",
+"menos menus com numeros e moedas, mais lutas e saltos",
+"o mapa de Angola com menos nomes ou com desenhos"
+],
+"aprendi": [
+"Olá quer dizer hello (1/07)",
+"sexta-feira vem depois de quinta-feira (1/14)"
+],
+"perguntas": {
+"matematica": "boas",
+"ingles": "fáceis",
+"cultura": "difíceis",
+"logica": "boas"
+},
+"perguntas_seguidas": 4,
+"luta": "boa",
+"falas": "boas",
+"menus": "muitos",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "2/06",
+"o_que": "Mapa de Angola: os nomes das provincias sao minusculos e alguns rotulos ficam por cima uns dos outros no noroeste (Zaire, Cuanza Norte, Luanda, Icolo e Bengo)",
+"gravidade": 3,
+"ideia": "rotulos maiores, menos provincias de cada vez, ou pecas com desenho em vez de so nome"
+},
+{
+"ecra": "2/07",
+"o_que": "Mercado: texto denso ('o povo gasta 3 por minuto') e botoes com numeros (Vender 77 +193) sem explicar o que e comer",
+"gravidade": 2,
+"ideia": "uma ideia por ecra, com icone de comida e a frase curta do que acontece se nao comer"
+},
+{
+"ecra": "2/11",
+"o_que": "Quartel: 'Agora cabem 3 soldados' e 'Depois cabem 6' em letra pequena e a seguir um botao com 130 moedas",
+"gravidade": 2,
+"ideia": "mostrar so o numero grande e a seta de mais soldados"
+},
+{
+"ecra": "2/03",
+"o_que": "Balao +19 e botao Voar aparecem sem explicacao; o nome do sitio (Torre dos Enigmas) e pequeno por baixo do boneco",
+"gravidade": 1,
+"ideia": "um aviso de uma frase na primeira vez que aparece"
+},
+{
+"ecra": "2/09",
+"o_que": "O nome Nuno, o cacador fica tapado pelo botao ajuda",
+"gravidade": 1,
+"ideia": "afastar o rotulo do botao de ajuda"
+}
+],
+"mudancas": [
+"1. Letra maior nos menus e nos textos de ajuda (mercado, quartel, mapa): a criança de 7 anos desistiu de ler, por isso esses ecrãs perdem-na antes de ensinarem alguma coisa",
+"2. Enigmas com menos peças: o mapa de Angola tem demasiados nomes para a idade dela, e foi aí que desistiu",
+"3. Explicar em uma frase o que fazem comer e beber água e as moedas, ligado ao boneco que luta; sem isto ela não percebe para que servem os menus e aborrece-se"
+]
+}
+},
+"9": {
+"id": 9,
+"nome": "Kévin",
+"idade": 8,
+"voltava_amanha": 2,
+"melhor_momento": "(1/16) a luta com o boneco de pau: bati, venci o chefe e a espada acendeu-se; foi a única parte em que quis mesmo continuar",
+"pior_momento": "(2/04 e 2/05) o quadro da Bia outra vez, com peças pequenas, e depois outro puzzle igual com a cena de noite; desisti e saí",
+"gostei": [
+"bater no boneco e ver o chefe a cair (1/15 a 1/16)",
+"o Hello e a Bia a falar inglês, percebi logo (1/07 a 1/13)",
+"a Mira a falar em inglês e eu acertei (1/13)"
+],
+"aborreceu": [
+"o quadro da Ferreira, peças pequenas e eu sem paciência (1/05)",
+"a escola com letras pequenas e nada que eu percebesse (1/09)",
+"o mesmo puzzle a voltar depois de eu desistir (2/04 a 2/05)"
+],
+"nao_percebi": [
+"o redemoinho branco e cor de rosa, não sabia onde estava (2/03)",
+"o Lógica +3 que apareceu sem eu saber porquê (2/03)",
+"a memória com oito cartas, não consegui guardar onde estava cada uma (1/10)"
+],
+"tres_desejos": [
+"puzzles com menos peças, ou então um botão para saltar sem ficar preso",
+"mais luta e menos ler",
+"uma luta logo no princípio e explicar em duas palavras o que fazer"
+],
+"aprendi": [
+"hello quer dizer olá",
+"depois de domingo vem segunda-feira",
+"somar 9 mais 5 contando as bolinhas"
+],
+"perguntas": {
+"matematica": "fáceis",
+"ingles": "boas",
+"cultura": "difíceis",
+"logica": "difíceis"
+},
+"perguntas_seguidas": 3,
+"luta": "boa",
+"falas": "poucas",
+"menus": "poucos",
+"espada_apaga": "não vi",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/05",
+"o_que": "puzzle de peças pequenas e pouco contraste; a criança desiste ou arrasta às cegas",
+"gravidade": 2,
+"ideia": "menos peças no começo, peças maiores, e pôr a imagem de referência com mais destaque"
+},
+{
+"ecra": "1/09",
+"o_que": "menu da escola com letra pequena e texto em duas colunas que não se lê em movimento",
+"gravidade": 2,
+"ideia": "texto maior e uma frase só, com o que a construção faz"
+},
+{
+"ecra": "1/10",
+"o_que": "memória com oito cartas e sem contador de pares; só se vê o ponto de interrogação",
+"gravidade": 2,
+"ideia": "começar com quatro cartas e mostrar quantos pares faltam"
+},
+{
+"ecra": "2/03",
+"o_que": "fundo em redemoinho que tapa o sítio onde estou; o aviso Lógica mais 3 é pequeno e canto",
+"gravidade": 2,
+"ideia": "um fundo mais calmo nos ecrãs de texto e o ganho de pontos com ícone maior"
+},
+{
+"ecra": "2/04",
+"o_que": "o enigma desistido volta logo no ecrã seguinte, em vez de ficar fora por um tempo",
+"gravidade": 3,
+"ideia": "depois de desistir, deixar a criança seguir para a luta e voltar ao enigma mais tarde"
+}
+],
+"mudancas": [
+"Deixar a luta e o boneco que bate chegar mais cedo: é o que a criança quer e foi o único momento em que ficou presa (1/15 a 1/16)",
+"Acabar com a repetição dos puzzles e com a volta ao mesmo enigma logo a seguir: foi o que a fez largar o jogo (2/04 a 2/06)",
+"Textos curtos e letras grandes nos ecrãs de escola e de memória: a criança salta o que não lê e não aprende com isso (1/09, 1/10)"
+]
+}
+},
+"9_novo": {
+"id": 9,
+"nome": "Kévin",
+"idade": 8,
+"voltava_amanha": 5,
+"melhor_momento": "(2/13) quando a espada acendeu outra vez e voltei a bater no monstro branco, os números a voar",
+"pior_momento": "(2/11) a espada apagou-se sozinha no meio da luta e eu tinha de responder, fiquei chateado, sem espada não bato em ninguém",
+"gostei": [
+"(1/05) cheguei à aldeia e a luta começou logo, bati nos bonecos",
+"(1/08) o Hello é Olá, sei isso logo, carrego e pronto",
+"(2/09) a corrida das estrelas com o tempo a contar, quero apanhar todas"
+],
+"aborreceu": [
+"(1/06) o puzzle do quadro, a caixa da Ferreira tapa as peças e não li o que ela dizia",
+"(1/13) nove mais nove, não sei de cabeça, adivinhei o 17",
+"(2/03) o puzzle escuro, quase não se vê o desenho, faço ao calhas",
+"(2/07) o mercado, muitos números e palavras, não percebo nada e fecho"
+],
+"nao_percebi": [
+"(2/07) o mercado: o que é Vender 33 e Melhorar 200, e porque tenho de guardar comida",
+"(2/05) o botão Voar, está tapado pelo texto Venceste Tomás",
+"(2/10) as setas com nomes pequenos, Raio de luz e baú, não sei para onde ir"
+],
+"tres_desejos": [
+"que o texto das falas fosse mais curto e maior, salto tudo porque é muito",
+"que a espada não apagasse sozinha no meio da luta, ou avisasse antes",
+"que houvesse menos botões ao mesmo tempo no ecrã, há demasiados"
+],
+"aprendi": [
+"2 vezes 2 é 4 e 9 mais 9 eu ainda não sei de cabeça",
+"depois de quinta-feira vem sexta-feira",
+"Angola fica em África"
+],
+"perguntas": {
+"matematica": "difíceis",
+"ingles": "fáceis",
+"cultura": "boas",
+"logica": "boas"
+},
+"perguntas_seguidas": 3,
+"luta": "muita",
+"falas": "muitas",
+"menus": "muitos",
+"espada_apaga": "cedo",
+"adulto": {
+"problemas": [
+{
+"ecra": "1/06",
+"o_que": "a caixa de fala da Ferreira fica por cima das peças do puzzle e o texto fica tapado",
+"gravidade": 2,
+"ideia": "pôr a fala fora da área das peças, ou subir o puzzle"
+},
+{
+"ecra": "2/03",
+"o_que": "o puzzle está quase todo escuro, a imagem de referência quase não se vê, cores vermelhas sobre preto",
+"gravidade": 2,
+"ideia": "mais brilho e contraste na imagem de referência e nas peças"
+},
+{
+"ecra": "2/05",
+"o_que": "a faixa de texto Venceste Tomás tapa o botão Voar",
+"gravidade": 2,
+"ideia": "a faixa deve aparecer noutro sítio ou sair sozinha ao fim de poucos segundos"
+},
+{
+"ecra": "2/07",
+"o_que": "o mercado é uma parede de números e palavras (Vender 33 mais 83, Melhorar 200) sem explicação",
+"gravidade": 3,
+"ideia": "mostrar só o que o jogador precisa, com ícone e uma frase curta"
+},
+{
+"ecra": "2/11",
+"o_que": "a espada apaga com o banner O tempo parou no meio da luta e a criança não percebe porque",
+"gravidade": 3,
+"ideia": "avisar antes de apagar e nunca apagar durante um combate sem explicação"
+}
+],
+"mudancas": [
+"A espada não pode apagar no meio de um combate sem aviso: a criança que salta tudo perde o fio à luta e larga o jogo. Motivo: foi o momento que mais a desligou no dia 2.",
+"Puzzles com imagem de referência clara e peças grandes: no puzzle escuro a criança faz ao calhas e não aprende nada. Motivo: aprender sem frustração, o puzzle tem de se ver.",
+"Contas com ajuda visual (grupos, dedos ou barras) quando a criança erra: o 9 mais 9 é adivinhação para quem está fraco em contas. Motivo: é aqui que o jogo podia ensinar de verdade."
+]
+}
+}
+}

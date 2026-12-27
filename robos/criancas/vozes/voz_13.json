@@ -1,0 +1,48 @@
+{
+ "id": 13, "nome": "Duarte", "idade": 9,
+ "voltava_amanha": 6,
+ "melhor_momento": "Virar dragao no coliseu e bater nos inimigos com o publico a ver (2/04). Finalmente luta a serio",
+ "pior_momento": "As pistas para tres (2/05 e 2/09): os ... nao mudam, ninguem me diz o que fazer, carreguei numa pedra as cegas (2/10)",
+ "gostei": [
+  "Ser um dragao vermelho a voar e a lutar (1/01 e 2/04)",
+  "Chegar ao nivel 6 e ganhar um bonecao (1/15)",
+  "Ingles facil, o Hello era so Ola (1/07 e 1/13)",
+  "Lutar no coliseu com a multidao (2/04 a 2/08)"
+ ],
+ "aborreceu": [
+  "Puzzle das pecas do quadro, arrastar uma a uma e chato (1/05)",
+  "Pistas para tres, os ... nunca mudam e nao sei o que fazer (2/05, 2/09, 2/12)",
+  "Andar na Academia sem nada a acontecer, so a olhar para o cristal (1/09)",
+  "Jogo da memoria de pares, virar cartas uma a uma demora (1/10)"
+ ],
+ "nao_percebi": [
+  "O relatorio da fortaleza diz Nivel 1 e logo a seguir aparece Nivel 43 com o ecra todo branco (2/02 e 2/03)",
+  "A frase do relogio tem a palavra Errado tapada, e nao percebo as horas (2/13)",
+  "A frase das ruinas corta, Por baixo da Academi, e nao acaba (2/11)",
+  "Os botoes e as etiquetas dos mapas sao pequenos, Bau e Memoria mal se leem (1/16)"
+ ],
+ "tres_desejos": [
+  "Dizer logo o que fazer nas pistas, e mostrar a pista sem ter de tocar em coisas que nao mudam",
+  "Mais lutas de dragao e menos puzzles de pecas",
+  "Botao de ataque grande com o nome Atacar sempre visivel, no coliseu nao tinha nome"
+ ],
+ "aprendi": ["Hello e Ola e Thank you e obrigado, palavras de ingles do dia a dia (1/07 e 1/13)"],
+ "perguntas": {"matematica": "boas", "ingles": "fáceis", "cultura": "difíceis", "logica": "boas"},
+ "perguntas_seguidas": 4,
+ "luta": "boa", "falas": "boas", "menus": "bons",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/05", "o_que": "pecas de puzzle pequenas e apertadas, a dica da Ferreira fica por cima das pecas", "gravidade": 2, "ideia": "pecas maiores e encaixe com ajuda visivel ao primeiro erro"},
+     {"ecra": "2/05", "o_que": "as pistas aparecem so com ... e nada diz que se tem de tocar; o texto de instrucao e pequeno e lido a custo", "gravidade": 3, "ideia": "mostrar a pista logo, com icone de toque e frase curta"},
+     {"ecra": "2/02", "o_que": "o relatorio diz Nivel 1 e o ecra seguinte diz Nivel 43; a criança nao percebe o salto", "gravidade": 2, "ideia": "usar um so numero de nivel em todo o jogo"},
+     {"ecra": "2/11", "o_que": "frase cortada na caixa de dialogo: Por baixo da Academi", "gravidade": 2, "ideia": "quebra de linha automatica e caixa que cresce com o texto"},
+     {"ecra": "2/13", "o_que": "a palavra Errado fica tapada pela frase do relogio", "gravidade": 2, "ideia": "tirar o aviso de cima do relogio ou mover para baixo"}
+   ],
+   "mudancas": [
+     "Pistas com instrucao clara e pista visivel logo, porque e aqui que ele larga e deixa de aprender (2/05 a 2/12)",
+     "Mais combate e poder de dragao e menos puzzles de pecas, porque quer bater ja e o jogo recompensa a luta (1/05, 2/04)",
+     "Textos curtos e grandes nas caixas de dialogo e nos mapas, porque le devagar e as frases cortadas quebram a historia (2/11, 1/16)"
+   ]
+ }
+}

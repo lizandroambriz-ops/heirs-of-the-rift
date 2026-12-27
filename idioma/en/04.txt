@@ -1,0 +1,543 @@
+3642	The Sun rises here before all the others.
+3643	How many countries have Portuguese as an official language?
+3644	There are nine, on four continents.
+3645	Which language do people speak in Brazil?
+3646	Portuguese
+3647	Brazilian
+3648	Spanish
+3650	In Brazil people speak Portuguese.
+3651	Which Portuguese-speaking country is in Asia?
+3656	East Timor is near Australia.
+3657	Which is the biggest country that speaks Portuguese?
+3662	Brazil is almost the size of a continent.
+3663	Which country is made of ten islands?
+3668	Cape Verde has ten islands in the Atlantic.
+3669	Which countries do we call Lusophone?
+3670	Those that speak Portuguese
+3671	Those with islands
+3672	Those in Europe
+3673	Those with kings
+3674	Lusophone means Portuguese-speaking.
+3675	Which community brings together the nine countries that speak Portuguese?
+3677	UN
+3680	It is the Community of Portuguese Language Countries.
+3681	Sea water is...
+3682	Salty
+3683	Sweet
+3684	Bitter
+3685	Hot
+3686	Sea water has salt in it. River water is fresh.
+3687	Which river gave its name to Angola's money?
+3692	The River Cuanza starts in Bié and reaches the sea near Luanda.
+3693	Which river runs through Lisbon?
+3698	It is the Tagus, the longest river in Portugal.
+3699	Which is the biggest animal in the world?
+3700	Blue whale
+3702	Shark
+3704	The blue whale is bigger than any dinosaur.
+3705	Which river runs through the city of Porto?
+3710	It is the River Douro.
+3711	What do we call the place where a river meets the sea?
+3712	The mouth
+3713	The source
+3714	The bank
+3715	The bridge
+3716	A river starts at its source and ends at its mouth.
+3717	Who reached India by ship in 1498?
+3722	It was Vasco da Gama, who set sail from Lisbon.
+3723	Who reached Brazil in 1500?
+3728	It was Pedro Álvares Cabral.
+3729	What makes the sea go up and down every day?
+3731	The fish
+3732	The boats
+3733	The clouds
+3734	The Moon pulls the sea water: that makes the tides.
+3736	What guides ships on the coast at night?
+3737	The lighthouse
+3738	The bell
+3739	The flag
+3740	The anchor
+3741	The light from the lighthouse shows where the land is.
+3742	Who reached the mouth of the River Congo in 1482?
+3745	Ferdinand Magellan
+3747	It was Diogo Cão.
+3748	Which river carries the most water in the world?
+3753	It is the Amazon. The second is the Congo.
+3754	Who started the first trip around the world?
+3759	It began in 1519. He did not finish it, but his ship did.
+3760	Which sea is between Europe and Africa?
+3761	Mediterranean
+3762	Red Sea
+3764	Black Sea
+3765	It is the Mediterranean Sea.
+3766	Which river from Angola feeds the Okavango Delta?
+3771	The Cubango ends in the middle of the desert, in Botswana.
+3772	What comes first in a thunderstorm?
+3773	The lightning
+3774	The thunder
+3775	The snow
+3776	The rainbow
+3777	Light is much faster than sound.
+3778	What appears when there is sun and rain?
+3783	Sunlight goes through the drops and splits into colours.
+3785	What measures how hot or cold it is?
+3786	A thermometer
+3788	A ruler
+3790	A thermometer measures temperature.
+3791	What are clouds made of?
+3792	Tiny drops
+3793	Cotton
+3794	Smoke
+3795	Salt
+3796	They are drops of water so light that they stay up in the air.
+3798	What does a light bulb need to give light?
+3799	Electricity
+3801	Wind
+3803	Without electricity, the bulb stays dark.
+3804	Which material lets electricity through?
+3805	Copper
+3806	Wood
+3807	Rubber
+3808	Glass
+3809	Wires are made of copper, with rubber or plastic on the outside.
+3810	Who is famous for inventing the telephone?
+3815	It was Alexander Graham Bell, in 1876.
+3816	Which big dam in Angola makes electricity?
+3820	Aswan
+3821	The Laúca dam is on the River Cuanza.
+3822	What makes a wind turbine spin?
+3823	The wind
+3824	The rain
+3826	The waves
+3827	The wind spins the blades, and the blades make electricity.
+3828	What is Angola's cool, dry season called?
+3832	Monsoon
+3833	The cacimbo lasts from May to August.
+3834	Who made the printing press with metal letters, in Europe?
+3838	Columbus
+3839	Thanks to it, books began to reach many more people.
+3841	Which scientist thought about gravity when he saw an apple?
+3845	Galileo
+3846	The story says that an apple fell in front of him.
+3848	Which scientist won two Nobel Prizes?
+3853	Marie Curie won one for Physics and one for Chemistry.
+3854	In which country was the compass invented?
+3859	The compass, gunpowder and paper came from China.
+3860	Too much of which gas is warming the Earth?
+3861	Carbon dioxide
+3862	Oxygen
+3863	Helium
+3864	Nitrogen
+3865	It comes out of cars and factories. Trees help to take it out of the air.
+3866	Which country does pizza come from?
+3871	Pizza was born in Naples, in Italy.
+3872	In which country was kizomba born?
+3874	France
+3877	Kizomba means party in Kimbundu.
+3878	Which dance fills the streets of Brazil at Carnival?
+3879	Samba
+3880	Waltz
+3881	Tango
+3882	Fandango
+3883	It is samba.
+3884	In which country do kangaroos live?
+3885	Australia
+3889	Kangaroos live in Australia.
+3890	Which music from Portugal is sung with a guitar?
+3891	Fado
+3893	Reggae
+3894	Morna
+3895	Fado is part of the world's heritage.
+3896	In which country do people greet each other with a bow?
+3900	Spain
+3901	In Japan, a bow is a sign of respect.
+3902	What is the capital of France?
+3907	It is Paris, the city of the Eiffel Tower.
+3908	What is the capital of Egypt?
+3913	It is Cairo, near the pyramids.
+3914	What is the capital of Japan?
+3919	It is Tokyo, one of the biggest cities in the world.
+3920	Which country does capoeira come from?
+3925	Capoeira was born in Brazil, with people taken there from Africa.
+3926	Where is morna from, the music of Cesária Évora?
+3931	Cesária sang barefoot and enchanted the world.
+3932	What is the capital of Australia?
+3937	It is Canberra, not Sydney.
+3938	What is the capital of Namibia?
+3943	Namibia is south of Angola.
+3944	What is the capital of the Democratic Republic of the Congo?
+3949	Kinshasa is opposite Brazzaville, on the other side of the river.
+3950	Which country is flamenco dancing from?
+3953	Mexico
+3955	Flamenco is danced with clapping, guitar and tapping feet.
+3956	In which country do people traditionally eat with chopsticks?
+3961	In China people have used chopsticks for thousands of years.
+3962	All children have the right to...
+3963	Go to school
+3964	Have a castle
+3965	Drive a car
+3966	Not sleep
+3967	Learning is every child's right.
+3968	Which bird is the symbol of peace?
+3969	The dove
+3970	The crow
+3971	The eagle
+3972	The duck
+3973	It is the white dove.
+3975	Two friends had a fight. What helps the most?
+3976	Talking
+3977	Hitting
+3979	Running away
+3980	When you talk, you understand each other.
+3981	Who has rights?
+3982	Every child
+3983	Only boys
+3984	Only rich people
+3985	Only big people
+3986	Rights are the same for everyone.
+3987	All children have the right to have a...
+3988	Name
+3990	Mobile phone
+3991	Boat
+3992	Having a name and a country is a right.
+3993	If someone hurts you, what should you do?
+3994	Tell an adult
+3995	Keep it secret
+3996	Run away from home
+3997	Say nothing
+3998	Always tell an adult you trust. It is never your fault.
+3999	Which organisation helps children all over the world?
+4004	UNICEF takes water, vaccines and schools to children.
+4005	When is Children's Day in Angola and Portugal?
+4009	31 October
+4010	It is on 1 June.
+4011	On which day does Angola celebrate peace?
+4012	4 April
+4014	1 May
+4015	25 December
+4016	On 4 April 2002 the war ended.
+4017	What do the letters UN stand for?
+4018	United Nations
+4019	Universal Numbers
+4020	Ships of the North
+4021	Unknown Night
+4022	It is the United Nations, where countries talk to each other.
+4023	In which year was the Convention on the Rights of the Child born?
+4024	It was in 1989, at the United Nations.
+4025	Until what age are you a child, in the Convention on the Rights of the Child?
+4026	18
+4027	8
+4028	12
+4029	21
+4030	Until you turn 18.
+4031	Universal Declaration of...
+4032	Human Rights
+4033	Royal Rights
+4034	Animal Rights
+4035	Sea Rights
+4036	It was written in 1948 and says that we are all born free and equal.
+4037	Which prize do people who work for peace receive?
+4038	Nobel Peace Prize
+4039	Oscar
+4040	Ballon d'Or
+4042	It is the Nobel Peace Prize.
+4043	In which year did Angola become independent?
+4050	It was King Afonso Henriques.
+4051	Which old kingdom had its capital at Mbanza Congo?
+4052	Kingdom of Kongo
+4056	It was a large and very well organised kingdom.
+4057	Who studies what happened a long time ago?
+4058	A historian
+4060	A pilot
+4061	A dentist
+4062	Historians read old papers and look for clues.
+4063	In which year did peace come to Angola?
+4064	It was on 4 April 2002.
+4065	Which revolution brought democracy to Portugal?
+4066	25 April
+4067	11 November
+4068	1 December
+4069	5 October
+4070	It was on 25 April 1974.
+4071	Which people have lived the longest in the south of Angola?
+4072	The San
+4074	The Vikings
+4075	The Greeks
+4076	The San have lived in southern Africa for thousands of years.
+4077	Which earthquake destroyed Lisbon?
+4078	The one in 1755
+4079	The one in 1143
+4080	The one in 1975
+4081	The one in 1910
+4082	It was on 1 November 1755.
+4083	Which queen fought against the Portuguese in Angola?
+4086	Saint Isabel
+4087	Queen Maria
+4088	It was Queen Njinga, in the 17th century.
+4089	In which year was the city of Luanda founded?
+4090	It was in 1576, by Paulo Dias de Novais.
+4091	In which year did the struggle for Angola's independence begin?
+4092	It was in 1961.
+4093	When did Portugal stop having kings?
+4094	In 1910
+4095	In 1143
+4096	In 1755
+4097	In 1974
+4098	On 5 October 1910 Portugal became a republic.
+4099	In which year did Brazil become independent?
+4100	It was on 7 September 1822.
+4101	Who found out how to read hieroglyphs?
+4106	He used the Rosetta Stone, in 1822.
+4107	Which instrument has black and white keys?
+4108	The piano
+4109	The drum
+4110	The flute
+4111	The violin
+4112	It is the piano.
+4113	Which colours make green?
+4114	Blue and yellow
+4115	Blue and red
+4116	Black and white
+4117	Pink and purple
+4118	Blue and yellow make green.
+4119	Which colours make orange?
+4120	Red and yellow
+4121	Blue and green
+4124	Red and yellow make orange.
+4125	Who writes books?
+4126	A writer
+4127	A painter
+4128	A singer
+4130	It is a writer.
+4132	Who painted the Mona Lisa?
+4137	It was Leonardo da Vinci, more than 500 years ago.
+4138	Who wrote The Lusiads?
+4143	Camões told the story of Vasco da Gama's voyage in verse.
+4144	Which instrument from Angola is a bow with a gourd?
+4147	Violin
+4148	Bagpipes
+4149	The hungo is a cousin of the berimbau from Brazil.
+4150	How many strings does a classical guitar have?
+4151	A classical guitar has six strings.
+4152	Who wrote The Little Prince?
+4157	It was Saint-Exupéry, who was also a pilot.
+4158	Who wrote The Adventures of Ngunga?
+4163	Pepetela is an Angolan writer.
+4164	Which people made The Thinker, the sculpture that is a symbol of Angola?
+4166	Roman
+4167	Greek
+4168	Inuit
+4169	It is a sculpture by the Chokwe people.
+4170	Which musician went on composing after he became deaf?
+4175	Beethoven felt the music with his head and his hands.
+4176	Which Portuguese writer won the Nobel Prize for Literature?
+4181	It was José Saramago, in 1998.
+4182	Which country is the writer Mia Couto from?
+4187	Mia Couto is Mozambican and likes to invent words.
+4188	A penguin
+4191	A basket
+4193	apples
+4194	A nest
+4197	A bag
+4200	A tree
+4204	{0} has {1} {2}. How many are there in all, in {3}?
+4230	That is {0} = {1}.
+4231	How much are the coins worth in all?
+4232	How much does everything cost?
+4233	You pay with {0} coins. How much change do you get?
+4234	You buy {0}, at {1} coins each. You pay with {2}. How much change do you get?
+4237	three
+4247	{0} o'clock~
+4248	quarter past {0}
+4249	half past {0}
+4250	quarter to {1}~
+4251	What time is it?
+4252	The small hand is on {0} and the big hand is on 12.
+4253	The big hand is on 6: it is half an hour after {0}.
+4254	The big hand counts the minutes: on 3 it is quarter past, on 9 it is quarter to.
+4255	a quarter of an hour
+4256	half an hour
+4257	three quarters of an hour
+4258	one hour
+4259	an hour and a half
+4260	What time will it be in {0}?
+4261	Now it is {0}. Add {1} and it is {2}.
+4263	{0} knights share these equally. How many each?~
+4266	{0} × {1} = {2}. To get to {3} you need {4} more.
+4267	You share {0} coins between {1} friends. How many are left over?
+4275	One third
+4276	One quarter
+4277	One fifth
+4278	What part of the pizza is left?
+4279	The pizza had {0} slices and {1}: {2}.
+4280	{0} of them are left
+4281	one of them is left
+4282	How much is {0}/{1} of {2}?
+4283	{0} of {1}
+4284	You divide {0} into {1} equal parts: {2} ÷ {3} = {4}.
+4285	{0} of {1} is...
+4286	Which is the heaviest?
+4287	An elephant
+4288	A feather
+4289	A cat
+4290	A book
+4291	An elephant weighs more than all of them together.
+4292	What do you use to measure length?
+4293	A ruler
+4294	A clock
+4295	Scales
+4296	A thermometer
+4297	A ruler measures lengths.
+4298	What do you use to measure weight?
+4302	A glass
+4303	Scales measure weight.
+4304	Milk is measured in...
+4305	Litres
+4306	Metres
+4307	Hours
+4308	Degrees
+4309	Liquids are measured in litres.
+4310	How many centimetres are there in a metre?
+4311	One metre is a hundred centimetres.
+4312	How many grams are there in a kilo?
+4313	One kilo is a thousand grams.
+4314	How many metres are there in a kilometre?
+4315	One kilometre is a thousand metres.
+4316	How tall is a door?
+4317	2 metres
+4318	20 metres
+4319	2 centimetres
+4320	20 kilos
+4321	A door is about two metres tall.
+4322	About how much does an apple weigh?
+4323	150 grams
+4324	15 kilos
+4325	2 grams
+4326	3 litres
+4327	An apple fits in your hand: about a hundred and fifty grams.
+4328	How much water does a glass hold?
+4329	A quarter of a litre
+4330	Ten litres
+4331	Two metres
+4332	Five kilos
+4333	Four glasses fill one litre.
+4334	Half a litre is how many millilitres?
+4335	One litre is 1000 millilitres. Half is 500.
+4336	One and a half kilos is how many grams?
+4337	1000 + 500 = 1500 grams.
+4338	How many half-litre bottles fill 3 litres?
+4339	Each litre is two bottles: 3 × 2 = 6.
+4340	One tonne is how many kilos?
+4341	One tonne is a thousand kilos.
+4343	centimetres
+4348	, plus half: {0}
+4349	{0}{2} {1} is how many {3}?
+4350	 and a half
+4351	Which is the biggest number?
+4352	Look at the digit on the left first. The biggest is {0}.
+4353	{0} hundreds, {1} tens and {2} units.
+4354	{0} thousands, {1} hundreds and {2} tens: {3}.
+4355	To multiply by 100, add two zeros: {0}.
+4356	How many zeros are there in one million?
+4357	One million is written 1.000.000.
+4358	How many zeros are there in one thousand?
+4359	One thousand is written 1.000.
+4360	How many hundreds are there in a thousand?
+4361	How many thousands are there in 25 000?
+4362	Which of these is a multiple of {0}?
+4363	The multiples of {0} are in the {1} times table: {2} × {3} = {4}.
+4364	Which of these can you divide {0} by, with nothing left over?
+4365	{0} ÷ {1} = {2}, with nothing left over.
+4366	Say both times tables. The first number in both of them is {0}.
+4367	What is the first multiple of both {0} and {1}?
+4368	What is the biggest number that divides both {0} and {1}?
+4369	Mon
+4370	Tue
+4371	Wed
+4372	Thu
+4373	Fri
+4378	On which day did it rain the most?
+4379	The tallest bar is {0}'s.
+4380	The bar for {0} goes up to {1}.
+4381	How many hours did it rain on {0}?
+4382	How many more hours did it rain on {0} than on {1}?
+4383	It is half.
+4384	It is a quarter: half of a half.
+4385	It is a tenth: divide by 10.
+4386	It is a fifth: divide by 5.
+4387	It is three quarters.
+4388	It is half of 10%.
+4389	It is three times 10%.
+4391	{0} That makes {1}.
+4392	How much is {0}% of {1}?
+4395	Sea
+4396	Sky
+4397	Kingdom
+4398	Wins
+4399	Draws
+4400	Who has the most wins?
+4401	The {0} Kingdom has {1}.
+4403	A win is worth 3 points and a draw is worth 1. How many points does the {0} Kingdom have?
+4404	Add everything: {0}. Divide by {1}: that makes {2}.
+4405	What is the average of these points?
+4418	Each {0} needs {1} {2}. {3} {4} are enough for how many?
+4419	For 1 it is {0}, because {1} ÷ {2} = {3}. For {4}: {5} × {6} = {7}.
+4420	{0} {1} need {2} {3}. How many for {4} {5}?
+4421	1 {0} needs {2} {3}. How many for {4} {5}?~
+4430	Which century is the year {0} in?
+4431	Take away the last two digits and add 1: {0} + 1 = {1}. It is the {2} century.
+4432	How do you write {0} in Roman numerals?
+4433	{0} is {1}. I is 1, V is 5, X is 10 and L is 50.
+4434	I is 1, V is 5, X is 10 and L is 50. A small number before a big one is taken away.
+4435	Which number is this?
+4436	Brackets first: {0} + {1} = {2}. Then {3} × {4} = {5}.
+4437	Brackets first: {0} − {1} = {2}. Then {3} × {4} = {5}.
+4438	{0} + {1} = {2}, times {3} makes {4}, minus {5} makes {6}.
+4439	You have {0} bags with {1} coins each and you spend {2}. How many are left?
+4440	There were {0} dragons. {1} arrived and {2} went away. How many are left?
+4441	{0} soldiers eat {1} loaves each. There are {2} loaves already. How many more must be baked?
+4442	You put {0} coins and {1} coins together and share them between {2} friends. How many does each one get?
+4443	You buy {0} potions at {1} coins each and pay with {2}. How much change do you get?
+4444	You travel {0} kilometres an hour for {1} hours, and then {2} more. How many kilometres is that?
+4445	{0} × {1} = {2}, plus {3} makes {4}.
+4449	What is the opposite?
+4450	{0} means {1}. The opposite is {2}.
+4452	Which word is missing?
+4454	Which is the best answer?
+4455	The right answer is: {0}
+4458	“{0}” means: {1}
+4460	How do you say {0} in Portuguese?
+4472	What is the capital of {0}?
+4473	The capital of {0} is {1}. {2}
+4479	Which continent is {0} in?
+4480	It is in {0}. {1}
+4482	South America
+4491	{0} is the capital of which country?
+4492	It is the capital of {0}. {1}
+4493	Which country does this flag belong to?
+4494	It is the flag of {0}. {1}
+4497	 of 
+@1i-licoes.js
+«{0}» em português	“{0}” in English
+«{0}» em inglês	“{0}” in Portuguese
+uma	one
+duas	two
+quatro	four
+cinco	five
+seis	six
+sete	seven
+oito	eight
+nove	nine
+dez	ten
+onze	eleven
+doze	twelve
+um	one
+dois	two
+metros	metres
+quilos	kilos
+gramas	grams
+litros	litres
+mililitros	millilitres
+ovos	eggs
+laranjas	oranges
+peixes	fish

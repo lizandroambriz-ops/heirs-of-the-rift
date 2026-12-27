@@ -1,0 +1,53 @@
+{
+ "id": 19, "nome": "Adão", "idade": 12,
+ "voltava_amanha": 6,
+ "melhor_momento": "(1/15) Ganhei o chefe da Academia e subi de nível, o boneco fica forte e eu também",
+ "pior_momento": "(2/11) Apareceu uma conta no meio da luta, 3/5 de 10, e não vi onde carregar na resposta",
+ "gostei": [
+  "Os dragões a arder na luta do coliseu, o rugido e os golpes grandes (2/06 e 2/09)",
+  "As perguntas de inglês fáceis, Hello e Thank you, respondo logo (1/07 e 2/08)",
+  "A ponte de madeira e as pedras a voar, parece um sítio a sério (1/09)"
+ ],
+ "aborreceu": [
+  "Contar maçãs é de criança, três maçãs, nem pensei (1/06)",
+  "A Kiela com as sementes, não percebo as setas e não sei o que fazer (2/10)",
+  "O boneco ganha sempre, nunca se perde nada, fica sem graça (2/12)",
+  "Os cartões de reino e de escolha de amigos antes da luta, muito texto para pouca coisa (2/04 e 2/07)"
+ ],
+ "nao_percebi": [
+  "Porque é que o nível passa de 9 para 95 e tenho 4251 moedas (2/04)",
+  "Onde respondo à conta 3/5 de 10 dentro da luta, só vejo números nos botões (2/11)",
+  "Para que servem os botões com números 1, 3, 4 e 5 (1/16 e 2/12)",
+  "Porque é que a Senhora diz «Bem-vindos ao To» e a frase fica cortada (2/02)"
+ ],
+ "tres_desejos": [
+  "Que eu possa perder às vezes, senão o boneco ganha sempre e fica sem piada",
+  "Nomes nos botões de poder, os números não dizem nada",
+  "Perguntas mais difíceis quando já ganhei muito, para não ser tudo fácil"
+ ],
+ "aprendi": [
+  "Inglês: Hello é olá, Thank you é obrigado, Greece é Grécia (1/07, 1/08, 2/08)",
+  "Depois de sábado vem domingo (1/14)",
+  "Flamenco é de Espanha (2/05). Lusaka na Zâmbia não tenho a certeza se aprendi ou se adivinhei (2/03)"
+ ],
+ "perguntas": {"matematica": "fáceis", "ingles": "fáceis", "cultura": "boas", "logica": "boas"},
+ "perguntas_seguidas": 4,
+ "luta": "boa", "falas": "boas", "menus": "bons",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "2/02", "o_que": "A fala da Mestra Aurora fica cortada em «Bem-vindos ao To», sem o resto da frase", "gravidade": 2, "ideia": "Acabar a frase antes de mostrar a seta de seguinte, ou um tipo de letra que caiba"},
+     {"ecra": "2/04", "o_que": "Aparece Nível 95 e 4251 moedas sem explicação, quando no dia 1 estava no nível 9", "gravidade": 2, "ideia": "Um aviso ao saltar de capítulo: o que mudou e porquê"},
+     {"ecra": "2/10", "o_que": "A regra da Kiela está em letra pequena e as setas quase não se veem no tabuleiro", "gravidade": 2, "ideia": "Tutorial de três passos com seta animada na primeira vez"},
+     {"ecra": "2/11", "o_que": "Pergunta de 3/5 de 10 dentro da luta com a bolha do escudo, sem botões de resposta visíveis, só números de poderes", "gravidade": 3, "ideia": "Mostrar as opções na própria bolha ou pausar a luta com um cartão de resposta"},
+     {"ecra": "1/16", "o_que": "Botões de poder só com números (3, 1, 4, 5) e ícones sem nome", "gravidade": 2, "ideia": "Nome curto por baixo de cada botão"},
+     {"ecra": "2/14", "o_que": "Os quatro portões mostra «Por dividir: 6 soldados» sem indicar que metade de 18 são 9", "gravidade": 1, "ideia": "Marcar a metade logo no enunciado com uma barra de progresso"},
+     {"ecra": "1/05", "o_que": "Peças do quadro da Ferreira pequenas para arrastar no telemóvel", "gravidade": 1, "ideia": "Aumentar a área de toque das peças e ampliar a grelha"}
+   ],
+   "mudancas": [
+     "Explicar cada tipo de enigma novo com um exemplo de dez segundos antes de o pôr dentro da luta, porque é aí que ela deixa de perceber e desiste (Kiela 2/10 e conta 2/11). Motivo: a luta é o que a prende, e um enigma incompreensível interrompe-a",
+     "Dar derrotas de vez em quando e um placar de respostas certas, porque a criança é competitiva e o boneco ganha sempre (1/15, 2/12). Motivo: sem risco a vitória não vale nada, e um placar dá-lhe um número para bater",
+     "Subir a dificuldade das perguntas com o nível, em vez de manter as contas fáceis (maçãs 1/06, 7+5 1/12). Motivo: ela acerta quase tudo e aborrece-se; com perguntas mais difíceis a aprendizagem acontece, em vez de só confirmar o que já sabe"
+   ]
+ }
+}

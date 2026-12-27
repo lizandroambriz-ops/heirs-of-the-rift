@@ -1,0 +1,28 @@
+{
+ "id": 6, "nome": "Sara", "idade": 7,
+ "voltava_amanha": 6,
+ "melhor_momento": "(2/14) a Rosa dos Ventos: acertei o Nordeste e apareceu Muito bem, fiquei contente (tambem (1/16) quando subi para o nivel 6)",
+ "pior_momento": "(2/05) o aviso Nao faz mal tapou a primeira resposta da pergunta da carta, nao consegui ler e tive de adivinhar",
+ "gostei": ["o dragao vermelho a voar e a lutar (1/02 e 2/02)", "contar as bananas, sete, e acertei (1/07)", "a Mira a falar ingles e a dar presentes (2/10)"],
+ "aborreceu": ["o quadro das pecas pequenas, nao via o que era (1/05)", "as perguntas de contas com muitas bolinhas, tinha de contar tudo (1/14)", "o aviso Nao faz mal a tapar as perguntas (2/05 e 2/07)"],
+ "nao_percebi": ["a Escola com Agora e Depois e as 35 moedas, nao sei se pago (1/10 e 1/11)", "o troco da banca, a Avo falava por cima e o texto ficou tapado (2/07)", "o ecra das cartas de memoria, nao sabia o que ganhava (1/12)"],
+ "tres_desejos": ["que os avisos nao tapem as perguntas nem as respostas", "letras maiores nas perguntas de contas e de ingles", "que as contas tenham desenhos a ajudar, como as bananas"],
+ "aprendi": ["Olá quer dizer Hello (1/08)", "meat quer dizer carne (2/09)", "sete mais cinco e doze, com a ajuda das bolinhas (1/14)"],
+ "perguntas": {"matematica": "difíceis", "ingles": "boas", "cultura": "difíceis", "logica": "boas"},
+ "perguntas_seguidas": 4,
+ "luta": "boa", "falas": "boas", "menus": "bons",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/05", "o_que": "o quadro de pecas pequenas, a imagem de referencia e pequena e a Ferreira fala por cima", "gravidade": 2, "ideia": "imagem de referencia maior e pecas maiores"},
+     {"ecra": "2/05", "o_que": "o aviso Nao faz mal tapa a primeira opcao da pergunta", "gravidade": 3, "ideia": "tirar os avisos da area das respostas enquanto ha pergunta"},
+     {"ecra": "2/07", "o_que": "a fala da Avo tapa o texto da pergunta do troco", "gravidade": 3, "ideia": "a fala sai durante a pergunta ou fica em baixo"},
+     {"ecra": "1/10", "o_que": "o cartao da Escola mostra Agora e Depois sem dizer o que se ganha, e o botao diz Construir por 35 moedas", "gravidade": 2, "ideia": "uma frase a dizer o que a escola da"}
+   ],
+   "mudancas": [
+     "Perguntas de contas com ajuda visual (desenhos a contar, como as bananas): e o que a fez acertar e querer continuar, e onde ela mais aprende contas",
+     "Avisos que nao tapam perguntas nem respostas: ela perdeu-se em dois ecras por causa disto e isso faz largar o jogo",
+     "Menos perguntas seguidas antes de uma luta ou de uma cena: ao fim de quatro perguntas seguidas ela queria lutar, e as perguntas erradas seguidas tiram-lhe a vontade"
+   ]
+ }
+}

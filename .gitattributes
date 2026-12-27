@@ -1,0 +1,3 @@
+# os ficheiros feitos por montar.cjs têm de ficar iguais, byte a byte, em qualquer computador
+* text=auto eol=lf
+*.mp3 binary

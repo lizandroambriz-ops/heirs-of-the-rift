@@ -1,0 +1,5 @@
+const abre = require('./nav.js'), fs = require('fs');
+(async () => { const { p, erros, fim } = await abre({ w: 390, h: 560, dpr: 1.5 }); await p.evaluate(b => (0, eval)(b), fs.readFileSync(__dirname + '/base7.js', 'utf8')); let k = 0;
+  for (const [n, l, v, raide] of [[0, 'S', 1, 0], [1, 'S', 1, 0], [2, 'S', .5, 0], [4, 'S', 1, 0], [5, 'S', .1, 0], [1, 'O', 1, 1], [3, 'O', 0, 1], [5, 'L', 1, 1], [4, 'L', .5, 0], [2, 'O', 1, 1]]) {
+    await p.evaluate(([n, l, v, raide]) => { base7(n > 3 ? 5 : 3, { tropa: 4 }); J.obras.muralha = n; for (const q of NOMES_L) J.vila.lados[q] = { v, a: n ? 1 + (n > 2) + (n > 4) : 0 }; J.vila.danos = { vizinho0: 1 }; vaiVila(); fatia(.6); limpa(); const P = PORTAS[l]; vai(P.x - P.nx * 90 + (P.nx ? 0 : 70), P.y - P.ny * 70 + (P.nx ? 0 : 0), .5); if (raide) { comecaRaide(3, l); for (let i = 0; i < 60 * 6; i++) { M.luis.vida = 999; avanca(1 / 60); } pinta1(1 / 60); } $('hud').hidden = true; pinta1(1 / 60); }, [n, l, v, raide]); await p.screenshot({ path: `/tmp/mu${k++}.png` });
+  } console.log(erros.slice(0, 4)); await fim(); })();

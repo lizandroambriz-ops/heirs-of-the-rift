@@ -1,0 +1,9425 @@
+[
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "onde queres começar ?",
+  "t": "Onde queres começar?",
+  "como": "salta 1",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "escolhe um capítulo",
+  "t": "Escolhe um capítulo.",
+  "como": "salta 1",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o teu herói já é forte e já se transforma em dragão",
+  "t": "O teu herói já é forte e já se transforma em dragão.",
+  "como": "salta 3",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "começas a voar",
+  "t": "Começas a voar!",
+  "como": "salta 1",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "aprendiz",
+  "t": "Aprendiz",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um",
+  "t": "um.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o dia da fenda",
+  "t": "O Dia da Fenda.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois",
+  "t": "dois.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 6
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a academia",
+  "t": "A Academia.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três",
+  "t": "três.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a fenda das raízes",
+  "t": "A Fenda das Raízes.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro",
+  "t": "quatro.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o torneio dos aprendizes",
+  "t": "O Torneio dos Aprendizes.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "guerreiro",
+  "t": "Guerreiro",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco",
+  "t": "cinco.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 6
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a aldeia de pé",
+  "t": "A Aldeia de Pé.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis",
+  "t": "seis.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 6
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a fenda do gelo",
+  "t": "A Fenda do Gelo.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete",
+  "t": "sete.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a fenda do fogo",
+  "t": "A Fenda do Fogo.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito",
+  "t": "oito.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a prova dos guardiões",
+  "t": "A Prova dos Guardiões.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "elite",
+  "t": "Elite",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove",
+  "t": "nove.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os sete abismos",
+  "t": "Os Sete Abismos.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dez",
+  "t": "dez.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 6
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o castelo do corvo",
+  "t": "O Castelo do Corvo.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "onze",
+  "t": "onze.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a traição de darian",
+  "t": "A Traição de Darian.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "doze",
+  "t": "doze.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a torre dos dragões",
+  "t": "A Torre dos Dragões.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "campeão",
+  "t": "Campeão",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "treze",
+  "t": "treze.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o despertar de azrakh",
+  "t": "O Despertar de Azrakh.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "catorze",
+  "t": "catorze.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a fenda do mar",
+  "t": "A Fenda do Mar.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quinze",
+  "t": "quinze.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a fenda da tempestade",
+  "t": "A Fenda da Tempestade.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dezasseis",
+  "t": "dezasseis.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o torneio dos sete reinos",
+  "t": "O Torneio dos Sete Reinos.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "lendário",
+  "t": "Lendário",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dezassete",
+  "t": "dezassete.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a guerra dos sete reinos",
+  "t": "A Guerra dos Sete Reinos.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dezoito",
+  "t": "dezoito.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a verdade de malakar",
+  "t": "A Verdade de Malakar.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dezanove",
+  "t": "dezanove.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o desafio dos guardiões",
+  "t": "O Desafio dos Guardiões.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte",
+  "t": "vinte.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o último guardião",
+  "t": "O Último Guardião.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voltar",
+  "t": "Voltar",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos anos tens ?",
+  "t": "Quantos anos tens?",
+  "como": "inteira",
+  "onde": "carta Quantos anos tens?",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "assim as perguntas ficam do teu tamanho",
+  "t": "Assim as perguntas ficam do teu tamanho.",
+  "como": "falta",
+  "onde": "carta Quantos anos tens?",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "treze ou mais",
+  "t": "treze ou mais",
+  "como": "montada",
+  "onde": "carta Quantos anos tens?",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora não",
+  "t": "Agora não",
+  "como": "inteira",
+  "onde": "carta Quantos anos tens?",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem vai voar ?",
+  "t": "Quem vai voar?",
+  "como": "montada",
+  "onde": "heroi",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "escreve o teu nome",
+  "t": "Escreve o teu nome.",
+  "como": "inteira",
+  "onde": "heroi",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "escolhe a personagem",
+  "t": "Escolhe a personagem.",
+  "como": "inteira",
+  "onde": "heroi",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "escolhe a cor da roupa",
+  "t": "Escolhe a cor da roupa.",
+  "como": "inteira",
+  "onde": "heroi",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como és tu ?",
+  "t": "Como és tu?",
+  "como": "inteira",
+  "onde": "heroi",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não tem medo de nada",
+  "t": "Não tem medo de nada.",
+  "como": "inteira",
+  "onde": "heroi",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "começas com força no nível dois e com o poder invencível",
+  "t": "Começas com Força no nível dois e com o poder Invencível.",
+  "como": "montada",
+  "onde": "heroi",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "começar a voar",
+  "t": "Começar a voar!",
+  "como": "montada",
+  "onde": "heroi",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "arrasta o dedo para voar",
+  "t": "Arrasta o dedo para voar!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pausa",
+  "t": "Pausa",
+  "como": "inteira",
+  "onde": "carta Pausa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "segredos",
+  "t": "Segredos.",
+  "como": "falta",
+  "onde": "carta Pausa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "zero de seis",
+  "t": "zero de seis.",
+  "como": "montada",
+  "onde": "carta Pausa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "estrelas",
+  "t": "Estrelas.",
+  "como": "inteira",
+  "onde": "carta Pausa",
+  "n": 17
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "zero de quinze",
+  "t": "zero de quinze.",
+  "como": "montada",
+  "onde": "carta Pausa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "arrasta o dedo no lado esquerdo para voar",
+  "t": "Arrasta o dedo no lado esquerdo para voar.",
+  "como": "falta",
+  "onde": "carta Pausa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "continuar a voar",
+  "t": "Continuar a voar",
+  "como": "montada",
+  "onde": "carta Pausa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "aterrar na aldeia",
+  "t": "Aterrar na aldeia",
+  "como": "salta 1",
+  "onde": "carta Pausa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "definições",
+  "t": "Definições",
+  "como": "falta",
+  "onde": "carta Pausa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sair para o início",
+  "t": "Sair para o início",
+  "como": "inteira",
+  "onde": "carta Pausa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "som e música",
+  "t": "Som e música",
+  "como": "salta 1",
+  "onde": "carta Som e música",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "carrega para mudar",
+  "t": "Carrega para mudar.",
+  "como": "salta 1",
+  "onde": "carta Som e música",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tudo ligado",
+  "t": "Tudo: ligado",
+  "como": "salta 1",
+  "onde": "carta Som e música",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "música alta",
+  "t": "Música: alta",
+  "como": "salta 1",
+  "onde": "carta Som e música",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "efeitos ligados",
+  "t": "Efeitos: ligados",
+  "como": "falta",
+  "onde": "carta Som e música",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como se joga",
+  "t": "Como se joga",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "arrasta o dedo no lado esquerdo para andar",
+  "t": "Arrasta o dedo no lado esquerdo para andar.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "arrasta o dedo no lado direito para olhares à volta",
+  "t": "Arrasta o dedo no lado direito para olhares à volta!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o botão grande ataca com a tua arma",
+  "t": "O botão grande ataca com a tua arma.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "podes ficar a carregar",
+  "t": "Podes ficar a carregar.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o botão verde salta",
+  "t": "O botão verde salta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "carrega outra vez no ar para saltares mais alto",
+  "t": "Carrega outra vez no ar para saltares mais alto.",
+  "como": "salta 2",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "no ar ataca para caíres com toda a força",
+  "t": "No ar, ataca para caíres com toda a força!",
+  "como": "salta 3",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a espada gasta luz a lutar",
+  "t": "A espada gasta luz a lutar.",
+  "como": "salta 1",
+  "onde": "carta Como se joga",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quando a luz acaba o tempo pára acerta nas respostas para a acenderes outra vez",
+  "t": "Quando a luz acaba, o tempo pára: acerta nas respostas para a acenderes outra vez.",
+  "como": "falta",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vermelho no chão ?",
+  "t": "Vermelho no chão?",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vem aí um golpe",
+  "t": "Vem aí um golpe.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "carrega na bota para esquivar",
+  "t": "Carrega na bota para esquivar.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "levas uma arma e três poderes",
+  "t": "Levas uma arma e três poderes.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "muda os na mochila",
+  "t": "Muda-os na mochila.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "usa o poder certo",
+  "t": "Usa o poder certo!",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a água apaga o fogo o fogo queima a terra a terra engole o raio e o raio passa pela água",
+  "t": "A água apaga o fogo, o fogo queima a terra, a terra engole o raio e o raio passa pela água.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "treinas seis coisas força lógica matemática inglês cultura geral e aldeia",
+  "t": "Treinas seis coisas: Força, Lógica, Matemática, Inglês, Cultura geral e Aldeia.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada cem pontos são um nível",
+  "t": "Cada cem pontos são um nível.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "toca no teu nível para veres as barras",
+  "t": "Toca no teu nível para veres as barras.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as fendas os poderes e as armas pedem níveis",
+  "t": "As fendas, os poderes e as armas pedem níveis.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quanto mais aprendes mais forte ficas",
+  "t": "Quanto mais aprendes, mais forte ficas!",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o azrakh vive na tua sombra e come as tuas respostas certas",
+  "t": "O Azrakh vive na tua sombra e come as tuas respostas certas.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com ele ficas dragão mais tempo",
+  "t": "Com ele, ficas dragão mais tempo.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a academia está sempre aberta treina nas salas e corre na pista do golias",
+  "t": "A Academia está sempre aberta: treina nas salas e corre na pista do Golias.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "come e bebe",
+  "t": "Come e bebe!",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as barras laranja e azul mostram a fome e a sede",
+  "t": "As barras laranja e azul mostram a fome e a sede.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "toca nelas",
+  "t": "Toca nelas.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "na aldeia semeia colhe e vende",
+  "t": "Na aldeia, semeia, colhe e vende.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem ajudas passa a trabalhar contigo",
+  "t": "Quem ajudas passa a trabalhar contigo.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "toca na cara com o número de pessoas é a casa do povo",
+  "t": "Toca na cara com o número de pessoas: é a Casa do Povo.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cuida da comida da água da saúde e da alegria de todos e contrata trabalhadores",
+  "t": "Cuida da comida, da água, da saúde e da alegria de todos, e contrata trabalhadores.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a muralha dá a volta à aldeia",
+  "t": "A muralha dá a volta à aldeia.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há quatro portões norte sul leste e oeste",
+  "t": "Há quatro portões: norte, sul, leste e oeste.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "se um lado estiver fraco os bandidos entram e destroem casas",
+  "t": "Se um lado estiver fraco, os bandidos entram e destroem casas.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que for destruído tem de ser reconstruído com moedas ou de graça a montar as peças",
+  "t": "O que for destruído tem de ser reconstruído: com moedas ou, de graça, a montar as peças.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "antes de cada chefe vem uma multidão",
+  "t": "Antes de cada chefe vem uma multidão.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "passa pelas portas que te dão mais poder",
+  "t": "Passa pelas portas que te dão mais poder!",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem tem o nível maior bate mais forte",
+  "t": "Quem tem o nível maior bate mais forte.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem perde fica com metade da barra da força",
+  "t": "Quem perde fica com metade da barra da Força.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "jogar a dois com o telemóvel em pé fica um em cada ponta",
+  "t": "Jogar a dois: com o telemóvel em pé, fica um em cada ponta.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "deitado ficam lado a lado",
+  "t": "Deitado, ficam lado a lado.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "também podem jogar cada um no seu aparelho",
+  "t": "Também podem jogar cada um no seu aparelho.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "percebi",
+  "t": "Percebi",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sem internet ?",
+  "t": "Sem internet?",
+  "como": "falta",
+  "onde": "carta Sem internet?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não consegui ir buscar este capítulo",
+  "t": "Não consegui ir buscar este capítulo.",
+  "como": "falta",
+  "onde": "carta Sem internet?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vê se há internet e tenta outra vez",
+  "t": "Vê se há internet e tenta outra vez.",
+  "como": "falta",
+  "onde": "carta Sem internet?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tentar outra vez",
+  "t": "Tentar outra vez",
+  "como": "inteira",
+  "onde": "carta Sem internet?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "outros jogos",
+  "t": "Outros jogos",
+  "como": "falta",
+  "onde": "carta Outros jogos",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "estes jogos estão guardados",
+  "t": "Estes jogos estão guardados.",
+  "como": "falta",
+  "onde": "carta Outros jogos",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual queres continuar ?",
+  "t": "Qual queres continuar?",
+  "como": "montada",
+  "onde": "carta Outros jogos",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que estás a jogar agora também fica guardado",
+  "t": "O que estás a jogar agora também fica guardado.",
+  "como": "falta",
+  "onde": "carta Outros jogos",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voa com dáblio á ésse dê ou com as setas",
+  "t": "Voa com dáblio, á, ésse, dê ou com as setas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fica a carregar na chama para cuspires fogo",
+  "t": "Fica a carregar na chama para cuspires fogo!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fica a carregar no espaço para cuspires fogo",
+  "t": "Fica a carregar no espaço para cuspires fogo!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o botão azul é o turbo também parte inimigos",
+  "t": "O botão azul é o turbo: também parte inimigos!",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "shift é o turbo também parte inimigos",
+  "t": "Shift é o turbo: também parte inimigos!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "passa nas argolas para o teu número crescer",
+  "t": "Passa nas argolas para o teu número crescer!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o dragão ficou cansado",
+  "t": "O dragão ficou cansado.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "descansa um bocadinho na aldeia",
+  "t": "Descansa um bocadinho na aldeia!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "encontraste todas as estrelas",
+  "t": "Encontraste todas as estrelas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o teu dragão agora é de ouro",
+  "t": "O teu dragão agora é de ouro.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais duzentas moedas",
+  "t": "mais duzentas moedas",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a aldeia está a salvo",
+  "t": "A aldeia está a salvo!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "explora as ilhas e procura as estrelas",
+  "t": "Explora as ilhas e procura as estrelas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "segredo",
+  "t": "segredo",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trancad",
+  "t": "trancad",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "arrasta com o botão direito do rato para olhares à volta",
+  "t": "Arrasta com o botão direito do rato para olhares à volta!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vêm inimigos pelo ar",
+  "t": "Vêm inimigos pelo ar!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "navios de bandidos no mar",
+  "t": "Navios de bandidos no mar!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o dragão das sombras",
+  "t": "O Dragão das Sombras!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão um protege a aldeia lá de cima",
+  "t": "Missão um: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão dois protege a aldeia lá de cima",
+  "t": "Missão dois: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão três protege a aldeia lá de cima",
+  "t": "Missão três: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão quatro protege a aldeia lá de cima",
+  "t": "Missão quatro: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão cinco protege a aldeia lá de cima",
+  "t": "Missão cinco: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão seis protege a aldeia lá de cima",
+  "t": "Missão seis: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão sete protege a aldeia lá de cima",
+  "t": "Missão sete: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão oito protege a aldeia lá de cima",
+  "t": "Missão oito: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão nove protege a aldeia lá de cima",
+  "t": "Missão nove: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão dez protege a aldeia lá de cima",
+  "t": "Missão dez: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão onze protege a aldeia lá de cima",
+  "t": "Missão onze: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão doze protege a aldeia lá de cima",
+  "t": "Missão doze: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão treze protege a aldeia lá de cima",
+  "t": "Missão treze: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão catorze protege a aldeia lá de cima",
+  "t": "Missão catorze: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão quinze protege a aldeia lá de cima",
+  "t": "Missão quinze: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão dezasseis protege a aldeia lá de cima",
+  "t": "Missão dezasseis: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão dezassete protege a aldeia lá de cima",
+  "t": "Missão dezassete: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão dezoito protege a aldeia lá de cima",
+  "t": "Missão dezoito: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão dezanove protege a aldeia lá de cima",
+  "t": "Missão dezanove: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão vinte protege a aldeia lá de cima",
+  "t": "Missão vinte: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão vinte e um protege a aldeia lá de cima",
+  "t": "Missão vinte e um: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão vinte e dois protege a aldeia lá de cima",
+  "t": "Missão vinte e dois: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão vinte e três protege a aldeia lá de cima",
+  "t": "Missão vinte e três: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão vinte e quatro protege a aldeia lá de cima",
+  "t": "Missão vinte e quatro: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão vinte e cinco protege a aldeia lá de cima",
+  "t": "Missão vinte e cinco: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão vinte e seis protege a aldeia lá de cima",
+  "t": "Missão vinte e seis: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão vinte e sete protege a aldeia lá de cima",
+  "t": "Missão vinte e sete: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão vinte e oito protege a aldeia lá de cima",
+  "t": "Missão vinte e oito: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão vinte e nove protege a aldeia lá de cima",
+  "t": "Missão vinte e nove: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão trinta protege a aldeia lá de cima",
+  "t": "Missão trinta: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão trinta e um protege a aldeia lá de cima",
+  "t": "Missão trinta e um: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão trinta e dois protege a aldeia lá de cima",
+  "t": "Missão trinta e dois: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão trinta e três protege a aldeia lá de cima",
+  "t": "Missão trinta e três: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão trinta e quatro protege a aldeia lá de cima",
+  "t": "Missão trinta e quatro: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão trinta e cinco protege a aldeia lá de cima",
+  "t": "Missão trinta e cinco: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão trinta e seis protege a aldeia lá de cima",
+  "t": "Missão trinta e seis: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão trinta e sete protege a aldeia lá de cima",
+  "t": "Missão trinta e sete: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão trinta e oito protege a aldeia lá de cima",
+  "t": "Missão trinta e oito: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão trinta e nove protege a aldeia lá de cima",
+  "t": "Missão trinta e nove: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missão quarenta protege a aldeia lá de cima",
+  "t": "Missão quarenta: protege a aldeia lá de cima!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "monstros no portão norte",
+  "t": "Monstros no portão norte!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "monstros no portão sul",
+  "t": "Monstros no portão sul!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "monstros no portão leste",
+  "t": "Monstros no portão leste!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "monstros no portão oeste",
+  "t": "Monstros no portão oeste!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "monstros no portão este",
+  "t": "Monstros no portão este!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual dá mais ?",
+  "t": "Qual dá mais?",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda das raízes já está curada",
+  "t": "Fenda das Raízes: já está curada!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda das raízes ainda está trancada",
+  "t": "Fenda das Raízes: ainda está trancada.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda do gelo já está curada",
+  "t": "Fenda do Gelo: já está curada!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda do gelo ainda está trancada",
+  "t": "Fenda do Gelo: ainda está trancada.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda do fogo já está curada",
+  "t": "Fenda do Fogo: já está curada!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda do fogo ainda está trancada",
+  "t": "Fenda do Fogo: ainda está trancada.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "castelo do corvo já está curado",
+  "t": "Castelo do Corvo: já está curado!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "castelo do corvo ainda está trancado",
+  "t": "Castelo do Corvo: ainda está trancado.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "torre dos dragões já está curada",
+  "t": "Torre dos Dragões: já está curada!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "torre dos dragões ainda está trancada",
+  "t": "Torre dos Dragões: ainda está trancada.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda do mar já está curada",
+  "t": "Fenda do Mar: já está curada!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda do mar ainda está trancada",
+  "t": "Fenda do Mar: ainda está trancada.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda da tempestade já está curada",
+  "t": "Fenda da Tempestade: já está curada!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda da tempestade ainda está trancada",
+  "t": "Fenda da Tempestade: ainda está trancada.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "coração das fendas já está curado",
+  "t": "Coração das Fendas: já está curado!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "coração das fendas ainda está trancado",
+  "t": "Coração das Fendas: ainda está trancado.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "música baixinha",
+  "t": "Música: baixinha",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "música desligada",
+  "t": "Música: desligada",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tudo desligado",
+  "t": "Tudo: desligado",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "efeitos desligados",
+  "t": "Efeitos: desligados",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dois",
+  "t": "mais dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais três",
+  "t": "mais três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quatro",
+  "t": "mais quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinco",
+  "t": "mais cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais seis",
+  "t": "mais seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sete",
+  "t": "mais sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oito",
+  "t": "mais oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais nove",
+  "t": "mais nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dez",
+  "t": "mais dez",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais onze",
+  "t": "mais onze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais doze",
+  "t": "mais doze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais treze",
+  "t": "mais treze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais catorze",
+  "t": "mais catorze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quinze",
+  "t": "mais quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dezasseis",
+  "t": "mais dezasseis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dezassete",
+  "t": "mais dezassete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dezoito",
+  "t": "mais dezoito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dezanove",
+  "t": "mais dezanove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais vinte",
+  "t": "mais vinte",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais vinte e um",
+  "t": "mais vinte e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais vinte e dois",
+  "t": "mais vinte e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais vinte e três",
+  "t": "mais vinte e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais vinte e quatro",
+  "t": "mais vinte e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais vinte e cinco",
+  "t": "mais vinte e cinco",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais vinte e seis",
+  "t": "mais vinte e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais vinte e sete",
+  "t": "mais vinte e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais vinte e oito",
+  "t": "mais vinte e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais vinte e nove",
+  "t": "mais vinte e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais trinta",
+  "t": "mais trinta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais trinta e um",
+  "t": "mais trinta e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais trinta e dois",
+  "t": "mais trinta e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais trinta e três",
+  "t": "mais trinta e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais trinta e quatro",
+  "t": "mais trinta e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais trinta e cinco",
+  "t": "mais trinta e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais trinta e seis",
+  "t": "mais trinta e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais trinta e sete",
+  "t": "mais trinta e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais trinta e oito",
+  "t": "mais trinta e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais trinta e nove",
+  "t": "mais trinta e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quarenta",
+  "t": "mais quarenta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quarenta e um",
+  "t": "mais quarenta e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quarenta e dois",
+  "t": "mais quarenta e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quarenta e três",
+  "t": "mais quarenta e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quarenta e quatro",
+  "t": "mais quarenta e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quarenta e cinco",
+  "t": "mais quarenta e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quarenta e seis",
+  "t": "mais quarenta e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quarenta e sete",
+  "t": "mais quarenta e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quarenta e oito",
+  "t": "mais quarenta e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quarenta e nove",
+  "t": "mais quarenta e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinquenta",
+  "t": "mais cinquenta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinquenta e um",
+  "t": "mais cinquenta e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinquenta e dois",
+  "t": "mais cinquenta e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinquenta e três",
+  "t": "mais cinquenta e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinquenta e quatro",
+  "t": "mais cinquenta e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinquenta e cinco",
+  "t": "mais cinquenta e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinquenta e seis",
+  "t": "mais cinquenta e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinquenta e sete",
+  "t": "mais cinquenta e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinquenta e oito",
+  "t": "mais cinquenta e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinquenta e nove",
+  "t": "mais cinquenta e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sessenta",
+  "t": "mais sessenta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sessenta e um",
+  "t": "mais sessenta e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sessenta e dois",
+  "t": "mais sessenta e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sessenta e três",
+  "t": "mais sessenta e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sessenta e quatro",
+  "t": "mais sessenta e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sessenta e cinco",
+  "t": "mais sessenta e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sessenta e seis",
+  "t": "mais sessenta e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sessenta e sete",
+  "t": "mais sessenta e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sessenta e oito",
+  "t": "mais sessenta e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sessenta e nove",
+  "t": "mais sessenta e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais setenta",
+  "t": "mais setenta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais setenta e um",
+  "t": "mais setenta e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais setenta e dois",
+  "t": "mais setenta e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais setenta e três",
+  "t": "mais setenta e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais setenta e quatro",
+  "t": "mais setenta e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais setenta e cinco",
+  "t": "mais setenta e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais setenta e seis",
+  "t": "mais setenta e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais setenta e sete",
+  "t": "mais setenta e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais setenta e oito",
+  "t": "mais setenta e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais setenta e nove",
+  "t": "mais setenta e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oitenta",
+  "t": "mais oitenta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oitenta e um",
+  "t": "mais oitenta e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oitenta e dois",
+  "t": "mais oitenta e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oitenta e três",
+  "t": "mais oitenta e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oitenta e quatro",
+  "t": "mais oitenta e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oitenta e cinco",
+  "t": "mais oitenta e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oitenta e seis",
+  "t": "mais oitenta e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oitenta e sete",
+  "t": "mais oitenta e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oitenta e oito",
+  "t": "mais oitenta e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oitenta e nove",
+  "t": "mais oitenta e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais noventa",
+  "t": "mais noventa",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais noventa e um",
+  "t": "mais noventa e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais noventa e dois",
+  "t": "mais noventa e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais noventa e três",
+  "t": "mais noventa e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais noventa e quatro",
+  "t": "mais noventa e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais noventa e cinco",
+  "t": "mais noventa e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais noventa e seis",
+  "t": "mais noventa e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais noventa e sete",
+  "t": "mais noventa e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais noventa e oito",
+  "t": "mais noventa e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais noventa e nove",
+  "t": "mais noventa e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cem",
+  "t": "mais cem",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e um",
+  "t": "mais cento e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e dois",
+  "t": "mais cento e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e três",
+  "t": "mais cento e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e quatro",
+  "t": "mais cento e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e cinco",
+  "t": "mais cento e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e seis",
+  "t": "mais cento e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e sete",
+  "t": "mais cento e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e oito",
+  "t": "mais cento e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e nove",
+  "t": "mais cento e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e dez",
+  "t": "mais cento e dez",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e onze",
+  "t": "mais cento e onze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e doze",
+  "t": "mais cento e doze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e treze",
+  "t": "mais cento e treze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e catorze",
+  "t": "mais cento e catorze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e quinze",
+  "t": "mais cento e quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e dezasseis",
+  "t": "mais cento e dezasseis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e dezassete",
+  "t": "mais cento e dezassete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e dezoito",
+  "t": "mais cento e dezoito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e dezanove",
+  "t": "mais cento e dezanove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e vinte",
+  "t": "mais cento e vinte",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e vinte e um",
+  "t": "mais cento e vinte e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e vinte e dois",
+  "t": "mais cento e vinte e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e vinte e três",
+  "t": "mais cento e vinte e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e vinte e quatro",
+  "t": "mais cento e vinte e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e vinte e cinco",
+  "t": "mais cento e vinte e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e vinte e seis",
+  "t": "mais cento e vinte e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e vinte e sete",
+  "t": "mais cento e vinte e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e vinte e oito",
+  "t": "mais cento e vinte e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e vinte e nove",
+  "t": "mais cento e vinte e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e trinta",
+  "t": "mais cento e trinta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e trinta e um",
+  "t": "mais cento e trinta e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e trinta e dois",
+  "t": "mais cento e trinta e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e trinta e três",
+  "t": "mais cento e trinta e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e trinta e quatro",
+  "t": "mais cento e trinta e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e trinta e cinco",
+  "t": "mais cento e trinta e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e trinta e seis",
+  "t": "mais cento e trinta e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e trinta e sete",
+  "t": "mais cento e trinta e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e trinta e oito",
+  "t": "mais cento e trinta e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e trinta e nove",
+  "t": "mais cento e trinta e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e quarenta",
+  "t": "mais cento e quarenta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e quarenta e um",
+  "t": "mais cento e quarenta e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e quarenta e dois",
+  "t": "mais cento e quarenta e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e quarenta e três",
+  "t": "mais cento e quarenta e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e quarenta e quatro",
+  "t": "mais cento e quarenta e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e quarenta e cinco",
+  "t": "mais cento e quarenta e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e quarenta e seis",
+  "t": "mais cento e quarenta e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e quarenta e sete",
+  "t": "mais cento e quarenta e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e quarenta e oito",
+  "t": "mais cento e quarenta e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e quarenta e nove",
+  "t": "mais cento e quarenta e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e cinquenta",
+  "t": "mais cento e cinquenta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e cinquenta e um",
+  "t": "mais cento e cinquenta e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e cinquenta e dois",
+  "t": "mais cento e cinquenta e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e cinquenta e três",
+  "t": "mais cento e cinquenta e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e cinquenta e quatro",
+  "t": "mais cento e cinquenta e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e cinquenta e cinco",
+  "t": "mais cento e cinquenta e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e cinquenta e seis",
+  "t": "mais cento e cinquenta e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e cinquenta e sete",
+  "t": "mais cento e cinquenta e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e cinquenta e oito",
+  "t": "mais cento e cinquenta e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e cinquenta e nove",
+  "t": "mais cento e cinquenta e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e sessenta",
+  "t": "mais cento e sessenta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e sessenta e um",
+  "t": "mais cento e sessenta e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e sessenta e dois",
+  "t": "mais cento e sessenta e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e sessenta e três",
+  "t": "mais cento e sessenta e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e sessenta e quatro",
+  "t": "mais cento e sessenta e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e sessenta e cinco",
+  "t": "mais cento e sessenta e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e sessenta e seis",
+  "t": "mais cento e sessenta e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e sessenta e sete",
+  "t": "mais cento e sessenta e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e sessenta e oito",
+  "t": "mais cento e sessenta e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e sessenta e nove",
+  "t": "mais cento e sessenta e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e setenta",
+  "t": "mais cento e setenta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e setenta e um",
+  "t": "mais cento e setenta e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e setenta e dois",
+  "t": "mais cento e setenta e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e setenta e três",
+  "t": "mais cento e setenta e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e setenta e quatro",
+  "t": "mais cento e setenta e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e setenta e cinco",
+  "t": "mais cento e setenta e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e setenta e seis",
+  "t": "mais cento e setenta e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e setenta e sete",
+  "t": "mais cento e setenta e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e setenta e oito",
+  "t": "mais cento e setenta e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e setenta e nove",
+  "t": "mais cento e setenta e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e oitenta",
+  "t": "mais cento e oitenta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e oitenta e um",
+  "t": "mais cento e oitenta e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e oitenta e dois",
+  "t": "mais cento e oitenta e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e oitenta e três",
+  "t": "mais cento e oitenta e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e oitenta e quatro",
+  "t": "mais cento e oitenta e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e oitenta e cinco",
+  "t": "mais cento e oitenta e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e oitenta e seis",
+  "t": "mais cento e oitenta e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e oitenta e sete",
+  "t": "mais cento e oitenta e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e oitenta e oito",
+  "t": "mais cento e oitenta e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e oitenta e nove",
+  "t": "mais cento e oitenta e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e noventa",
+  "t": "mais cento e noventa",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e noventa e um",
+  "t": "mais cento e noventa e um",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e noventa e dois",
+  "t": "mais cento e noventa e dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e noventa e três",
+  "t": "mais cento e noventa e três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e noventa e quatro",
+  "t": "mais cento e noventa e quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e noventa e cinco",
+  "t": "mais cento e noventa e cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e noventa e seis",
+  "t": "mais cento e noventa e seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e noventa e sete",
+  "t": "mais cento e noventa e sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e noventa e oito",
+  "t": "mais cento e noventa e oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cento e noventa e nove",
+  "t": "mais cento e noventa e nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais duzentos",
+  "t": "mais duzentos",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "menos dois",
+  "t": "menos dois",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "menos três",
+  "t": "menos três",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "menos quatro",
+  "t": "menos quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "menos cinco",
+  "t": "menos cinco",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "menos seis",
+  "t": "menos seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "menos sete",
+  "t": "menos sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "menos oito",
+  "t": "menos oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "menos nove",
+  "t": "menos nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vezes dois",
+  "t": "vezes dois",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a dividir por dois",
+  "t": "a dividir por dois",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a dividir por três",
+  "t": "a dividir por três",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vezes um e meio",
+  "t": "vezes um e meio",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dobro menos dez",
+  "t": "dobro menos dez",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais vinte e cinco por cento",
+  "t": "mais vinte e cinco por cento",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinquenta por cento",
+  "t": "mais cinquenta por cento",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais setenta e cinco por cento",
+  "t": "mais setenta e cinco por cento",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais três vezes quatro",
+  "t": "mais três vezes quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais três vezes cinco",
+  "t": "mais três vezes cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais três vezes seis",
+  "t": "mais três vezes seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais três vezes sete",
+  "t": "mais três vezes sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais três vezes oito",
+  "t": "mais três vezes oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais três vezes nove",
+  "t": "mais três vezes nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quatro vezes quatro",
+  "t": "mais quatro vezes quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quatro vezes cinco",
+  "t": "mais quatro vezes cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quatro vezes seis",
+  "t": "mais quatro vezes seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quatro vezes sete",
+  "t": "mais quatro vezes sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quatro vezes oito",
+  "t": "mais quatro vezes oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais quatro vezes nove",
+  "t": "mais quatro vezes nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinco vezes quatro",
+  "t": "mais cinco vezes quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinco vezes cinco",
+  "t": "mais cinco vezes cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinco vezes seis",
+  "t": "mais cinco vezes seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinco vezes sete",
+  "t": "mais cinco vezes sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinco vezes oito",
+  "t": "mais cinco vezes oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinco vezes nove",
+  "t": "mais cinco vezes nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais seis vezes quatro",
+  "t": "mais seis vezes quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais seis vezes cinco",
+  "t": "mais seis vezes cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais seis vezes seis",
+  "t": "mais seis vezes seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais seis vezes sete",
+  "t": "mais seis vezes sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais seis vezes oito",
+  "t": "mais seis vezes oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais seis vezes nove",
+  "t": "mais seis vezes nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sete vezes quatro",
+  "t": "mais sete vezes quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sete vezes cinco",
+  "t": "mais sete vezes cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sete vezes seis",
+  "t": "mais sete vezes seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sete vezes sete",
+  "t": "mais sete vezes sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sete vezes oito",
+  "t": "mais sete vezes oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais sete vezes nove",
+  "t": "mais sete vezes nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oito vezes quatro",
+  "t": "mais oito vezes quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oito vezes cinco",
+  "t": "mais oito vezes cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oito vezes seis",
+  "t": "mais oito vezes seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oito vezes sete",
+  "t": "mais oito vezes sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oito vezes oito",
+  "t": "mais oito vezes oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais oito vezes nove",
+  "t": "mais oito vezes nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais nove vezes quatro",
+  "t": "mais nove vezes quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais nove vezes cinco",
+  "t": "mais nove vezes cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais nove vezes seis",
+  "t": "mais nove vezes seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais nove vezes sete",
+  "t": "mais nove vezes sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais nove vezes oito",
+  "t": "mais nove vezes oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais nove vezes nove",
+  "t": "mais nove vezes nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dez vezes quatro",
+  "t": "mais dez vezes quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dez vezes cinco",
+  "t": "mais dez vezes cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dez vezes seis",
+  "t": "mais dez vezes seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dez vezes sete",
+  "t": "mais dez vezes sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dez vezes oito",
+  "t": "mais dez vezes oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dez vezes nove",
+  "t": "mais dez vezes nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais onze vezes quatro",
+  "t": "mais onze vezes quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais onze vezes cinco",
+  "t": "mais onze vezes cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais onze vezes seis",
+  "t": "mais onze vezes seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais onze vezes sete",
+  "t": "mais onze vezes sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais onze vezes oito",
+  "t": "mais onze vezes oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais onze vezes nove",
+  "t": "mais onze vezes nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais doze vezes quatro",
+  "t": "mais doze vezes quatro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais doze vezes cinco",
+  "t": "mais doze vezes cinco",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais doze vezes seis",
+  "t": "mais doze vezes seis",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais doze vezes sete",
+  "t": "mais doze vezes sete",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais doze vezes oito",
+  "t": "mais doze vezes oito",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais doze vezes nove",
+  "t": "mais doze vezes nove",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um de quinze",
+  "t": "um de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois de quinze",
+  "t": "dois de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três de quinze",
+  "t": "três de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro de quinze",
+  "t": "quatro de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco de quinze",
+  "t": "cinco de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis de quinze",
+  "t": "seis de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete de quinze",
+  "t": "sete de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito de quinze",
+  "t": "oito de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove de quinze",
+  "t": "nove de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dez de quinze",
+  "t": "dez de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "onze de quinze",
+  "t": "onze de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "doze de quinze",
+  "t": "doze de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "treze de quinze",
+  "t": "treze de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "catorze de quinze",
+  "t": "catorze de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quinze de quinze",
+  "t": "quinze de quinze",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "missões no céu",
+  "t": "Missões no céu.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 41
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "zero",
+  "t": "zero",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e um",
+  "t": "vinte e um",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e dois",
+  "t": "vinte e dois",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e três",
+  "t": "vinte e três",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e quatro",
+  "t": "vinte e quatro",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e cinco",
+  "t": "vinte e cinco",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e seis",
+  "t": "vinte e seis",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e sete",
+  "t": "vinte e sete",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e oito",
+  "t": "vinte e oito",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e nove",
+  "t": "vinte e nove",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta",
+  "t": "trinta",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta e um",
+  "t": "trinta e um",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta e dois",
+  "t": "trinta e dois",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta e três",
+  "t": "trinta e três",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta e quatro",
+  "t": "trinta e quatro",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta e cinco",
+  "t": "trinta e cinco",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta e seis",
+  "t": "trinta e seis",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta e sete",
+  "t": "trinta e sete",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta e oito",
+  "t": "trinta e oito",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta e nove",
+  "t": "trinta e nove",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quarenta",
+  "t": "quarenta",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual é o maior inimigo do fogo ?",
+  "t": "Qual é o maior inimigo do fogo?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual é o maior inimigo da água ?",
+  "t": "Qual é o maior inimigo da água?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual é o maior inimigo do gelo ?",
+  "t": "Qual é o maior inimigo do gelo?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual é o maior inimigo da terra ?",
+  "t": "Qual é o maior inimigo da terra?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual é o maior inimigo do raio ?",
+  "t": "Qual é o maior inimigo do raio?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual é o maior inimigo da sombra ?",
+  "t": "Qual é o maior inimigo da sombra?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a tua espada agora é de fogo",
+  "t": "A tua espada agora é de fogo!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a tua espada agora é de água",
+  "t": "A tua espada agora é de água!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a tua espada agora é de gelo",
+  "t": "A tua espada agora é de gelo!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a tua espada agora é de terra",
+  "t": "A tua espada agora é de terra!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a tua espada agora é de raio",
+  "t": "A tua espada agora é de raio!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a tua espada agora é de luz",
+  "t": "A tua espada agora é de luz!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o gelo derrete vira água e apaga o fogo",
+  "t": "O gelo derrete, vira água e apaga o fogo.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a tua espada fica do elemento que escolheres",
+  "t": "A tua espada fica do elemento que escolheres.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tenta outra vez",
+  "t": "Tenta outra vez.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "certo",
+  "t": "Certo!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dez moedas",
+  "t": "mais dez moedas.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o fogo não vence o fogo",
+  "t": "O fogo não vence o fogo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o fogo não vence a água",
+  "t": "O fogo não vence a água.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o fogo não vence o raio",
+  "t": "O fogo não vence o raio.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o fogo não vence a sombra",
+  "t": "O fogo não vence a sombra.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a água não vence a água",
+  "t": "A água não vence a água.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a água não vence o gelo",
+  "t": "A água não vence o gelo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a água não vence a terra",
+  "t": "A água não vence a terra.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a água não vence o raio",
+  "t": "A água não vence o raio.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a água não vence a sombra",
+  "t": "A água não vence a sombra.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o gelo não vence a água",
+  "t": "O gelo não vence a água.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o gelo não vence o gelo",
+  "t": "O gelo não vence o gelo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o gelo não vence a terra",
+  "t": "O gelo não vence a terra.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o gelo não vence o raio",
+  "t": "O gelo não vence o raio.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o gelo não vence a sombra",
+  "t": "O gelo não vence a sombra.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a terra não vence o fogo",
+  "t": "A terra não vence o fogo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a terra não vence a água",
+  "t": "A terra não vence a água.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a terra não vence o gelo",
+  "t": "A terra não vence o gelo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a terra não vence a terra",
+  "t": "A terra não vence a terra.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a terra não vence a sombra",
+  "t": "A terra não vence a sombra.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o raio não vence o fogo",
+  "t": "O raio não vence o fogo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o raio não vence o gelo",
+  "t": "O raio não vence o gelo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o raio não vence a terra",
+  "t": "O raio não vence a terra.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o raio não vence o raio",
+  "t": "O raio não vence o raio.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o raio não vence a sombra",
+  "t": "O raio não vence a sombra.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz não vence o fogo",
+  "t": "A luz não vence o fogo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz não vence a água",
+  "t": "A luz não vence a água.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz não vence o gelo",
+  "t": "A luz não vence o gelo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz não vence a terra",
+  "t": "A luz não vence a terra.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz não vence o raio",
+  "t": "A luz não vence o raio.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "uma aldeia com nome merece uma muralha",
+  "t": "Uma aldeia com nome merece uma muralha!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "a antiga caiu há muito tempo",
+  "t": "A antiga caiu há muito tempo.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "então vamos levantar uma nova",
+  "t": "Então vamos levantar uma nova.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "todos juntos",
+  "t": "Todos juntos!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "toda a gente se juntou para levantar a nossa muralha",
+  "t": "Toda a gente se juntou para levantar a nossa muralha.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "vem ver",
+  "t": "Vem ver!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "todos juntos ?",
+  "t": "Todos juntos?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "então vamos a isso",
+  "t": "Então vamos a isso!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "muralha em ruínas",
+  "t": "Muralha em ruínas",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "paliçada de madeira",
+  "t": "Paliçada de madeira",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "muralha de madeira",
+  "t": "Muralha de madeira",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "muralha de pedra",
+  "t": "Muralha de pedra",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "muralha alta",
+  "t": "Muralha alta",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fortaleza real",
+  "t": "Fortaleza real",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vêm pelo norte",
+  "t": "Vêm pelo norte!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a muralha está em ruínas corre para as casas",
+  "t": "A muralha está em ruínas: corre para as casas!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vêm pelo leste",
+  "t": "Vêm pelo leste!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vêm pelo sul",
+  "t": "Vêm pelo sul!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vêm pelo oeste",
+  "t": "Vêm pelo oeste!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a aldeia já tem muralha",
+  "t": "A aldeia já tem muralha!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fala com o guarda para a fazeres mais forte",
+  "t": "Fala com o Guarda para a fazeres mais forte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "muralha em ruínas os bandidos entram por todo o lado",
+  "t": "Muralha em ruínas: os bandidos entram por todo o lado",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "voltaste mesmo a tempo",
+  "t": "Voltaste mesmo a tempo!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "estão a atacar a aldeia",
+  "t": "Estão a atacar a aldeia!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "toma é a espada do teu pai",
+  "t": "Toma: é a espada do teu pai!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o herói vivia feliz com a mãe e o pai",
+  "t": "O herói vivia feliz com a mãe e o pai.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma noite o céu rasgou se",
+  "t": "Uma noite, o céu rasgou-se!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e os dragões levaram lhe os pais",
+  "t": "E os dragões levaram-lhe os pais.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o herói treinou cresceu e voltou para lutar",
+  "t": "O herói treinou, cresceu e voltou para lutar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "conversas curtas",
+  "t": "Conversas: curtas",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "conversas completas",
+  "t": "Conversas: completas",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "está tudo guardado",
+  "t": "Está tudo guardado.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "se quiseres parar este é um bom sítio",
+  "t": "Se quiseres parar, este é um bom sítio!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "matemática",
+  "t": "Matemática",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "inglês",
+  "t": "Inglês",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cultura geral",
+  "t": "Cultura geral",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "prova de matemática",
+  "t": "Prova de Matemática",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "prova de cultura geral",
+  "t": "Prova de Cultura geral",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas ficam em cada cesto se forem todos iguais ?",
+  "t": "Quantas ficam em cada cesto, se forem todos iguais?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perguntas que idade ?",
+  "t": "Perguntas: que idade?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perguntas treze anos ou mais",
+  "t": "Perguntas: treze anos ou mais",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perguntas cinco anos",
+  "t": "Perguntas: cinco anos",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perguntas seis anos",
+  "t": "Perguntas: seis anos",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perguntas sete anos",
+  "t": "Perguntas: sete anos",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perguntas oito anos",
+  "t": "Perguntas: oito anos",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perguntas nove anos",
+  "t": "Perguntas: nove anos",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perguntas dez anos",
+  "t": "Perguntas: dez anos",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perguntas onze anos",
+  "t": "Perguntas: onze anos",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perguntas doze anos",
+  "t": "Perguntas: doze anos",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "contas do teu tamanho",
+  "t": "Contas do teu tamanho.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as primeiras são fáceis",
+  "t": "As primeiras são fáceis!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perguntas sobre o mundo à tua volta",
+  "t": "Perguntas sobre o mundo à tua volta.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quanto é ?",
+  "t": "Quanto é?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que número falta ?",
+  "t": "Que número falta?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos são ?",
+  "t": "Quantos são?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "conta em inglês",
+  "t": "Conta em inglês!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "toca na figura certa",
+  "t": "Toca na figura certa.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas espigas de milho são ao todo ?",
+  "t": "Quantas espigas de milho são ao todo?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos tomates são ao todo ?",
+  "t": "Quantos tomates são ao todo?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas bananas são ao todo ?",
+  "t": "Quantas bananas são ao todo?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos ovos são ao todo ?",
+  "t": "Quantos ovos são ao todo?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas cenouras são ao todo ?",
+  "t": "Quantas cenouras são ao todo?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas maçãs são ao todo ?",
+  "t": "Quantas maçãs são ao todo?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "dog",
+  "t": "dog",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer cão",
+  "t": "quer dizer cão.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "cat",
+  "t": "cat",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer gato",
+  "t": "quer dizer gato.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "cow",
+  "t": "cow",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer vaca",
+  "t": "quer dizer vaca.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "fish",
+  "t": "fish",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer peixe",
+  "t": "quer dizer peixe.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "bird",
+  "t": "bird",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer pássaro",
+  "t": "quer dizer pássaro.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "sun",
+  "t": "sun",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer sol",
+  "t": "quer dizer sol.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "moon",
+  "t": "moon",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer lua",
+  "t": "quer dizer lua.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "star",
+  "t": "star",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer estrela",
+  "t": "quer dizer estrela.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "egg",
+  "t": "egg",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer ovo",
+  "t": "quer dizer ovo.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "milk",
+  "t": "milk",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer leite",
+  "t": "quer dizer leite.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "apple",
+  "t": "apple",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer maçã",
+  "t": "quer dizer maçã.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "banana",
+  "t": "banana",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer banana",
+  "t": "quer dizer banana.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "house",
+  "t": "house",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer casa",
+  "t": "quer dizer casa.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "ball",
+  "t": "ball",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer bola",
+  "t": "quer dizer bola.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "são um",
+  "t": "São um:",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "one",
+  "t": "one.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "são dois",
+  "t": "São dois:",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "two",
+  "t": "two.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "são três",
+  "t": "São três:",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "three",
+  "t": "three.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "são quatro",
+  "t": "São quatro:",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "four",
+  "t": "four.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "são cinco",
+  "t": "São cinco:",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "five",
+  "t": "five.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "são seis",
+  "t": "São seis:",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "six",
+  "t": "six.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que animal nos dá leite ?",
+  "t": "Que animal nos dá leite?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a vaca dá nos leite",
+  "t": "A vaca dá-nos leite.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que animal faz mel ?",
+  "t": "Que animal faz mel?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as abelhas fazem o mel",
+  "t": "As abelhas fazem o mel.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que animal põe ovos ?",
+  "t": "Que animal põe ovos?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a galinha põe ovos",
+  "t": "A galinha põe ovos.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que animal tem uma tromba ?",
+  "t": "Que animal tem uma tromba?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o elefante tem uma tromba comprida",
+  "t": "O elefante tem uma tromba comprida.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que animal vive na água ?",
+  "t": "Que animal vive na água?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o peixe vive na água",
+  "t": "O peixe vive na água.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que animal sabe voar ?",
+  "t": "Que animal sabe voar?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o pássaro tem asas e voa",
+  "t": "O pássaro tem asas e voa.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que vemos no céu à noite ?",
+  "t": "O que vemos no céu à noite?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a lua brilha no céu à noite",
+  "t": "A Lua brilha no céu, à noite.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que usamos quando chove ?",
+  "t": "O que usamos quando chove?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com o guarda chuva não nos molhamos",
+  "t": "Com o guarda-chuva não nos molhamos.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com que é que vemos ?",
+  "t": "Com que é que vemos?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vemos com os olhos",
+  "t": "Vemos com os olhos.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com que é que ouvimos ?",
+  "t": "Com que é que ouvimos?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ouvimos com as orelhas",
+  "t": "Ouvimos com as orelhas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "onde é que se dorme ?",
+  "t": "Onde é que se dorme?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dorme se na cama",
+  "t": "Dorme-se na cama.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que anda no mar ?",
+  "t": "O que anda no mar?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o barco anda no mar",
+  "t": "O barco anda no mar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual destes é uma fruta ?",
+  "t": "Qual destes é uma fruta?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a banana é uma fruta",
+  "t": "A banana é uma fruta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que é muito quente ?",
+  "t": "O que é muito quente?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o fogo queima",
+  "t": "O fogo queima.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nunca se toca",
+  "t": "Nunca se toca!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que serve para abrir a porta ?",
+  "t": "O que serve para abrir a porta?",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a chave abre a porta",
+  "t": "A chave abre a porta.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que animal leva a casa às costas ?",
+  "t": "Que animal leva a casa às costas?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a tartaruga leva a casa às costas",
+  "t": "A tartaruga leva a casa às costas.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem dá leite ?",
+  "t": "Quem dá leite?",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vaca",
+  "t": "Vaca",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cobra",
+  "t": "Cobra",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "peixe",
+  "t": "Peixe",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem põe ovos ?",
+  "t": "Quem põe ovos?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "galinha",
+  "t": "Galinha",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cão",
+  "t": "Cão",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "gato",
+  "t": "Gato",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem faz mel ?",
+  "t": "Quem faz mel?",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "abelha",
+  "t": "Abelha",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem tem uma tromba ?",
+  "t": "Quem tem uma tromba?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "elefante",
+  "t": "Elefante",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "leão",
+  "t": "Leão",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem vive na água ?",
+  "t": "Quem vive na água?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem sabe voar ?",
+  "t": "Quem sabe voar?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pássaro",
+  "t": "Pássaro",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porco",
+  "t": "Porco",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "de que cor é a erva ?",
+  "t": "De que cor é a erva?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "verde",
+  "t": "Verde",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "azul",
+  "t": "Azul",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "preta",
+  "t": "Preta",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "de que cor é o sol ?",
+  "t": "De que cor é o sol?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "amarelo",
+  "t": "Amarelo",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas patas tem um cão ?",
+  "t": "Quantas patas tem um cão?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos dedos tem uma mão ?",
+  "t": "Quantos dedos tem uma mão?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos olhos tens ?",
+  "t": "Quantos olhos tens?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas rodas tem um carro ?",
+  "t": "Quantas rodas tem um carro?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "em inglês",
+  "t": "em inglês",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 12
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "blue",
+  "t": "blue",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "green",
+  "t": "green",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vermelho",
+  "t": "vermelho.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "red",
+  "t": "red",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "yellow",
+  "t": "yellow",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sol",
+  "t": "sol.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "lua",
+  "t": "lua.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "olá",
+  "t": "olá.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "hello",
+  "t": "hello",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as respostas certas acendem a tua espada",
+  "t": "As respostas certas acendem a tua espada!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "monstros na academia",
+  "t": "Monstros na Academia!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "mostra o que sabes",
+  "t": "Mostra o que sabes!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "i",
+  "en": 1,
+  "k": "look",
+  "t": "Look!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "i",
+  "en": 0,
+  "k": "monsters",
+  "t": "Monsters!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "cuidado",
+  "t": "Cuidado!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "abriu se uma fenda pequena",
+  "t": "Abriu-se uma fenda pequena!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "monstros",
+  "t": "Monstros!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "ali",
+  "t": "Ali!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "vêm aí monstros",
+  "t": "Vêm aí monstros!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "mostra lhes",
+  "t": "Mostra-lhes!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "cheira me a monstros",
+  "t": "Cheira-me a monstros!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "uma emboscada ?",
+  "t": "Uma emboscada?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "venham todos",
+  "t": "Venham todos!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "emboscada",
+  "t": "Emboscada!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "estão por todo o lado",
+  "t": "Estão por todo o lado!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "mais ?",
+  "t": "Mais?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "ainda bem",
+  "t": "Ainda bem!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "uau",
+  "t": "Uau!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "foste incrível",
+  "t": "Foste incrível!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "a aldeia está segura",
+  "t": "A aldeia está segura.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "obrigado",
+  "t": "Obrigado!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "já acabou ?",
+  "t": "Já acabou?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "que pena",
+  "t": "Que pena!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "o próximo",
+  "t": "O próximo!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "arrasta o dedo no lado esquerdo para andar e carrega na espada",
+  "t": "Arrasta o dedo no lado esquerdo para andar, e carrega na espada!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "anda com dáblio á ésse dê e ataca com o rato",
+  "t": "Anda com dáblio, á, ésse, dê e ataca com o rato!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cai em cima deles",
+  "t": "Cai em cima deles!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "salta com espaço",
+  "t": "Salta com espaço.",
+  "como": "salta 1",
+  "onde": "carta Como se joga",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o rei gosma",
+  "t": "O Rei Gosma!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "salta por cima das ondas",
+  "t": "Salta por cima das ondas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "salta e no ar carrega na espada",
+  "t": "Salta e, no ar, carrega na espada!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "salta e no ar ataca",
+  "t": "Salta e, no ar, ataca!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a toca da árvore",
+  "t": "A toca da árvore!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "segue as moedas",
+  "t": "Segue as moedas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a gruta de gelo",
+  "t": "A gruta de gelo!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "desvia te das colunas",
+  "t": "Desvia-te das colunas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "estás dentro do vulcão",
+  "t": "Estás dentro do vulcão!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "foge da lava",
+  "t": "Foge da lava!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o portão do castelo",
+  "t": "O portão do castelo!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cuidado com as bolas de ferro",
+  "t": "Cuidado com as bolas de ferro.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "por dentro da torre",
+  "t": "Por dentro da torre!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o remoinho levou te para o fundo do mar",
+  "t": "O remoinho levou-te para o fundo do mar!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o olho da tempestade",
+  "t": "O olho da tempestade!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "foge dos raios",
+  "t": "Foge dos raios!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "por dentro do coração",
+  "t": "Por dentro do Coração!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voa com coragem",
+  "t": "Voa com coragem!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um buraco secreto",
+  "t": "Um buraco secreto!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que haverá aqui ?",
+  "t": "O que haverá aqui?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cospe fogo para abrir caminho",
+  "t": "Cospe fogo para abrir caminho!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voa para o buraco da resposta certa",
+  "t": "Voa para o buraco da resposta certa!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quase",
+  "t": "Quase!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o dragão descansou um bocadinho",
+  "t": "O dragão descansou um bocadinho.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vamos outra vez",
+  "t": "Vamos outra vez!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a fenda está mesmo ali",
+  "t": "A fenda está mesmo ali.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voa para dentro",
+  "t": "Voa para dentro!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voo perfeito",
+  "t": "Voo perfeito!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais vinte moedas",
+  "t": "mais vinte moedas",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "descobriste todos os segredos",
+  "t": "Descobriste todos os segredos!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o teu dragão deixa um arco íris",
+  "t": "O teu dragão deixa um arco-íris!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pum pum pum",
+  "t": "Pum, pum, pum!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem faz este barulho ?",
+  "t": "Quem faz este barulho?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pegadas redondas do tamanho de uma roda",
+  "t": "Pegadas redondas, do tamanho de uma roda!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pelos castanhos e compridos no gelo",
+  "t": "Pelos castanhos e compridos no gelo…",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem vive aqui ?",
+  "t": "Quem vive aqui?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um mamute",
+  "t": "Um mamute",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um pinguim",
+  "t": "Um pinguim",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um leão",
+  "t": "Um leão",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os pinguins vivem no outro polo no sul",
+  "t": "Os pinguins vivem no outro polo, no sul.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o leão gosta de calor",
+  "t": "O leão gosta de calor.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um mamute bebé",
+  "t": "Um mamute bebé!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os mamutes viveram no tempo do gelo",
+  "t": "Os mamutes viveram no tempo do gelo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "eram primos dos elefantes com pelo comprido para o frio",
+  "t": "Eram primos dos elefantes, com pelo comprido para o frio.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora o teu dragão deixa um rasto de neve",
+  "t": "Agora o teu dragão deixa um rasto de neve!",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "alguém assobia lá no fundo",
+  "t": "Alguém assobia lá no fundo…",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pegadas de pés descalços e são enormes",
+  "t": "Pegadas de pés descalços, e são enormes!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um cachecol vermelho",
+  "t": "Um cachecol vermelho!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem o perdeu ?",
+  "t": "Quem o perdeu?",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "de quem é o cachecol ?",
+  "t": "De quem é o cachecol?",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "do iéti",
+  "t": "Do Iéti",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "do camelo",
+  "t": "Do camelo",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "do tubarão",
+  "t": "Do tubarão",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o camelo vive no deserto",
+  "t": "O camelo vive no deserto.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o tubarão vive no mar",
+  "t": "O tubarão vive no mar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é o iéti",
+  "t": "É o Iéti!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nas histórias ele vive nos himalaias",
+  "t": "Nas histórias, ele vive nos Himalaias.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os himalaias são as montanhas mais altas do mundo",
+  "t": "Os Himalaias são as montanhas mais altas do mundo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ele deu um cachecol ao teu dragão",
+  "t": "Ele deu um cachecol ao teu dragão!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cheira a papel velho e a mar",
+  "t": "Cheira a papel velho e a mar.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há setas riscadas na pedra",
+  "t": "Há setas riscadas na pedra.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um x vermelho",
+  "t": "Um X vermelho!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os piratas marcam assim o lugar",
+  "t": "Os piratas marcam assim o lugar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que está aqui escondido ?",
+  "t": "O que está aqui escondido?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um mapa",
+  "t": "Um mapa",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um sapato",
+  "t": "Um sapato",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um bolo",
+  "t": "Um bolo",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um sapato não tem setas",
+  "t": "Um sapato não tem setas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um bolo não dura tantos anos",
+  "t": "Um bolo não dura tantos anos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um mapa do tesouro",
+  "t": "Um mapa do tesouro!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nos mapas o norte costuma ficar em cima",
+  "t": "Nos mapas, o norte costuma ficar em cima.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "este mapa mostra onde estão as estrelas do céu",
+  "t": "Este mapa mostra onde estão as estrelas do céu.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "segue as setas douradas elas levam te às estrelas",
+  "t": "Segue as setas douradas: elas levam-te às estrelas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "zás",
+  "t": "Zás!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "primeiro vê se a luz",
+  "t": "Primeiro vê-se a luz…",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "bum",
+  "t": "Bum!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e só depois se ouve o som",
+  "t": "E só depois se ouve o som.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz é muito mais rápida do que o som",
+  "t": "A luz é muito mais rápida do que o som.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem faz o trovão ?",
+  "t": "Quem faz o trovão?",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o relâmpago",
+  "t": "O relâmpago",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a lua",
+  "t": "A Lua",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o mar",
+  "t": "O mar",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a lua não faz barulho",
+  "t": "A Lua não faz barulho.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o mar faz ondas não faz trovões",
+  "t": "O mar faz ondas, não faz trovões.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o trovão é o barulho do relâmpago",
+  "t": "O trovão é o barulho do relâmpago!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o relâmpago aquece o ar tão depressa que ele estala",
+  "t": "O relâmpago aquece o ar tão depressa que ele estala.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora o teu dragão deixa um rasto de faíscas",
+  "t": "Agora o teu dragão deixa um rasto de faíscas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "conchinhas",
+  "t": "Conchinhas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há conchas por todo o lado",
+  "t": "Há conchas por todo o lado.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vieram da ilha de luanda há muitos anos",
+  "t": "Vieram da ilha de Luanda, há muitos anos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "no reino do kongo toda a gente as queria",
+  "t": "No Reino do Kongo, toda a gente as queria.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "para que serviam as conchas ?",
+  "t": "Para que serviam as conchas?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "eram dinheiro",
+  "t": "Eram dinheiro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "eram sapatos",
+  "t": "Eram sapatos",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "eram sopa",
+  "t": "Eram sopa",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "são pequeninas demais para um pé",
+  "t": "São pequeninas demais para um pé.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as conchas são duras ninguém as comia",
+  "t": "As conchas são duras: ninguém as comia.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o zimbo",
+  "t": "O zimbo!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "estas conchas eram o dinheiro do reino do kongo",
+  "t": "Estas conchas eram o dinheiro do Reino do Kongo.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com zimbos comprava se comida panos e sal",
+  "t": "Com zimbos comprava-se comida, panos e sal.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora o teu dragão deixa um rasto de conchas",
+  "t": "Agora o teu dragão deixa um rasto de conchas!",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ouves ?",
+  "t": "Ouves?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "alguém canta no fundo do mar",
+  "t": "Alguém canta no fundo do mar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as pessoas atiram lhe presentes para a água",
+  "t": "As pessoas atiram-lhe presentes para a água.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ela protege os pescadores de luanda",
+  "t": "Ela protege os pescadores de Luanda.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem canta aqui ?",
+  "t": "Quem canta aqui?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a kianda",
+  "t": "A Kianda",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um pirata",
+  "t": "Um pirata",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um tubarão",
+  "t": "Um tubarão",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um pirata não protege os pescadores",
+  "t": "Um pirata não protege os pescadores.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os tubarões não cantam",
+  "t": "Os tubarões não cantam.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é a kianda o espírito do mar nas histórias de angola",
+  "t": "É a Kianda, o espírito do mar nas histórias de Angola!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "todos os anos há uma festa para ela na ilha de luanda",
+  "t": "Todos os anos há uma festa para ela na Ilha de Luanda.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora o teu dragão deixa um rasto de bolhas",
+  "t": "Agora o teu dragão deixa um rasto de bolhas!",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "explora à vontade",
+  "t": "Explora à vontade!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "procura as entradas das ilhas e os buracos secretos",
+  "t": "Procura as entradas das ilhas e os buracos secretos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há um buraco secreto aqui perto",
+  "t": "Há um buraco secreto aqui perto.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "procura bem",
+  "t": "Procura bem!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "entra pela toca da árvore",
+  "t": "Entra pela toca da árvore!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "entra pela gruta de gelo",
+  "t": "Entra pela gruta de gelo!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "entra pelo buraco do vulcão",
+  "t": "Entra pelo buraco do vulcão!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "entra pelo portão",
+  "t": "Entra pelo portão!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "entra pela porta da torre",
+  "t": "Entra pela porta da torre!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mergulha no remoinho",
+  "t": "Mergulha no remoinho!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "entra pelo olho da tempestade",
+  "t": "Entra pelo olho da tempestade!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "entra pela racha do coração",
+  "t": "Entra pela racha do coração!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sair da gruta",
+  "t": "Sair da gruta",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "rasto do dragão",
+  "t": "Rasto do dragão",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nenhum",
+  "t": "Nenhum",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "arco íris",
+  "t": "Arco-íris",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "neve",
+  "t": "Neve",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cachecol",
+  "t": "Cachecol",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mapa",
+  "t": "Mapa",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "faíscas",
+  "t": "Faíscas",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "conchas",
+  "t": "Conchas",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "bolhas",
+  "t": "Bolhas",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "arrasta o dedo para te desviares",
+  "t": "Arrasta o dedo para te desviares.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "carrega na chama para cuspires fogo",
+  "t": "Carrega na chama para cuspires fogo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "desvia te com dáblio á ésse dê ou com as setas",
+  "t": "Desvia-te com dáblio, á, ésse, dê ou com as setas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fogo espaço",
+  "t": "Fogo: espaço.",
+  "como": "salta 1",
+  "onde": "carta Pausa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "turbo shift",
+  "t": "Turbo: Shift.",
+  "como": "montada",
+  "onde": "carta Pausa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "língua",
+  "t": "Língua",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "português",
+  "t": "Português.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "câmara",
+  "t": "Câmara",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perto",
+  "t": "Perto.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "média",
+  "t": "Média.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "longe",
+  "t": "Longe.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "música",
+  "t": "Música",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "alta",
+  "t": "Alta.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "baixa",
+  "t": "Baixa.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sons",
+  "t": "Sons",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sim",
+  "t": "Sim.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não",
+  "t": "Não.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ler em voz alta",
+  "t": "Ler em voz alta",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "conversas",
+  "t": "Conversas",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "curtas",
+  "t": "Curtas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "completas",
+  "t": "Completas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "jogar a dois",
+  "t": "Jogar a dois",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "escolher capítulo",
+  "t": "Escolher capítulo",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "começar de novo",
+  "t": "Começar de novo",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "idade e tempo",
+  "t": "Idade e tempo",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pronto",
+  "t": "Pronto",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o jogo abre outra vez nessa língua e continuas na aldeia",
+  "t": "O jogo abre outra vez nessa língua e continuas na aldeia.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mudar de língua",
+  "t": "Mudar de língua",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sair",
+  "t": "Sair",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "english",
+  "t": "English",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a chamada",
+  "t": "A chamada.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o mestre",
+  "t": "O mestre.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a primeira porta",
+  "t": "A primeira porta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o rival",
+  "t": "O rival.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem conta contigo",
+  "t": "Quem conta contigo.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o caminho das provas",
+  "t": "O caminho das provas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o fogo por dentro",
+  "t": "O fogo por dentro.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a grande prova",
+  "t": "A grande prova.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o inimigo",
+  "t": "O inimigo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a toca do lobo",
+  "t": "A toca do lobo.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a noite mais escura",
+  "t": "A noite mais escura.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o resgate",
+  "t": "O resgate.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o poder que dormia",
+  "t": "O poder que dormia.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "para lá do mapa",
+  "t": "Para lá do mapa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "contra o vento",
+  "t": "Contra o vento.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o campeão",
+  "t": "O campeão.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a grande batalha",
+  "t": "A grande batalha.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a verdade",
+  "t": "A verdade.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o perdão",
+  "t": "O perdão.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a última porta",
+  "t": "A última porta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte capítulos",
+  "t": "Vinte capítulos.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte provas",
+  "t": "Vinte provas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ninguém nasce herói",
+  "t": "Ninguém nasce herói.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um herói faz se pelo caminho",
+  "t": "Um herói faz-se pelo caminho.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e tudo começou aqui um rapaz de nível um e uma promessa",
+  "t": "E tudo começou aqui: um rapaz de nível um, e uma promessa.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ver a estrada do herói",
+  "t": "Ver a estrada do herói",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a espada do pai",
+  "t": "A Espada do Pai.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a terra acordou",
+  "t": "A terra acordou",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a tua força cresceu",
+  "t": "A tua força cresceu",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "armadura de couro",
+  "t": "Armadura de Couro",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "armadura de ferro",
+  "t": "Armadura de Ferro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "armadura de ouro",
+  "t": "Armadura de Ouro",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma fenda fechada",
+  "t": "Uma fenda fechada!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas fendas fechadas",
+  "t": "Duas fendas fechadas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três fendas fechadas",
+  "t": "Três fendas fechadas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro fendas fechadas",
+  "t": "Quatro fendas fechadas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco fendas fechadas",
+  "t": "Cinco fendas fechadas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis fendas fechadas",
+  "t": "Seis fendas fechadas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete fendas fechadas",
+  "t": "Sete fendas fechadas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais uma fenda fechada",
+  "t": "Mais uma fenda fechada!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda das raízes",
+  "t": "Fenda das Raízes",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda do gelo",
+  "t": "Fenda do Gelo",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda do fogo",
+  "t": "Fenda do Fogo",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "castelo do corvo",
+  "t": "Castelo do Corvo",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "torre dos dragões",
+  "t": "Torre dos Dragões",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda do mar",
+  "t": "Fenda do Mar",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fenda da tempestade",
+  "t": "Fenda da Tempestade",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "coração das fendas",
+  "t": "Coração das Fendas",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "campeões",
+  "t": "Campeões.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "botão grande atacar",
+  "t": "Botão grande: atacar.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "verde saltar",
+  "t": "Verde: saltar.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "bota esquivar",
+  "t": "Bota: esquivar.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "redondos os teus poderes",
+  "t": "Redondos: os teus poderes.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a espada apagou se",
+  "t": "A espada apagou-se!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o tempo parou",
+  "t": "O tempo parou",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "responde para a acenderes",
+  "t": "Responde para a acenderes!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "acende a espada",
+  "t": "Acende a espada",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espada acesa",
+  "t": "Espada acesa!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais dois minutos de luta",
+  "t": "mais dois minutos de luta!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais três minutos de luta",
+  "t": "mais três minutos de luta!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais cinco minutos de luta",
+  "t": "mais cinco minutos de luta!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz da espada está a acabar",
+  "t": "A luz da espada está a acabar!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tempo de luta",
+  "t": "Tempo de luta",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quando a luz acaba é preciso resolver desafios para voltar à luta",
+  "t": "Quando a luz acaba, é preciso resolver desafios para voltar à luta.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "respostas certas até agora",
+  "t": "Respostas certas até agora.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "só para crescidos",
+  "t": "Só para crescidos",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "para dar mais tempo de luta um crescido faz esta conta",
+  "t": "Para dar mais tempo de luta, um crescido faz esta conta:",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "confirmar",
+  "t": "Confirmar",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois minutos",
+  "t": "dois minutos",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três minutos",
+  "t": "três minutos",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco minutos",
+  "t": "cinco minutos",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sem limite",
+  "t": "Sem limite",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tempo de luta dois min",
+  "t": "Tempo de luta: dois min",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tempo de luta três min",
+  "t": "Tempo de luta: três min",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tempo de luta cinco min",
+  "t": "Tempo de luta: cinco min",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tempo de luta sem limite",
+  "t": "Tempo de luta: sem limite",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "escudo",
+  "t": "Escudo!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "só a resposta certa o parte",
+  "t": "Só a resposta certa o parte.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a peça que vem a seguir está a brilhar",
+  "t": "A peça que vem a seguir está a brilhar!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mostra me",
+  "t": "Mostra-me",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "continuas onde ficaste e eu ajudo te",
+  "t": "Continuas onde ficaste, e eu ajudo-te.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "continuas onde ficaste",
+  "t": "Continuas onde ficaste.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "este é difícil",
+  "t": "Este é difícil.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "eu ajudo te",
+  "t": "Eu ajudo-te!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "desta vez eu ajudo te",
+  "t": "Desta vez eu ajudo-te!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "toca aqui",
+  "t": "Toca aqui!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que comunidade junta os nove países que falam português ?",
+  "t": "Que comunidade junta os nove países que falam português?",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "até que idade és criança na convenção dos direitos da criança ?",
+  "t": "Até que idade és criança, na Convenção dos Direitos da Criança?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a heroína vivia feliz com a mãe e o pai",
+  "t": "A heroína vivia feliz com a mãe e o pai.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a heroína treinou cresceu e voltou para lutar",
+  "t": "A heroína treinou, cresceu e voltou para lutar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a campeã",
+  "t": "A campeã.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e tudo começou aqui uma rapariga de nível um e uma promessa",
+  "t": "E tudo começou aqui: uma rapariga de nível um, e uma promessa.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "anda com dáblio á ésse dê ou com as setas",
+  "t": "Anda com dáblio, á, ésse, dê ou com as setas.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "arrasta com o botão direito do rato ou usa z e x para olhares à volta",
+  "t": "Arrasta com o botão direito do rato, ou usa Z e X, para olhares à volta.",
+  "como": "falta",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ataca com o rato ou com j",
+  "t": "Ataca com o rato ou com J.",
+  "como": "falta",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "outra vez no ar e saltas mais alto",
+  "t": "Outra vez no ar, e saltas mais alto.",
+  "como": "salta 1",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "esquiva com shift ou k",
+  "t": "Esquiva com Shift ou K.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "poderes um dois e três",
+  "t": "Poderes: um, dois e três.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "poção q",
+  "t": "Poção: Q.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "poção especial e",
+  "t": "Poção especial: E.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "comer f",
+  "t": "Comer: F.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "beber g",
+  "t": "Beber: G.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trocar de arma r",
+  "t": "Trocar de arma: R.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mochila m",
+  "t": "Mochila: M.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mapa v",
+  "t": "Mapa: V.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pausa p",
+  "t": "Pausa: P.",
+  "como": "inteira",
+  "onde": "carta Como se joga",
+  "n": 1
+ }
+]

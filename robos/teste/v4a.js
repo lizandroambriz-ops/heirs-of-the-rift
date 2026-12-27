@@ -1,0 +1,15 @@
+// Fotografias: dragão, elementos, mochila, pergunta dos elementos
+const abre = require('./nav.js'); const [, , LG = '390', AL = '760', PRE = 'n4'] = process.argv;
+(async () => {
+  const { p, erros, fim } = await abre({ w: +LG, h: +AL, toque: true, dpr: 1.5 }); const f = async n => { await p.waitForTimeout(50); await p.screenshot({ path: `/tmp/${PRE}_${n}.png` }); };
+  await p.evaluate(() => { window.requestAnimationFrame = () => 0; window.fatia = s => { for (let i = 0; i < s * 60; i++) avanca(1 / 60); pinta1(1 / 60); }; window.cmd2 = null; const c0 = comando; comando = () => window.cmd2 || c0();
+    J.feitos = { chegada: 1, treino: 1, regresso1: 1, arena: 1, escama: 1 }; J.nivel = 2500; J.fechadas = 1; J.ines = 1; J.espada = { ...ESPADA_DO_PAI, nivel: 40 }; J.armas = ['espada', 'pistola', 'machado']; J.poderes = ['terra', 'escudo', 'clone', 'tempo', 'sopro', 'dragao']; J.grau = { terra: 1, escudo: 2, clone: 1, tempo: 3, sopro: 1, dragao: 1 }; J.equip = ['terra', 'dragao', 'sopro']; J.moedas = 77; J.andar = 5; for (const k of ['poder']) J.dicas[k] = 1; vaiVila(); fatia(1.5); });
+  await p.evaluate(() => { cartaMochila(() => {}); document.querySelector('#moc [data-c="terra"]').click(); }); await f('mochila');
+  await p.evaluate(() => { fecha(); M.parado = null; cartaFenda(1); }); await f('fenda'); await p.evaluate(() => { document.querySelector('#cartao .bt').click(); }); await f('pergunta'); await p.evaluate(() => { document.querySelector('#cartao .elOps [data-e="fogo"]').click(); }); await f('resposta');
+  await p.evaluate(() => { document.querySelectorAll('#cartao .bt')[0].click(); }); await p.evaluate(() => { calaDica(); const g2 = M.grupos.find(q => q.tipo === 'misto') || M.grupos[1]; M.luis.x = g2.x - 90; M.luis.y = g2.y + 40; cam.x = M.luis.x; cam.y = M.luis.y; fatia(0.6); }); await f('gelo');
+  await p.evaluate(() => { J.corD = 'fogo'; usaPoder(1); fatia(0.35); }); await f('vira'); await p.evaluate(() => { window.cmd2 = { x: 0, y: 0, ataca: true }; fatia(0.45); }); await f('garra'); await p.evaluate(() => { window.cmd2 = null; M.luis.golpe = null; for (const m of M.monstros) if (dist(m, M.luis) < 500) { m.vida = m.vidaMax *= 6; } usaPoder(0); fatia(0.5); }); await f('sopro');
+  await p.evaluate(() => { fatia(1); usaPoder(2); fatia(0.34); }); await f('mergulho'); await p.evaluate(() => { fatia(0.36); }); await f('mergulho2'); await p.evaluate(() => { usaPoder(1); fatia(0.12); }); await f('rugido');
+  for (const el of ['terra', 'agua', 'raio', 'luz']) { await p.evaluate(el2 => { M.luis.corD = el2; M.luis.dragao = 9; M.luis.vida = 100; fatia(0.3); }, el); await f('cor_' + el); }
+  await p.evaluate(() => { vaiMultidao(1, false, () => {}); pausado = false; Q.peso *= 0.45; for (let t = 0; t < 12 * 60 && !Q.fim; t++) { const p2 = Q.portas.find(q => !q.foi); if (p2) { const v = p2.ops.map(o => o.f(Q.P)), k = v.indexOf(Math.max(...v)); V9.alvo = -1 + (2 * k + 1) / p2.ops.length; } avanca(1 / 60); } poderM(1); for (let t = 0; t < 40; t++) avanca(1 / 60); pinta1(1 / 60); }); await f('multi');
+  console.log('erros', erros); await fim();
+})();

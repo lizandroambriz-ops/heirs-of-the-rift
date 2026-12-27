@@ -1,0 +1,29 @@
+{
+ "id": 9, "nome": "Kévin", "idade": 8,
+ "voltava_amanha": 2,
+ "melhor_momento": "(1/16) a luta com o boneco de pau: bati, venci o chefe e a espada acendeu-se; foi a única parte em que quis mesmo continuar",
+ "pior_momento": "(2/04 e 2/05) o quadro da Bia outra vez, com peças pequenas, e depois outro puzzle igual com a cena de noite; desisti e saí",
+ "gostei": ["bater no boneco e ver o chefe a cair (1/15 a 1/16)", "o Hello e a Bia a falar inglês, percebi logo (1/07 a 1/13)", "a Mira a falar em inglês e eu acertei (1/13)"],
+ "aborreceu": ["o quadro da Ferreira, peças pequenas e eu sem paciência (1/05)", "a escola com letras pequenas e nada que eu percebesse (1/09)", "o mesmo puzzle a voltar depois de eu desistir (2/04 a 2/05)"],
+ "nao_percebi": ["o redemoinho branco e cor de rosa, não sabia onde estava (2/03)", "o Lógica +3 que apareceu sem eu saber porquê (2/03)", "a memória com oito cartas, não consegui guardar onde estava cada uma (1/10)"],
+ "tres_desejos": ["puzzles com menos peças, ou então um botão para saltar sem ficar preso", "mais luta e menos ler", "uma luta logo no princípio e explicar em duas palavras o que fazer"],
+ "aprendi": ["hello quer dizer olá", "depois de domingo vem segunda-feira", "somar 9 mais 5 contando as bolinhas"],
+ "perguntas": {"matematica": "fáceis", "ingles": "boas", "cultura": "difíceis", "logica": "difíceis"},
+ "perguntas_seguidas": 3,
+ "luta": "boa", "falas": "poucas", "menus": "poucos",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/05", "o_que": "puzzle de peças pequenas e pouco contraste; a criança desiste ou arrasta às cegas", "gravidade": 2, "ideia": "menos peças no começo, peças maiores, e pôr a imagem de referência com mais destaque"},
+     {"ecra": "1/09", "o_que": "menu da escola com letra pequena e texto em duas colunas que não se lê em movimento", "gravidade": 2, "ideia": "texto maior e uma frase só, com o que a construção faz"},
+     {"ecra": "1/10", "o_que": "memória com oito cartas e sem contador de pares; só se vê o ponto de interrogação", "gravidade": 2, "ideia": "começar com quatro cartas e mostrar quantos pares faltam"},
+     {"ecra": "2/03", "o_que": "fundo em redemoinho que tapa o sítio onde estou; o aviso Lógica mais 3 é pequeno e canto", "gravidade": 2, "ideia": "um fundo mais calmo nos ecrãs de texto e o ganho de pontos com ícone maior"},
+     {"ecra": "2/04", "o_que": "o enigma desistido volta logo no ecrã seguinte, em vez de ficar fora por um tempo", "gravidade": 3, "ideia": "depois de desistir, deixar a criança seguir para a luta e voltar ao enigma mais tarde"}
+   ],
+   "mudancas": [
+     "Deixar a luta e o boneco que bate chegar mais cedo: é o que a criança quer e foi o único momento em que ficou presa (1/15 a 1/16)",
+     "Acabar com a repetição dos puzzles e com a volta ao mesmo enigma logo a seguir: foi o que a fez largar o jogo (2/04 a 2/06)",
+     "Textos curtos e letras grandes nos ecrãs de escola e de memória: a criança salta o que não lê e não aprende com isso (1/09, 1/10)"
+   ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 18, "nome": "Lara", "idade": 11,
+ "voltava_amanha": 6,
+ "melhor_momento": "(2/08) o meu dragao roxo abriu as asas e cresceu comigo, fiquei contente",
+ "pior_momento": "(2/12) outra vez os canos, ja vi este e so rodo peças",
+ "gostei": [
+  "(1/04) um dragao vermelho com um menino em cima, quero ver o que faz",
+  "(1/15) ganhei o chefe da academia, quero mais",
+  "(2/07) a bandeira de Timor-Leste, sei logo, e facil",
+  "(2/08) o dragao roxo abriu as asas"
+ ],
+ "aborreceu": [
+  "(2/12) os canos outra vez, ja vi este, nao tenho vontade de o fazer",
+  "(2/13) o quebra-cabeças e tudo escuro, as peças sao quase iguais",
+  "(2/04) as setas sao pequenas e nao sei quantas casas o dragao anda"
+ ],
+ "nao_percebi": [
+  "(2/02) o nivel 68 e as cartas, nao percebo como subi tanto",
+  "(2/06) nao vejo bem a barba do detetive, nao tenho a certeza da resposta",
+  "(1/05) o quadro da ferreira, nao sei se tenho de pôr todas as peças"
+ ],
+ "tres_desejos": [
+  "mais tipos de puzzle diferentes, sem repetir canos e pecas seguidas",
+  "letras e figuras maiores, com contraste, para ver as pistas",
+  "um mapa ou lista de onde estou e o que falta fazer"
+ ],
+ "aprendi": [],
+ "perguntas": {"matematica": "fáceis", "ingles": "fáceis", "cultura": "fáceis", "logica": "boas"},
+ "perguntas_seguidas": 5,
+ "luta": "pouca", "falas": "boas", "menus": "bons",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "2/04", "o_que": "setas pequenas no tabuleiro do dragao, sem numero de casas, dificil de ler a primeira vez", "gravidade": 2, "ideia": "setas maiores e uma legenda com o numero de passos"},
+     {"ecra": "2/06", "o_que": "figuras pequenas no puzzle do detetive, a barba quase nao se ve e a pista fica tapada pelo dragao", "gravidade": 2, "ideia": "retrato maior e pista fora da zona do dragao"},
+     {"ecra": "2/13", "o_que": "quebra-cabeças escuro, pecas quase iguais, pouco contraste", "gravidade": 2, "ideia": "mais contraste e pecas com cor ou forma mais distinta"},
+     {"ecra": "2/02", "o_que": "nivel 68 no canto sem explicacao, o jogo sobe de nivel sem mostrar porque", "gravidade": 2, "ideia": "uma linha a dizer o que fez subir o nivel"}
+   ],
+   "mudancas": [
+     "1. Variar os enigmas: a Lara aguenta bem as perguntas mas os canos e os quebra-cabeças repetidos fazem-na largar. Mais tipos diferentes prendem mais e mantêm a curiosidade.",
+     "2. Tornar as pistas legiveis: setas, barbas e pecas pequenas obrigam a adivinhar, e quem adivinha deixa de aprender. Maior contraste e tamanho dão a resposta a quem olha com atencao.",
+     "3. Explicar o progresso: nivel 68 aparece sem razao. Uma curiosa quer perceber o caminho, e so assim o nivel vira motivo para continuar em vez de ruido."
+   ]
+ }
+}

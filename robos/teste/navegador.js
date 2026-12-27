@@ -1,0 +1,5 @@
+// Onde estão as ferramentas (Playwright, Chrome, three, as letras...), nesta máquina ou noutra qualquer. Instalam-se com: npm install
+const fs = require('fs'), path = require('path'), AQUI = path.join(__dirname, '../../node_modules'), OUTRAS = ['/opt/npm-tools/node_modules', '/home/claude/work/libs/node_modules', '/home/claude/.npm-global/lib/node_modules'];
+const onde = nome => [AQUI, ...OUTRAS].find(d => fs.existsSync(path.join(d, nome))), acha = nome => { const d = onde(nome); if (!d) throw new Error(`Falta «${nome}». Instala com: npm install`); return require(path.join(d, nome)); };
+const CHROME = process.env.CHROME || ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', 'C:/Program Files/Google/Chrome/Application/chrome.exe'].find(f => fs.existsSync(f));
+module.exports = { get chromium() { return acha('playwright').chromium; }, CHROME, acha, /* a pasta onde estão o three e as letras, que os testes servem sem ir à internet */ LIB: onde('three') || AQUI, SITE: path.join(__dirname, '../../site') };

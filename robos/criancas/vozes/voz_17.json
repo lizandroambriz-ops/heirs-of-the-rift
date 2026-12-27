@@ -1,0 +1,29 @@
+{
+ "id": 17, "nome": "Nelson", "idade": 11,
+ "voltava_amanha": 6,
+ "melhor_momento": "(1/15) ganhei o chefe da academia e subi para o nivel 6, senti-me forte; e (2/12) venci a Mestra Aurora e os numeros a saltar sao fixes",
+ "pior_momento": "(2/07) carreguei em atacar e abriu um mercado cheio de texto e moedas, nao percebi nada e perdi tempo",
+ "gostei": ["bater nos bonecos e ver os numeros a saltar", "o dragao roxo a lutar ao meu lado", "subir de nivel depressa"],
+ "aborreceu": ["(1/03) a historia e so ler, chata, quero lutar", "(1/05) o puzzle das pecas pequenas, arrastar no telemovel e chato", "(1/10) a memoria com cartas viradas, lenta", "(2/05) o que desapareceu, nem vi a coisa antes"],
+ "nao_percebi": ["(2/09) o N 1:10 vermelho, nao sei o que e", "(2/04) o mapa de Africa sem nomes nos paises, nem sei onde e a Namibia", "(2/03) a palavra com silabas, a imagem parece uma coisa castanha e nao percebi bem o que era"],
+ "tres_desejos": ["menos texto e mais luta, sem ler tanto", "carregar em atacar nao abrir o mercado", "nomes grandes no mapa e uma explicacao do que e o N vermelho"],
+ "aprendi": ["hello quer dizer ola e my name is quer dizer chamo-me"],
+ "perguntas": {"matematica": "faceis", "ingles": "boas", "cultura": "dificeis", "logica": "dificeis"},
+ "perguntas_seguidas": 3,
+ "luta": "boa", "falas": "muitas", "menus": "muitos",
+ "espada_apaga": "tarde",
+ "adulto": {
+   "problemas": [
+     {"ecra": "2/04", "o_que": "mapa de Africa com os paises sem nome, so uma etiqueta no topo", "gravidade": 3, "ideia": "mostrar o nome do pais quando se toca, ou etiquetas no mapa"},
+     {"ecra": "2/05", "o_que": "pergunta do que desapareceu: a imagem mostra o que sobrou, nao o que faltava", "gravidade": 3, "ideia": "mostrar as figuras antes e tapa-las, ou fazer outra pergunta"},
+     {"ecra": "2/07", "o_que": "carregar em Atacar abriu o Mercado (repetiu em 2/10) sem nenhum aviso", "gravidade": 2, "ideia": "o botao de luta fica so para lutar; o mercado so abre a pedido"},
+     {"ecra": "2/09", "o_que": "rotulo vermelho N 1:10 sem explicacao", "gravidade": 2, "ideia": "uma palavra clara, por exemplo Noite em 1:10"},
+     {"ecra": "1/05", "o_que": "pecas de puzzle pequenas e com pouco contraste", "gravidade": 2, "ideia": "pecas maiores e a zona de chegada marcada"}
+   ],
+   "mudancas": [
+     "1. Menos texto antes da luta: a historia e as perguntas de leitura sao o que mais o faz parar; quer bater ja e so le por obrigacao",
+     "2. O botao de luta nao pode abrir menus: o que o prende e bater e subir de nivel, e o mercado com contas tira-o da luta",
+     "3. Nomes e pistas claras no mapa e nos rotulos: ele adivinha em vez de perceber, e assim nao aprende geografia nem o que sao as coisas"
+   ]
+ }
+}

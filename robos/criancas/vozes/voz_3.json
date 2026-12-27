@@ -1,0 +1,30 @@
+{
+ "id": 3, "nome": "Tomás", "idade": 6,
+ "voltava_amanha": 4,
+ "melhor_momento": "(2/07) a espada acendeu e a luta ficou a sério, bati no bicho e subi de nível (2/08 e 2/11)",
+ "pior_momento": "(2/12) quarenta menos doze é grande demais, chutei, caí no 4 vezes 2 (2/13) e perdi metade da força",
+ "gostei": ["A espada a brilhar e a bater nos bichos (2/07)", "Os bonecos com a espada grande e as moedas do inimigo dourado (2/10)", "Quando acertei as cenouras, eram quatro e fui logo (1/07)"],
+ "aborreceu": ["Muita história para ler, saltei tudo logo no princípio (1/03)", "Os quadros e quebra-cabeças onde não sei o que fazer, desisti do quadro (1/05 e 1/06)", "Contas grandes, nove mais seis e quarenta menos doze, perdi vida (1/14 e 2/12)", "Palavras de inglês compridas, não consigo ler coelho (2/04)"],
+ "nao_percebi": ["Porque é que a espada se apaga (2/03)", "Os círculos vermelhos no chão, não sei se me batem (2/09)", "Para onde vão as setas amarelas (1/06)"],
+ "tres_desejos": ["Poder escrever o meu nome, a Tomás do padeiro tem o meu nome", "Menos texto e mais figuras para ver o que se passa", "Lutar mais e ler menos"],
+ "aprendi": [],
+ "perguntas": {"matematica": "difíceis", "ingles": "difíceis", "cultura": "difíceis", "logica": "boas"},
+ "perguntas_seguidas": 3,
+ "luta": "boa", "falas": "poucas", "menus": "bons",
+ "espada_apaga": "cedo",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/03", "o_que": "texto da história em letra pequena sobre fundo escuro, a criança salta tudo", "gravidade": 2, "ideia": "ler em voz alta e cortar para frases de poucas palavras"},
+     {"ecra": "1/05", "o_que": "quadro de peças pequenas sem dizer como encaixar; a criança não percebe e desiste", "gravidade": 2, "ideia": "uma frase com exemplo de encaixe antes de começar"},
+     {"ecra": "1/14", "o_que": "soma de 9 mais 6 com bolinhas pequenas e números grandes ao lado, demasiado para 6 anos", "gravidade": 1, "ideia": "somas até 10 primeiro, depois até 20"},
+     {"ecra": "2/03", "o_que": "aviso A espada apagou-se grande mas sem dizer porquê nem o que fazer", "gravidade": 2, "ideia": "ícone e frase curta com o motivo e o passo seguinte"},
+     {"ecra": "2/09", "o_que": "anéis vermelhos no chão sem legenda do que fazem ao boneco", "gravidade": 2, "ideia": "pintar a zona de perigo e escrever evita a dúvida"},
+     {"ecra": "2/12", "o_que": "subtração 40 menos 12 com números em cristais pequenos, não há ajuda visível", "gravidade": 2, "ideia": "usar dica visível ou números até 10 nesta fase"}
+   ],
+   "mudancas": [
+     "Enigmas sem opções com uma frase do que fazer e um exemplo, porque ela desiste quando não percebe a regra (1/05, 2/09): é o que mais a faria aprender sem largar o jogo",
+     "Menos texto e mais voz: a história lida em voz alta e frases de poucas palavras, porque salta tudo e não lê bem (1/03, 2/04): aprende inglês e português sem ter de ler",
+     "Contas por degraus de idade: somas até 10 antes de 20 e subtração simples antes de 40 menos 12, porque ao errar cai e perde metade da força (2/12, 2/13): errar custa demasiado para quem chuta"
+   ]
+ }
+}

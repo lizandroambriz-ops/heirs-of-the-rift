@@ -1,0 +1,13 @@
+@1i-licoes.js
+O pão	Bread
+O leite	Milk
+O queijo	Cheese
+O ovo	An egg
+A laranja	An orange
+A mandioca	Cassava
+Gritar	Shouting
+@tres/bichos.js
+Bandido com escudo	Bandit with a shield
+@tres/bichos2.js
+Armadura Vazia	Empty Armour
+Espião	Spy

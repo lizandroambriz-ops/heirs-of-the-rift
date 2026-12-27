@@ -1,0 +1,9 @@
+node_modules/
+fotos/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+idioma/textos_agora.json
+# a cópia das notas que vai com o artefacto: node oficina.cjs
+site/oficina/

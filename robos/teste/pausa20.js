@@ -1,0 +1,24 @@
+// Pausa mesmo a seguir a uma vitória: a história tem de esperar pela pausa, e o jogo tem de continuar depois dela. Uso: node pausa20.js
+const abre = require('./nav.js');
+(async () => {
+  const { p, erros, fim } = await abre({ w: 390, h: 760, dpr: 1 }); await p.evaluate(() => RITMO3.mudaRitmo(false)); /* aqui vê-se a história com as conversas completas */ let maus = 0; const diz = (ok, t) => { console.log((ok ? 'ok    ' : 'FALHA ') + t); if (!ok) maus++; };
+  const toca = t => p.evaluate(tt => { const b = [...document.querySelectorAll('#cartao .botoes button')].find(q => q.textContent.trim() === tt); if (!b) return false; b.click(); return true; }, t);
+  const ver = () => p.evaluate(() => ({ apresenta: !!apresenta, pausado, parado: M && M.parado, conversa: !!conversa, enigma: !!enigma, carta: !$('fundo').hidden && $('cTitulo').textContent.replace(/\u2060/g, ''), estado }));
+  const passaFala = () => p.evaluate(() => { let n = 0; while (conversa && n++ < 60) { conversa.n = 999; proximaFala(); } });
+  const espera = async (f, ms) => { for (let k = 0; k < ms / 100; k++) { const v = await ver(); if (f(v)) return v; await p.waitForTimeout(100); } return ver(); };
+  const comeca = fn => p.evaluate(f => { fecha(); conversa = null; $('dialogo').hidden = true; enigma = null; $('enigma').hidden = true; duelo = null; pausado = false; J = novoLuis(); J.nome = 'Zé'; J.heroi = { p: 0, c: 0, f: '' }; J.feitos.chegada = 1; J.feitos.porCapitulos = 1; J.espada = { ...ESPADA_DO_PAI }; eval('(' + f + ')')(); }, String(fn));
+
+  for (const caminho of ['Mochila', 'Continuar', 'Os meus níveis']) {
+    await comeca(() => { J.vila.nome = ''; vaiVila(); }); await espera(v => v.estado === 'jogo' && !v.parado && !v.conversa, 4000);
+    await p.evaluate(() => { const m = M.monstros.find(q => q.treino); m.cd = 99; fereBicho(m, 99, { dx: 1, dy: 0 }); }); await p.waitForTimeout(250); await p.evaluate(() => cartaPausa()); let v = await ver(); diz(v.carta === 'Pausa', `treino, ${caminho}: a pausa abre`);
+    await p.waitForTimeout(1500); v = await ver(); diz(!v.conversa && v.carta === 'Pausa', `treino, ${caminho}: a história espera pela pausa`);
+    await toca(caminho); await p.waitForTimeout(1200); v = await ver(); if (caminho !== 'Continuar') { diz(!v.conversa && !!v.carta, `treino, ${caminho}: e espera também por este cartão (${v.carta})`); await p.evaluate(() => { const l = [...document.querySelectorAll('#cartao .botoes button')]; l[0].click(); }); }
+    v = await espera(q => q.conversa, 3000); diz(v.conversa && !v.pausado, `treino, ${caminho}: depois, a história continua`); await passaFala(); v = await espera(q => q.carta, 1500); diz(v.carta === 'Como se chama a aldeia?', `treino, ${caminho}: pede o nome da aldeia`);
+    await p.evaluate(() => { $('cNome').value = 'Mulemba'; }); await toca('É este nome!'); v = await espera(q => q.conversa, 3500); diz(v.conversa && !v.pausado, `treino, ${caminho}: o Guarda fala da muralha`); await passaFala(); await p.waitForTimeout(700); diz(await p.evaluate(() => !!(window.CENA3 && CENA3.CENA.on)), `treino, ${caminho}: a muralha cresce`); await p.evaluate(() => { CENA3.saltaCena(); }); v = await espera(q => q.conversa, 3500); diz(v.conversa && !v.pausado && await p.evaluate(() => J.obras.muralha === 1), `treino, ${caminho}: e segue para o enigma`); await passaFala(); v = await espera(q => q.enigma, 1500); diz(v.enigma, `treino, ${caminho}: o enigma abre`);
+  }
+  // O fim do cerco
+  await comeca(() => { J.fechadas = CORACAO; J.vila.nome = 'Mulemba'; J.vila.aberta = 1; J.fim = true; J.sangue = 'meio'; J.cela = 'livres'; for (const k of ['treino', 'vila4', 'visita_avo', 'visita_menina', 'visita_padeiro', 'sombra', 'aca', 'azrakh', 'escama', 'regresso1', 'arena', 'convite', 'noite', 'rapto', 'regresso3', 'salva', 'regresso4', 'pais', 'regresso6', 'regresso7']) J.feitos[k] = 1; J.torneio = 3; J.dragao = 'Faísca'; vaiVila(); fecha(); conversa = null; $('dialogo').hidden = true; M.parado = null; });
+  await p.waitForTimeout(300); await p.evaluate(() => { fecha(); conversa = null; $('dialogo').hidden = true; M.parado = null; REACOES_V.cercoFim ? REACOES_V.cercoFim({ salvos: 3, total: 5 }) : (REACOES.cercoFim || REACOES_N.cercoFim)({ salvos: 3, total: 5 }); cartaPausa(); });
+  let v = await ver(); if (v.carta !== 'Pausa') console.log(JSON.stringify(v)); diz(v.carta === 'Pausa', 'cerco: a pausa abre'); await p.waitForTimeout(1500); v = await ver(); diz(!v.conversa, 'cerco: a história espera'); await toca('Mochila'); await p.waitForTimeout(700); await toca('Pronto'); v = await espera(q => q.conversa, 3000); diz(v.conversa && !v.pausado, 'cerco: a história continua'); await passaFala(); await p.waitForTimeout(600); v = await ver(); diz(!v.pausado, 'cerco: a aldeia continua a andar');
+  console.log('erros', erros.slice(0, 3), '| problemas', maus); await fim(); if (maus || erros.length) process.exitCode = 1;
+})();

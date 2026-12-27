@@ -1,0 +1,46 @@
+{
+ "id": 16, "nome": "Joana", "idade": 10,
+ "voltava_amanha": 5,
+ "melhor_momento": "(2/09) o dragao vermelho a cuspir fogo, a bater com as garras. Ganhei ao vigia antes e isto era a luta a serio",
+ "pior_momento": "(2/12) o mapa de Angola: muitas provincias, nomes pequenos e pecas para arrastar. Desisti de pensar",
+ "gostei": [
+   "As personagens e a historia da Joana, que sou eu",
+   "As perguntas de ingles, o Hello e o night foram faceis",
+   "A luta contra o chefe, subir de nivel e ganhar moedas"
+ ],
+ "aborreceu": [
+   "(2/12) mapa de Angola, arrastar tudo com nomes pequenos",
+   "(2/13) canos, pecas pequenas e nao se ve para onde vai a agua",
+   "(1/09) menu da escola, muito texto e nao percebo o depois"
+ ],
+ "nao_percebi": [
+   "(2/03) quem e o espiao: a pista do amarelo e nenhum boneco e amarelo",
+   "(2/02) mensagem em codigo: so percebi que tinha de voltar uma letra para tras",
+   "(1/15) os botoes da luta sem texto, bota, seta e relogio"
+ ],
+ "tres_desejos": [
+   "Deixar-me escrever o meu nome e ouvi-lo na historia",
+   "Menos perguntas seguidas, meter uma luta entre elas",
+   "Uma frase curta a dizer o que faz cada botao"
+ ],
+ "aprendi": [
+   "Pouco. Confirmei o que ja sabia: dias da semana depois de quinta, night e noite"
+ ],
+ "perguntas": {"matematica": "boas", "ingles": "fáceis", "cultura": "difíceis", "logica": "boas"},
+ "perguntas_seguidas": 5,
+ "luta": "boa", "falas": "boas", "menus": "muitos", "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "2/03", "o_que": "pista em ingles sem traducao, 'o homem de amarelo', e nenhum boneco e amarelo; restam tres bonecos quase iguais", "gravidade": 3, "ideia": "por a pista em portugues e a cor certa na imagem; uma so resposta possivel"},
+     {"ecra": "2/12", "o_que": "mapa de Angola com 18 pecas e nomes minusculos (Cabinda, Zaire, Luanda) sem ajuda visual", "gravidade": 2, "ideia": "menos pecas por puzzle, nomes maiores, a peca certa a brilhar quando se pega nela"},
+     {"ecra": "2/13", "o_que": "canos pequenos, torneira e fonte nos cantos, sem sinal de sentido da agua", "gravidade": 2, "ideia": "mostrar a agua a correr na primeira peca e um tamanho de tabuleiro maior"},
+     {"ecra": "1/09", "o_que": "menu da escola com bloco de texto longo ('Agora / Depois / Cada jogo da as moedas normais')", "gravidade": 2, "ideia": "uma frase e um botao, tirar a coluna do meio"},
+     {"ecra": "1/15", "o_que": "botoes da luta so com icone (bota, seta, relogio), sem rotulo", "gravidade": 2, "ideia": "rotulo curto por baixo de cada botao, pelo menos na primeira vez"}
+   ],
+   "mudancas": [
+     "Rotulos curtos nos botoes de luta (saltar, atacar, parar o tempo): e a parte que mais a prende e onde ela perde mais tempo a adivinhar o que cada icone faz",
+     "Intercalar uma luta entre enigmas seguidos: ao quinto enigma seguido ela quer bater, e e ai que deixa de aprender",
+     "Deixar escrever o nome e usar esse nome nas frases da historia: e o que mais gosta (as personagens) e torna a leitura mais pessoal"
+   ]
+ }
+}

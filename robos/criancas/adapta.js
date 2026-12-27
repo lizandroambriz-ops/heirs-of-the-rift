@@ -1,0 +1,2 @@
+/* Experiência: e se as perguntas seguissem a idade (dita no princípio) e o que a criança acerta? Só muda a dificuldade; o resto fica igual */
+(() => { const E = window.EST9 = {}; for (const h of ['matematica', 'ingles', 'cultura', 'logica']) E[h] = PERFIL.idade; const a0 = acertou, f0 = afina; acertou = (h, x, y) => { E[h || 'logica'] += 0.12; a0(h, x, y); }; afina = (h, c) => { if (!c) E[h] -= 0.45; f0(h, c); }; CRI.idadeE = (q, h) => CRI.idadeDe(h); CRI.idadeDe = h => Math.max(4.4, E[h] - 1.05 + (Math.random() - 0.5) * 0.7); })();

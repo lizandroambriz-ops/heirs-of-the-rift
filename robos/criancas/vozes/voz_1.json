@@ -1,0 +1,46 @@
+{
+ "id": 1, "nome": "Zeca", "idade": 5,
+ "voltava_amanha": 4,
+ "melhor_momento": "(2/07) Acendeu a espada outra vez! Ja tenho forca e vou ao cogumelo roxo",
+ "pior_momento": "(2/11) Caio outra vez em cima de uns espinhos castanhos e o nivel desce para 7",
+ "gostei": [
+  "(1/01) O dragao vermelho a voar, com o menino la em cima",
+  "(1/04) A luta na aldeia: a espada grande e a luz, e os bonecos batem sozinhos",
+  "(2/10) Levantei-me e subi para nivel 8"
+ ],
+ "aborreceu": [
+  "(1/05) O puzzle das casinhas, chato, quero lutar",
+  "(1/10 a 1/12) A mesma pergunta do Hello outra vez, ja errei e fico chateado",
+  "(2/05) A capital de Mocambique, nao sei nada disso",
+  "(2/09 a 2/12) Caio muito e fico com vida a zero"
+ ],
+ "nao_percebi": [
+  "(2/04) A espada apagou-se e nao sei porque",
+  "(1/03) A historia, letras grandes que nao leio",
+  "(2/13) 18 mais 15, so conto ate 10"
+ ],
+ "tres_desejos": [
+  "Mais luta e menos perguntas, sobretudo as que nao leio",
+  "Uma voz a dizer as perguntas e as letras, para eu nao ter de ler",
+  "Que eu nao caisse tanto nos espinhos e nos monstros verdes"
+ ],
+ "aprendi": ["quase nada; hello quer dizer ola, mas isso ja sabia"],
+ "perguntas": {"matematica": "difíceis", "ingles": "difíceis", "cultura": "difíceis", "logica": "não vi"},
+ "perguntas_seguidas": 3,
+ "luta": "boa", "falas": "muitas", "menus": "muitos",
+ "espada_apaga": "cedo",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/02", "o_que": "O campo do nome tem Luís em cinzento como se fosse para escrever; o titulo Quem es tu? e as etiquetas sao letras pequenas", "gravidade": 1, "ideia": "Um botao Deixar como esta, ou ícone de boneco em vez de campo de texto"},
+     {"ecra": "1/03", "o_que": "Texto da historia em letra pequena num bloco escuro sobre um fundo escuro; a criança não lê e não há figura a explicar", "gravidade": 2, "ideia": "Voz a ler a frase e um desenho grande que mostre o Zeca e a mãe e o pai"},
+     {"ecra": "1/10", "o_que": "A pergunta Hello repete-se com as opções baralhadas e o feedback não diz qual era a certa", "gravidade": 3, "ideia": "Mostrar a resposta certa a verde e não voltar a pôr a mesma pergunta logo a seguir"},
+     {"ecra": "2/04", "o_que": "A frase A espada apagou-se e Faltam 5 selos aparecem em letra pequena e azul sobre o cenário verde-azul, quase sem leitura", "gravidade": 3, "ideia": "Ícone de espada apagada e uma frase curta em letra grande, com voz"},
+     {"ecra": "2/11", "o_que": "Os espinhos castanhos quase se confundem com a erva e o boneco cai nelas sem aviso", "gravidade": 2, "ideia": "Espinhos em cor de perigo, com contorno, e um aviso antes do passo"}
+   ],
+   "mudancas": [
+     "Voz a ler as perguntas e os textos, porque a criança de 5 anos não lê; sem isto o jogo fica só para adivinhar e ela desiste",
+     "Perguntas com figuras para quem não lê, e menos perguntas seguidas antes de deixar lutar; o Hello repetido quebra o ritmo e aborrece",
+     "Quedas e espada apagada com aviso claro e menos frequentes, para o jeito acao não perder a vontade de lutar"
+   ]
+ }
+}

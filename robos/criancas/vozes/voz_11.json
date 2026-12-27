@@ -1,0 +1,30 @@
+{
+ "id": 11, "nome": "Paulo", "idade": 8,
+ "voltava_amanha": 6,
+ "melhor_momento": "(2/09) A pirâmide: vi que a pedra dourada era quatro mais sete, carreguei no onze e acertei. (1/06) As bananas, quatro, fácil.",
+ "pior_momento": "(2/02 e 2/04) A mensagem em código: letras pequenas e muitas, não percebi logo o que fazer. Desisti duas vezes.",
+ "gostei": ["As contas e a pirâmide, aí é só fazer as somas e ganho", "Os cartões de luta, a Onda Gelada e o Virar Dragão, quero ser dragão (2/07 e 2/12)", "Subir de nível, cheguei ao 48 e ao 51, números altos"],
+ "aborreceu": ["(2/02 e 2/04) A mensagem em código, demora e não sei por onde começar", "(2/06) O mapa de Angola, os nomes são pequenos e tapam-se uns aos outros", "(1/05) Muitas peças do quadro para montar sem saber onde vão"],
+ "nao_percebi": ["(2/02) O que é uma casa para trás na mensagem em código", "(2/13) As setas do plano do dragão, são pequenas e não percebi logo o que fazer", "(1/08) A quem é que se responde, só há figuras e não há nome"],
+ "tres_desejos": ["Que as peças e os mapas tivessem o sítio certo mostrado, com a sombra onde vai cada uma", "Mais jogo e menos enigmas seguidos, quero lutar mais vezes", "Ganhar mais coisas quando acerto, para ter números altos"],
+ "aprendi": ["Somas simples (7+2 e 4+7) e o que é um intruso num grupo", "Hello quer dizer Olá, e Thank you é obrigada"],
+ "perguntas": {"matematica": "boas", "ingles": "difíceis", "cultura": "não vi", "logica": "boas"},
+ "perguntas_seguidas": 4,
+ "luta": "boa", "falas": "boas", "menus": "muitos",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/05", "o_que": "Peças de puzzle pequenas e sem sombra do sítio onde vão, ficam dúvidas", "gravidade": 2, "ideia": "Mostrar o contorno ou a sombra da peça no sítio certo, ou começar com menos peças"},
+     {"ecra": "1/08", "o_que": "Pergunta sobre quem faz o pão com só figuras e sem nomes por baixo", "gravidade": 2, "ideia": "Pôr o nome por baixo de cada figura"},
+     {"ecra": "2/02", "o_que": "Mensagem em código com letras pequenas e a instrução é longa; não se percebe o primeiro passo", "gravidade": 3, "ideia": "Mostrar um exemplo feito com a primeira letra e uma seta, e dar uma dica visível logo"},
+     {"ecra": "2/06", "o_que": "Nomes das províncias pequenos e tapados uns pelos outros (Cuanza Norte, Cuando Cubango, Luanda, Icolo e Bengo)", "gravidade": 3, "ideia": "Aumentar o mapa ou pôr etiquetas com linha para fora do mapa"},
+     {"ecra": "2/08", "o_que": "Canos cinzentos em fundo roxo, pouco contraste; é difícil ver onde a água passa", "gravidade": 2, "ideia": "Dar mais contraste e mostrar o caminho da água a azul"},
+     {"ecra": "2/13", "o_que": "Setas do plano pequenas no fundo da tela e grelha com muitos quadrados", "gravidade": 2, "ideia": "Setas maiores e uma linha a mostrar o caminho quando se carrega em Vai"}
+   ],
+   "mudancas": [
+     "Puzzles com instrução curta e exemplo feito antes de desafiar (cifra, mapa, plano do dragão): esta criança desiste de quem não percebe logo o que fazer, e desistiu da cifra duas vezes",
+     "Nomes e setas maiores e com contraste (mapa, canos, plano): tem 8 anos e lê bem mas perde-se quando o texto é pequeno",
+     "Mais luta e recompensa visível quando acerta, com números altos (níveis, pontos): é competitiva e quer ver o número subir"
+   ]
+}
+}

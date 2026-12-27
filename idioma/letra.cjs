@@ -1,0 +1,4 @@
+// textos com bocados do jogo e só palavras de uma letra (« e », «É », « a »): também se traduzem
+const L = require('./tira.cjs'), fs = require('fs'), vistos = new Map();
+for (const [nome, f] of L.ficheiros) { const src = fs.readFileSync(f, 'utf8'), p = nome === 'jogo' ? L.partesDe(src) : () => nome; L.visita(src, (nd, sf) => { const t = L.texto(nd); if (/[A-Za-zÀ-ú]{2}/.test(t.replace(/\$\{\d+\}/g, ' ').replace(/<[^>]*>/g, ' ')) ) return; if (!/(^|[\s}>(«])[eéaàoóÉEAO]([\s$,.:;!?<»)]|$)/.test(t)) return; if (/^[aeoéà]$/i.test(t) && !L.ts.isConditionalExpression(nd.parent)) return; const ini = nd.getStart(sf), k = p(ini) + '\t' + t; if (!vistos.has(k)) vistos.set(k, src.slice(Math.max(0, ini - 70), nd.end + 40).replace(/\s+/g, ' ')); }); }
+for (const [k, c] of vistos) console.log(k.replace(/\$\{(\d+)\}/g, '{$1}') + '\t\t' + c.slice(0, 210)); console.log(vistos.size);

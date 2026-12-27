@@ -1,0 +1,230 @@
+9688	Grandma Kiesse
+9692	Mister Kiala
+9694	Teacher Nzinga
+9702	Soldier
+9705	{N}, my {boy|girl}! I kept these seeds for years. They still work!
+9707	Grandma Kiesse! But the soil is so dry...
+9709	The soil only needs someone who believes in it. I made five garden beds right here. Walk over the ripe corn to pick it, and press PLANT to plant more.
+9711	Plant, wait and pick! After the harvest the soil is empty: you have to plant again.
+9713	Look at this! Golden corn! Your grandad would be so proud.
+9715	Leave the garden to me. With me, everything grows faster.
+9717	The oven has been cold for months. No corn means no flour, and no flour means no bread!
+9719	How much corn do you need?
+9721	Five ears of corn are enough to start. The whole village will wake up to the smell of warm bread!
+9723	Do you have the five ears of corn? The oven is waiting!
+9725	Five ears of corn! Now I knead, I wait and... can you smell it? It's bread!
+9727	From today, I'll bake bread every day for you and for the village.
+9729	Waaah! The wind tore my drawing into little pieces!
+9731	Don't cry, Bia. We'll put it back together.
+9733	Really? I picked up all the pieces. Will you help me?
+9735	Shall we fix the drawing now?
+9737	It looks even nicer! You are my best friend in the world!
+9739	You know, I'm always looking at the ground. If I see any lost coins, they're for you!
+9741	Oh no, oh no! The bandits broke the fence and my three goats ran away!
+9743	Which way did they go?
+9745	They are out there, around the village. They're stubborn, but they like you. Get close and they'll come home.
+9747	Can you hear it? Baaaa! There's still a goat out there.
+9749	My girls! All home! Thank you, {boy|girl}.
+9751	I made a new farm for you. Take a goat and two hens. The animals eat corn and give eggs, milk and meat.
+9753	I'll look after them. You just come and collect what they give.
+9755	Good morning! I'm Teacher Nzinga. A strong sword isn't enough: you need a strong mind.
+9757	I already do sums while I fight!
+9759	Then show me. Win three games at my school, each one in a different subject.
+9761	Choose different subjects: maths, Portuguese, logic... The more variety, the better!
+9763	Excellent! Muito bem! You learn fast.
+9765	I'll stay and teach in this village. And for you, each game will pay more coins.
+9767	I can't guard the whole village alone, {boy|girl}. I'm not twenty any more.
+9769	What if we had soldiers?
+9771	Build the barracks and recruit three. But remember: a hungry soldier doesn't fight. You have to fill the barn!
+9773	The barracks are to the east. We need three soldiers.
+9775	Attention! Right turn! Look at them, I'm so proud!
+9777	I'll train them myself. When the bandits come, they'll get a surprise.
+9779	Psst. Keep your voice down. The monsters are eating all the game.
+9781	And what do you want me to do?
+9783	Beat fifteen enemies, anywhere you like. Then I can hunt in peace.
+9785	I can still hear heavy footsteps in the forest. Keep going!
+9787	Silence... The birds are singing again. Good work.
+9789	I'll bring meat to the village. And if you want company in the rifts, my bow goes with you.
+9791	My boat was wrecked in a rift! I lost four pearls, the prettiest in the seven seas.
+9793	In a rift? I go through those.
+9795	Then keep your eyes open. They shine! If you have already closed the rifts, you can go back and explore them.
+9797	The pearls are scattered through the rifts. Follow the white arrow!
+9799	My four pearls! Sailor, you have the eyes of a hawk!
+9801	I'm staying with you. I'll bring fresh fish, and my sword when you need it.
+9803	GOLIAS LIKES STRONG PEOPLE! I only work for whoever beats me.
+9805	In the arena, then.
+9807	IN THE ARENA! Beat everyone until you get to me. And I won't go easy!
+9809	GOLIAS IS WAITING IN THE ARENA!
+9811	YOU BEAT GOLIAS! Now Golias is your friend!
+9813	Golias carries stones. Building costs less. And Golias hits monsters too!
+9815	I want to open a weapon shop like no other. But I need iron from the rifts.
+9817	Is there iron in the rifts?
+9819	Yes! It's iron that fell from the sky. Bring me four pieces and I'll give you a friend's price.
+9821	The iron from the rifts is dark blue and shines a little. Look closely!
+9823	Now this is iron! Hear it sing under the hammer!
+9825	At the Weapon Shop, you pay less than anyone else. A blacksmith's word.
+9827	Something terrible has happened! Someone ate my orange cake!
+9829	And you didn't see who it was, Mistress?
+9831	I only found clues. You solve puzzles, so you'll work this out in no time.
+9833	Shall we look at the clues?
+9835	So it was that rascal! He'll have to bake me two new cakes.
+9837	A good detective doesn't guess: a good detective rules out who it can't be. It's pure logic!
+9839	{N}, a letter came from the palace... but it's in Portuguese! And I only read English and French.
+9841	Teacher Nzinga taught me a few things. Let me see!
+9843	Shall we read it together? You tell me what it means.
+9845	Shall we read the letter in Portuguese?
+9847	You read it all! They send their greetings... and they say this village needs a {king|queen}.
+9849	A {king|queen}? Who?
+9851	Look in the mirror, silly.
+9853	{Son|My girl}, tonight we'll all have dinner together, like in the old days!
+9855	What do you need, Mum?
+9857	Two pieces of meat, two cassavas and three tomatoes. I'll make the funge.
+9859	Two pieces of meat, two cassavas and three tomatoes. Do you have everything?
+9861	Wash your hands! Everyone to the table!
+9862	That night, the family had dinner together again. And nobody wanted to go to bed.
+9864	I missed this so much. Thank you, {son|my girl}.
+9866	Oh, my back! Planting, picking, carrying... It's too much work for just one grandma.
+9868	What if we hired people from the village?
+9870	Now that's thinking! Go to the Village Hall and hire two. They work even when you're away.
+9872	At the Village Hall there is always someone looking for work.
+9874	Look at them, always on the go! The fields never sleep now.
+9876	Corn planted, corn picked, corn sold. That's how a village grows!
+9878	A family with three children has arrived, running from the bandits. But there aren't beds for everyone.
+9880	Then we have to build a new house!
+9882	Good answer. Talk to the people at the Village Hall, and choose Build.
+9884	The family is still waiting for a house.
+9886	Now they have a roof, three beds and a window with flowers. Do you know what that's worth?
+9888	A village isn't made of stones. It's made of people.
+9890	Pay attention! The bandits don't only come from the south now. They come from the north, the east and the west!
+9892	Then we need someone to watch each side.
+9894	Exactly. Hire an archer for each of the four sides. Don't leave any of them empty!
+9896	North, south, east and west. One side still has no archer.
+9898	Four sides, four archers. Now I can have a nap... I mean, keep watch!
+9900	Remember: a fortress is only as strong as its weakest side.
+9902	You know, some people need help and are too shy to ask.
+9904	How do I know who they are?
+9906	Look above their heads! A white bubble means they need something. Help five!
+9908	Look for the white bubbles. People are still waiting!
+9910	You helped five people! One of them gave me a sweet for you. But I ate it.
+9912	When I grow up, I want to look after people like you do!
+9914	So much work, so much work... and not one party! People need to laugh too.
+9916	I like the idea! What do we need?
+9918	Some coins and food in the barn. Plan the party at the Village Hall. We'll bring the music!
+9920	What about the party? The cake is already rising!
+9922	What a night! Golias danced and only broke two tables.
+9924	Happy people work better. Never forget that!
+9926	When the dragons came, our wall was made of sticks. Never again, {son|my girl}.
+9928	A stone wall, then.
+9930	That's it. Take the wall up to level three, and nobody will ever take a family from this village again.
+9932	The wall has to reach level three.
+9934	Look at it, {son|my girl}. Stone upon stone. That's the way.
+9936	I guarded this village with a sword. You guard it with a whole village.
+9937	Pick {0}
+9939	Gather {0}
+9940	Gather {0} in the barn
+9942	Win games in {0} subjects at the school
+9945	Solve: {0}
+9946	Beat {0} enemies
+9947	Find {0} {1} in the rifts
+9948	Beat Golias in the arena
+9949	Recruit {0} soldiers at the barracks
+9950	Find the three goats around the village
+9951	Take the {0} to level {1}
+9952	Hire {0} workers at the Village Hall
+9953	Build a new house, at the Village Hall
+9954	Hire an archer for each of the four sides
+9955	Help {0} people with a white bubble
+9956	Have a party, at the Village Hall
+9957	Plant, wait and pick. Patience is a weapon too.
+9958	Have you eaten? A hero with an empty tummy beats nobody!
+9959	Beans take longer, but they fill you up more.
+9960	Cassava gives the most. It's worth the wait.
+9961	When you were little, you used to eat the soil from my garden!
+9962	Now the village smells of good food.
+9963	Warm bread! Take one for the journey!
+9964	The secret of bread is waiting for it to grow. It's the same with people.
+9965	The soldiers eat more than I can bake!
+9966	I made a dragon-shaped loaf. It looks like a potato.
+9967	Take some bread. There are no bakeries up there.
+9968	I'm making a giant cake. It's a surprise. Oops!
+9969	The hens don't like noise. And neither do I.
+9970	The animals eat corn. No corn, no eggs.
+9971	Mimosa the cow smiled at me. I swear!
+9972	If you're good to animals, you're good to people.
+9973	My goats aren't afraid of dragons. The dragons are afraid of them.
+9974	I sat down here to watch the sunset. Life is good.
+9975	Bom dia! That means good morning.
+9976	Do you know how many provinces Angola has? Twenty-one!
+9977	Making mistakes is part of it. Only people who don't try don't learn.
+9978	I was named after a queen who never gave up. You are like that too.
+9979	Dragon is almost the same in Portuguese. Dragão!
+9980	All the pupils want to be like you. So do your homework!
+9981	Shhh. I hear things.
+9982	If you want company, choose me in your bag.
+9983	A good archer breathes before shooting.
+9984	Empty knights rattle like pots and pans. You can hear them coming.
+9985	Dragons. I never hunted one. Just as well, eh?
+9986	The forest is at peace.
+9987	Land ahoy! Wait, I'm already on land.
+9988	The sea teaches you: either you learn to swim or you learn to fly.
+9989	One day I'll show you the ocean. It's like the sky, but wet.
+9990	I have seen waves bigger than the Baron's castle!
+9991	I'll look after the fish. And the village!
+9992	They say there is a rift at the bottom of the sea. I believe it.
+9993	GOLIAS IS HUNGRY!
+9994	GOLIAS IS BIG. BUT YOU ARE BRAVE.
+9995	GOLIAS BROKE A BRIDGE. BY ACCIDENT.
+9996	GOLIAS WANTS A HUG.
+9997	DRAGON? GOLIAS PATS THE DRAGON!
+9998	GOLIAS HAPPY!
+9999	Majesty
+10000	Hello, {0}!
+10001	Good morning, {0}!
+10002	Long live the {king|queen}!
+10003	Go, {N}!
+10004	You look hungry!
+10005	So good to see you!
+10006	Drink some water at the well!
+10007	The village looks nicer!
+10008	Look, it's {0}!
+10009	Do you need help?
+10010	Bandits!
+10011	Help!
+10012	Run!
+10013	Get inside!
+10014	Oh no, oh no!
+10016	{N}! The village has changed a lot. Come and see!
+10018	Now there is land to plant, animals to raise and a market to sell everything.
+10020	Everyone has something to ask. If you help them, they'll work with you!
+10022	And watch your hunger and thirst: see the two bars in the corner. Tap them to eat and drink.
+10024	The big rifts only open to someone with a STRONG village behind them. Take these coins to get started!
+10026	Wait, {my boy|my girl}! Nobody goes to war with an empty tummy.
+10028	See the two bars in the corner? One is hunger and the other is thirst. Tap them to eat and drink.
+10030	And whenever you like, come and talk to me. I have some seeds for you.
+10032	BANDITS! They're after our crops!
+10033	Alarm! Alarm! A gang is coming!
+10034	Ring the bell! BANDITS!
+10036	Soldiers, with me!
+10037	Everyone inside. I'll deal with them!
+10039	{N}, the village is growing! There are lots of us now, and we need someone to take care of us.
+10041	Me? But I'm always fighting...
+10043	Fighting isn't enough, {my boy|my girl}. People need food, water, a home and joy.
+10045	We opened the Village Hall, next to the tower. There you can see how we are, hire workers and build houses.
+10047	And I drew a real fortress: a wall around the WHOLE village, with four gates!
+10049	If the wall is weak, the bandits get in and destroy the houses. And then everything has to be rebuilt.
+10051	Then let's make this village strong!
+10053	Halt, {N}! In there is {0}, level {1}.
+10055	And the door only opens to someone who has trained well. See what you still need!
+10057	{N}! I counted your levels again, and now they are small numbers: 1, 2, 3...
+10059	And you have five bars to fill: Strength, Logic, Portuguese, Village and World knowledge. When a bar is full, you go up a level!
+10061	Each rift asks for levels. And lots of levels give you new powers and weapons!
+10063	Tap your level, in the corner of the screen, to see everything and train.
+10065	Attention, people of the village! Quiet, please!
+10067	One day, a level 1 {boy|girl} came here, with a borrowed sword and lots of courage.
+10069	Fed the people who were hungry.
+10071	Learned, and taught others to learn.
+10073	And never left anyone behind.
+10075	I was born a princess. But a {king|queen} isn't born: a {king|queen} is chosen. And we choose you.
+10077	LONG LIVE {KING|QUEEN} {N}!
+10079	I... promise to protect you all. Always.
+10081	Put your crown on straight, {son|my girl}. That's it. You look wonderful!

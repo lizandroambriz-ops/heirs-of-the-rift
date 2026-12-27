@@ -1,0 +1,44 @@
+{
+ "id": 10, "nome": "Marta", "idade": 8,
+ "voltava_amanha": 3,
+ "melhor_momento": "Dia 1 (ecrã 10-11): a prova de lógica com o intruso. A viola não é parte do corpo e eu sabia. Acertei (dia 1, ecrã 11)",
+ "pior_momento": "Dia 2 (ecrã 12-14): três puzzles de pistas seguidos, com bonecos e bolinhas, e não percebi como se ouvem as pistas. Larguei o jogo (dia 2, ecrã 14)",
+ "gostei": [
+  "A aldeia e o dragão vermelho, são bonitos (dia 1, ecrã 4)",
+  "Perguntas de contas e inglês com figuras, sei responder (dia 1, ecrã 6 e 12)",
+  "Lutar contra os bonecos e ganhar, fico contente (dia 2, ecrã 6)"
+ ],
+ "aborreceu": [
+  "Caixa de fala a tapar a imagem do puzzle do quadro (dia 1, ecrã 5)",
+  "Puzzles de pistas, não sei o que dizem (dia 2, ecrã 7, 10, 12, 13)",
+  "Muito texto e muitos ecrãs de história seguidos (dia 1, ecrã 3)"
+ ],
+ "nao_percebi": [
+  "Como se ouvem as pistas, não vejo texto (dia 2, ecrã 7)",
+  "O que é a Academia e porque estou ali (dia 1, ecrã 9)",
+  "A frase cortada Por baixo da Academi (dia 2, ecrã 11)"
+ ],
+ "tres_desejos": [
+  "Que as pistas viessem escritas no ecrã, além de ouvir",
+  "Que a caixa de fala não tapasse o desenho do puzzle",
+  "Que o jogo me dissesse quando respondo bem ou mal"
+ ],
+ "aprendi": ["Dias da semana, depois de segunda vem terça (dia 1, ecrã 14)", "Olá quer dizer hello (dia 1, ecrã 7)"],
+ "perguntas": {"matematica": "boas", "ingles": "boas", "cultura": "não vi", "logica": "fáceis"},
+ "perguntas_seguidas": 4,
+ "luta": "boa", "falas": "muitas", "menus": "bons",
+ "espada_apaga": "não vi",
+ "adulto": {
+  "problemas": [
+   {"ecra": "1/05", "o_que": "A caixa de fala tapa a imagem de referência do puzzle do quadro, não se vê como deve ficar", "gravidade": 2, "ideia": "Pôr a fala numa faixa fora da área do puzzle ou deixar a imagem visível"},
+   {"ecra": "2/07", "o_que": "As pistas são só um ícone com reticências, sem texto. Não se percebe que é preciso tocar para ouvir", "gravidade": 3, "ideia": "Mostrar a pista escrita por baixo de cada personagem e um ícone de som"},
+   {"ecra": "2/11", "o_que": "Texto da fala cortado: Por baixo da Academi", "gravidade": 2, "ideia": "Ajustar a caixa de texto ao tamanho da palavra"},
+   {"ecra": "2/13", "o_que": "Depois de desistir, o puzzle reinicia com outro desenho sem aviso", "gravidade": 2, "ideia": "Dizer no ecrã que a equipa desistiu e o puzzle mudou"}
+  ],
+  "mudancas": [
+   "Pistas de puzzle escritas e não só sonoras: a criança de 8 anos lê bem, mas o jogo não lhe dá a informação no ecrã, e é aí que ela larga (dia 2, ecrã 14)",
+   "Feedback imediato nas perguntas: depois de três respostas erradas em inglês não se percebe o que correu mal, e isso aborrece (dia 1, ecrã 14)",
+   "Menos histórias de texto seguido no início: a primeira cena leva dois ecrãs de texto antes de haver jogo (dia 1, ecrã 3)"
+  ]
+ }
+}

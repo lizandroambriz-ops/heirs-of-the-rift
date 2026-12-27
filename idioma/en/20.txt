@@ -1,0 +1,347 @@
+16445	Monsters at the Academy! Show us what you can do!
+16447	Olha! Monstros!
+16449	Watch out! A small rift opened!
+16451	Monsters! Over there!
+16453	Monsters are coming! Show them!
+16455	I smell monsters!
+16457	An ambush? Bring it on!
+16459	Ambush! They're everywhere!
+16461	More? Good!
+16463	Wow! You were amazing!
+16465	The village is safe. Thank you!
+16467	Is it over? What a pity!
+16471	Next!
+16473	Drag your finger on the left side to walk, and press the sword!
+16474	Walk with WASD and attack with the mouse!
+16475	The green button jumps. Land on top of them!
+16476	Jump with space. Land on top of them!
+16477	King Slime! Jump over the waves!
+16479	Jump and, in the air, press the sword!
+16480	Jump and, in the air, attack!
+16485	{0} right answers!
+16486	One right answer!
+16489	Right answers light up your sword!
+16491	Village saved!
+16492	Rift closed!
+16503	It broke up!
+16546	You carry on where you stopped, and I'll help you.
+16547	You carry on where you stopped.
+16548	This time I'll help you!
+16549	This one is hard. I'll help you!
+16553	Show me
+17229	<i></i><i></i><div class="tit9"><b></b><span></span></div><p role="status"></p><button type="button" aria-label="Skip the scene">Skip <u></u></button>
+17583	Warrior
+17585	Champion
+17586	Heir
+17589	Where do you want to start?
+17590	<p>Choose a chapter. Your hero is strong already and can turn into a <b>dragon</b>. You start flying!</p>{0}
+17597	No internet?
+17598	<p>I couldn't get this chapter. Check the internet and try again.</p>
+17603	Who is going to fly?
+17605	Start flying!
+17616	<b>I know the story already</b><span>Choose a chapter and start flying</span>
+17632	Luanda
+17645	Tap here!
+17656	That's you!
+17812	Once upon a time...
+17813	The call
+17814	The teacher
+17815	The first door
+17816	The rival
+17817	Who counts on you
+17818	The road of trials
+17819	The fire inside
+17820	The great test
+17821	The enemy
+17822	The wolf's den
+17823	The darkest night
+17824	The rescue
+17825	The sleeping power
+17826	Beyond the map
+17827	Against the wind
+17828	The champion
+17830	The truth
+17831	Forgiveness
+17832	The last door
+17833	Twenty chapters. Twenty tests.
+17834	Nobody is born a hero. You become one along the way.
+17835	And it all started here: a level 1 {boy|girl}, and a promise.
+17838	<div class="e9t"><i></i><b></b><span></span><em></em></div><p role="status"></p><div class="e9n"></div><button type="button" class="e9s" aria-label="Skip">Skip</button><div class="e9l" hidden><button type="button" data-v="-1" aria-label="Back">‹</button><button type="button" class="bt" data-v="0">Close</button><button type="button" data-v="1" aria-label="Forward">›</button></div>
+17848	The hero's journey
+17850	The beginning
+17851	A quiet village
+17941	See the hero's road
+18093	Luís
+18095	Nayara
+18097	Tiago
+18099	Weza
+18101	Kilu
+18103	Sofia
+18105	Dário
+18107	Mei
+18109	Luna
+18111	Adelmo
+18113	Kael
+18115	Mira
+18128	Bia
+18140	Inês
+18155	Golias
+18157	Darian
+18166	Raven Archer
+18169	Raven Bomber
+18184	Mirror Knight
+18190	Empty Knight
+18200	Root Island
+18202	Ice Island
+18204	Fire Island
+18206	The Baron's Castle
+18210	Wave Atoll
+18212	Thunder Rock
+18222	Ancient Ruins
+18260	Leather Armour
+18261	Iron Armour
+18262	Golden Armour
+18263	One rift closed!
+18264	Two rifts closed!
+18265	Three rifts closed!
+18266	Four rifts closed!
+18267	Five rifts closed!
+18268	Six rifts closed!
+18269	Seven rifts closed!
+18271	Dad's Sword
+18293	One more rift closed!
+18294	The land woke up
+18305	Your strength grew
+18308	The call.
+18309	Dad's Sword.
+18376	Door with three locks
+18424	Your sword went out!
+18425	Time stopped
+18426	Answer to light it again!
+18470	Your sword is lit!
+18471	+{0} minutes of fighting!
+18479	Your sword's light is running out!
+18485	same place
+18486	changed place
+18516	Light your sword
+18529	{0} minutes
+18530	No limit
+18540	Fighting time
+18541	<p>Your sword uses up light when you fight. When the light runs out, you solve challenges to get back to the fight.</p><div class="conta conta4">{0}</div><p>Right answers so far.</p>
+18548	Grown-ups only
+18549	<p>To give more fighting time, a grown-up does this sum:</p><p class="premio">{0} × {1}</p><input id="luzC" inputmode="numeric" autocomplete="off" maxlength="4" aria-label="Result">
+18550	Confirm
+18557	Fighting time: {0}
+18559	no limit
+18562	Champions.
+18563	Big button: attack. Green: jump. Boot: dodge. Round ones: your powers.
+18569	+2 minutes of fighting!
+18570	+3 minutes of fighting!
+18571	+5 minutes of fighting!
+18574	Your sword uses up light when you fight. When the light runs out, you solve challenges to get back to the fight.
+18575	Right answers so far.
+18577	To give more fighting time, a grown-up does this sum:
+18579	2 minutes
+18580	3 minutes
+18581	5 minutes
+18583	Fighting time: 2 min
+18584	Fighting time: 3 min
+18585	Fighting time: 5 min
+18586	Fighting time: no limit
+18596	How old are you?
+18597	<p>That way the questions are the right size for you.</p><div class="idades9">{0}<button type="button" data-i="13" class="mais9i {1}">13 or more</button></div>
+18624	Cows give us milk.
+18630	Bees make honey.
+18642	The elephant has a long trunk.
+18643	Which animal lives in water?
+18648	Fish live in water.
+18649	Which animal can fly?
+18654	Birds have wings and they fly.
+18655	What do we see in the sky at night?
+18660	The Moon shines in the sky at night.
+18661	What do we use when it rains?
+18666	With an umbrella we don't get wet.
+18667	What do we see with?
+18672	We see with our eyes.
+18673	What do we hear with?
+18678	We hear with our ears.
+18679	Where do we sleep?
+18684	We sleep in a bed.
+18685	What sails on the sea?
+18690	Boats sail on the sea.
+18691	Which of these is a fruit?
+18696	The banana is a fruit.
+18697	What is very hot?
+18702	Fire burns. Never touch it!
+18703	What do we use to open the door?
+18708	A key opens the door.
+18709	Which animal carries its house on its back?
+18714	The turtle carries its house on its back.
+18753	How many go in each basket, if they are all the same?
+18754	{0} × {1} = {2}. So {3} ÷ {4} = {5}.
+18789	Maths test
+18790	World knowledge test
+18801	blue=azul
+18802	green=verde
+18803	red=vermelho
+18804	yellow=amarelo
+18805	cat=gato
+18806	dog=cão
+18807	one=um
+18808	two=dois
+18809	three=três
+18810	sun=sol
+18811	moon=lua
+18812	hello=olá
+18813	Who gives milk?
+18815	Snake
+18816	Fish
+18817	Who lays eggs?
+18818	Hen
+18819	Dog
+18820	Cat
+18821	Who makes honey?
+18825	Who has a trunk?
+18829	Who lives in water?
+18833	Who can fly?
+18834	Bird
+18836	Pig
+18837	What colour is grass?
+18841	What colour is the sun?
+18842	Yellow
+18847	How many eyes do you have?
+18848	How many wheels does a car have?
+18873	Sums that are just your size. The first ones are easy!
+18874	Questions about the world around you.
+18875	Questions: 13 or more
+18876	Questions: age {0}
+18877	Questions: what age?
+18879	That way the questions are the right size for you.
+18881	13 or more
+18898	“{0}”. in Portuguese
+19024	Wall in ruins
+19029	The village has a wall now! Talk to the Guard to make it stronger.
+19032	A village with a name deserves a wall! The old one fell down long ago.
+19034	Then let's put up a new one. All together!
+19036	{N}! Everyone got together to put up our wall. Come and see!
+19038	All together? Then let's do it!
+19039	They're coming from the {0}! The wall is in ruins: run to the houses!
+19041	Wall in ruins: the bandits get in from everywhere
+19053	just now
+19054	{0} h ago
+19056	{0} days ago
+19058	Other games
+19059	<p>These games are saved. Which one do you want to continue?</p><p>The one you're playing now is saved too.</p>
+19060	{0}{1} · level {2} · {3}
+19061	No name
+19062	, from 
+19093	Change language
+19092	<p>The game opens again in that language and you carry on in the village.</p>
+19177	The game opens again in that language and you carry on in the village.
+19099	Language
+19101	Camera
+19103	Music
+19108	Sounds
+19116	Talking
+19121	Choose chapter
+19124	Start again
+19131	Age and time
+19220	Answers
+19246	A shield! Only the right answer breaks it.
+19268	The next piece is glowing!
+19269	Not yet!
+19310	Drag your finger on the right side to look around!
+19311	Drag with the right mouse button to look around!
+19320	Fly
+19321	<canvas width="132" height="132"></canvas>Fly
+19402	You're back just in time! They're attacking the village!
+19404	Here: it's your dad's sword!
+19440	{N} lived happily with Mum and Dad.
+19441	One night, the sky tore open!
+19442	And the dragons took Mum and Dad away.
+19443	{N} trained, grew up and came back to fight.
+19451	Everything is saved. If you want to stop, this is a good place!
+19457	Talking: short
+19458	Talking: full
+19485	Stomp x{0}!
+19486	Stomp!
+19619	Sound and music
+19620	<p>Press to change.</p>
+19625	Music: {0}
+19628	Effects: {0}
+19671	Aurora
+19698	Darian
+19924	Which gives more?
+19925	times one and a half
+19932	Here come more!
+19933	Wave {0}/{1} · {2} left
+19934	Stars in the sky: {0}/{1}
+19937	Shadow Dragon · {0}
+19967	<div class="conta"><div>Missions in the sky<b>{0}</b></div><div>Stars<b>{1}/{2}</b></div></div><p>{3}</p>
+19968	Drag your finger on the left side to fly.
+19969	Fly with WASD or the arrow keys. Fire: space. Turbo: Shift.
+19970	Keep flying
+19971	Land in the village
+19975	Leave to the start
+19999	Drag your finger to fly!
+20000	Fly with WASD or the arrow keys!
+20004	Hold down the flame to breathe fire!
+20005	Hold down space to breathe fire!
+20006	The blue button is turbo: it breaks enemies too!
+20007	Shift is turbo: it breaks enemies too!
+20010	Monsters at the {0} gate!
+20015	Enemies are coming from the air!
+20017	Bandit ships at sea!
+20020	The Shadow Dragon!
+20037	{0} is bigger than {1}!
+20038	Fly through the rings to make your number grow!
+20041	Your dragon got tired. Rest a little in the village!
+20072	World
+20076	double − 10
+20082	{0}: which gives the BIGGEST number?
+20083	Right! {0} → {1}
+20084	It was: {0}
+20086	+5 Maths
+20088	{0} gave {1}
+20096	Star {0} of {1}!
+20097	You found all the stars! Your dragon is golden now. +200 coins
+20117	Mission {0}: protect the village from up there!
+20119	Mission {0}
+20131	Clear skies!
+20133	The village is safe! Explore the islands and look for the stars.
+20139	{0}: {1} already!
+20140	{0}: still {1}.
+@tres/opcoes3.js
+Português	Português
+English	English
+Português.	Português.
+A abrir a fenda…	A abrir a fenda…
+Opening the rift…	Opening the rift…
+Perto	Near
+Média	Medium
+Longe	Far
+Perto.	Near.
+Média.	Medium.
+Longe.	Far.
+Alta	Loud
+Baixa	Quiet
+Não	Off
+Sim	On
+Curtas	Short
+Completas	Full
+Alta.	Loud.
+Baixa.	Quiet.
+Não.	Off.
+Sim.	On.
+Curtas.	Short.
+Completas.	Full.
+@tres/nuvem3.js
+ontem	yesterday
+@tres/som3.js
+alta	loud
+baixinha	quiet
+desligada	off
+ligado	on
+desligado	off
+ligados	on
+desligados	off

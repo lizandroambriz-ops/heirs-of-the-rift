@@ -1,0 +1,43 @@
+{
+ "id": 20, "nome": "Carla", "idade": 12,
+ "voltava_amanha": 4,
+ "melhor_momento": "Ganhei o guardiao e o dragao vermelho e bonito, a luta foi rapida (2/12). Tambem gostei de ganhar o chefe no fim do dia 1 (1/15)",
+ "pior_momento": "O puzzle de letras trocadas, nao percebo logo o que e para fazer e quero passar (2/06)",
+ "gostei": [
+   "A luta anda sozinha e e rapida, nao preciso de fazer nada (1/04)",
+   "As bananas e a conta de mais e menos sao faceis, respondo logo (1/06, 2/13)",
+   "Ganhar o chefe e bom (1/15)"
+ ],
+ "aborreceu": [
+   "Texto com letra pequena e a historia a demorar, carrego em Saltar (1/03)",
+   "Puzzle de pecas, ja o fiz e e chato, as pecas pequenas estao sobrepostas (2/09)",
+   "Ordenar os seculos com texto comprido (2/07)",
+   "Jogo de memoria com cartas viradas, tenho de lembrar e quero acabar (1/10)"
+ ],
+ "nao_percebi": [
+   "Onde vai cada peca do quadro, nao se ve bem (1/05)",
+   "O que fazer com as letras trocadas (2/06)",
+   "Qual e o intruso quando ha duas coisas parecidas (2/11)"
+ ],
+ "tres_desejos": ["Um botao de saltar o puzzle quando ja percebi", "Menos conversa antes da luta, e as falas mais curtas", "Mostrar um exemplo antes dos puzzles dificeis"],
+ "aprendi": ["century quer dizer seculo, hello quer dizer ola (2/05, 1/07)", "XXIX e 29, numeros romanos (2/04)"],
+ "perguntas": {"matematica": "boas", "ingles": "boas", "cultura": "boas", "logica": "boas"},
+ "perguntas_seguidas": 5,
+ "luta": "boa", "falas": "muitas", "menus": "bons",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/03", "o_que": "Texto da historia sobre fundo escuro, letra pequena e botoes Saltar e Seguinte pouco visiveis", "gravidade": 2, "ideia": "Texto maior, mais contraste e um Saltar mais visivel"},
+     {"ecra": "1/05", "o_que": "Puzzle de pecas pequenas e sobrepostas, nao se ve onde cada peca encaixa", "gravidade": 2, "ideia": "Mostrar o contorno do sitio de cada peca ou um fantasma da imagem"},
+     {"ecra": "1/16", "o_que": "Cristais da espada vazios e sem explicacao clara do que acende a espada", "gravidade": 2, "ideia": "Uma linha a dizer o que fazer ao lado dos cristais"},
+     {"ecra": "2/06", "o_que": "Puzzle de letras trocadas com uma frase curta e sem exemplo", "gravidade": 3, "ideia": "Resolver uma letra como exemplo antes de pedir o resto"},
+     {"ecra": "2/07", "o_que": "Ordenar seculos com frases longas, a data esta escondida no meio do texto", "gravidade": 2, "ideia": "Pôr o numero do seculo em destaque e encurtar as frases"},
+     {"ecra": "2/11", "o_que": "Intruso ambiguo: ha tres coroas, duas estrelas roxas e uma verde, a regra nao e unica", "gravidade": 3, "ideia": "Desenhar so uma diferenca de cada vez"}
+   ],
+   "mudancas": [
+     "Deixar saltar textos e cenas com um toque (a Carla salta tudo o que pode; cada toque de texto parado e perda de interesse, 1/03, 2/02)",
+     "Dar um exemplo resolvido antes dos puzzles de arrastar e de letras (ela desiste de puzzles sem perceber o que fazer, 2/06, 1/05)",
+     "Encurtar a conversa antes das lutas e dos chefes, porque e o que mais a faz largar o jogo (2/05 a 2/08)"
+   ]
+ }
+}

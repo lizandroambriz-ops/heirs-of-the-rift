@@ -1,0 +1,113 @@
+13216	<p class="fichaH" style="--c:{0}">{1}<b>{2}</b><span>level {3}</span></p>
+13219	You get it at {1} level {0}. You are at level {2}.
+13220	Win it by closing cracks and solving puzzles!
+13225	{0} to go
+13236	Level {0}!
+13238	You won iron shoulder plates!
+13239	You won a full suit of armour!
+13240	You won golden armour!
+13245	{0} is in your bag. You can only carry three: choose which ones!
+13246	New power!
+13247	New weapon in the shop!
+13248	{0} Buy it at the Weapon Shop{1}.
+13253	Level {0}
+13254	<div class="nivG"><canvas id="cEu" width="150" height="150"></canvas><div><b>{N}</b><small>{0} · {1}</small><i class="barraD"><i style="width:{2}%"></i></i><em>{3} more points to level {4}</em></div></div>{5}{6}\n    {7}<div class="nivL">{8}</div>
+13255	<p class="azL"><canvas id="cAz" width="100" height="100"></canvas><span>Azrakh has eaten <b>{0}</b> {1}. {2}</span></p>
+13256	right answer
+13257	right answers
+13258	You stay a dragon <b>{0} s</b> longer.
+13259	The more you learn, the longer you stay a dragon.
+13260	{0}: what you need to open it
+13261	{0}: all ready!
+13262	<div class="nivH {0}" style="--c:{1}">{2}<div><b>{3}</b><em>level {4}{5}</em><i class="barraD"><i style="width:{6}%"></i></i><small>{7}{8}</small></div>{9}</div>
+13264	 of {0}
+13265	{0} points to go
+13267	. Level {0}: {1}
+13270	See
+13273	Train
+13283	Village grows in the village: help people, put up buildings and recruit soldiers.
+13285	Beat the enemies in this rift. The strongest ones give more points!
+13286	Go into the rift and beat enemies. The strongest ones give more points!
+13294	Luís
+13299	Choose your character!
+13303	Continue the adventure
+13304	Start the adventure
+13315	{0} You start with <b>{1} at level 2</b> and with the power <b>{2}</b>.
+13334	Together
+13335	Both of you against the monsters. If one hits from the front and the other from behind, the hit almost doubles!
+13336	Against each other
+13337	The first to win three fights wins. If you know the answer on the crystals, you get a prize.
+13338	Brain race
+13339	Sums, Portuguese and world knowledge. Every right answer is a step: who gets to the castle first?
+13349	Two players
+13350	<div class="d2o"><button data-o="aqui" class="{0}">{1}<b>On this device</b></button><button data-o="longe" class="{2}">{3}<b>On two devices</b></button></div>\n    <div class="d2m">{4}</div><p class="d2t">{5}</p>\n    <div class="d2q">{6}</div>\n    {7}{8}
+13356	<button data-q="{0}" style="--c:{1}"><canvas width="132" height="132"></canvas><span><b>{2}</b><small>Change</small></span></button>
+13358	<div class="d2n"><button data-n="-1" aria-label="Previous level">‹</button><b>Level {0}</b><button data-n="1" aria-label="Next level">›</button></div>
+13359	Look for a player
+13360	Start!
+13369	Choose one weapon and two powers.
+13371	Player {0}
+13373	Choose two powers first.
+13375	<input id="f2Nome" type="text" maxlength="12" autocomplete="off" autocapitalize="words" spellcheck="false" aria-label="Name"><div class="f2p">{0}</div><div class="f2c">{1}</div>\n      <p class="mTit">One weapon</p><div class="f2a">{2}</div>\n      <p class="mTit">Two powers</p><div class="f2a">{3}</div><p class="mTxt {4}" role="status">{5}</p>\n      <p class="mTit">Questions</p><div class="f2g">{6}</div><p class="mTit">Life</p><div class="f2g">{7}</div>
+13386	Normal
+13387	More
+13388	Lots
+13402	Example sum: {0}
+13406	<b>{0}.</b> Win it in the adventure first!
+13408	<b>{0}.</b> Win it in the adventure first!
+13470	<p class="d2g">For the adventure: {0}.</p>
+13473	Level {0} won!
+13474	You did {0} {1}.
+13475	double hit
+13476	double hits
+13477	Hit the same enemy, one from the front and one from behind: that's a double hit!
+13480	Next level
+13483	You both fell!
+13484	<p>Level {0} is hard. When one falls, the other can stand next to them to help them up.</p>{1}
+13491	{0} won!
+13492	{0} {1} on the crystals.
+13495	The crystals give prizes for right answers!
+13498	Rematch!
+13505	<p>The other player is still playing!</p>
+13506	<ul class="d2a"><li>Phone upright: one at each end. On its side: next to each other.</li><li>Big button: attack. Green: jump. Boot: dodge. Round ones: your powers.</li></ul>
+13508	Turn the sound off
+13509	Turn the sound on
+13520	Shield!
+13521	Hit the right answer
+13524	You won!
+13525	Double hit!
+13530	Help {0}!
+13532	Back up!
+13535	Fight together!
+13536	Group {0} of {1}
+13540	Question for {0}
+13541	Hit the right crystal
+13546	More life and powers ready
+13553	Point for {0}!
+13589	Help!
+13604	Turbo!
+13610	{0} won!
+13615	Go!
+13622	{0} got there first!
+13623	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>Right answers</p><div class="conta">{0}</div>{1}
+13626	Race again
+13640	Let's go!
+13644	Connecting...
+13646	Couldn't connect
+13647	<p>To play on two devices, you both have to open this game in Claude at the same time, signed in. It can be the same account, or an account that was invited by email.</p><p>You can always play together on this device!</p>
+13648	Play on this device
+13660	Play from far away
+13670	{0} can't play right now.
+13675	You're invited!
+13676	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p><b id="d2Quem"></b> wants to play with you: {0}.</p>
+13677	Accept
+13685	Invitation sent. Waiting for the answer...
+13686	Who do you want to invite?
+13687	Open this game on another device, press Two players and then On two devices. The other player will show up here.
+13692	Waiting...
+13693	Invite
+13696	Found! Getting the game ready...
+13703	The other player left
+13704	<p>You can meet again in Two players.</p>
+13705	OK
+13796	Waiting for the other player...

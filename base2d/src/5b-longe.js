@@ -1,0 +1,30 @@
+/* =====================================================================
+   5b. CENAS DA SEGUNDA PARTE
+   ===================================================================== */
+Object.assign(CEUS, {
+  praia: { ceu: ['#2f9fd8', '#9fe0f2', '#f9f0cf'], nuvem: '#ffffff', longe: '#7fc4da', meio: '#47a9cd', chao: '#2f93c4', frente: '#ecd9a6', capim: '#cdb173', multiplica: null },
+  rasgado: { ceu: ['#3a0a2c', '#c2185f', '#ffb7d3'], nuvem: '#ff86b4', longe: '#8a1d55', meio: '#6b1444', chao: '#54103a', frente: '#2a0a20', capim: '#a82a68', multiplica: '#e7a6c0' },
+});
+const larguraC = (q, f) => (q.alto ? W * f : lerp(W * 0.44, W * 0.94, f));
+/* Dragões amigos no céu. lista = [número do dragão, x, y, tamanho] */
+function voam(q, t, lista) { for (const [k, x, y, z] of lista) { const N = NOVE[k], v = Math.sin(t * 0.7 + k * 1.3); ator(dragaoG, larguraC(q, x) + v * 16 * q.u, q.hz - (y + Math.cos(t * 0.9 + k) * 9) * q.u, z * q.u, v > 0 ? 1 : -1, t + k * 0.8, { voa: 1, livre: 1, anda: 0, cor: N.cor, luz: N.luz, humor: 'calmo', ox: 0.2, oy: 0.4, vira: 1, traco: 4 }); } }
+const NOVE_CEU = [[7, 0.1, 262, 0.42], [8, 0.9, 258, 0.38], [6, 0.32, 292, 0.4], [1, 0.68, 288, 0.44], [2, 0.5, 246, 0.46], [3, 0.18, 196, 0.54], [4, 0.83, 190, 0.54], [5, 0.38, 176, 0.52], [0, 0.63, 168, 0.7]];
+const heroi = o => ({ ...adulto, patamar: 3, rei: 1, meio: J.sangue === 'meio' ? J.corD : null, ...o });
+const palacioC = (q, x, y, k) => { const c = COISAS['casaL.5']; poe(carimbo('casaL.5|c', c[0], c[1], c[2], c[3]), larguraC(q, x), q.hz + y * q.u, k * q.u); };
+const elementalC = (q, x, quem, k, t, y) => { const X = larguraC(q, x), Y = q.topo(X) + (y || 10) * q.u; e(X, Y, 16 * k * q.u, 5 * k * q.u, 'rgba(10,4,12,.25)'); ator(elemental, X, Y, k * q.u, 1, t + x * 5, { q: quem, ox: 0.2, oy: -0.2, vira: 1, humor: 'calmo', halo: ELEMENTAIS[quem].luz, traco: 4 }); };
+Object.assign(FUNDOS, {
+  cela: t => cela(t, meuNivel()),
+  nove: t => paisagem(t, { ceu: 'aurora', vila: 0, semCasas: 1, fx: 0.62, ar: '#ffe9c0', extra: q => voam(q, t, NOVE_CEU), quem: [{ x: 0.3, ...heroi(), k: 2.4, y: 24 }, { x: 0.7, quem: 'princesa', k: 2.3, y: 24, vira: -1 }] }),
+  praia: t => paisagem(t, { ceu: 'praia', vila: 0, semCasas: 1, fx: 0.62, extra: q => { elementalC(q, 0.44, 'raio', 2, t, 2); elementalC(q, 0.66, 'terra', 2, t, 26); elementalC(q, 0.88, 'infinito', 1.8, t, 2); }, quem: [{ x: 0.17, ...heroi(), k: 2.3, y: 26 }] }),
+  sombra: t => paisagem(t, { ceu: 'rasgado', vila: 1, fenda: 1, fx: 0.7, ar: '#ff9cc2', quem: [{ x: 0.22, ...heroi(), k: 2.3, y: 26, humor: 'raiva' }, { x: 0.74, fn: baraoS, k: 2.3, y: 22, vira: -1, humor: 'raiva' }] }),
+  perdao: t => paisagem(t, { ceu: 'aurora', vila: 1, fx: 0.62, ar: '#ffe9c0', extra: q => voam(q, t, [[0, 0.24, 210, 0.62], [4, 0.76, 226, 0.52]]), quem: [{ x: 0.24, ...heroi(), k: 2.3, y: 26 }, { x: 0.74, fn: barao, bom: 1, k: 2, y: 26, vira: -1, humor: 'medo' }] }),
+  campo: t => paisagem(t, { ceu: 'rasgado', vila: 0, semCasas: 1, fenda: 1, fx: 0.5, ar: '#ffd3e4', extra: q => voam(q, t, [[3, 0.14, 120, 0.62], [4, 0.86, 118, 0.62], [2, 0.2, 206, 0.5], [1, 0.8, 204, 0.5], [7, 0.34, 268, 0.42], [6, 0.66, 270, 0.42]]), quem: [{ x: 0.5, ...heroi(), k: 2.7, y: 30, humor: 'raiva', halo: '#ffe27a' }] }),
+});
+const batatas = (q, x, y) => { const X = larguraC(q, x), Y = q.topo(X) + y * q.u; g.save(); g.translate(X, Y); g.scale(1.5 * q.u, 1.5 * q.u); g.lineJoin = 'round'; for (const p of [1, 0]) { passe = p; corLinha = TINTA; largLinha = 3.6; for (const [a, b] of [[-12, -13], [0, -16], [11, -13]]) E(a, b, 8, 6.4, '#d9a866'); F('M-22 -12 H22 L18 6 C8 9 -8 9 -18 6Z', '#a4663a'); D('M8 -12 H22 L18 6 C14 7.4 10 8 6 8.2Z', '#7d4a2c'); } passe = 0; g.restore(); };
+const EPILOGO2 = [
+  { texto: 'A Besta das Fendas desfez-se em luz. E, uma a uma, todas as fendas do mundo se fecharam.', musica: 'festa', som: 'grande', faz: (t, i) => paisagem(t, { ceu: 'aurora', vila: 0, semCasas: 1, fx: 0.62, fenda: Math.max(0.02, 1 - i * 0.22), outras: i < 1.6 ? 1 : 0, ar: '#ffffff', quem: [{ x: 0.5, ...heroi(), k: 2.6, y: 30, halo: '#ffffff' }] }) },
+  { texto: () => `Os nove dragões voltaram ao céu, livres. E ${nomeDragao()} ensinou {o|a} {N} a fazer piruetas.`, faz: t => paisagem(t, { ceu: 'dia', vila: 1, fx: 0.62, extra: q => { voam(q, t, NOVE_CEU); }, quem: [{ x: 0.22, quem: 'menina', k: 1.8, y: 14 + Math.abs(Math.sin(t * 5)) * -12 }, { x: 0.5, ...heroi(), k: 2.2, y: 30 }, { x: 0.8, quem: 'avo', k: 1.9, y: 18, vira: -1 }] }) },
+  { texto: 'O Barão Corvo pediu desculpa a toda a gente. Agora descasca batatas na cozinha do palácio. E até canta.', faz: t => { const q = paisagem(t, { ceu: 'dia', vila: 1, fx: 0.62, extra: q2 => palacioC(q2, 0.72, 26, 0.86), quem: [{ x: 0.36, fn: barao, bom: 1, k: 2, y: 26, humor: 'calmo' }, { x: 0.82, quem: 'mae', k: 2, y: 20, vira: -1 }, { x: 0.97, quem: 'gigante', k: 1.8, y: 10, vira: -1 }] }); batatas(q, 0.6, 44); } },
+  { texto: 'A vila cresceu tanto que se tornou um reino, com uma escola, um mercado e dragões a dormir no telhado.', faz: t => paisagem(t, { ceu: 'aurora', vila: 1, fx: 0.62, extra: q => { palacioC(q, 0.5, 30, 1.25); for (const [k, x, y, z] of [[0, 0.5, 236, 0.62], [4, 0.2, 96, 0.5], [3, 0.82, 92, 0.5]]) ator(dragaoG, larguraC(q, x), q.hz - y * q.u, z * q.u, x > 0.5 ? -1 : 1, t + k, { livre: 1, anda: 0, cor: NOVE[k].cor, luz: NOVE[k].luz, humor: 'calmo', ox: 0, oy: 0.5, vira: 1, traco: 4 }); }, quem: [{ x: 0.14, quem: 'nzinga', k: 1.7, y: 20 }, { x: 0.32, quem: 'kiala', k: 1.7, y: 26 }, { x: 0.7, quem: 'ferreira', k: 1.7, y: 26, vira: -1 }, { x: 0.88, quem: 'padeiro', k: 1.7, y: 20, vira: -1 }] }) },
+  { texto: 'E {o rapaz|a rapariga} de nível 1, que um dia fez uma promessa? Cumpriu-a até ao fim.', faz: t => { const q = paisagem(t, { ceu: 'noite', vila: 1, fx: 0.62, extra: luzinhas, quem: [{ x: 0.14, quem: 'mae', k: 1.9, y: 14 }, { x: 0.87, quem: 'pai', k: 1.95, y: 14, vira: -1 }, { x: 0.39, ...heroi(), k: 2.3, y: 34, halo: '#ffe27a' }, { x: 0.63, quem: 'princesa', k: 2.15, y: 34, vira: -1 }] }); coracoes(q.alto ? W * 0.5 : W * 0.7, q.hz - 34 * q.u, q.u, t, 6); confetes(t); } },
+];

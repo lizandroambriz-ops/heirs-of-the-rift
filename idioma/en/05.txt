@@ -1,0 +1,330 @@
+4504	MOON
+4505	RIVER
+4506	BRIDGE
+4507	When the moon is up, by the river, under the bridge.
+4508	SEVEN
+4509	NIGHT
+4510	DOOR
+4511	There are seven of us. Come at night, and knock on the door.
+4512	MAP
+4513	WELL
+4514	RAVEN
+4515	The map is in the well. Signed: the Raven.
+4516	SHADOW
+4517	CHAIR
+4518	EMPTY
+4519	Bring the shadow. The chair is empty.
+4520	HOOD
+4521	LANTERN
+4523	In a hood, with a lantern, on the bridge.
+4524	LISTEN
+4525	MARKET
+4526	FOLLOW
+4527	Listen at the market, and follow the shadow.
+4528	HIDEOUT
+4529	UNDER
+4531	The hideout is under the bridge.
+4532	CHAIRS
+4533	HATCHLING
+4534	SILENCE
+4535	Seven chairs, one dragon hatchling and lots of silence.
+4536	MESSENGER
+4537	CASTLE
+4538	LOCK
+4539	The messenger from the castle knows how to open the lock.
+4559	a lantern
+4560	uma lanterna
+4561	a map
+4562	um mapa
+4563	a rope
+4564	uma corda
+4565	a book
+4566	um livro
+4567	at the market
+4568	no mercado
+4569	on the bridge
+4570	na ponte
+4571	at the mill
+4572	no moinho
+4573	at the well
+4574	no poço
+4575	He had a {0} cloak.
+4576	He was carrying {0}.
+4577	He was {0}.
+4578	The cloak was not {0}.
+4579	He was not carrying {0}.
+4580	He was not {0}.
+4581	Onde estava ele? Estava {0}.
+4582	Where was he? He was {0}.
+4583	O que tinha ele? Tinha {0}.
+4584	What did he have? He had {0}.
+4585	Quem era ele? O homem da capa {0}.
+4586	Who was he? The man in the {0} cloak.
+4591	on the left
+4592	in the middle
+4593	on the right
+4594	My cloak is {0}.
+4595	I have {0}.
+4596	I am {0}.
+4597	Look at them carefully. Who is lying?
+4598	It is {1}: just look!~
+4599	It was not me.
+4600	It was {0}.
+4601	It was not {0}.
+4602	It was {0} or {1}.
+4608	Only one person is lying. Who opened the gate?
+4609	Only one person is lying. Who is it?
+4610	It was {0}. So only {1} is lying, when saying: “{2}”
+4611	Kingdom of Roots
+4612	A forest so old that the trees have names.
+4613	Kingdom of Ice
+4614	White mountains, and lakes you can walk on.
+4615	Kingdom of Fire
+4616	Rivers of lava and the best forge in the world.
+4617	Kingdom of the Raven
+4618	The tallest castle. And the darkest.
+4619	Kingdom of the Sea
+4620	Islands, corals and boats of every colour.
+4621	Kingdom of Storms
+4622	Islands that float above the clouds.
+4623	Kingdom of the Sun
+4624	That is ours! Our village is right in the middle.
+4648	Guardian
+4684	Stone Guardian
+4691	The Watcher
+4712	Nameless Knight
+4727	Flags of the world
+4735	Customs of the world
+4743	Capitals of the world
+4751	De onde és?
+4757	Zephyr
+4759	The points table
+4766	{0} is the capital of {1}.
+4768	The capital of {0} is {1}.
+4778	Share {0} shields equally between the four gates.
+4779	{0} divided by 4 is {1}.
+4781	There are {0} soldiers. {1} of them go to the south gate. The others are shared equally between the other three.
+4784	{0} of {1} is {2}.
+4787	That leaves {0}. Divided by 3, it is {1}.
+4792	{0} bandits
+4793	Each soldier can hold back {0} bandits. How many soldiers go to each gate?
+4794	{0} divided by {1} is {2}.
+4796	1 soldier
+4797	{0} soldiers
+4798	Each soldier carries {0} water bottles. How many bottles go to each gate?
+4799	COME
+4800	BACK
+4801	HOME
+4802	Come back home. Aurora.
+4803	Put them in order: from the oldest to the newest.
+4804	Dinosaurs
+4805	The pyramids of Egypt
+4806	Castles
+4807	Mobile phones
+4808	From dinosaurs to mobile phones, millions of years went by!
+4809	How did people travel? From the oldest to the newest.
+4810	On foot
+4811	On horseback
+4812	By train
+4813	By plane
+4814	First on foot, and only much later by flying.
+4815	How did people send messages? From the oldest to the newest.
+4816	Drawings in caves
+4817	Letters carried on horseback
+4818	Telephone with a wire
+4819	Messages on a mobile
+4820	People have always wanted to tell each other things.
+4821	The history of Angola, in order.
+4822	1482: Diogo Cão reaches the mouth of the River Congo
+4823	1576: the city of Luanda is born
+4824	1624: Njinga becomes queen
+4825	1975: Angola becomes independent
+4826	2002: peace arrives
+4827	That is more than five hundred years of history!
+4828	The history of Portugal, in order.
+4829	1143: Portugal is a kingdom
+4830	1500: Cabral reaches Brazil
+4831	1755: the great Lisbon earthquake
+4832	1910: Portugal becomes a republic
+4833	1974: the 25th of April
+4834	Portugal is almost nine hundred years old.
+4835	The history of the world, in order.
+4836	1492: Columbus reaches America
+4837	1789: the French Revolution
+4838	1903: the first aeroplane flies
+4839	1969: someone walks on the Moon
+4840	Only 66 years passed between the first aeroplane and the Moon!
+4841	Read the centuries and put them in order.
+4842	12th century: Portugal is a kingdom
+4843	15th century: Diogo Cão reaches the Congo
+4844	17th century: Queen Njinga
+4845	19th century: Brazil becomes independent
+4846	20th century: Angola becomes independent
+4847	21st century: peace in Angola
+4848	XII, XV, XVII, XIX, XX, XXI: now you can read Roman numerals!
+4849	The Kingdom of Kongo, century by century.
+4850	14th century: the Kingdom of Kongo is born
+4851	15th century: Diogo Cão's ships arrive
+4852	16th century: Luanda is born
+4853	20th century: independence
+4854	Mbanza Congo, the capital of the kingdom, is a World Heritage Site.
+4855	The world, century by century.
+4856	5th century: the Western Roman Empire falls
+4857	14th century: Mansa Musa, the golden king of Mali
+4858	15th century: Gutenberg prints books
+4859	18th century: the French Revolution
+4860	20th century: someone walks on the Moon
+4861	V is 5, X is 10 and I is 1.
+4941	People
+4944	Sell
+4945	Arms
+4946	Troops
+4947	Lessons
+4948	Potions
+4949	Sign
+4951	Academy
+4953	Climb
+4955	Talk
+4961	Heal
+4962	Help
+4964	Build
+4965	Works
+4972	Wall
+4974	Plant
+4976	Fight
+4978	Explore
+5360	Close
+5362	Puzzle
+5366	Cell
+5368	Back
+5370	Free
+5372	Open
+5377	Rescue
+5585	{1} Dragon~
+5604	Shadow Baron
+5700	room.
+5726	The Wooden Dummy
+5731	Enter
+5734	Run
+5736	Cup
+5806	Espera!
+5807	Vai para a {0}{1}!
+5810	, dois passos
+5811	Vai para cima!
+5812	Wait!
+5813	Go {0}{1}!
+5816	, two steps
+5817	Go up!
+5828	Start
+5831	Answer
+5873	Touch
+5876	Mirror
+5877	Mural
+5885	The Shadow
+5948	Easy
+5949	Medium
+5950	Hard
+5951	Very hard
+5999	More life!
+6000	Super strong!
+6001	Super fast!
+6002	Dragon time!
+6176	a Slime
+6177	a Mean Mushroom
+6178	a Boar
+6179	Old Trunk
+6180	a Crystal
+6181	a Bat
+6182	a Yeti
+6183	the Mammoth King
+6184	an Ember
+6185	a Fire Fox
+6186	an Imp
+6187	the Lava Golem
+6188	an Eye
+6189	a Ghost
+6190	an Empty Knight
+6191	the Devourer
+6192	the Mirror Knight
+6193	a bandit
+6194	a Raven archer
+6195	a Raven bomber
+6196	a bandit with a shield
+6197	Big Axe
+6198	Cold Arrow
+6199	Gunpowder
+6200	Baron Raven
+6201	the Nameless Dragon
+6253	a Crab
+6254	a Jellyfish
+6255	a Shark
+6256	Captain Fin
+6257	the Kraken
+6258	a Spark
+6259	a Thunder Eagle
+6260	an Empty Armour
+6261	Captain Thunder
+6262	the Storm Titan
+6263	the Rift Beast
+6264	the Shadow Baron
+6265	a dragon
+6365	<span class="elT"><b class="bom">Strong</b> against {0}<br><b class="mal">Weak</b> against {1}</span>
+6543	pearl
+6544	pearls
+6545	piece of iron
+6546	pieces of iron
+6608	a classmate
+6609	the Wooden Dummy
+6613	Olá!
+6615	ACADEMY
+6628	a Stone Guardian
+6641	the Watcher
+6642	a spy
+6660	the Nameless Knight
+6666	a shadow
+6713	{N} lived with Mum and Dad in a quiet medieval village. {His|Her} level was 1.
+6718	One night, the sky tore open. Out of the rift came a level 10 monster. And behind it came Baron Raven's bandits.
+6726	In the village some people were level 7 and some were level 5. But levels do not add up. Nobody reached 10.
+6731	Then the dragons came. They locked Mum and Dad in a cage and carried them away through the sky. “Run, {N}!”
+6737	{N} trained every day, and grew up. And made a promise: to fight, to win and to bring Mum and Dad home.
+6774	Sparky
+6775	{N}'s parents were free! And the hug lasted a very, very long time.
+6780	That night there was music, cake and light in every window. The village was alive again.
+6788	{0} the dragon stayed to guard the village. And Princess Inês wanted to stay too, with her friends and her potions.
+6792	But deep in the Baron's castle there is a cell. Inside, the other nine dragons are still waiting. Each one is level 43.
+6794	Free them? Or fight them? That choice is for the next adventure.
+6827	The Rift Beast dissolved into light. And, one by one, all the rifts in the world closed.
+6831	The nine dragons went back to the sky, free. And {0} taught {N} to do somersaults in the air.
+6835	Baron Raven said sorry to everyone. Now he peels potatoes in the palace kitchen. He even sings.
+6840	The village grew so much that it became a kingdom, with a school, a market and dragons asleep on the roof.
+6847	And the level 1 {boy|girl} who once made a promise? {He|She} kept it to the very end.
+6954	But Azrakh was made of Chaos. When the last rift closed, he had to go with it.
+6959	“Don't cry,” he said. “Every time you get an answer right, I will take a bite. Wherever I am.”
+6961	One night, a long time later, {N}'s shadow moved all by itself. And it winked.
+6962	“MALAKAR!” shouted {N}. And, for the first time in fifty years, the Beast stopped to listen.
+6965	The shadow fell to the ground like an old cloak. Inside was a man with white hair, very tired.
+6969	“You took your time,” he said to Mistress Aurora. “I know,” she answered. “But I brought my best student.”
+6972	Today, Malakar helps at the school. On the first day of lessons he always writes the same sentence: “Strength without thinking is just chaos.”
+6976	Strength without thinking
+6977	is just chaos.
+6979	And Azrakh? Now he has two shadows to sleep in. But he always comes back to {N}'s.
+6982	The Beast fell asleep again. But the rifts did not close: {N} stayed to look after them.
+6986	Mistress Aurora handed over the oldest key in the kingdom. On it is written: LAST GUARDIAN.
+6989	Now and then, something peeks through from the other side. And it always finds a Guardian awake, with a dragon close behind.
+6993	The Endless Rift is open, on the map. How far can you go?
+@1j-casos.js
+vermelha	red
+red	vermelha
+blue	azul
+azul	blue
+verde	green
+green	verde
+amarela	yellow
+yellow	amarela
+vermelho	red
+amarelo	yellow
+@2i-lugares.js
+left	esquerda
+right	direita
+esquerda	left
+direita	right

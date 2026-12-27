@@ -1,0 +1,645 @@
+2182	Prices and change
+2183	Food and the market
+2184	The land and the compass points
+2185	2, 5 and 10 times tables
+2186	Weather and clothes
+2187	Continents, oceans and poles
+2188	3, 4 and 6 times tables
+2189	Opposites
+2190	Volcanoes, the Sun and planets
+2191	Hours and minutes
+2192	Directions
+2193	Egypt, Greece and the Kingdom of Kongo
+2194	7, 8 and 9 times tables
+2195	Who, where and why
+2196	Angola and Portugal on the map
+2197	Sharing into equal parts
+2198	The house and the castle
+2199	Castles, kings and knights
+2200	Fractions
+2201	Feelings
+2202	Njinga and other leaders
+2203	Metres, kilos and litres
+2204	The family
+2205	Legends of the world
+2206	Big numbers
+2207	What I can do
+2208	The nine countries that speak Portuguese
+2209	Multiples and divisors
+2210	The sea and transport
+2211	Rivers, seas and explorers
+2212	Percentages and charts
+2213	Tomorrow
+2214	Weather, electricity and inventions
+2215	Points, tables and averages
+2216	Where are you from?
+2217	Flags, capitals and customs
+2218	Proportions
+2219	Plans
+2220	Peace and children's rights
+2221	Centuries and Roman numerals
+2222	The past
+2223	History of Angola and Portugal
+2224	Sums with brackets
+2225	Reading a text
+2226	Art, music and books
+2227	Problems with several sums
+2228	Talking with Mira
+2229	The big quiz
+2402	Quem é aquele?
+2403	O meu irmão.
+2404	Em casa.
+2405	À noite.
+2406	Uma chave.
+2408	Debaixo da mesa.
+2409	A minha irmã.
+2410	Ontem.
+2411	É azul.
+2412	Quando é que o viste?
+2413	Ontem à noite.
+2414	No jardim.
+2415	O meu pai.
+2416	Porque choveu.
+2417	Porque estás a correr?
+2418	Porque estou atrasado.
+2419	Ao mercado.
+2420	Na segunda-feira.
+2421	Com o meu amigo.
+2422	O que está na caixa?
+2423	Um mapa antigo.
+2424	Às seis horas.
+2425	O meu tio.
+2426	Na gruta.
+2427	Como abriste a porta?
+2428	Com o código.
+2429	De manhã.
+2430	O guarda.
+2431	Por causa da chuva.
+2432	Que chapéu levava ele?
+2433	O preto.
+2434	Ao portão.
+2435	Dois homens.
+2436	Na semana passada.
+2502	Quem é o irmão da tua mãe?
+2504	O meu primo.
+2505	O meu filho.
+2507	Quem é a mãe do teu pai?
+2508	A minha avó.
+2509	A minha tia.
+2511	A minha sobrinha.
+2512	Quem é o filho do teu tio?
+2514	O meu sobrinho.
+2516	O meu neto.
+2517	Quem é a filha da tua irmã?
+2521	A minha mãe.
+2607	Sou de Portugal.
+2608	Tenho dez anos.
+2609	Estou bem.
+2610	Chamo-me Ana.
+2612	Chamo-me Leo.
+2613	Sou de Espanha.
+2615	É uma bandeira.
+2616	Que língua se fala no Brasil?
+2617	Português.
+2618	Comida brasileira.
+2619	Espanhol.
+2620	Rio.
+2621	Ela é de Itália?
+2622	Sim, ela é italiana.
+2623	Sim, ele é italiano.
+2624	Não, não sou.
+2625	Ela tem uma bandeira.
+2626	Qual é a capital de França?
+2627	Paris.
+2628	Londres.
+2629	Francês.
+2630	Europa.
+2631	Já foste ao Egito?
+2632	Não, nunca.
+2633	Em África.
+2635	De avião.
+2827	Olá! Como estás?
+2828	Estou bem, obrigado.
+2829	Tenho sete anos.
+2830	Boa noite.
+2832	Estás pronto?
+2833	Sim, estou pronto!
+2834	Em casa.
+2835	É um dragão.
+2836	Duas espadas.
+2837	Obrigado pela tua ajuda!
+2838	De nada!
+2842	Tenho medo da Besta.
+2843	Não te preocupes, estou aqui.
+2844	É um chapéu bonito.
+2845	Gosto de pão.
+2846	Até ontem.
+2847	O que vamos fazer agora?
+2848	Primeiro, precisamos de um plano.
+2849	Estava frio.
+2850	Chamo-me Mira.
+2851	Na cozinha.
+2852	Podes abrir esta porta?
+2853	Sim, tenho a chave.
+2854	Não, sou uma porta.
+2857	Não desististe. Porquê?
+2858	Porque os meus amigos precisam de mim.
+2859	No castelo.
+2860	Com uma espada.
+2861	Amanhã de manhã.
+2862	Como ficaste tão forte?
+2863	Aprendi alguma coisa todos os dias.
+2865	Não é pesado.
+2866	Debaixo da ponte.
+2867	O que queres comer depois da batalha?
+2868	Quero bolo, por favor.
+2869	Comi a batalha.
+2870	É tarde demais.
+2871	Ela gosta de peixe.
+2872	Which side does the Sun rise on?
+2873	In the east
+2874	In the west
+2875	In the north
+2876	In the south
+2877	The Sun rises in the east and sets in the west.
+2879	Which side does the Sun set on?
+2886	How many points does a compass have?
+2887	There are four: north, south, east and west.
+2888	What do you put in the soil to grow a plant?
+2889	A seed
+2890	A stone
+2891	An egg
+2892	A coin
+2893	First the root grows from the seed, and then the plant.
+2894	What does a cow give us?
+2895	Milk
+2896	Eggs
+2897	Honey
+2898	Wool
+2899	Cows give milk. Cheese is made from milk.
+2901	What does a hen give us?
+2906	Hens lay eggs.
+2908	What always points north?
+2909	A compass
+2910	A clock
+2911	Weighing scales
+2912	A hammer
+2913	The compass needle always points north.
+2914	You are facing north. What is behind you?
+2915	South
+2916	East
+2917	West
+2918	The sky
+2919	South is always opposite north.
+2920	You are facing north. What is on your right?
+2924	The sea
+2925	When you face north, east is on your right and west is on your left.
+2926	Which grain is used to make most bread?
+2927	Wheat
+2931	Wheat is made into flour, and flour is made into bread.
+2933	What do bees carry from flower to flower?
+2934	Pollen
+2936	Sand
+2937	Leaves
+2938	They carry pollen, and that is how fruit grows.
+2940	What can you make from leftover food to feed the soil?
+2941	Compost
+2942	Plastic
+2943	Glass
+2944	Cement
+2945	The leftovers rot and turn into compost, a natural plant food.
+2946	Which point is between north and east?
+2947	North-east
+2948	North-west
+2949	South-west
+2950	South-east
+2951	North and east together make north-east.
+2952	Which point is between south and west?
+2957	South and west together make south-west.
+2958	Which plant made Angola a big producer in the 20th century?
+2959	Coffee
+2960	Apples
+2961	Tea
+2962	Grapes
+2963	Angola was one of the world's biggest coffee producers.
+2964	Why do farmers change the crop in a field from year to year?
+2965	To let the soil rest
+2966	To make it look nice
+2967	To get more wind
+2968	To scare the birds
+2969	Each plant takes different things from the soil. Changing helps it recover.
+2970	Which continent is Angola in?
+2975	Angola is in Africa, next to the Atlantic Ocean.
+2976	Which continent is Portugal in?
+2981	Portugal is in Europe.
+2982	Which animal lives near the North Pole?
+2983	The polar bear
+2984	The penguin
+2985	The lion
+2986	The monkey
+2987	Penguins live on the other side of the world, in the south.
+2988	Which animal lives in Antarctica?
+2991	The giraffe
+2992	The goat
+2993	Penguins live in the south, and polar bears live in the north.
+2994	Which ocean touches both Angola and Portugal?
+2999	It is the Atlantic Ocean.
+3000	Which is the biggest continent?
+3005	It is Asia. Africa is the second biggest.
+3006	Which is the biggest ocean?
+3011	The Pacific is bigger than all the continents put together.
+3012	Which continent is almost completely covered in ice?
+3017	It is Antarctica, around the South Pole.
+3018	Which continent is Brazil in?
+3023	Brazil is in South America.
+3024	Which line divides the Earth into north and south?
+3025	The equator
+3026	The desert
+3027	The horizon
+3028	The pole
+3029	It is an imaginary line, right round the middle of the world.
+3030	What is an iceberg made of?
+3031	Fresh water
+3032	Salt water
+3035	It is freshwater ice that broke off a glacier.
+3036	How much of an iceberg is under the water?
+3037	Almost all of it
+3038	Half
+3039	None of it
+3040	Only the tip
+3041	About nine parts out of ten are hidden.
+3042	In July it is summer in Portugal. And in Angola?
+3043	It is the cacimbo
+3044	It is spring
+3045	It snows a lot
+3046	It rains every day
+3047	From May to August it is the cacimbo, the cool, dry season.
+3048	Which people have lived in the Arctic ice for a very long time?
+3049	The Inuit
+3050	The Maya
+3051	The Romans
+3052	The Tuareg
+3053	The Inuit know how to live, hunt and travel on ice.
+3054	Which African mountain has snow on top?
+3055	Kilimanjaro
+3057	Serra da Estrela
+3058	Mount Moco
+3059	Kilimanjaro is in Tanzania and is the highest mountain in Africa.
+3061	What do we call the melted rock that comes out of a volcano?
+3062	Lava
+3064	Mud
+3065	Clay
+3066	It is called lava, and when it cools down it turns into rock.
+3067	The Sun is...
+3068	A star
+3069	A planet
+3070	A moon
+3071	A volcano
+3072	The Sun is a star, the one closest to us.
+3074	Which planet do we live on?
+3079	We live on Earth, the third planet.
+3080	What goes round the Earth?
+3081	The Moon
+3082	The Sun
+3085	The Moon goes round the Earth in about a month.
+3087	How many planets are there in the Solar System?
+3088	There are eight planets around the Sun.
+3089	Which planet is closest to the Sun?
+3093	Neptune
+3094	Mercury is the first one, and the smallest too.
+3095	Which is the biggest planet?
+3100	More than a thousand Earths would fit inside Jupiter.
+3101	Which planet has the biggest rings?
+3106	Saturn's rings are made of ice and rocks.
+3107	Which planet do we call the red planet?
+3112	Mars has rust on the ground, and that is why it is red.
+3113	How long does the Earth take to go round the Sun?
+3114	One year
+3115	One day
+3116	One month
+3117	One week
+3118	It takes 365 days and a few hours: one year.
+3119	How long does the Earth take to spin round once?
+3123	One hour
+3124	It takes 24 hours. That is why there is day and night.
+3125	What is the opening at the top of a volcano called?
+3126	Crater
+3127	Root
+3128	Ring
+3129	Lagoon
+3130	It is the crater.
+3131	Which Cape Verde island has an active volcano?
+3133	Sal
+3134	Maio
+3135	Boa Vista
+3136	It is the island of Fogo. Fogo means fire!
+3137	Which Portuguese islands have volcanoes?
+3138	The Azores
+3139	The Berlengas
+3140	The Canaries
+3141	The Balearics
+3142	The Azores were made by volcanoes, in the middle of the Atlantic.
+3143	Who was the first person to go into space?
+3144	Yuri Gagarin
+3148	It was in 1961. Neil Armstrong was the first to walk on the Moon.
+3149	Which is the hottest planet?
+3154	Venus's clouds keep the heat in, like a blanket.
+3155	What did the Egyptians build in the desert?
+3156	Pyramids
+3157	Trains
+3158	Igloos
+3159	Aeroplanes
+3160	The pyramids are more than 4000 years old.
+3161	What was the king of ancient Egypt called?
+3162	Pharaoh
+3163	Soba
+3164	Tsar
+3165	President
+3166	The pharaoh ruled over all of Egypt.
+3167	Which river runs through Egypt?
+3171	Amazon
+3172	The Nile is one of the longest rivers in the world.
+3173	Which continent is Egypt in?
+3178	Egypt is in the north of Africa.
+3181	Egypt
+3184	They began in the Greek city of Olympia.
+3185	What was the capital of the Kingdom of Kongo?
+3190	It is in the north of Angola and is a World Heritage Site.
+3191	What title did the king of Kongo have?
+3194	Caesar
+3196	Mani Congo means lord of Kongo.
+3197	Who was the king of the Greek gods?
+3199	Apollo
+3200	Hercules
+3201	Ulysses
+3202	Zeus lived on Mount Olympus and threw thunderbolts.
+3203	What is Egypt's picture writing called?
+3204	Hieroglyphs
+3206	The alphabet
+3208	Each picture was a sound or a word.
+3209	Which statue has a lion's body and a human head?
+3210	The Sphinx
+3211	The Minotaur
+3212	The Mermaid
+3213	The Dragon
+3214	The Sphinx guards the pyramids of Egypt.
+3215	Which Greek city invented democracy?
+3217	Sparta
+3220	In Athens, people began to vote on decisions.
+3221	What was used as money in the Kingdom of Kongo?
+3222	Shells
+3224	Feathers
+3225	Paper
+3226	They were called zimbo and came from the island of Luanda.
+3227	What did the Egyptians write on?
+3228	Papyrus
+3231	Silk
+3232	Papyrus was made from a plant that grows by the Nile.
+3233	Who beat the Minotaur in the labyrinth?
+3234	Theseus
+3236	Achilles
+3238	Theseus used a thread to find the way out.
+3239	Which king of Kongo exchanged letters with Portugal?
+3241	Tutankhamun
+3242	Pericles
+3244	His name was Mvemba a Nzinga, and he wrote many letters 500 years ago.
+3245	Who was Cleopatra?
+3246	Queen of Egypt
+3247	A Greek goddess
+3248	Queen of Kongo
+3249	A Roman painter
+3250	She was the last queen of ancient Egypt.
+3251	What is the capital of Angola?
+3256	It is Luanda, by the sea.
+3257	What is the capital of Portugal?
+3262	It is Lisbon, by the River Tagus.
+3263	In which province are the Kalandula Falls?
+3268	They are in Malanje and are among the biggest in Africa.
+3269	In which province is Serra da Leba?
+3274	The Leba road has bends that are famous all over the world.
+3276	Which Portuguese city is by the River Douro?
+3281	It is Porto, with the Dom Luís bridge.
+3282	Which province is separated from the rest of Angola?
+3287	Cabinda is in the north, on the other side of the River Congo.
+3288	What is the capital of Huíla?
+3293	It is Lubango.
+3294	In which province is Lobito?
+3299	Lobito has one of the biggest harbours in Angola.
+3300	How many provinces does Angola have?
+3301	There were 18. Since 2025 there are 21.
+3302	How many districts does mainland Portugal have?
+3303	There are eighteen. The Azores and Madeira are autonomous regions.
+3304	Which district is the furthest south in Portugal?
+3309	It is Faro, in the Algarve.
+3310	What is the capital of Moxico?
+3315	It is Luena.
+3316	Which province was made when Luanda was divided?
+3321	It is one of the three new provinces of 2025.
+3322	In which district is Fátima?
+3327	Fátima belongs to Ourém, in the district of Santarém.
+3328	Which district is in the north-east of Portugal?
+3333	It is Bragança, next to Spain.
+3334	Which is the highest mountain in Angola?
+3339	It is in Huambo and is 2620 metres high.
+3341	What does a knight wear for protection?
+3342	Armour
+3343	Pyjamas
+3344	An apron
+3345	A swimsuit
+3346	Armour is clothing made of metal.
+3347	What is the king's wife called?
+3348	Queen
+3349	Witch
+3350	Fairy
+3351	Princess
+3352	She is the queen. The princess is the daughter.
+3353	What goes all round a castle, full of water?
+3354	The moat
+3355	The well
+3356	The beach
+3357	The garden
+3358	The moat kept enemies away from the walls.
+3359	Which animal did a knight ride?
+3360	A horse
+3361	A cow
+3362	A goat
+3363	A pig
+3364	Knights rode big, strong horses.
+3365	Which bridge goes up and down at the castle door?
+3366	A drawbridge
+3367	A rope bridge
+3368	An ice bridge
+3370	The drawbridge was pulled up when there was danger.
+3371	Who was the first king of Portugal?
+3376	It was King Afonso Henriques, almost 900 years ago.
+3377	Which city has a sign that says: Portugal was born here?
+3382	It is written on the city wall of Guimarães.
+3383	What was the knight's helper called?
+3384	A squire
+3385	A postman
+3386	A baker
+3387	A sailor
+3388	The squire carried the shield and learned to be a knight.
+3389	Which fortress looks over the sea, high above Luanda?
+3394	It is the Fortress of São Miguel.
+3395	What is the main tower of a castle called?
+3396	The keep
+3397	The clock tower
+3398	The control tower
+3399	The lighthouse
+3400	The keep was the strongest tower of all.
+3401	When were many castles built?
+3402	In the Middle Ages
+3403	In the Stone Age
+3404	Today
+3405	In the Ice Age
+3406	It was in the Middle Ages, hundreds of years ago.
+3407	In which year did the kingdom of Portugal begin?
+3408	It was in 1143, with the Treaty of Zamora.
+3409	Which king was called the Farmer?
+3414	King Dinis looked after the fields and founded the first university.
+3415	Which king of legend had a round table?
+3416	King Arthur
+3417	King Midas
+3418	King Solomon
+3420	At the Round Table everyone was equal.
+3421	Who was Njinga?
+3422	A queen
+3423	A singer
+3424	An astronaut
+3425	A painter
+3426	Queen Njinga defended Ndongo and Matamba, in Angola, 400 years ago.
+3427	Who was the first president of Angola?
+3432	Agostinho Neto was also a doctor and a poet.
+3433	On which day does Angola celebrate its independence?
+3434	11 November
+3435	25 April
+3436	1 January
+3437	1 June
+3438	It was on 11 November 1975.
+3439	Which country was Nelson Mandela president of?
+3440	South Africa
+3444	Mandela fought for everyone to have the same rights.
+3445	What does a good leader do?
+3446	Listens to others
+3447	Shouts the loudest
+3448	Orders people to hit
+3449	Does everything alone
+3450	People who listen make better decisions.
+3451	Which kingdom did Njinga rule, as well as Ndongo?
+3453	Congo
+3456	She was queen of Ndongo and Matamba.
+3457	Which leader from India fought without violence?
+3459	Napoleon
+3462	Gandhi taught that you can win without hitting anyone.
+3463	Which flower gave its name to a Portuguese revolution?
+3464	The carnation
+3465	The rose
+3466	The lily
+3467	The tulip
+3468	It was on 25 April 1974: people put carnations in the rifles.
+3469	Who said: I have a dream?
+3473	Christopher Columbus
+3474	He dreamed of a country where skin colour did not matter.
+3475	Who fought for Guinea-Bissau and Cape Verde?
+3480	Amílcar Cabral said that children are the flowers of the struggle.
+3481	At a meeting, nobody gave Njinga a chair. What did she do?
+3482	Found somewhere to sit
+3483	Went away
+3484	Started to cry
+3485	Got on her knees
+3486	The story says that a helper became her seat. So she spoke as an equal.
+3487	How many years was Nelson Mandela in prison?
+3488	It was 27 years. When he came out, he chose to forgive.
+3489	Who was the first president of Mozambique?
+3494	It was Samora Machel, in 1975.
+3495	Which young person won the Nobel Prize for defending school?
+3500	Malala, from Pakistan, was 17 years old.
+3501	Which kingdom was Kimpa Vita a leader of?
+3506	Kimpa Vita tried to bring the Kingdom of Kongo together again.
+3507	Which animal of legend breathes fire?
+3508	The dragon
+3509	The mermaid
+3510	The rabbit
+3511	The fairy
+3512	It is the dragon. You know a few here!
+3513	Who has a fish's tail and sings in the sea?
+3516	The wolf
+3517	The giant
+3518	It is the mermaid.
+3519	Who blew down the three little pigs' houses?
+3521	The bear
+3523	The fox
+3524	The wolf huffed and puffed, but the brick house did not fall.
+3526	Which fruit did Snow White eat?
+3527	An apple
+3528	A banana
+3529	A grape
+3530	An orange
+3531	It was a poisoned apple.
+3533	Which horse of legend has wings?
+3534	Pegasus
+3535	Bucephalus
+3536	Lightning
+3537	Unicorn
+3538	Pegasus is a horse with wings, from Greek legends.
+3539	Which mermaid lives in the sea of Luanda, in the legend?
+3544	Kianda protects the sea and the fishermen.
+3545	What did the roast cockerel do in the legend of Barcelos?
+3546	It crowed
+3547	It danced
+3548	It ran away
+3549	It slept
+3550	The roast cockerel crowed to prove that the man was telling the truth.
+3552	Who had snakes instead of hair?
+3556	Kianda
+3557	Anyone who looked at Medusa turned to stone.
+3559	Which bird is born again from its own ashes?
+3560	The phoenix
+3562	The owl
+3563	The peacock
+3564	The phoenix burns and is born again.
+3566	In stories from Angola, who beats the bigger animals?
+3567	The tortoise
+3569	The elephant
+3570	The crocodile
+3571	The tortoise walks slowly, but thinks fast.
+3573	What appeared in the lap of the holy Queen Isabel?
+3574	Roses
+3576	Fish
+3577	Coins
+3578	She was taking bread to the poor. When she opened her cloak, it was roses.
+3580	Which monster was half man and half bull?
+3581	Minotaur
+3584	Phoenix
+3585	The Minotaur lived in a labyrinth.
+3586	Which country is the legend of Mulan from?
+3588	Japan
+3591	Mulan went to war in her father's place.
+3592	In which country do people say there is a monster in Loch Ness?
+3593	Scotland
+3594	Italy
+3597	Loch Ness is a lake in Scotland. Nobody has ever proved that there is a monster.
+3599	Angola
+3602	The giant sable antelope lives here.
+3604	Brazil
+3607	It is the biggest country that speaks Portuguese.
+3608	Cape Verde
+3609	Cape Verde
+3612	It is made of ten islands, the home of morna music.
+3613	Guinea-Bissau
+3614	Guinea-Bissau
+3617	It has the Bijagós islands, with lots of turtles.
+3618	Equatorial Guinea
+3619	Equatorial Guinea
+3622	It changed its capital in 2026. Before, it was Malabo.
+3623	Mozambique
+3624	Mozambique
+3627	It has long beaches and lots of whales passing by.
+3629	Portugal
+3632	The Portuguese language was born here.
+3633	São Tomé and Príncipe
+3634	São Tomé and Príncipe
+3637	People call them the chocolate islands.
+3638	East Timor
+3639	East Timor

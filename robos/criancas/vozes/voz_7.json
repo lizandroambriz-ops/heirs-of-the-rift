@@ -1,0 +1,49 @@
+{
+ "id": 7, "nome": "Edson", "idade": 7,
+ "voltava_amanha": 3,
+ "melhor_momento": "Ver a aldeia a ser atacada e pegar logo na espada vermelha (1/04)",
+ "pior_momento": "O mesmo puzzle da Bia outra vez, e outra, e outra, sem sair do sitio (2/06)",
+ "gostei": [
+   "Os bonecos a atacar e a espada vermelha, bati logo (1/04)",
+   "Correr atras das bandeiras, ja tinha cinco (1/15)",
+   "Ganhar o nivel e vencer o chefe no fim do dia (1/16)",
+   "As cenouras e as bolinhas, eram faceis de contar (1/06 e 1/12)"
+ ],
+ "aborreceu": [
+   "Puzzles com pecas pequenas, nao via onde encaixavam (1/05 e 2/02)",
+   "Muito texto na escola, nao li tudo e nao percebi (1/09)",
+   "Jogo dos pares, demorado, eu queria lutar (1/10)",
+   "O puzzle da Bia sempre igual, larguei (2/06)"
+ ],
+ "nao_percebi": [
+   "Nao sei se acertei ou errei, o ecra nao diz (1/08)",
+   "O dia da semana e depois ele diz que errei tres seguidas em cultura (1/14 e 1/15)",
+   "Quem e o Mei de Serra Azul no ecra inicial (2/01)",
+   "Porque a Bia me manda outra vez o mesmo puzzle (2/03)"
+ ],
+ "tres_desejos": [
+   "Mais luta e menos texto",
+   "Que o puzzle nao volte sempre igual",
+   "Letras maiores para eu ler"
+ ],
+ "aprendi": ["Hello quer dizer Olá (1/07)", "Contar bolinhas ate 12 (1/12)"],
+ "perguntas": {"matematica": "boas", "ingles": "boas", "cultura": "difíceis", "logica": "boas"},
+ "perguntas_seguidas": 3,
+ "luta": "boa", "falas": "muitas", "menus": "muitos",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/02", "o_que": "Cores da roupa sem nome, so bolinhas; o campo do nome tem Luís em cinzento e parece preenchido", "gravidade": 1, "ideia": "Pôr o nome da cor por baixo de cada bola"},
+     {"ecra": "1/09", "o_que": "Texto da escola em letra pequena e longa, com as moedas e os pontos escondidos", "gravidade": 2, "ideia": "Frases curtas e letra maior, uma ideia por ecra"},
+     {"ecra": "1/15", "o_que": "Pedido das bandeiras em letra pequena; o botao vermelho muda de espada para pistola sem aviso", "gravidade": 1, "ideia": "Mostrar o que o botao faz por palavra e manter o mesmo icone"},
+     {"ecra": "2/01", "o_que": "Aparece Mei de Serra Azul no ecra de continuar, um nome que nao e o da criança", "gravidade": 2, "ideia": "Mostrar o nome e o capitulo de quem esta a jogar"},
+     {"ecra": "2/03", "o_que": "Quando se desiste de um puzzle, ele volta igual a cada conversa com a Bia; a frase Quando quiseres volta a falar com a Bia e pequena", "gravidade": 3, "ideia": "Depois de desistir, deixar avancar a historia sem repetir o mesmo puzzle"},
+     {"ecra": "2/02", "o_que": "Pecas pequenas com o desenho pouco visivel, sem pista visual de onde encaixam", "gravidade": 2, "ideia": "Pecas maiores e encaixe a mostrar a cor ou um contorno"}
+   ],
+   "mudancas": [
+     "Tirar o loop do puzzle da Bia: foi o que fez a criança largar o jogo (2/06); o desafio tem de avancar, nao repetir",
+     "Dizer logo se a resposta esta certa ou errada e mostrar a certa: sem isso a criança nao aprende nada com os erros (1/08 e 1/14)",
+     "Puzzles com pecas grandes e textos curtos com letra maior: a criança le mal e salta o que nao consegue ler (1/09 e 1/05)"
+   ]
+ }
+}

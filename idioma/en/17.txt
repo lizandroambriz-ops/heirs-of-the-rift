@@ -1,0 +1,276 @@
+14456	The sky tore open above the village. {N} got Dad's sword, helped three neighbours and saw a shadow move all by itself.
+14457	At the Academy, {N} passed five tests and met Darian and Mira. And out of the shadow came Azrakh!
+14458	The first rift is closed. Flowers are growing in the village.
+14459	Eight students, and only one champion's cape. {N} won it with a sword and a brain.
+14460	Four groups of bandits, one at each gate. But the village had a plan, and it stayed standing.
+14461	In the middle of the ice lived someone who never missed a shot. {N} won, but Baron Raven took Inês away.
+14462	Lava, geysers and bombs! The fire went out, and far away the Baron's castle appeared.
+14463	In the ruins of the Guardians, {N} won the medal. Darian wanted to smash the door, and he left all alone.
+14464	Seven chairs around a table, and a spy in the village. {N} worked it all out, and said no to the Seven Abysses.
+14465	The castle gate opened. Princess Inês is free!
+14466	Darian let the power of chaos in. {N} had to fight a friend.
+14467	At the top of the tower there was a dragon held by a collar. {N} set it free, and hugged Mum and Dad.
+14468	Nine dragons told the secret: there is dragon blood in {N}'s family. And Azrakh opened his wings.
+14469	At the bottom of the sea was the first key to the Heart of the Rifts.
+14470	Above the clouds, in the middle of the lightning, was the second key.
+14471	Seven kingdoms, seven champions. Our village's flag flew the highest, and six kingdoms became friends.
+14472	The shadow army surrounded the village. The wall held, and friends came from far away.
+14473	Malakar was Mistress Aurora's best friend, until he closed his books. {N} found out the Beast's real name.
+14474	Five doors, five Stone Guardians and, at the very end, a friend. Darian came back!
+14475	Nobody is afraid of the rifts any more. And now there is a new Guardian.
+14476	Bandits at all four gates at once! Help four people and defend the village.
+14477	A three-against-three tournament and the ruins of the Guardians, with Darian and Mira.
+14478	There's a spy in the village! Find out who it is and get into the hideout of the Seven Abysses.
+14479	The Great Coliseum Tournament: eight fighters, everyone for themselves. And a friend who has changed.
+14480	Seven kingdoms, seven champions and only one winner.
+14481	A school under the ruins, four memories and the truth about Malakar.
+14482	Five stone doors. And, behind the last one, a friend who wants to come back.
+14483	Close the Root Rift first.
+14485	Play chapter {0} first.
+14486	Chapter {0}
+14487	The storybook
+14488	There are new chapters!
+14489	The 20 chapters
+14495	Now
+14496	New!
+14498	<p>The chapters marked “New!” weren't there when you went by. You can play them now!</p>
+14504	This is where your story is now.
+14505	You have left this chapter behind.
+14506	Play this one instead
+14507	Play this chapter
+14508	See the endings ({0} of 3)
+14509	Continue this chapter
+14510	Back to the story
+14512	Back to the book
+14515	Hideout of the Seven Abysses
+14518	Don't let them see you
+14519	Locks {0}/3
+14520	The room of chairs
+14521	Way out
+14527	The light is catching you! Hide behind a pillar.
+14529	They saw you!
+14530	The watchers are getting tired, and they walk slower. Wait for the light to go by!
+14531	You went back to the last safe place. See which way the light turns, and only then run.
+14532	Safe place!
+14537	Go to the way out, up there, without touching the light.
+14538	Go to the door with three locks.
+14539	Go up to the table.
+14540	The lock is still waiting for you.
+14543	One lock left: the map one.
+14548	The seventh chair
+14549	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>All the strength in the world, and never opening a book again. What do you say?</p>
+14550	No! Strength without thinking is just chaos.
+14551	No, thank you. I like my books.
+14553	What if I sat down just for a bit?
+14558	The Watcher is still standing. But its eye is closing all by itself!
+14561	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>Level {0}. When it raises its shield, hit the crystal with the right answer.</p>
+14571	The map of the seven kingdoms!
+14572	<p>Now you can see all of Eryndor and travel to the kingdoms you know.</p><p>+60 coins and two powers of your choice.</p>
+14573	See the map
+14578	This is where you live.
+14579	This kingdom's rift is closed. You can go back and explore.
+14580	The {0} is open! Monsters from level {1} to {2}.
+14581	First, finish chapter {0}.
+14582	You still need {0}.
+14583	It's still dangerous: the monsters there are level {0}.
+14584	The seven kingdoms
+14587	Travel there
+14596	You still have the paper. Talk to Mistress Aurora to try again.
+14599	Talk to the Guard. Follow the yellow arrow!
+14600	Message in code
+14603	When you want to go on, talk to the Guard again.
+14606	Go to the hideout. It's on the map, or past the east gate!
+14607	Who is the spy?
+14608	Talk to Mistress Aurora about the message in code.
+14609	Talk to the Guard to find out who the spy is.
+14610	The hideout of the Seven Abysses is waiting for you. It's on the map!
+14611	Hideout
+14612	Crack the message in code, with Mistress Aurora.
+14613	Talk to the Guard and find the spy.
+14614	Get into the hideout of the Seven Abysses.
+14622	When you want to go on, talk to Mistress Aurora.
+14624	Go to the Great Coliseum. It's on the map!
+14625	Who is lying?
+14626	Talk to Mistress Aurora: someone is lying.
+14627	The Survival Tournament is at the Great Coliseum. It's on the map!
+14629	Find out who is lying, with Mistress Aurora.
+14630	Join the Survival Tournament, at the Great Coliseum.
+14639	Eight in the arena
+14640	<div class="oitoA">{0}</div><p>Everyone fights for themselves, and only one is left standing. Level {1} to {2}.</p><p>Let them fight each other, and choose your moment well!</p>
+14657	You fell, but there were still lots of them standing. Next time will be better!
+14661	Azrakh ate so many answers that he's full of strength!
+14662	The Coliseum questions
+14667	Darian won. But did you see? His hand was shaking.
+14669	The last one standing
+14670	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>{0}Darian is level {1}, and the power of Chaos isn't his. Break his shields with the right answers.</p>
+14683	Azrakh has grown!
+14684	<p>You won the fight and lost a friend. But not forever.</p><p>Azrakh is bigger: now you stay a dragon for longer.</p>
+14691	The Coliseum is always open for anyone who wants to train.
+14692	The dragons still want to show you their countries. Open the map!
+14698	Nine countries
+14699	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>The dragons haven't shown you all the countries yet.</p>
+14704	Nine dragons, nine countries
+14708	Azrakh opened his wings!
+14709	<p>He grew with you. {0}</p>
+14711	And when you turn into a dragon, you're HUGE!
+14712	And now you have wings too!
+14716	Dragons
+14718	Go to the Great Coliseum. It's on the map, or past the east gate!
+14719	The Tournament of the Seven Kingdoms is at the Great Coliseum. You have {0} of 6 friendly kingdoms.
+14721	Win the final of the Tournament of the Seven Kingdoms, at the Coliseum.
+14722	Make friends with the other kingdoms, at the Great Coliseum ({0} of 6).
+14730	Tournament of the Seven Kingdoms
+14731	The seven kingdoms are friends. You can play again with anyone you like!
+14732	All six kingdoms are your friends. Only the final is left!
+14733	Choose a champion. First your brain, then your sword!
+14735	Kingdom of 
+14739	Rest
+14740	When you want to play, talk to a champion or to Mistress Aurora.
+14747	{1} is {2} now. Do you want to play again?~
+14748	your friend
+14749	your friend
+14750	You already won the brain game. Now {1} wants to fight, at level {2}.~
+14751	{1} wants to play: <b>{2}</b>. Then comes the fight, at level {3}.~
+14752	Answer again
+14753	Play kiela
+14754	Fight again
+14769	Kiela
+14770	of 
+14772	{1} is waiting for you.~
+14776	{1} won. But only just!~
+14779	What a great fight! Another one?
+14780	You have 1 friendly kingdom. 5 to go!
+14781	You have {0} friendly kingdoms. {1}
+14782	1 to go!
+14783	{0} to go!
+14789	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>Level {0}. The knight raises a shield three times, and each time asks about a different subject.</p>
+14794	When you're ready for the final, talk to a champion.
+14799	The knight is still standing. But did you hear that? Someone said “ouch”!
+14804	Champion of the Seven Kingdoms!
+14805	<p>Your new cape has the colours of the seven kingdoms.</p><p>+120 coins and two powers of your choice.</p>
+14812	Sete amigos. Sete reinos. Que fixe!
+14813	Tu consegues! Força, {N}!
+14819	Talk to the Guard and prepare the great battle.
+14820	Go back to the village. Something is happening!
+14823	The soldiers don't know where to go yet. Talk to the Guard again.
+14825	The four gates
+14826	Old school
+14829	Shadows beaten: {0}
+14831	Memories {0}/4
+14833	The mural
+14840	The old school is on the map, or past the east gate.
+14841	Mistress Aurora is waiting for you at the old school. It's on the map!
+14843	Pick up the four memories in the old school ({0} of 4).
+14844	Touch the mirror in the old school.
+14847	Look for the little bits of light. There are four!
+14848	Touch the mirror, on the far wall.
+14849	Take the memories to the mural, on the far wall.
+14853	The desk with two names
+14855	The board
+14857	The note
+14860	The book with chains
+14861	The memory is still waiting for you.
+14867	Go to the mural, on the far wall.
+14868	One memory left!
+14869	{0} memories left.
+14872	Thank you for coming with me. I couldn't come alone.
+14873	He used to sit there, by the window. And I sat next to him.
+14874	Go to the mural, {N}. I'll stay here, if you don't mind.
+14876	One memory is still missing. It's here in the room.
+14877	{0} memories are still missing. They're all here in the room.
+14880	The mural can wait. History isn't going anywhere!
+14884	The mural of time
+14887	Malakar's memory
+14888	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>For one minute, you'll be him: level 76 and all the strength in the world.</p><p>Don't be afraid. It's only a memory.</p>
+14889	Touch the mirror
+14902	Level 76!
+14903	You're the strongest of all! Beat the shadows.
+14905	Every shadow that falls makes two more!
+14906	There are more and more of them. Isn't all that strength enough?
+14909	The Shadow!
+14910	The crystals have letters he can't read any more...
+14911	What is this?!
+14912	I can't read it!
+14913	I don't remember any more...
+14919	The Beast's name
+14920	<p>The Rift Beast is called <b class="ouroT">Malakar</b>.</p><p>{0}</p><p>+80 coins and two powers of your choice.</p>
+14921	This secret opens a different ending. It's in the book, in chapter 20!
+14922	This secret opens a different ending.
+14927	The five doors
+14929	Darian
+14931	Door {0} of 5
+14939	Guardian of {0}
+14940	Logic
+14941	Maths
+14942	Portuguese
+14943	the World
+14944	the Last Door
+14946	The five doors are on the map.
+14947	Darian needs you! The five doors are on the map.
+14948	You have opened {0} of the five doors. They're on the map!
+14949	Five doors
+14950	Go and get Darian, behind the last door.
+14951	Get through the five Guardian doors ({0} of 5).
+14953	Go up to Darian, slowly.
+14954	Another door, another guardian.
+14955	Talk to the door's guardian.
+14957	The guardian is in no hurry. Come back whenever you like.
+14958	Door {0}: {1}
+14965	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>Good answers. Now, the sword!</p><p>This one is level {0}.{1}</p>
+14966	 Stronger than the last one.
+14975	The guardian is still standing. But it's starting to crack!
+14978	The last door is open!
+14979	The door is open. Go in!
+14982	Ajuda-o, {N}!
+14983	Estou mesmo atrás de ti!
+14984	I'll never look for shortcuts again. I promise.
+14986	Free Darian
+14987	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>Chaos is controlling him, at level {0}. Break the three shields with the right answers, and Azrakh will do the rest.</p>
+14995	Chaos won this time. But did you hear? Darian called out to you!
+14999	Let's go home. All three of us!
+15001	Darian is back!
+15002	<p>Your friend can go into the rifts with you again.</p><p>+100 coins and two powers of your choice.</p>
+15008	Seen
+15009	How does the story end?
+15010	You have seen {0} of 3 endings.
+15011	Now you choose.
+15012	Win
+15013	The rifts close forever. And Azrakh goes with them.
+15017	You call the Beast by its real name.
+15018	You need to know the Beast's real name. It's in chapter 18.
+15023	Look for chapter 18 in the storybook!
+15025	Guard
+15026	You take care of the rifts. It opens the Endless Rift!
+15033	Endless Rift
+15035	Floor {0} · Record {1}
+15039	How many floors can you reach? {0}
+15041	Every five floors there's a boss!
+15042	Floor {0}
+15051	<p>{0}</p><div class="conta"><div>Life<b>{1}%</b></div><div>Right answers<b>{2}</b></div><div>Record<b>{3}</b></div></div><p>{4}</p>
+15052	<b class="ouroT">Right!</b> You got lots of life back.
+15053	You only got a little life back.
+15054	Here comes a boss!
+15055	That's your new record!
+15056	Level {0} monsters.
+15060	Stop here
+15064	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>{0}</p><p>Your record is <b class="ouroT">{1}</b>.</p>
+15065	You passed <b>{0}</b> {1}{2}.
+15068	, and then you fell
+15069	This time you didn't get past the first floor.
+15079	Read aloud
+15120	Write your name.
+15122	Choose your character.
+15124	Choose the colour of your clothes.
+15126	What are you like?
+15138	Chapter {0}. {1}.
+15150	I'm reading to you
+15151	Read to me
+15154	Read aloud: on
+15155	Read aloud: off
+15156	Shall I read to you?
+15157	<p>{0}</p><p>To hear it again, tap the speaker.</p>
+15158	Now I read aloud everything that is written.
+15159	I can read aloud everything that is written. It's good for anyone who can't read yet.
+15160	Yes, keep reading
+15161	No, I'll read
+15163	Yes, read to me

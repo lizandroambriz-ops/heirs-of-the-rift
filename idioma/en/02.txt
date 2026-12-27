@@ -1,0 +1,358 @@
+1658	How many ears of corn
+1659	How many tomatoes
+1660	How many bananas
+1661	How many eggs
+1662	How many carrots
+1663	How many apples
+1664	{0} are there?
+1665	There are {0}. Count with your finger, one at a time.
+1666	{0} are there in all?
+1667	{0} + {1} = {2}. Start at {3} and count {4} more.
+1668	Olá!
+1669	Hello!
+1670	Adeus!
+1671	Goodbye!
+1672	Obrigado!
+1673	Thank you!
+1674	Bom dia!
+1675	Good morning!
+1676	Boa noite!
+1677	Good night!
+1678	Por favor!
+1679	Please!
+1696	What does it mean?
+1697	{0} means {1}.
+1699	What is this colour in Portuguese?
+1700	{0} is {1} in Portuguese.
+1702	Tap the right colour.
+1705	Who makes the bread?
+1710	The baker kneads the dough and bakes the bread.
+1711	Who makes the swords?
+1716	The blacksmith works the iron in the forge.
+1717	Who guards the gate?
+1722	The guard protects the village.
+1723	Who plants the corn?
+1728	Grandma Kiesse looks after the vegetable garden.
+1729	Who teaches the puzzles?
+1734	Mistress Aurora teaches in the tower.
+1735	What does the baker need to make bread?
+1736	Flour
+1737	Iron
+1738	Sand
+1739	Wool
+1740	Bread is made with flour, water and lots of heat.
+1741	What does the blacksmith use to hit the iron?
+1742	A hammer
+1743	A spoon
+1744	A pencil
+1745	A broom
+1746	The hammer shapes the hot iron.
+1747	What do people do in a vegetable garden?
+1748	Plant and pick
+1749	Bake bread
+1750	Make swords
+1751	Fish in the sea
+1752	In a vegetable garden you plant, water and pick.
+1753	Who catches the fish?
+1754	The fisherman
+1755	The carpenter
+1756	The shepherd
+1757	The baker
+1758	The fisherman goes to the river or to the sea.
+1759	Who takes the goats to eat grass?
+1761	The blacksmith
+1763	The guard
+1764	The shepherd looks after the flock.
+1765	Who makes wooden tables and chairs?
+1770	The carpenter works with wood.
+1771	Who builds stone houses?
+1772	The stonemason
+1773	The postman
+1775	The musician
+1776	The stonemason sticks the stones together with mortar.
+1778	{0} − {1} = 10. Then, 10 − {2} = {3}.
+1779	Take {0} away from {1}: that leaves {2}.
+1780	{0} + {1} = {2}. Count from {3} up to {4}.
+1781	{0} + {1} = 10. Then, 10 + {2} = {3}.
+1782	Start at {0} and count {1} more: that makes {2}.
+1783	Which number is missing?
+1784	How much is it?
+1793	Olá! Chamo-me Mira.
+1794	What did Mira say?
+1795	Hello! My name is Mira.
+1796	Goodbye! I am going to sleep.
+1797	I am very hungry!
+1798	Where is the boat?
+1799	Chamo-me Mira: my name is Mira.
+1800	Como te chamas?
+1801	She asked your name. What do you answer?
+1802	Chamo-me {0}.
+1804	Sou um peixe.
+1805	É vermelho.
+1806	Como te chamas means: what is your name? Say: Chamo-me {0}.
+1807	How old is Darian today? Count the candles!
+1808	Quantos anos tem o Darian?
+1810	Ele tem {0} anos.
+1811	There are {0} candles: {1}.
+1813	How old is Mira?
+1814	Tenho {0} anos.
+1816	{0} is the number {1}.
+1818	Vamos ser amigos!
+1819	What does Mira want?
+1820	To be friends
+1821	To go home
+1822	To eat fish
+1823	To fight you
+1824	Amigos means friends. Let's be friends!
+1826	Tuesday
+1830	Saturday
+1834	March
+1844	How many days are there in a week?
+1845	From Monday to Sunday there are 7 days.
+1846	Which month is Christmas in?
+1847	December
+1848	January
+1849	June
+1850	August
+1851	Christmas is on the 25th of December.
+1852	How many months are there in a year?
+1853	From January to December there are 12 months.
+1854	What is the cool, dry season called in Angola?
+1855	Cacimbo
+1856	Summer
+1857	Carnival
+1858	Spring
+1859	In the cacimbo it hardly rains and it is cooler.
+1860	Angola has the cacimbo and the season of the...
+1861	Rains
+1862	Snows
+1863	Parties
+1864	Stones
+1865	Angola has two seasons: the cacimbo and the rainy season.
+1866	How many seasons are there in a year in Portugal?
+1867	Spring, summer, autumn and winter.
+1868	In Portugal, in which season do the leaves fall from the trees?
+1869	Autumn
+1872	Winter
+1873	In autumn the leaves turn brown and fall.
+1874	How many days are there in a year?
+1875	There are 365. Every four years there is one more day!
+1876	Which {0} comes {1} {2}?
+1878	month
+1881	{0}, then {1}.
+1884	What is this tree with the huge trunk called?
+1886	Coconut tree
+1887	Pine tree
+1888	Banana tree
+1889	It is the baobab. In Angola they call it imbondeiro. Its trunk stores water for the dry season.
+1891	Which animal is this, found only in Angola?
+1892	Giant sable
+1893	Zebra
+1894	Cow
+1895	Sheep
+1896	It is the giant sable antelope, the palanca-negra. It lives only in Angola.
+1898	In Angola people say ginguba. What is its other name?
+1899	Peanut
+1900	Bean
+1901	Coffee
+1902	Rice
+1903	Ginguba and peanut are the same thing.
+1905	What is funge de bombó made of?
+1906	Cassava
+1907	Tomato
+1908	Orange
+1909	Fish
+1910	It is made with cassava flour. There is corn funge too.
+1912	Who makes honey?
+1913	The bee
+1914	The butterfly
+1915	The hen
+1916	The snake
+1917	Bees gather the sweet nectar from flowers and make honey.
+1919	Which tree gives this fruit, the múcua?
+1920	The baobab
+1921	The mango tree
+1922	The coconut tree
+1923	The orange tree
+1924	Múcua is the fruit of the baobab. It makes a delicious juice.
+1926	Which plant from the Namib desert is this?
+1927	Welwitschia
+1928	Cactus
+1929	Palm tree
+1930	Sunflower
+1931	It is the welwitschia, a desert plant.
+1933	Which part of the plant drinks water from the soil?
+1934	The root
+1935	The flower
+1936	The fruit
+1937	The seed
+1938	The root is under the ground and drinks the water.
+1939	What do plants need to grow?
+1940	Water, light and soil
+1941	Only sand
+1942	Milk and bread
+1943	Fire and ice
+1944	With water, light and good soil, everything grows.
+1945	In which province does the giant sable antelope live?
+1950	It lives in Malanje, in a protected area.
+1952	How many leaves does the welwitschia have?
+1953	Only two, and they grow all its life. It can live for more than a thousand years!
+1955	Which team is named after this animal?
+1956	Angola's national team
+1957	Brazil's national team
+1958	France's national team
+1959	Japan's national team
+1960	Angola's footballers are called the Palancas Negras, the black sables.
+1962	Which park protects the giant sable antelope?
+1967	It is Cangandala National Park, in Malanje.
+1969	In which desert does the welwitschia grow?
+1970	The Namib
+1971	The Sahara
+1972	The Gobi
+1973	The Kalahari
+1974	It grows in the Namib desert, in Angola and Namibia.
+2038	What is double {0}?
+2039	Double is {0} + {1} = {2}.
+2041	What is half of {0}?
+2042	{0} + {1} = {2}. Half is {3}.
+2043	Which number comes next?
+2044	Add {0} every time.
+2045	Take away {0} every time.
+2046	Corre!
+2048	Run!
+2049	Salta!
+2051	Jump!
+2052	Para!
+2054	Stop!
+2055	Dorme!
+2057	Sleep!
+2058	Luta!
+2060	Fight!
+2061	Come!
+2063	Eat!
+2064	Senta-te!
+2065	Sit down!
+2066	Levanta-te!
+2067	Stand up!
+2068	Vira à esquerda!
+2069	Turn left!
+2070	Vira à direita!
+2071	Turn right!
+2072	Bate palmas!
+2073	Clap your hands!
+2074	Vem cá!
+2075	Come here!
+2076	Abre a porta!
+2077	Open the door!
+2078	Fecha a porta!
+2079	Close the door!
+2080	Salta três vezes!
+2081	Jump three times!
+2082	Corre depressa!
+2083	Run fast!
+2084	Olha para cima!
+2085	Look up!
+2086	Para, por favor!
+2087	Stop, please!
+2088	Who is following the order?
+2089	{0} means: {1}
+2091	How do you say it in Portuguese?
+2092	You say: {0}
+2094	What does this order mean?
+2097	How many rings are there in the Olympic symbol?
+2098	There are five rings in different colours.
+2100	Which medal does the winner get?
+2101	Gold
+2102	Silver
+2103	Bronze
+2104	Wood
+2105	Gold for first place, silver for second and bronze for third.
+2106	In which sport do you throw the ball into a basket?
+2107	Basketball
+2108	Football
+2109	Swimming
+2110	Tennis
+2111	In basketball, the ball goes into the basket.
+2112	In which sport can only the goalkeeper use their hands?
+2114	Handball
+2116	Volleyball
+2117	In football, the other players use their feet.
+2119	Where do you swim?
+2120	In water
+2121	In snow
+2122	In the air
+2123	In sand
+2124	Swimmers race in a pool.
+2125	How many players does a football team have on the pitch?
+2126	There are eleven, counting the goalkeeper.
+2128	How often are the Summer Olympics held? Every how many years?
+2129	They are held every four years.
+2131	In which country did the Olympic Games begin?
+2132	Greece
+2136	They began in Greece, more than two thousand years ago.
+2138	How many players does a basketball team have on the court?
+2139	There are five on each side.
+2140	Which medal do you get for second place?
+2145	Second place gets the silver medal.
+2146	In which sport has Angola won the most African titles?
+2150	Ice hockey
+2151	Angola has been African basketball champion twelve times.
+2152	What do the five Olympic rings stand for?
+2153	The five continents
+2154	The five senses
+2155	The five oceans
+2156	The five vowels
+2157	The five rings together are the five continents united.
+2159	About how many kilometres long is a marathon?
+2160	A marathon is 42 kilometres and a little bit more.
+2161	How many players does a volleyball team have on the court?
+2162	There are six on each side of the net.
+2163	Which medal do you get for third place?
+2167	Glass
+2168	Third place gets the bronze medal.
+2179	The Lightning Bolts
+2180	The Rocks
+@1g-perguntas.js
+red	vermelho
+vermelho	red
+blue	azul
+azul	blue
+yellow	amarelo
+amarelo	yellow
+green	verde
+verde	green
+orange	cor de laranja
+cor de laranja	orange
+pink	cor-de-rosa
+cor-de-rosa	pink
+black	preto
+preto	black
+white	branco
+branco	white
+five	cinco
+six	seis
+seven	sete
+eight	oito
+nine	nove
+ten	dez
+eleven	onze
+twelve	doze
+segunda-feira	Monday
+quarta-feira	Wednesday
+quinta-feira	Thursday
+sexta-feira	Friday
+domingo	Sunday
+janeiro	January
+fevereiro	February
+abril	April
+maio	May
+junho	June
+julho	July
+agosto	August
+setembro	September
+outubro	October
+novembro	November
+dezembro	December
+dia	day
+antes	before
+depois	after

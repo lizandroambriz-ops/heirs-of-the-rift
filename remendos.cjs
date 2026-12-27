@@ -1,0 +1,75 @@
+/* O que muda nas partes do 2D quando vêm para o 3D. Cada remendo tem de encontrar o seu sítio: se o 2D mudar, o montar.cjs avisa. */
+exports.js = {
+  /* errar numa pergunta não magoa: ver site/tres/pergunta3.js */
+  '2-mundo.js': [['const erra = (o, dano) =>', 'let erra = (o, dano) =>']],
+  /* o mapa de Angola era pequeno: quando há poucas peças, ocupa o ecrã todo de lado a lado */
+  '7d-jogos.js': [['parte: gr > 3 ? 0.55 : 0.62, maxK: 0.95', 'parte: [0.74, 0.68, 0.62, 0.6, 0.55][lim(gr, 0, 4)], maxK: 0.95']],
+  /* havia contas com «-2 moedas» */
+  /* e duas perguntas só se percebiam no meio da sua lição («destes nove países», «essa Convenção»): agora também saem noutros sítios */
+  '1i-licoes.js': [['Como se chama a comunidade destes nove países?', 'Que comunidade junta os nove países que falam português?'], ['Até que idade és criança, para essa Convenção?', 'Até que idade és criança, na Convenção dos Direitos da Criança?'], ['const d = n(2, 5), q = n(3, 8), e2 = n(2, 9); return [`Juntas', 'const d = n(2, 5), q = n(3, 8), e2 = n(2, Math.min(9, d * q - 2)); return [`Juntas']],
+  /* no 2D as sombras da memória ficam do lado de fora do anel e não atacam: aqui ficam lá dentro, como a história conta */
+  /* o tempo da corrida chegava com o nome do acontecimento no lugar dos segundos: aparecia «NaN segundos!» */
+  '2g-academia.js': [["diz('pistaFim', { t: P.t, bates: P.bates })", "diz('pistaFim', { seg: P.t, bates: P.bates })"]],
+  '8j-capitulos.js': [['pistaFim({ t }) {', 'pistaFim({ seg: t }) {']],
+  '2k-ultimos.js': [["{ mem: true, alerta: true, vidaMax: 3.2,", "{ mem: true, preso: true, alerta: true, vidaMax: 3.2,"]],
+  '3i-herdeiros.js': [['const azrakh = (t, o) =>', 'let azrakh = (t, o) =>'], ['const darian = (t, o) =>', 'let darian = (t, o) =>'], ['const mira = (t, o) =>', 'let mira = (t, o) =>']],
+  '3k-abismos.js': [['const espiao = (t, o) =>', 'let espiao = (t, o) =>'], ['const vigia = (t, o) =>', 'let vigia = (t, o) =>'], ['const malakar = (t, o) =>', 'let malakar = (t, o) =>']],
+  '3l-reinos.js': [['const campeao = (t, o) =>', 'let campeao = (t, o) =>'], ['const cavaleiroN = (t, o) =>', 'let cavaleiroN = (t, o) =>']],
+  '3m-ultimos.js': [['const sombraM = (t, o) =>', 'let sombraM = (t, o) =>'], ['const sombraG = (t, o) =>', 'let sombraG = (t, o) =>']],
+  /* as cenas da história passam a ser filmadas num palco 3D: ver site/tres/cinema3.js */
+  '4-cenario.js': [['const poe = (c, x, y, esc) =>', 'let poe = (c, x, y, esc) =>']],
+  '5-cenas.js': [['const luzinhas = q =>', 'let luzinhas = q =>']],
+  '5b-longe.js': [['const batatas = (q, x, y) =>', 'let batatas = (q, x, y) =>']],
+  '5d-lugares.js': [['const portaCena = (q, x, y, k, acesos, t) =>', 'let portaCena = (q, x, y, k, acesos, t) =>'], ['const pedrasCaem = (q, t, n) =>', 'let pedrasCaem = (q, t, n) =>']],
+  '5f-reinos.js': [['const F9torre = (X, Y, u, s) =>', 'let F9torre = (X, Y, u, s) =>']],
+  '5g-ultimos.js': [['const ESPELHO_C = (q, t, dentro) =>', 'let ESPELHO_C = (q, t, dentro) =>']],
+  '6b-voz.js': [["const CHAVE_VOZ = 'luis-e-as-fendas-voz';", "const CHAVE_VOZ = 'herdeiros-3d-voz';"], ["const semNomeV = (t, nome, vila, menina, dragoes) => {\n", "/* um herói ou uma aldeia que se chame «A» ou «Eu»: não se pode trocar essa palavra em todas as frases */\nconst COMUM9 = /^(\\p{L}|eu|tu|um|os|as|de|da|do|em|no|na|se|ou|ir|já|aí|ao|não|sim|que|com|por|uma|ele|ela|the|you|is|to|it)$/iu;\nconst semNomeV = (t, nome, vila, menina, dragoes) => {\n  t = t.replace(/\u2060/g, ''); if (nome && COMUM9.test(nome)) nome = ''; if (vila && COMUM9.test(vila)) vila = '';\n  if (/^(Chamo-me|My name is) Luís\\.?$/.test(t)) return t; /* no jogo dos pares esta frase está gravada inteira */\n"]],
+  '7c-multidao.js': [['const vista = () =>', 'let vista = () =>'], ['const emZ = (v, x, z) =>', 'let emZ = (v, x, z) =>']],
+  /* no 3D há sempre uma muralha: antes da primeira paliçada, são as ruínas da antiga */
+  '8i-vila.js': [["'Não há muralha: corre para as casas!'", "'A muralha está em ruínas: corre para as casas!'"]],
+  '8f-dois.js': [['conta(GRAU_CONTA_2[+v]).txt', 'conta(GRAU_CONTA_2[+v], 1).txt'], /* o exemplo do jogo a dois é o do nível que se escolhe, e não o da idade de quem jogava sozinho */ ["CHAVE_2 = 'luis-e-as-fendas-dois'", "CHAVE_2 = 'herdeiros-3d-dois'"], ["at: 'f', es: 'g', p0: 'r', p1: 't' }", "at: 'f', es: 'g', sa: 'e', p0: 'r', p1: 't' }"], ["at: 'l', es: 'k', p0: 'o', p1: 'p' }];", "at: 'l', es: 'k', sa: 'i', p0: 'o', p1: 'p' }];"], ["<button class=\"po2 pa\" data-t=\"${tec(T9.p0)}\"", "<button class=\"sa2\" data-t=\"${tec(T9.sa)}\" aria-label=\"Saltar\"><svg viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M32 8 L52 30 H40 V44 H24 V30 H12 Z\" fill=\"#fff\" stroke=\"#1c1320\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M16 54 Q32 47 48 54\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg></button><button class=\"po2 pa\" data-t=\"${tec(T9.p0)}\""], ["bt('.es2', () => faz2(k, 'es'));", "bt('.es2', () => faz2(k, 'es')); bt('.sa2', () => faz2(k, 'sa'));"], ["comRival(P, () => { if (que === 'at') atacar();", "comRival(P, () => { if (que === 'sa') { if (!DOIS.online && window.SALTO9) SALTO9.saltar(); } else if (que === 'at') atacar();"], ["if (k9 === T9.es) faz2(l, 'es');", "if (k9 === T9.es) faz2(l, 'es'); if (k9 === T9.sa && !DOIS.online) faz2(l, 'sa');"], ["Botão grande: atacar. Bota: esquivar. Redondos: os teus poderes.", "Botão grande: atacar. Verde: saltar. Bota: esquivar. Redondos: os teus poderes."]],
+  /* os dois ficam na praça: ver site/tres/praca3.js */
+  '8g-online.js': [['R.sala = await R.rm.join(sal);', 'R.sala = PRACA3(R.rm, sal);']],
+  /* a espada dos elementos (site/tres/espada3.js): o elemento aceso manda, e o nível dele soma ao golpe certeiro */
+  '1-regras.js': [
+    ['const eficacia = (ataque, alvo, arma) => (', 'const eficacia = (ataque, alvo, arma) => { const q9 = eficacia0(ataque, alvo, arma); return arma && q9 > 1 && window.ESPADA3 ? q9 + ESPADA3.mais(ataque) : q9; }; const eficacia0 = (ataque, alvo, arma) => ('],
+    ['const elemEspada = () => (', 'const elemEspada = () => (window.ESPADA3 && ESPADA3.el()) || ('],
+  ],
+  '8-jogo.js': [
+    ['const qualEspada = () => ', 'const qualEspada = () => (window.ESPADA3 && ESPADA3.lam()) || '],
+    ['function perguntaElem(i, depois) {', 'function perguntaElem(i, depois) { if (window.ESPADA3) { ESPADA3.pergunta(i, depois); return; }'],
+    ['${ARMAS[a].texto}${textoElem(elemArma())}`; }', "${ARMAS[a].texto}${textoElem(elemArma())}${a === 'espada' && window.ESPADA3 ? ESPADA3.fichas() : ''}`; }"],
+    ["for (const b of c.querySelectorAll('[data-a]')) { const a = b.dataset.a, ok", "if (window.ESPADA3) ESPADA3.ligaFichas(c, x => { txt = x; mau = false; faz(); }); for (const b of c.querySelectorAll('[data-a]')) { const a = b.dataset.a, ok"],
+    /* o nome da espada vai no jogo guardado: ao abrir na outra língua, passa para essa língua (é pelo nome que se sabe de que fenda ela é) */
+    ["const carrega = s => { const n = novoLuis(); s = JSON.parse(JSON.stringify(s));", "const ESPADAS9 = /*SD*/[['Espada', 'Sword'], ['Espada do Pai', \"Dad's Sword\"], ['Espada de Ferro', 'Iron Sword'], ['Espada de Gelo', 'Ice Sword'], ['Espada de Fogo', 'Fire Sword'], ['Espada do Rei', \"King's Sword\"], ['Espada das Marés', 'Sword of the Tides'], ['Espada do Trovão', 'Thunder Sword']]; const carrega = s => { const n = novoLuis(); s = JSON.parse(JSON.stringify(s)); if (s.espada) { const q9 = ESPADAS9.find(x => x.includes(s.espada.nome)); if (q9) s.espada.nome = q9[window.LINGUA9 === 'en' ? 1 : 0]; }"],
+    ["'Anda com WASD ou com as setas.'}</li>", "'Anda com WASD ou com as setas.'}</li><li>${dedo ? 'Arrasta o dedo no lado direito para olhares à volta.' : 'Arrasta com o botão direito do rato, ou usa Z e X, para olhares à volta.'}</li>"],
+    ["pincel = tela.getContext('2d', { alpha: false });", "pincel = tela.getContext('2d');"],
+    ['const cenasAgora = () =>', 'let cenasAgora = () =>'],
+    /* espaço salta (e fala, abre ou fecha, quando há alguma coisa para isso). Atacar é com o rato ou com J: ver salto3.js */
+    ["if (k === ' ' || k === 'j') { ataque(true); segura = false;", "if (k === ' ' && window.SALTAR3 && M && !M.contexto) { SALTAR3(); return; } if (k === ' ' || k === 'j') { ataque(true); segura = false;"],
+    ["'Ataca com espaço ou com o rato!'", "'Ataca com o rato ou com J!'"],
+    ["'Ataca com espaço, J ou o rato.'}</li>", "'Ataca com o rato ou com J.'}</li><li>${dedo ? 'O botão verde salta. Carrega outra vez no ar para saltares mais alto.' : 'Salta com espaço. Outra vez no ar, e saltas mais alto.'} No ar, ataca para caíres com toda a força!</li><li>A espada gasta luz a lutar. Quando a luz acaba, o tempo pára: acerta nas respostas para a acenderes outra vez.</li>"], ['const treme = v =>', 'let treme = v =>'], ['const clareia = (v, cor)', 'let clareia = (v, cor)'], ['const anel = (x, y, r1', 'let anel = (x, y, r1'], ['const letreiro = (txt, x', 'let letreiro = (txt, x'], ['const enf = (tipo', 'let enf = (tipo'],
+    ["const CHAVE = 'luis-e-as-fendas-2', CHAVE_1 = 'luis-e-as-fendas-1', CHAVE_REC = 'luis-e-as-fendas-recorde-2', CHAVE_SOM = 'luis-e-as-fendas-som';", "const CHAVE = 'herdeiros-3d-2', CHAVE_1 = 'herdeiros-3d-0', CHAVE_REC = 'herdeiros-3d-recorde', CHAVE_SOM = 'herdeiros-3d-som';"],
+    ['const guarda = () => { if (!DOIS) poeCaixa(CHAVE, J); };', 'let guarda = () => { if (!DOIS) poeCaixa(CHAVE, J); };'],
+    ["tela.addEventListener('pointerdown', ev => { ev.preventDefault(); Som.arranca();", "tela.addEventListener('pointerdown', ev => { ev.preventDefault(); Som.arranca(); if (window.TOQUE3 && TOQUE3('baixo', ev)) return;"],
+    ["tela.addEventListener('pointermove', ev => {", "tela.addEventListener('pointermove', ev => { if (window.TOQUE3 && TOQUE3('move', ev)) return;"],
+    ["tela.addEventListener(n, ev => { if (V9) dedoM(ev, 'cima');", "tela.addEventListener(n, ev => { if (window.TOQUE3) TOQUE3('cima', ev); if (V9) dedoM(ev, 'cima');"],
+    /* a pausa só tem o que se usa muito; o resto está nas definições (site/tres/opcoes3.js) */
+    ["bts.push([Som.ligado ? 'Desligar o som' : 'Ligar o som', () => { mudaSom(); fecha(); pausado = false; cartaPausa(); }, 'outro']);", "bts.push(['Definições', () => { DEFS3(() => { pausado = false; cartaPausa(); }); }, multi || M.i >= 0 ? 'outro' : 'outro meio longoB']);"],
+    ["if (Voz.ha) bts.push([Voz.quer ? 'Leitura em voz alta: sim' : 'Leitura em voz alta: não', () => { fecha(); cartaVoz(() => { pausado = false; cartaPausa(); }); }, 'outro']);", ""],
+    ["function cartaAjuda() { abre(", "function cartaAjuda(volta9) { abre("], ["botoes: [['Percebi', fecha]] }); }\nfunction mudaSom", "botoes: [['Percebi', () => { fecha(); if (typeof volta9 === 'function') volta9(); }]] }); }\nfunction mudaSom"],
+    ["$('bComeca').textContent = tem ? 'Continuar' : 'Começar';", "$('bComeca').textContent = tem ? 'Continuar' : 'Jogar';"],
+    // a pausa em pares, para caber no ecrã (como na versão 15 do 2D)
+    ["if (M.i >= 0) bts.push(['Voltar à vila', sai(vaiVila), 'outro']); bts.push(['Sair para o início', sai(vaiCapa), 'outro']);", "{ const par = 'outro meio longoB'; if (M.i >= 0) bts.push(['Voltar à vila', sai(vaiVila), par]); bts.push(['Sair', sai(vaiCapa), par]); }"],
+    ["bts.push(['Os meus níveis', sai(() => cartaNiveis()), 'outro'], ['Mochila', sai(() => { pausado = true; cartaMochila(() => { pausado = false; if (M) M.parado = null; }); }), 'outro']);", "bts.push(['Os meus níveis', sai(() => cartaNiveis()), 'outro meio longoB'], ['Mochila', sai(() => { pausado = true; cartaMochila(() => { pausado = false; if (M) M.parado = null; }); }), 'outro meio longoB']);"],
+    ["b.onclick = () => { Som.toca('toque'); fn(); }; cx.append(b); }\n", "b.onclick = () => { Som.toca('toque'); fn(); }; cx.append(b); } if (cx.children.length > 5) cx.classList.add('muitos');\n"],
+    ["if (estado === 'capa') capa(relogio); else", "if (estado === 'capa') { if (window.CAPA3) CAPA3(pausado ? 0 : dt); else capa(relogio); } else"],
+    ['  const postas = [];\n', '  if (window.SETAS3) { SETAS3(alvos); return; }\n  const postas = [];\n'],
+    ["requestAnimationFrame(a => { antes = a; quadro(a); });", "window.COMECA3 = () => requestAnimationFrame(a => { antes = a; quadro(a); });"],
+  ],
+};
+exports.corpo = [
+  /* o ecrã inicial só tem o nome do jogo e um botão; o que lá estava a mais fica escondido e chama-se das definições (site/tres/opcoes3.js) */
+  ['<section id="capa">\n  <h1 id="capaT">Os Herdeiros das Fendas</h1>\n  <p id="capaS">Força e Saber</p><p id="capaQ" hidden></p>\n  <div class="linha dupla"><button class="bt" id="bComeca">Começar</button><button class="bt outro" id="bDois">Jogar a dois</button></div>\n', '<section id="capa">\n  <div id="capaC"><div id="bLing" role="group" aria-label="Língua" hidden></div><button id="bDefs" aria-label="Definições"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6v7M24 35v7M6 24h7M35 24h7M11.3 11.3l5 5M31.7 31.7l5 5M36.7 11.3l-5 5M16.3 31.7l-5 5" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="24" cy="24" r="10.5" fill="none" stroke="#fff" stroke-width="6.5"/></svg></button></div>\n  <h1 id="capaT">Os Herdeiros das Fendas</h1>\n  <button class="bt" id="bComeca">Jogar</button><div id="capaL" hidden></div><p id="capaQ" hidden></p>\n  <div id="capaV" hidden><p id="capaS">Força e Saber</p><div class="linha dupla"><button class="bt outro" id="bDois">Jogar a dois</button></div>\n'],
+  ['<claude-share></claude-share></div>\n</section>', '<claude-share></claude-share></div></div>\n</section>'],
+  ['<button id="bAtaca" data-t="Espaço" aria-label="Atacar">', '<button id="bAtaca" data-t="Rato ou J" aria-label="Atacar">'], ['<button id="bEsquiva" data-t="Shift" aria-label="Esquivar">', '<button id="bSaltar" data-t="Espaço" aria-label="Saltar"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8 L52 30 H40 V44 H24 V30 H12 Z" fill="#fff" stroke="#1c1320" stroke-width="4" stroke-linejoin="round"/><path d="M16 54 Q32 47 48 54" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg></button>\n    <button id="bEsquiva" data-t="Shift" aria-label="Esquivar">'], ['<button class="fio" id="bSom1">Som: ligado</button>', '<button class="fio" id="bSom1">Som: ligado</button><button class="fio" id="bConta" hidden>Outros jogos</button>'], ['<canvas id="tela" role="img" aria-label="O jogo: Os Herdeiros das Fendas"></canvas>', '<canvas id="mundo3" aria-hidden="true"></canvas>\n<canvas id="tela" role="img" aria-label="O jogo: Os Herdeiros das Fendas, em 3D"></canvas>']];

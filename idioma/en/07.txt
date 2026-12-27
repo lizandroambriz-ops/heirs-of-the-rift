@@ -1,0 +1,395 @@
+8207	Listen 
+8286	Place 
+8291	Almost! Tap a letter to take it out.
+8590	France
+8592	United Kingdom
+8595	the United Kingdom
+8597	Ireland
+8600	Ireland
+8605	Spain
+8610	Italy
+8612	Germany
+8613	Berlin
+8615	Germany
+8617	United States
+8620	the United States
+8625	China
+8630	Japan
+8633	New Delhi
+8635	India
+8639	South Africa
+8641	Namibia
+8644	Namibia
+8646	Zambia
+8649	Zambia
+8651	DR Congo
+8654	DR Congo
+8659	the Congo
+8664	Egypt
+8666	Morocco
+8669	Morocco
+8671	Nigeria
+8674	Nigeria
+8676	Ghana
+8679	Ghana
+8682	Dakar
+8684	Senegal
+8686	Ivory Coast
+8688	Ivory Coast
+8690	Cameroon
+8692	Cameroon
+8694	Kenya
+8697	Kenya
+8699	Ethiopia
+8700	Addis Ababa
+8702	Ethiopia
+8704	Botswana
+8707	Botswana
+8709	Netherlands
+8710	Amsterdam
+8712	the Netherlands
+8714	Belgium
+8715	Brussels
+8717	Belgium
+8722	Greece
+8724	Switzerland
+8725	Bern
+8727	Switzerland
+8729	Sweden
+8730	Stockholm
+8732	Sweden
+8734	Norway
+8737	Norway
+8739	Poland
+8740	Warsaw
+8742	Poland
+8745	Moscow
+8747	Russia
+8752	Canada
+8757	Argentina
+8760	Havana
+8762	Cuba
+8767	Chile
+8772	Jamaica
+8774	South Korea
+8777	South Korea
+8779	Turkey
+8780	Ankara
+8782	Turkey
+8787	Australia
+8860	Algeria
+8861	Libya
+8862	Sudan
+8863	Tanzania
+8864	Madagascar
+8867	Niger
+8868	Chad
+8869	Zimbabwe
+8871	Somalia
+8878	Which animal gives us milk?
+8879	The cow
+8881	The fish
+8883	Which animal makes honey?
+8885	The ant
+8886	The cat
+8889	How many fingers are there on one hand, with the thumb?
+8890	Which animal has a trunk?
+8894	The zebra
+8895	Which is the tallest animal in the world?
+8898	The camel
+8900	Where do fish live?
+8902	In trees
+8903	Under the ground
+8904	In the sky
+8905	What is the opposite of big?
+8906	Small
+8907	Tall
+8908	Strong
+8909	Fast
+8910	What colour is a ripe banana?
+8911	Yellow
+8913	Purple
+8914	Black
+8915	What do we use to see?
+8916	Our eyes
+8917	Our ears
+8918	Our nose
+8919	Our hands
+8920	Where does a king live?
+8921	In a castle
+8922	In a cave
+8923	On a boat
+8924	In a tree
+8925	Which animal lays eggs?
+8930	How many legs does a dog have?
+8931	What do we see in the sky at night?
+8932	The moon and the stars
+8934	The sun
+8935	The flowers
+8946	French
+8948	The blue whale
+8950	The shark
+8951	The hippo
+8952	How many hours are there in a day?
+8953	Which part of a plant is under the ground?
+8956	The leaf
+8958	How many legs does a spider have?
+8959	How many legs does an insect have?
+8960	What does a caterpillar turn into?
+8961	A butterfly
+8962	A snake
+8963	A frog
+8964	A worm
+8965	Which is the fastest animal on land?
+8966	The cheetah
+8969	The ostrich
+8970	How many minutes are there in an hour?
+8971	Which organ pumps the blood?
+8972	The heart
+8973	The stomach
+8974	The brain
+8975	The lungs
+8981	Which ocean is next to Angola?
+8982	The Atlantic
+8983	The Indian
+8984	The Pacific
+8985	The Arctic
+8986	What colour do you get when you mix blue and yellow?
+8990	Brown
+8991	What colour do you get when you mix red and yellow?
+8996	How many football players does each team have on the pitch?
+8997	Which animal sleeps upside down?
+8998	The bat
+9002	Which bird cannot fly, but runs very fast?
+9006	The pigeon
+9007	Which animal changes colour?
+9008	The chameleon
+9014	Asia
+9015	Africa
+9016	Europe
+9017	America
+9023	Which is the biggest planet in the Solar System?
+9026	Earth
+9028	Which planet is closest to the Sun?
+9033	What is Angola's money called?
+9038	At how many degrees does water boil, at sea level?
+9039	Which is the longest river in Africa?
+9040	The Nile
+9041	The Cuanza
+9042	The Congo
+9043	The Zambezi
+9044	Which gas do we need to breathe?
+9047	Smoke
+9048	Steam
+9049	Which rare antelope is found only in Angola?
+9050	The giant sable antelope
+9052	The gnu
+9053	The impala
+9054	In which province are the Kalandula Falls?
+9059	What is the African tree with the huge trunk called?
+9063	Olive tree
+9064	How many sides does a hexagon have?
+9065	In which country are the pyramids of Giza?
+9070	Which star is closest to the Earth?
+9074	The North Star
+9075	Which part of the body controls all the others?
+9081	Tiny drops of water
+9085	How many basketball players does each team have on the court?
+9086	What went around many castles?
+9087	A moat with water
+9088	A racing track
+9089	A swimming pool
+9090	An airport
+9091	Which is the highest mountain in the world?
+9092	Everest
+9093	Kilimanjaro
+9094	Mount Moco
+9095	Pico
+9096	In which year did Angola become independent?
+9097	Which queen of Ndongo and Matamba fought against the Portuguese?
+9098	Queen Nzinga
+9099	Queen Cleopatra
+9100	Queen Isabella
+9101	Queen Victoria
+9107	Which is the highest mountain in Africa?
+9111	Mount Kenya
+9115	Serra da Leba
+9117	Which planet is famous for its big rings?
+9122	Which is the biggest country in the world?
+9123	Russia
+9124	China
+9125	Brazil
+9126	Canada
+9132	What does a thermometer measure?
+9133	Temperature
+9134	Weight
+9135	Time
+9136	Distance
+9137	How long does the Earth take to go once round the Sun?
+9141	A hundred years
+9142	How long does the Earth take to spin once around itself?
+9147	How many bones are there in an adult's body?
+9148	Which is the smallest country in the world?
+9149	Vatican City
+9152	Luxembourg
+9153	What do we call the way plants make food with light?
+9154	Photosynthesis
+9155	Digestion
+9156	Evaporation
+9157	Breathing
+9158	Which desert is in the south of Angola?
+9159	The Namib
+9160	The Sahara
+9161	The Gobi
+9162	The Atacama
+9169	1 hour
+9176	The Jigsaw
+9177	Drag each piece to its place and finish the picture.
+9182	The Map of Angola
+9183	Drag each province to its place on the map.
+9191	and Bengo
+9193	Moxico and
+9197	and Cubango
+9215	, Icolo e Bengo and Bengo
+9216	Fit the Pieces
+9217	Fill the whole board with the pieces. There can be no holes left!
+9222	Piece 
+9223	The Dragon's Plan
+9224	Write the plan with arrows and press Go! The dragon has to get the key and reach the door.
+9238	Step 
+9239	Empty
+9242	Only {0} arrows fit. Delete one.
+9257	Delete the last one
+9259	Go!
+9263	You didn't get the key!
+9264	The plan ended before the door.
+9265	It hit the wall! See where the plan went wrong.
+9271	Tap an arrow in the plan to make it go further.
+9272	The Detective
+9273	Someone stole the party cake! Read the clues and find out who it was.
+9274	Has a hat.
+9275	Has no hat.
+9276	Wears glasses.
+9277	Does not wear glasses.
+9278	Has a beard.
+9279	Has no beard.
+9282	a hat
+9283	glasses
+9285	Has {0} or {1}, or both.
+9289	Cross out in your head everyone who does not match each clue. Only one is left!
+9291	What Disappeared?
+9292	Look at everything carefully. Then one thing disappears. Which one was it?
+9303	The Pyramid
+9304	Each stone is the sum of the two below it. Which number is missing on the golden stone?
+9320	It was {0}: {1} = {2}.
+9322	Think: {0} = ?
+9323	The Clock
+9324	The red hand shows the hours and the blue hand shows the minutes.
+9326	1 hour and a half
+9327	1 hour and 15 minutes
+9329	<div class="relTopo">{0}<p>What time will it be in <b>{1}</b>?</p></div>
+9330	The clock says {0}. Add {1} and it is {2}.
+9332	The red hand points to {0} and the blue hand to {1}.
+9334	The clock says {0}.
+9336	Pizza Slices
+9337	How much pizza is there here?
+9339	Share into equal parts and count.
+9340	<p class="adivinha">There are {0} apples. The horse ate {1} of them. How many did it eat?</p>
+9343	Compare the slices that are left.
+9344	<p class="adivinha">Which one has the most pizza left?</p>
+9345	It is {0}/{1}: that one has the most pizza left.
+9349	The pizza has {0} equal slices and {1}: that is {2}/{3}{4}.
+9352	, which is the same as {0}/{1}
+9354	Make the Number
+9355	Join the numbers with sums until you make the golden number. You don't have to use them all.
+9358	<small>Make</small><b>{0}</b>
+9365	Choose a number first.
+9377	{0} − {1} does not work. Try the other way round!
+9380	{0}! You did it!
+9382	You got {0}, but it was {1}. Start again!
+9384	Build the Word
+9385	Tap the letters in the right order.
+9424	Put the pieces together and write the word.
+9433	It is spelled {0}: {1}.
+9434	Learn Portuguese
+9465	Tap the right picture.
+9470	Which colour is this?
+9477	How many are there? Count in Portuguese!
+9478	There are {0}: {1}.
+9482	Write its name in Portuguese.
+9484	{0} is written {1}.
+9486	What does this verb mean?
+9490	{0} means to {1}.
+9493	Where is the cat? O gato está ... caixa.
+9494	The cat is {0} the box: {1} caixa.
+9497	Put the words in order.
+9499	You say: {0}.
+9500	How do you say this in Portuguese?
+9505	Flags
+9510	Tap the right flag.
+9511	The flag of {0} is the green one.
+9517	It is the flag of {0}.
+9519	The World Map
+9520	Look closely at the map.
+9549	{0} is in green. You tapped {1}.
+9551	Africa
+9553	Asia
+9554	Europe
+9556	America
+9558	Oceania
+9560	Antarctica
+9561	another place
+9564	Tap the right continent.
+9574	Which continent is this country in?
+9585	Tap the right country, on the map of Africa.
+9596	Which country is the golden one?
+9599	Which province of Angola is the golden one?
+9602	The provinces of Angola
+9603	<p class="adivinha">What is the capital of {0}?</p>
+9606	The capitals of the world
+9609	<p>What is the capital of {0}?</p>
+9612	Quiz Time
+9613	Choose the right answer.
+9614	It was: {0}.
+9639	Fit pieces
+9658	The World
+9665	<p>{0}</p>{1}<p class="premioE">{2}<span>{3} to win a card!</span></p>
+9666	Choose a subject. The right game shows up by itself and gets harder as you do.
+9671	<div class="escH" style="--c:{0}">{1}<b>{2}</b><em>level {3}</em><i class="barraD"><i style="width:{4}%"></i></i></div><div class="discs">{5}</div>
+9672	1 more star
+9673	{0} more stars
+9674	Leave the school
+9683	Never mind! Trying teaches you too. Want another game?
+9685	<b class="bom">Well done! +{0} points for {1}.</b> And you won {2} coins.{3}
+9686	 You already know a lot of this: something else gives you more points!
+@7d-jogos.js
+do 	
+da 	
+de 	
+to 	
+É {0}.	It is {0}.
+{0} ÷ {1} = {2}, e {3} × {4} = {5}.	{0} ÷ {1} = {2}, and {3} × {4} = {5}.
+barba	a beard
+@1i-licoes.js
+{0} × {1} = {2}. E {3} − {4} = {5}.	{0} × {1} = {2}. And {3} − {4} = {5}.
+{0} e {1}	{1} past {0}
+{0} ÷ {1} = {2}, e {3} × {4} = {5}.	{0} ÷ {1} = {2}, and {3} × {4} = {5}.
+{0} ÷ {1} = {2} e {3} ÷ {4} = {5}.	{0} ÷ {1} = {2} and {3} ÷ {4} = {5}.
+{0} × {1} = {2}, e {3} − {4} = {5}.	{0} × {1} = {2}, and {3} − {4} = {5}.
+{0} + {1} = {2}, e {3} − {4} = {5}.	{0} + {1} = {2}, and {3} − {4} = {5}.
+{0} + {1} = {2}, e {3} ÷ {4} = {5}.	{0} + {1} = {2}, and {3} ÷ {4} = {5}.
+@7b-enigmas.js
+É 1×1, 2×2, 3×3, 4×4...	It is 1×1, 2×2, 3×3, 4×4...
+@7e-missoes.js
+ e $1	 and $1
+@7i-licoes.js
+É {0}!	It is {0}!
+@7m-reinos.js
+E é.	And you are.
+@8b-aldeia.js
+ e 	 and 
+, e {0} − {1} = {2}	, and {0} − {1} = {2}
+@8i-vila.js
+A {0}!	To the {0}!
+@8f-dois.js
+ a 	 to 

@@ -1,0 +1,3 @@
+const abre = require('./nav.js'), fs = require('fs'); const [, , F = '3', OUT = 'mapa', ZOOM = '0.5'] = process.argv;
+(async () => { const { p, erros, fim } = await abre({ w: 1100, h: 760, dpr: 1, toque: false }); await p.evaluate(b => (0, eval)(b), fs.readFileSync(__dirname + '/base7.js', 'utf8'));
+  await p.evaluate(([f, z]) => { base7(f, { tropa: 6 }); vaiVila(); fatia(0.5); limpa(); window.medir0 = medir; ESC = z; carimbos = new Map(); numeros = new Map(); azulejo = null; cam.x = 0; cam.y = 0; M.luis.x = 0; M.luis.y = 100; cam.x = 0; cam.y = 0; $('hud').hidden = true; pinta1(1 / 60); }, [+F, +ZOOM]); await p.screenshot({ path: `/tmp/${OUT}.png` }); console.log(erros.slice(0, 3)); await fim(); })();

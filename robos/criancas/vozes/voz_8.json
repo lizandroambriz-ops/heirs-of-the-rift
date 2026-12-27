@@ -1,0 +1,29 @@
+{
+ "id": 8, "nome": "Leonor", "idade": 7,
+ "voltava_amanha": 5,
+ "melhor_momento": "(2/03) quando ganhei a luta com o dragao e apareceu o +19, e o boneco ficou com a vida cheia",
+ "pior_momento": "(2/06) o mapa de Angola: tinha nomes muito pequenos e nao conseguia ler, por isso desisti",
+ "gostei": ["as lutas com a espada e o dragao vermelho (2/02, 2/03)", "os enigmas com bolinhas e bananas, consigo contar (1/06, 2/12)", "a Mira a dizer o nome dela em ingles, percebi o Hello (1/13)"],
+ "aborreceu": ["(2/07) o mercado: muitas palavras, moedas e numeros, nao me apetece ler", "(2/11) o quartel: letra pequena e muitos numeros, voltei atras", "(2/06) o mapa de Angola: letras minusculas e muitas peças"],
+ "nao_percebi": ["(1/09) a Academia: nao percebi para onde tinha de ir", "(2/08) para que serve comer e beber agua, nao disse nada sobre isso", "(2/12) 4 vezes ? igual a 28, a tabuada do 4 ainda nao sei"],
+ "tres_desejos": ["letra maior nos textos e nos menus", "menos menus com numeros e moedas, mais lutas e saltos", "o mapa de Angola com menos nomes ou com desenhos"],
+ "aprendi": ["Olá quer dizer hello (1/07)", "sexta-feira vem depois de quinta-feira (1/14)"],
+ "perguntas": {"matematica": "boas", "ingles": "fáceis", "cultura": "difíceis", "logica": "boas"},
+ "perguntas_seguidas": 4,
+ "luta": "boa", "falas": "boas", "menus": "muitos",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "2/06", "o_que": "Mapa de Angola: os nomes das provincias sao minusculos e alguns rotulos ficam por cima uns dos outros no noroeste (Zaire, Cuanza Norte, Luanda, Icolo e Bengo)", "gravidade": 3, "ideia": "rotulos maiores, menos provincias de cada vez, ou pecas com desenho em vez de so nome"},
+     {"ecra": "2/07", "o_que": "Mercado: texto denso ('o povo gasta 3 por minuto') e botoes com numeros (Vender 77 +193) sem explicar o que e comer", "gravidade": 2, "ideia": "uma ideia por ecra, com icone de comida e a frase curta do que acontece se nao comer"},
+     {"ecra": "2/11", "o_que": "Quartel: 'Agora cabem 3 soldados' e 'Depois cabem 6' em letra pequena e a seguir um botao com 130 moedas", "gravidade": 2, "ideia": "mostrar so o numero grande e a seta de mais soldados"},
+     {"ecra": "2/03", "o_que": "Balao +19 e botao Voar aparecem sem explicacao; o nome do sitio (Torre dos Enigmas) e pequeno por baixo do boneco", "gravidade": 1, "ideia": "um aviso de uma frase na primeira vez que aparece"},
+     {"ecra": "2/09", "o_que": "O nome Nuno, o cacador fica tapado pelo botao ajuda", "gravidade": 1, "ideia": "afastar o rotulo do botao de ajuda"}
+   ],
+   "mudancas": [
+     "1. Letra maior nos menus e nos textos de ajuda (mercado, quartel, mapa): a criança de 7 anos desistiu de ler, por isso esses ecrãs perdem-na antes de ensinarem alguma coisa",
+     "2. Enigmas com menos peças: o mapa de Angola tem demasiados nomes para a idade dela, e foi aí que desistiu",
+     "3. Explicar em uma frase o que fazem comer e beber água e as moedas, ligado ao boneco que luta; sem isto ela não percebe para que servem os menus e aborrece-se"
+   ]
+ }
+}

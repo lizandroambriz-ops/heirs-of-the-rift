@@ -1,0 +1,14 @@
+const { chromium, CHROME } = require('./navegador.js'); const fs = require('fs'), path = require('path');
+(async () => {
+  const src = f => fs.readFileSync(path.join(__dirname, '../src', f), 'utf8'); const nav = await chromium.launch({ executablePath: CHROME }); const p = await nav.newPage({ viewport: { width: 1400, height: 1150 } }); p.on('pageerror', e => console.log('ERRO', e.message, (e.stack || '').split('\n')[1]));
+  await p.setContent(`<body style="margin:0"><canvas id=c width=1400 height=1150></canvas><script>let ESC=1.25,DPR=1,W=390,H=700;</script>` + ['1-regras.js', '2-mundo.js', '3-personagens.js', '3b-novos.js', '4-cenario.js'].map(f => `<script>${src(f)}</script>`).join('') + `<script>
+  g=document.getElementById('c').getContext('2d'); ['#2f7d5b','#331329','#b8b2d4','#8b7a66','#dceff4'].forEach((c,i)=>{g.fillStyle=c;g.fillRect(0,i*230,1400,230);});
+  let x=55; for (const a of ['espada','pistola','machado','bumerangue','arco','canhao']) for (const m of [0,1]) { ator(luis,x,200,2.3,1,1,{patamar:m?2:0,espada:LAMINAS[0],arma:a,mira:m?-.5:0,golpe:undefined,ox:.6,oy:0,vira:1,halo:'#fff'}); x+=112; }
+  x=60; for (const a of ['espada','pistola','machado','bumerangue','arco','canhao']) { g.save(); g.translate(x,290); g.scale(1.5,1.5); g.lineJoin='round'; passe=1; corLinha=TINTA; largLinha=4; iconeArma(a); passe=0; iconeArma(a); g.restore(); x+=108; }
+  x=60; for (const q of Object.keys(PODERES)) { g.save(); g.translate(x,400); g.scale(1.5,1.5); g.lineJoin='round'; passe=1; corLinha=TINTA; largLinha=4; iconePoder(q); passe=0; iconePoder(q); g.restore(); x+=112; }
+  x=750; for (const a of ['espada','pistola','machado','arco','canhao']) { ator(luisCostas,x,330,2,1,1.1,{patamar:a==='espada'?0:a==='arco'?3:2,arma:a,espada:LAMINAS[1]}); x+=100; }
+  ator(dragaoG,140,670,1.75,1,1,{tom:0,ox:.3,oy:.3,vira:1,humor:'raiva'}); ator(dragaoG,420,670,1.75,1,2,{tom:1,ox:.3,oy:.3,vira:1,humor:'raiva',fase:'prep',nome:'sopro',f:.8}); ator(dragaoG,700,670,1.75,1,1,{tom:2,ox:.3,oy:.3,vira:1,humor:'calmo',livre:1}); ator(dragaoG,960,660,1.3,1,1.2,{cor:'#c3b0f5',luz:'#ffffff',voa:1,ox:.3,oy:.3,vira:1,humor:'raiva'}); ator(gaiola,1200,680,1.7,1,1,{});
+  x=80; for (const n of [0,3,6]) { const q=COISAS['torreE.'+n]; const c=carimbo('torreE.'+n,q[0],q[1],q[2],()=>q[3](0)); poe(c,x,910,.82); x+=130; } for (const f of [0,1]) { desenhaPedra({x,y:890,feita:f},1); x+=90; } for (const v of [0,1]) { const q=COISAS['torre.grande']; poe(carimbo('torre.grande|'+v,q[0],q[1],q[2],()=>q[3](v)),x,890,1); x+=100; } { const q=COISAS['torre.orla']; poe(carimbo('torre.orla|0',q[0],q[1],q[2],()=>q[3](0)),x+20,890,1); } ator(gaiola,x+170,890,1.4,1,1,{aberta:1});
+  const a=fazChao(TEMAS.torre,'torre'); g.drawImage(a.c,0,930,400,220);
+  </script>`); await p.waitForTimeout(200); await p.screenshot({ path: '/tmp/folha3.png' }); await nav.close();
+})();

@@ -1,0 +1,260 @@
+12017	1 coin
+12018	{0} coins
+12042	Baaaa!
+12047	They need corn!
+12048	Back to the village
+12065	prize
+12066	mission
+12105	You picked corn! Eat it or sell it at the market. Then plant again: press PLANT.
+12110	Food! It goes into your bag. Tap the hunger bar to eat.
+12112	We're hungry!
+12113	The soldiers are hungry! Go to the barracks and feed them.
+12115	Yummy!
+12117	I was so hungry!
+12118	More, please!
+12120	Your tummy is full already!
+12122	You're not thirsty now.
+12124	The barn is empty! Plant in the garden or wait for the next harvest.
+12125	There's no food in your bag. Break pots and beat boars, or go back to the village.
+12127	Your water bottle is empty! Look for the fountain of life or go back to the village.
+12132	Glug, glug!
+12135	You're hungry and thirsty! Eat and drink quickly!
+12136	You're very hungry! Tap the orange bar to eat.
+12137	You're very thirsty! Tap the blue bar to drink.
+12142	Mission ready: {0}! {1} {3}.~
+12143	Go to
+12144	In the village, talk to
+12148	Off home!
+12169	Upgrade ({0})
+12183	You need {0} more
+12186	You have <b>{0}</b>.{1}
+12187	 Keep some food: the people eat {0} a minute{1}.
+12188	, and the soldiers eat too
+12189	 Keep some food for {0}!
+12190	the soldier
+12191	the {0} soldiers
+12192	If you do a customer's sums right, they pay <b>50% more</b>!
+12193	You have nothing to sell. Pick something in the garden and come back!
+12194	Serve a customer
+12195	Sell 1 (+{0})
+12198	Sell {0} (+{1})
+12200	You sold everything! You got {0}.
+12212	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p class="fala">“I'd like {0}.{1}”</p><div class="precos">{2}</div><p><b>{3}</b></p><div class="opcoes">{4}</div><p class="elR" role="status"></p>
+12213	 I'll pay with {0} coins.
+12214	<span><canvas data-f="{0}" width="80" height="80"></canvas>{1} each</span>
+12215	How much change do you give?
+12216	How much is it in all?
+12229	<b class="bom">Right! You got {0}.</b>
+12230	<b class="mal">Almost!</b> {0}{1}. You got {2}.
+12235	Another customer
+12236	Back to the market
+12239	{0} in {1}
+12240	Rift {0}
+12241	Close rift {0} to get {1} seeds.
+12242	Each bed gives <b>{0} {1}</b>, at {2} each. {3}
+12243	One seed costs {0}.
+12244	The seed is free.
+12247	You have {0} beds: <b>{1} to plant</b>, {2} growing and {3} ready to pick.
+12248	Plant {0}
+12249	There is no empty soil
+12251	Hire help
+12255	You have {0} of {1} animals and <b>{2}</b>. {3}
+12256	<b class="mal">They are hungry: they need corn!</b>
+12257	There is {0} in the barn.
+12259	Eats one corn and gives {0} (worth {1}).
+12260	an egg
+12261	a bottle of milk
+12262	a piece of meat
+12263	The farm is full
+12264	Buy a {1}~
+12270	New on the farm: {0}!
+12273	You have <b>{0}</b>.
+12274	It's yours!
+12275	Shop level {0}
+12276	You already have this weapon
+12277	You need {0} {1}
+12278	Upgrade the shop first
+12279	Buy for {0}
+12282	You have <b>{0}</b>. You carry {1} of {2} {3}.
+12283	special potion
+12284	special potions
+12285	Potion 
+12286	House level {0}
+12287	Upgrade the house first
+12288	No more fit in your bag
+12291	{0}! Use it with the round button{1}.
+12292	 or the E key
+12295	You have <b>{0} of {1} soldiers</b> and {2}.
+12301	<b class="mal">They are hungry and can't fight!</b> Feed them.
+12302	There are {0} {1} in the barn. Each soldier eats one every four minutes.
+12303	meal
+12304	meals
+12305	Soldiers defend the village from bandits. But remember: they eat too!
+12306	The barracks are full
+12307	Recruit for {0}
+12311	You have one more soldier! Village is now level {0}.
+12314	Not enough food in the barn
+12315	Feed them
+12317	The cook's sum
+12318	<p>{0} soldiers. Each one eats <b>{1} loaves</b>{2}. How many loaves is that?</p><div class="opcoes">{3}</div><p class="elR" role="status"></p>
+12319	 a day, for <b>{0} days</b>
+12328	<b class="bom">Right! The soldiers will stay full twice as long.</b>
+12329	<b class="mal">Almost!</b> {0} × {1}{2} = {3}. But they ate anyway.
+12332	Back to the barracks
+12341	Go to class
+12348	{0} for {1}
+12349	Upgrade
+12350	Build
+12354	Village +{0}
+12355	{0}: level {1}! And the Village got stronger.
+12360	Rest and get your life back
+12366	{0}<div class="conta"><div>Now<p>{1}</p></div>{2}</div><p>You have <b>{3}</b>.{4}</p>{5}
+12367	<div class="novo">Next<p>{0}</p></div>
+12368	 Gives 32 Village points.
+12370	<p class="premio">When you are {king|queen}, your house can grow into a palace!</p>
+12377	{0}. You have {1} of {2}.
+12381	Talk to {1} again whenever you like.~
+12382	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p class="metaM">{0}</p><p class="premio">Prize: {1} and a card of your choice</p>{2}
+12383	<p class="trabM"><b>{1} will start working with you.</b> {2}.</p>~
+12384	Let's do it!
+12385	I accept the mission!
+12388	Not now
+12394	Mission complete!
+12395	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas>{0}<div class="conta"><div>Coins<b>+{1}</b></div><div>Village<b>Level {2}</b></div></div>{3}
+12396	<p><b>{1} works for you!</b><br>{2}.</p>~
+12397	<p>{1} is very happy.</p>~
+12399	<p class="premio">New title: {0}!</p>
+12400	Great!
+12421	House
+12428	Puzzles
+12435	{0}<button class="forcaV" id="bNivM" aria-label="See my levels"><b>Level {1}</b><i class="barraD"><i style="width:{2}%"></i></i><span class="habs6">{3}</span></button>{4}\n    {5}{6}{7}\n    <p class="mTit2">Go quickly to</p><div class="atalhos">{8}{9}{10}{11}{12}</div>
+12436	<p class="vilaN">Village: <b>{V}</b></p>
+12437	<p class="premio">You have {0} of {1} helpers</p>
+12438	<p class="premio">Next: {0}</p>
+12439	<p class="mTit2">Missions</p><div class="missoesL">{0}</div>
+12444	Ready! Go and get your prize.
+12446	Talk to {1}.~
+12447	 ({0} of {1})
+12448	<button data-s="-3" class="fd">Kingdoms</button>
+12450	<button data-s="-4" class="fd">Endless</button>
+12452	Rift
+12466	Buildings
+12468	Helpers
+12470	Family
+12471	Your village
+12472	<div class="forcaV"><b>{0} Level {1}</b><i class="barraD"><i style="width:{2}%"></i></i><span>{3} more points to level {4}</span></div>{5}<ul class="comoF"><li>Finish someone's mission: <b>+40</b></li><li>Build or upgrade a building: <b>+32</b></li><li>Recruit a soldier: <b>+20</b></li>{6}</ul>
+12478	<li>Build a house or hire someone: <b>+16</b></li>
+12479	Village Hall
+12481	Missions and places
+12482	Change the village's name
+12488	{0} more {1} to find.
+12489	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>This rift is already closed. You can go back to train and to get coins and food.</p>{0}<p class="elF">Enemies of {1} <b>{2}</b></p>
+12490	Go down to the dragons' cell
+12492	Choose weapon and powers
+12498	<p class="mTit">A friend for the rifts</p><div class="mAm"><button data-am="" class="{0}" aria-label="Go alone"><b>Nobody</b></button>{1}</div>\n    {2}<p class="mTit">Special potions: {3} of {4}</p><div class="mPoc">{5}</div>\n    <p class="mTit">Snacks and water for the rifts</p><div class="mLan">{6}<em>{7} {8} of {9}</em></div>\n    {10}
+12502	Friend not won yet
+12503	<p class="mTit">Your elemental</p><div class="mAm el3">{0}</div>
+12510	Bigger bag: you need {0} more
+12511	Bigger bag: {0}
+12516	<b>Not yet.</b> {0}
+12518	Rescue Princess Inês first.
+12520	Darian went away. But one day he will be back.
+12521	Pass the Academy exam first.
+12522	Finish {1}'s mission.~
+12526	<b>{0} is going with you!</b> {1}
+12527	You're going alone.
+12535	<b>{0}.</b> Buy it at the Potion House{1}.
+12536	, at level {0}
+12538	<b>Bigger bag!</b> Now you carry {0}, {1} snacks, {2} sips of water and {3} special potions.
+12539	one weapon
+12540	{0} weapons
+12542	While you were away, you got {1}!~
+12550	{King|Queen} {N}!
+12551	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>You started as an ordinary {boy|girl}. Now you are the {king|queen} of this village!</p><div class="conta"><div>Village<b>+160</b></div><div>Your hits<b>+10%</b></div><div>Coins<b>+100</b></div></div><p class="premio">A {king|queen} protects everyone.</p>
+12555	Your Majesty!
+12556	Hooray!
+12566	The dragons' cell
+12567	<canvas class="retrato larga" id="cRetrato" width="600" height="280"></canvas><p>The nine dragons are waiting for you, deep under the Baron's castle.</p>
+12568	Go down to the cell
+12571	Not yet
+12578	Go up to the dragons to carry on the fight.
+12579	Go up to the cell to choose.
+12585	1 dragon left
+12586	{0} dragons left
+12587	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>They come three at a time. The ones you beat don't fight again.</p>
+12588	Carry on the fight
+12595	Free them or fight them?
+12596	Both ways open the cell. And, at the end, the dragons become your friends.
+12598	Solve {0} puzzle{1}. You win 3 cards of your choice.
+12599	{0} more
+12604	Fight all nine, three at a time. You win lots of Strength points.
+12608	Here come three dragons! Use the right power against each one.
+12616	Lock {0} of 3: {1}
+12620	The Sea Rift opened, to the north-west of the village!
+12625	Give it a name
+12626	This one!
+12639	Change your blood
+12640	Dragon blood
+12641	Which part of the dragons do you want to take with you?
+12642	Half dragon
+12643	Wings, horns and tail, always! You walk faster, hit harder and leave fire behind when you dodge.
+12646	It's what you have now
+12647	Full dragon
+12648	When you turn into a dragon, you are bigger, hit much harder and last 12 seconds longer.
+12653	Stay as I am
+12655	Who goes with you?
+12662	The great battle
+12663	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>Four groups of enemies and a boss. {0}</p><div class="conta"><div>Soldiers<b>{1}</b></div>{2}<div>Dragons<b>10</b></div></div>
+12664	The six champions of the kingdoms came to help!
+12665	Your soldiers, your friends and the dragons fight with you.
+12666	<div>Champions<b>6</b></div>
+12667	<div>Friends<b>{0}</b></div>
+12668	Ring the bell!
+12681	Nine presents!
+12682	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>9 × 3 = <b>27</b> levels</p><p>Now your level is</p><div class="contaG">{0}</div>
+12683	I'm ready!
+12684	I'm ready!
+12687	You are level {0}. With 3 more, you will be...
+12688	That's {0} dragons. {1} × 3 = ?
+12689	You'll be level {0}. How many more to reach 100?
+12690	Present number {0}
+12691	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><div class="fechos nove9">{0}</div><p><b>{1}</b> gives you 3 levels.</p><p>{2}</p><div class="opcoes">{3}</div>
+12703	Come back when you are ready.
+12704	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><div class="conta pilha"><div>Your level<b>{0}</b></div><div>The Rift Beast<b>{1}</b></div></div><p>It changes element five times. When it changes, change your power too!</p>
+12705	Face the Beast
+12713	You walk slower in water, and whirlpools pull you in. Run around them!
+12714	Islands in the sky, full of lightning. If the squares light up, get off them!
+12716	The cell is in Raven Castle. Go to the castle portal whenever you like.
+12717	The nine dragons are waiting for you in Raven Castle!
+12718	The Sea Rift is to the north-west of the village.
+12722	{0} is going with you! The Storm Rift opened to the north-east.
+12724	The Storm Rift is to the north-east of the village.
+12725	Prepare the village. Then talk to the Guard to start the battle.
+12727	When you're ready for the great battle, talk to the Guard.
+12728	The Heart of the Rifts is on the battlefield, south of the gate.
+12729	The kingdom is at peace. You can explore, train and play as you like!
+12730	{0}. You still need {1}.
+12731	Become {king|queen}: you need {0} helpers and Village level {1}.
+12732	Go to the dragons' cell, through the Raven Castle portal.
+12734	Close the Sea Rift, to the north-west.
+12735	Close the Storm Rift, to the north-east.
+12736	Talk to the Guard to start the great battle.
+12737	Go into the Heart of the Rifts, south of the gate.
+12738	The story has three endings. They are in the book, in chapter 20!
+12739	You have seen one ending. The other two are in the book, in chapter 20!
+12740	You have seen two endings. The other one is in the book, in chapter 20!
+12741	The kingdom is all yours! {0}
+12742	Your record in the Endless Rift is floor {0}.
+12743	Try the Endless Rift.
+12746	The end!
+12747	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p>You started at level 1. You finished at level</p><div class="contaG">{0}</div><div class="conta"><div>Time<b>{1}</b></div><div>Puzzles<b>{2}</b></div><div>{3}</div></div><p>{4}</p>
+12748	Endings<b>{0} of 3</b>
+12749	Right sums<b>{0}</b>
+12750	New record! Who can do it faster?
+12751	The record is {0}.
+12752	Back to my kingdom
+12753	See another ending
+12755	Play again
+12773	Pebble protected you!
+12778	The dragons came to help!
+12786	You saved {0} of {1} houses: +{2} coins.

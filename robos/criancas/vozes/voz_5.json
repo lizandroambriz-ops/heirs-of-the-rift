@@ -1,0 +1,48 @@
+{
+ "id": 5, "nome": "Rui", "idade": 6,
+ "voltava_amanha": 7,
+ "melhor_momento": "Dia 2, ecra 2/08: ganhei ao aluno no torneio e o dragao bateu forte, isto e o que eu quero",
+ "pior_momento": "Dia 1, ecra 1/10: a carta com um texto enorme, nao consigo ler tudo e so quero ir lutar",
+ "gostei": [
+   "Bater nos bonecos com o dragao vermelho, e o botao da espada e grande e cor de vermelho (1/04 e 2/08)",
+   "Ganhar os chefes e ver o numero a subir (2/11)",
+   "Os desenhos das cartas com a Mira e a Bia (1/15)"
+ ],
+ "aborreceu": [
+   "A carta comprida, o texto e enorme e tenho de esperar (1/10)",
+   "Os puzzles de cartas para virar, demora muito e nao quero ficar aqui (1/12)",
+   "A conversa em ingles da Mira, nao percebo nada (1/16)"
+ ],
+ "nao_percebi": [
+   "Quem ensina os enigmas: as opcoes so tem bonecos sem nome, escolhi a avo ao calhas (1/09)",
+   "Os quadradinhos da Torre dos Enigmas, nao sei o que tenho de fazer (2/03)",
+   "A sequencia com numeros a mais e a regra de mais seis, nao vi (2/09)"
+ ],
+ "tres_desejos": [
+   "Menos texto grande, com a voz a ler e mais desenhos",
+   "Nomes nos bonecos das perguntas e traducao logo ao lado do ingles",
+   "Mais lutas e menos enigmas entre elas"
+ ],
+ "aprendi": ["Os numeros sobem de tres em tres (2/02), e que hello quer dizer ola (1/08)"],
+ "perguntas": {"matematica": "boas", "ingles": "difíceis", "cultura": "difíceis", "logica": "boas"},
+ "perguntas_seguidas": 3,
+ "luta": "muita",
+ "falas": "muitas",
+ "menus": "muitos",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/05", "o_que": "A fala da Ferreira tapa o quadro que tenho de montar, e as peças sao pequenas", "gravidade": 2, "ideia": "Mover o balao para o topo ou pequeno, e deixar ver o quadro inteiro"},
+     {"ecra": "1/09", "o_que": "As quatro opcoes sao so bonecos sem nome, a pergunta quem ensina nao tem resposta clara para uma crianca de 6 anos", "gravidade": 2, "ideia": "Pôr o nome por baixo de cada boneco, ou ler a pergunta em voz alta"},
+     {"ecra": "1/10", "o_que": "Carta com texto comprido em letra pequena, uma crianca de 6 anos nao le as oito linhas", "gravidade": 3, "ideia": "Resumir a carta em duas frases e falar a parte principal em voz alta"},
+     {"ecra": "1/16", "o_que": "Pergunta em ingles sem traducao; a explicacao so aparece depois de errar", "gravidade": 2, "ideia": "Mostrar a traducao logo ao lado da frase em ingles"},
+     {"ecra": "2/02", "o_que": "Sequencia com numeros extra em volta, a regra de mais tres fica escondida", "gravidade": 2, "ideia": "Mostrar so a sequencia e dar uma dica visual para criancas de 6 anos"},
+     {"ecra": "2/03", "o_que": "A grelha de quadradinhos da Torre nao diz o que faz, e um texto pequeno em cima", "gravidade": 2, "ideia": "Legenda curta por cima da grelha, por exemplo andar 8 de 54"}
+   ],
+   "mudancas": [
+     "1. Textos mais curtos e com voz, porque a crianca le devagar e quer lutar: cartas, falas e explicacoes com mais de duas linhas tiram-na do ritmo (o que mais prende e a luta, e e isso que aprende a ler a espada e os botoes)",
+     "2. Os enigmas com bonecos ou ingles precisam de nome e traducao sempre visiveis, porque a crianca erra e nao percebe porque errou; hoje so aprende a adivinhar",
+     "3. Menos enigmas seguidos antes de voltar a lutar; a crianca aguenta tres e depois quer bater, e os puzzles de memoria e de pecas sao os que mais demoram sem prender"
+   ]
+ }
+}

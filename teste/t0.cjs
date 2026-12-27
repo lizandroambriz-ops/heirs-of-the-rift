@@ -1,0 +1,1 @@
+const V = require('./ver.cjs'); (async () => { const v = await V.abre({ w: 390, h: 844 }); await v.p.waitForTimeout(1500); console.log(await v.p.evaluate(() => ({ estado, J: typeof J, FENDAS: FENDAS.length, prontos: typeof PRONTOS === 'undefined' ? null : PRONTOS, lug: Object.keys(LUGAR) }))); await v.foto('t0'); await v.fim(); })();

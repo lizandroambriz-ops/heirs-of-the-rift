@@ -1,0 +1,371 @@
+7260	Blacksmith
+7262	Guard
+7268	Princess Inês
+7272	Mum
+7274	Dad
+7276	Bandit
+7298	Earth Dragon
+7299	Water Dragon
+7300	Sun Dragon
+7301	Lightning Dragon
+7303	{N}? Is it really you? You have grown so much!
+7305	I trained every day. I will fight, I will win and I will bring my parents home.
+7307	Then you won't go empty-handed. Here: it's your dad's sword. I kept it for you.
+7309	My dad's sword! When I find him, I'll give it back.
+7311	See that Slime? Show me how you fight. And when you see red on the ground, dodge!
+7313	What skill! You really are your father's {son|daughter}.
+7315	I made a new weapon. But I only give it to someone who uses their head. Will you solve this puzzle?
+7317	Good thinking! It's yours: the Spark Pistol. It hits from far away!
+7319	Never mind. Come and talk to me when you want to try again.
+7321	Want the Spark Pistol? Then solve my puzzle!
+7323	I am Mistress Aurora. There are 40 puzzles in my tower. Each one you solve gives you more power!
+7325	The first rift is to the north. But be careful: the Raven's men are around there.
+7327	Then that is where I start.
+7329	{N}! Great news! Your parents are ALIVE!
+7331	What?! Where are they?
+7333	The dragons locked them in a cage. You must fight, win and go and get them!
+7335	And I, Mistress Aurora, opened a tower full of puzzles. Each one you solve gives you more power!
+7337	Now you can choose your weapon and three powers. And I made a new weapon: come and talk to me!
+7339	Psst! Over here! Help me!
+7341	Quiet! The Baron wants you in one piece.
+7343	Let her go. Now.
+7345	Thank you! I'm Inês.
+7347	I... I'm... {N}.
+7349	You've gone all red! Are you feeling all right?
+7351	It's the... the heat. From the forest.
+7353	I can make potions. I'll go to your village to help. Take these!
+7355	Stop right there, kid! This rift belongs to Baron Raven.
+7357	Tell the Baron I came to close it.
+7359	Ha ha ha! I'll turn you into firewood!
+7361	I never miss a shot. Where is the girl?
+7363	What girl?
+7365	The one who escaped from the cage. The Baron needs her, and you will tell me where she is.
+7367	Never.
+7369	BOOM! Do you like fireworks?
+7371	Where is Inês?
+7373	In Raven Castle. But you won't get past me. Three... two... one...
+7375	HUUUNGRY!
+7377	This is the beast that guards the Baron's door. Let's do this.
+7379	Ouch... Take the axe, I don't want it any more. The Baron has more like me. And they are worse!
+7381	I lost... Keep my bow, {boy|girl}. And run away with her: the Baron never gives up.
+7383	Oops. That bomb was mine... Take the cannon. Everything hurts.
+7385	Baron, nobody is guarding your door now.
+7387	GRRRAAAAH! BEASTS! GET {HIM|HER}!
+7389	There are so many! I need more power.
+7391	{N}, hear my voice! Go through the gates with numbers. Do the sum quickly and choose the one that gives you more power!
+7393	BRUUUUUH!
+7395	Another crowd? Bring them all!
+7397	GROOOOM!
+7399	Sums in my head, weapon in my hand. Let's go!
+7401	Knights! I want that {boy|girl} out of my castle!
+7403	A whole army just for me? What an honour.
+7405	The locks are open! But here come all the tower guards!
+7407	Then I'll go through every one of them.
+7409	GRRRAAAAH!
+7411	Level 7! The monster that attacked my village was level 10. But I am not a little kid any more.
+7415	A mammoth with a crown. Bia won't believe it.
+7419	The way to the castle is behind you. Get out of my way.
+7421	You came far, for a {boy|girl} who started at level 1.
+7423	You sent the dragons to capture my parents!
+7425	I did. With my magic collars, even dragons obey me.
+7427	Then the collars end today.
+7429	GRRRAAAU! Run, {boy|girl}... The collar... controls me!
+7431	I won't run. My parents are right behind you.
+7433	My level is 16. But the collar makes it times three!
+7435	Sixteen times three... forty-eight! All right. I'm going to break that collar!
+7437	{N}... I am the Earth Dragon. It was us, the dragons, who captured your parents. Forgive us.
+7439	Why did you do that?
+7441	Baron Raven put magic collars on us and controls us. Take my power. And fight!
+7443	I am the Water Dragon. Your parents are fine! They are in a cage, at the top of a tower.
+7445	The Baron is looking for a lost princess. Only she can open our cell. Protect her! And take my power.
+7447	I am the Sun Dragon, the strongest of the nine.
+7449	The tenth dragon guards your parents. His collar is so strong that he has forgotten his own name. Take my flame.
+7451	I am the Lightning Dragon! The princess is deep inside the castle.
+7453	And when you beat the Baron, the Dragon Tower will appear. That is where your parents are. Be QUICK!
+7455	{N}! I heard you on the other side of the rift. You fought like one of us.
+7457	Like a dragon? Me?
+7459	Open your hand. It's a scale from my heart. Whoever carries it can turn into a DRAGON!
+7461	A real dragon? With wings and fire?!
+7463	With wings, claws and three powers of your own. But remember: every enemy has an element. Fire melts ice, water puts out fire... Always choose the right power!
+7465	Welcome to my potion shop! Every time you come back to the village, potions will be ready.
+7467	And with coins we can build all this up again. You choose where to start.
+7469	Some people want to fight you in the arena. It's just for fun, but it pays coins!
+7471	Hello! New people have come to the village, and we have all heard about you.
+7473	Look for people with a yellow sign above their heads. If you help them, they will work with you!
+7475	And listen well: the next rift does not open with strength alone. It asks for five things: Strength, Logic, Portuguese, Village and World knowledge!
+7477	Tap your level, in the corner of the screen. There you can see the five bars, and train each one. Vamos a isso! Let's go!
+7479	{N}! BANDITS! They are coming to burn the village!
+7481	Everyone inside. I'll deal with them.
+7483	We did it! But they will be back, and there will be more of them. We need a strong wall.
+7485	You fight very well, you know?
+7487	Me? No... I mean... thank you.
+7489	I like talking to you, {N}. When this is over, what do you want to do?
+7491	Bring my parents back and show them the new house. And you?
+7493	I... {N}, I have to tell you something.
+7495	BANDITS! There are lots of them!
+7497	At last! Princess Inês, you are coming with me.
+7499	Princess?!
+7501	I'm sorry, {N}! That was what I was going to tell you!
+7503	Only she can open the dragons' cell. With them, I will rule the whole world!
+7505	Inês! I'll come and get you. I promise!
+7507	Another rift has opened. It's the Baron's castle!
+7509	Spend all your coins before you go. You will need it.
+7511	Will you bring Inês back? Promise!
+7513	I promise.
+7515	Impossible! Our numbers... are the same!
+7517	Then we settle it Wild West style.
+7519	An ordinary {boy|girl}... beat me...
+7520	Baron Raven fell into his own rift and disappeared.
+7522	You came!
+7524	I promised.
+7526	You've gone red again.
+7528	It's the heat. From the castle.
+7530	Of course it is.
+7532	Look! A tower has appeared behind the village. It's the Dragon Tower! Your parents are up there!
+7534	Then there is one more fight. The biggest of all.
+7536	The door of the Dragon Tower has three locks, and each one is a puzzle. Train in my tower before you go!
+7538	And spend all your coins. There is a REAL dragon up there.
+7540	Are you going to bring your parents back? Promise!
+7544	The collar... it broke. Thank you, {N}!
+7546	What is your name?
+7548	The collar made me forget my name. Will you give me a new one?
+7550	{0}! I love it! Now go. The cage will open, and they are waiting for you.
+7552	{N}! You have grown so much!
+7554	I knew you would come, {son|my girl}.
+7556	I promised I would fight, win and take you home.
+7558	Dad, I kept your sword.
+7560	Keep it. It's yours now.
+7562	Let's go home. And I want to hear all about this Inês!
+7564	MUM!
+7565	Your dad is the best swordsman in this village. You have his eyes.
+7566	With a bigger forge, you hit harder. Bring coins!
+7567	Don't attack without stopping. Dodge, wait for them to miss, and only then hit.
+7568	The forge won't stop until you come back with Inês.
+7569	Your parents are in that tower. Go and get them, {N}!
+7570	Your dad was here in the forge. He talked about you all day long!
+7571	The red on the ground shows where they will hit. Get out in time and nobody can catch you.
+7572	A strong wall, and they'll think twice before coming back here.
+7573	When a boss raises the shield, hit the crystal with the right answer.
+7574	The Baron disappears and shows up behind you. When he vanishes, dodge!
+7575	The dragon breathes fire and turns round. Run around him, always the same way!
+7576	With a dragon guarding the village, I can finally sleep all night. Thank you!
+7577	Hello! I'm Bia. Do you know what 7 times 8 is? I do! It's 56!
+7578	{Inês looks at you a lot. And you go all red!|Inês says you are her best friend. Can I be your friend too?}
+7579	When I grow up, I want to be level 100!
+7580	Inês taught me how to make flower crowns. Bring her back!
+7581	A real dragon? Will you bring me a scale?
+7582	The dragon let me fly on his back! Only a little bit. But I flew!
+7583	I made fresh potions. Take them all. And come back in one piece, will you?
+7584	Sometimes I feel that someone is looking for me... Never mind. Here are your potions.
+7585	In the palace nobody let me make potions. I like this much better! Take these.
+7586	Your mum is teaching me to bake a cake. Mine came out black. But she said it's good!
+7587	Think calmly: there is no clock in my puzzles. And if you get stuck, ask for a hint.
+7588	You get new powers by going up levels. Learning makes you stronger too!
+7589	You can only carry one weapon and three powers. Choose them in your bag before each rift.
+7590	Sums are a weapon too. The Baron is afraid of them!
+7591	The dragon is fire, then ice, then lightning. Take your time packing your bag.
+7592	I have nothing left to teach you. Well... maybe just one more puzzle.
+7593	Are you eating well? Are you sleeping? And did you clean that armour?
+7594	I watched you fight from up there, in the cage. I have never been so proud.
+7595	I have seen the whole world from up there. But I like this village best!
+7596	Battle
+7597	Group
+7598	Three groups of enemies are coming. Beat them all!
+7599	Beat the three groups!
+7600	Sums
+7602	Do the sum in your head and hit the crystal with the right answer. You need three right answers.
+7603	Hit the crystal with the right answer!
+7604	Memory
+7606	The pillars light up in an order. Learn it and hit them in the same order.
+7607	Watch the order of the pillars closely...
+7608	Smallest to biggest
+7609	Order
+7610	Step on the stones in order, from the smallest number to the biggest.
+7611	Step from the smallest to the biggest!
+7612	The right total
+7613	Total
+7614	Step on the stones that add up to the number. Step on a stone again and it switches off.
+7615	Step on the stones that make the right total!
+7616	Race
+7617	Stars
+7618	Get all the stars before time runs out. Watch out for the traps!
+7619	Get all the stars!
+7620	Ray of light
+7622	Hit the arrows to turn them and lead the ray of light to the crack.
+7623	Turn the arrows until the light reaches the crack!
+7628	a star
+7630	a circle
+7631	circles
+7632	a square
+7634	a triangle
+7635	triangles
+7636	a heart
+7637	hearts
+7638	a drop
+7640	a moon
+7642	a cross
+7644	a crown
+7646	a diamond
+7674	Round {0} of {1}
+7676	Hint ({0})
+7683	Well done!
+7684	Right!
+7685	Good thinking!
+7686	That's it!
+7689	Try another one
+7770	Each number is double the one before.
+7772	Each number is three times the one before.
+7774	It is always double, plus 1.
+7776	Add {0}, take away {1}, and repeat.
+7778	Add {0}, then {1}, then {2}... more and more.
+7780	Each number is the sum of the two before it.
+7782	There are two sequences mixed together: one goes up and the other goes down.
+7867	I have teeth, but I don't eat. I open doors, but I'm not a person.
+7868	A key
+7869	A comb
+7871	A window
+7872	I have many leaves and I'm not a tree. Whoever opens me learns more.
+7873	A book
+7874	A lettuce
+7875	A cupboard
+7876	An envelope
+7877	The more light I give, the smaller I get.
+7878	A candle
+7879	The moon
+7880	A torch
+7882	I always follow you, but when the light goes out I go away.
+7883	Your shadow
+7884	Your dog
+7886	Sleep
+7887	I run all day long and never leave my bed.
+7888	A river
+7889	A horse
+7892	I say everything you say, but only after you. I live in the mountains.
+7893	An echo
+7894	A parrot
+7897	I have only one eye and I can't see. I am always holding on to a thread.
+7898	A needle
+7899	A spider
+7900	A kite
+7902	I have a neck, but I have no head.
+7903	A bottle
+7905	A boot
+7907	The more I dry, the wetter I get.
+7908	A towel
+7909	Sand
+7910	A sponge
+7911	A stone
+7912	Everyone steps on me and I never complain. I take you from the village to the castle.
+7913	The road
+7916	The map
+7917	I have six faces and twenty-one dots.
+7918	A dice
+7920	A ladybird
+7921	A pack of cards
+7922	I have rivers with no water, forests with no trees and towns with no houses.
+7925	A dream
+7926	A mirror
+7927	If you say my name out loud, I disappear.
+7928	Silence
+7929	A secret
+7930	A name
+7931	Fear
+7932	I have a crown and I'm not a king. I have a hard skin and I'm sweet inside.
+7933	A pineapple
+7936	A cake
+7937	The more earth you take out of me, the bigger I get.
+7938	A hole
+7939	A tree
+7940	A mountain
+7941	A carrot
+7942	I belong to you, but other people use me more than you do.
+7943	Your name
+7944	Your nose
+7945	Your shoe
+7946	Your shadow
+7967	The Odd One Out
+7968	One of them does not belong to the group. Which one?
+7973	The others are {0}.
+7976	The others are all even numbers.
+7977	The others are all in the {0} times table.
+7979	The others are all {0}.
+7981	The others all have {0} {1}.
+7985	The Sequence
+7986	Find the rule. Which number comes next?
+7987	{0} It was {1}.
+7989	The Pattern
+7990	Which card is missing from the board? Look at the rows and the columns.
+7994	See what repeats in each row and each column: the shape, the colour and how many.
+7997	The Scales
+7998	The scales are balanced: both sides weigh the same. How much does the last shape weigh?
+7999	It weighs {0}. Start with the top scales and work out one shape at a time.
+8001	Riddles
+8002	What am I?
+8003	It was: {0}!
+8005	The Shadows
+8006	Whose shadow is this?
+8015	Look at the horns, the ears and the shape of the body.
+8017	The Lights
+8018	Turn all the lights on! Each light you touch also changes the ones next to it.
+8023	Light 
+8025	The Stone Door
+8026	Push the stones into the empty space until the numbers are in order.
+8029	Stone 
+8034	The Boxes
+8035	Push the boxes onto the golden marks. You can only push, not pull!
+8063	Undo
+8065	The Maze
+8066	Drag your finger to take {N} to the way out. First, collect the keys!
+8073	You need the {0} key.
+8077	The door opened!
+8080	You got the {0} key!
+8086	The Pipes
+8087	Turn the pipes to take the water from the tap to the fountain.
+8092	Pipe 
+8102	One Single Path
+8103	Go through every square without repeating any. If you make a mistake, tap a square you have already crossed.
+8112	The Pairs
+8113	Turn over two cards at a time and find the pairs.
+8126	Card 
+8129	The Safe
+8130	Find the code. Green: right number in the right place. Yellow: it is there, but in another place. Grey: it is not there.
+8142	Delete
+8155	The safe opened!
+8157	The code was {0}. The safe has a new code!
+8158	The Stone Tower
+8159	Move the whole tower to the last post. A big stone can never sit on top of a small one.
+8164	Post {0}
+8167	Moves: {0}. The fewest is {1}.
+8172	That stone is bigger than the one below!
+8174	Perfect! In the fewest moves!
+8175	Four by Four
+8176	Tap to change the shape. Each row, each column and each corner of four must have all four shapes, with no repeats.
+8182	One shape is repeated. Find it!
+8183	Square 
+8185	The Right Price
+8186	Choose the coins that make the exact price. No more and no less!
+8187	A new shield
+8188	Warm bread
+8189	A cloak
+8190	A helmet
+8191	A leather boot
+8192	A honey cake
+8195	<p>{0} costs</p><b>{1}</b><p id="eSoma"></p>
+8201	Coin: 
+8203	You have put in {0}
+8204	You have not put anything in yet
+@7b-enigmas.js
+estrelas	stars
+quadrados	squares
+gotas	drops
+luas	moons
+cruzes	crosses
+coroas	crowns
+losangos	diamonds
+vermelhos	red
+azuis	blue
+amarelos	yellow
+verdes	green
+roxos	purple
+figuras	shapes
+figura	shape

@@ -1,0 +1,52 @@
+{
+ "id": 1, "nome": "Zeca", "idade": 5,
+ "voltava_amanha": 3,
+ "melhor_momento": "(1/07) As cenouras: conto com o dedo, um dois tres quatro, e acerto. Sinto que sei.",
+ "pior_momento": "(2/10) Caio, o javali leva-me 41 pontos e eu nao percebo porque. Caio outra vez logo a seguir (2/11).",
+ "gostei": [
+   "(1/07) Contar as cenouras e os tomates com o dedo, e as figuras sao faceis de acertar",
+   "(1/05) A Ferreira a pedir ajuda e a aldeia a ser atacada, quero lutar ja",
+   "(1/16) Quando ganhei o chefe e apareceram as 2 respostas certas",
+   "(2/08) A espada acendeu e fui a bater nos bandidos"
+ ],
+ "aborreceu": [
+   "(2/10) Caio e um javali leva-me 41 pontos, nao posso fazer nada",
+   "(2/11) Caio outra vez, com o mesmo javali a levar pontos",
+   "(2/13) Uma gosma leva-me 45 pontos. Ja nao quero jogar isto, nao e justo",
+   "(1/12) O intruso so tem palavras escritas, nao consigo ler"
+ ],
+ "nao_percebi": [
+   "(2/07) Dois em ingles: nao sei qual dos cristais e o dois",
+   "(2/09) O anel vermelho e a onda: nao sei o que tenho de fazer",
+   "(1/06) O quadro: as pecas tapam o texto da Ferreira",
+   "(2/04) O botao amarelo Fechar 7: nao sei o que faz"
+ ],
+ "tres_desejos": [
+   "Nao me deixar cair duas ou tres vezes seguidas sem tempo para recuperar a vida",
+   "Pôr figuras ao lado das palavras, para eu contar e escolher sem ler",
+   "Um ecra so de contar ate 5, com as coisas desenhadas"
+ ],
+ "aprendi": [
+   "Contar ate 5 com coisas desenhadas (4 cenouras, 5 tomates), com os dedos",
+   "Vi as figuras de milk (garrafa) e egg (ovo) e escolhi pela imagem; nao tenho a certeza de que fique a palavra"
+ ],
+ "perguntas": {"matematica": "fáceis", "ingles": "difíceis", "cultura": "fáceis", "logica": "difíceis"},
+ "perguntas_seguidas": 3,
+ "luta": "muita", "falas": "boas", "menus": "muitos",
+ "espada_apaga": "cedo",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/06", "o_que": "As pecas do puzzle do quadro tapam o texto da Ferreira, que nao se le nem se ouve bem", "gravidade": 2, "ideia": "Tirar as pecas de cima da fala ou subir a caixa de texto"},
+     {"ecra": "1/12", "o_que": "Opcoes so com palavras (borracha, caderno, comboio, regua) para um menino de 5 anos que nao le", "gravidade": 2, "ideia": "Pôr uma figura ao lado de cada palavra"},
+     {"ecra": "2/04", "o_que": "Botao amarelo grande Fechar 7 sem sentido claro para uma crianca", "gravidade": 1, "ideia": "Rotulo com icone e palavra que explique a acao"},
+     {"ecra": "2/07", "o_que": "Desafio Dois em ingles so com cristais escritos two, cat e green; sem figura do numero 2", "gravidade": 3, "ideia": "Mostrar 2 dedos ou 2 bolas no cristal, e a palavra por baixo"},
+     {"ecra": "2/09", "o_que": "Puzzle no chao (onda) sem instrucao visivel, so um anel vermelho e a fala sobre monstros que lutam", "gravidade": 2, "ideia": "Uma frase curta com imagem a mostrar o gesto a fazer"},
+     {"ecra": "2/10", "o_que": "Caidas seguidas (2/10, 2/11, 2/13): cada queda tira 40 a 45 pontos e o bau nao compensa", "gravidade": 3, "ideia": "Dar vida minima ao levantar e uma pausa antes de voltar a lutar"}
+   ],
+   "mudancas": [
+     "Acabar com a sequencia de quedas: a crianca de 5 anos perde a vida sem perceber porque, e larga o jogo (2/13 gosma, gosto 2). Vida minima ao levantar e uma pausa de dois ou tres segundos, pelo motivo de ser aqui que ela desiste.",
+     "Trocar as palavras por figuras nos enigmas de ler (cristais de ingles, o intruso, as opcoes com texto). A Bia ja usa imagens e funciona; o resto obriga a ler e ela nao consegue, pelo que o aprender fica so na adivinha.",
+     "Dar um modo para 5 anos com contas ate 5 e figuras grandes. As cenouras e os tomates sao as perguntas que ela acerta e gosta; se houver mais destas, aprende mais do que com o ingles."
+   ]
+ }
+}

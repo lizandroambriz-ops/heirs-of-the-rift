@@ -1,0 +1,261 @@
+15206	an enemy
+15325	Puzzle Tower
+15326	Floor {0} of {1}
+15329	Open the cage
+15330	Fountain of life
+15333	Arena
+15336	Mum and Dad
+15341	1 {0} to go
+15342	{0} {1}s to go
+15380	Level 
+15419	Tower
+15424	help!
+15426	chest
+15445	Still tired from the last fight!
+15450	Level {0} against level {1}
+15453	It's a tie! Whoever attacks first wins. When you see NOW, {0}.
+15454	tap the screen
+15455	press space or click
+15460	Too soon!
+15463	Too soon! You only have one more try. Wait for NOW.
+15467	You were faster!
+15468	He was faster!
+15472	Wait...
+15477	You attacked before NOW and he hit you.
+15478	You: {0}. Him: {1}.
+15486	The Baron got his strength back. Attack again!
+15488	You beat the Mirror Knight!
+15495	NOW!
+15497	Tap!
+15537	You chose the right power! It hits this enemy almost twice as hard.
+15541	That power does little to this one. Look at the symbol next to its level and change element!
+15557	Your life is already full!
+15562	The shield blocks your hits. Wait for the attack, dodge, and hit right after!
+15564	The shield won't break like that. Hit the crystal with the right answer!
+15568	Nice! Your sword breaks shots too.
+15571	Your life is low! Drink a potion with the bottle button.
+15575	The fountain heals you. Stay here for a moment.
+15579	Red shows where the hit will land. Press DODGE!
+15580	Red shows where the hit will land. Dodge with Shift or K!
+15630	You're a DRAGON! The three buttons are dragon powers now. Try them!
+15631	You're a DRAGON! Keys 1, 2 and 3 are dragon powers now.
+15639	You're INVINCIBLE! Run into them!
+15642	Monsters fight each other too. The winner goes up a level!
+15643	{0}: level {1}!
+15646	Revenge! You got your {0} points back.
+15647	{0} until the shield falls: {1}.
+15649	The shield fell: {0}!
+15652	You beat {0}! You won {1} coins.
+15656	The points you lost are in the blue light. Go and get them!
+15658	You got your points back!
+15661	Coins! In the village you can use them to build and get stronger.
+15664	 life
+15670	Your turn!
+15673	Wrong!
+15678	Time's up! Go back to the crack and try again.
+15681	Crack closed!
+15682	{0} appeared in the middle of the rift!
+15683	The shield fell! {0} is waiting for you, to the north.
+15685	All the cracks are closed!
+15687	A shield! Hit the crystal with the right answer to break it.
+15690	Attack now!
+15692	Now it's furious!
+15696	Inês wants to talk to you before you go.
+15698	A tie!
+15701	A trap! Look: it always warns you before it hurts.
+15705	A snowball! You'll be slower for a little while.
+15716	The cage is locked
+15718	Inês went to the village. You got potions!
+15720	Locked chest
+15723	{0}, level {1}! The more you fight with it, the stronger it gets.
+15757	Hello, {N}!
+15760	Your dragon blood changed!
+15764	Potions full!
+15769	The Blacksmith's board
+15771	Get {0} sums right to open it. You have {1}.
+15772	Get the sum right to open it.
+15784	<p class="premio">Prize: {0}</p>
+15785	<p class="premio">Prize: a card of your choice</p>
+15792	It's already on one of your three buttons.
+15793	Use it with key {0}.
+15794	It's in your bag. You can carry three powers at a time.
+15798	Bag of coins
+15799	+{0} coins for the village.
+15801	+{0} coins!
+15803	Wise book
+15804	+30 {0} points.
+15805	+30 {0} points!
+15807	Full potions
+15808	Fills your potions and gives you all your life back.
+15817	Choose a card!
+15818	<em>It gets stronger: level {0}</em>{1}
+15821	{0} went up to level {1}!
+15824	Tap a weapon to use it. Tap a power to add it or take it away.
+15825	Choose who goes with you and which potion the round button uses.
+15826	Bag
+15827	<div class="abas"><button data-t="0">Weapons and powers</button><button data-t="1">Pouch</button></div><div id="moc"></div>
+15828	Done
+15837	<p class="mTit">{0}</p><div class="mArmas">{1}</div>\n      <p class="mTit">Three powers</p><div class="mSlots">{2}</div>\n      {3}<div class="mPods">{4}</div>{5}
+15838	You carry {0} weapons
+15841	One weapon
+15845	Weapon not won yet
+15848	Take away 
+15849	Empty slot
+15853	Power not won yet
+15860	{0}, level {1}
+15862	 Then buy it at the Weapon Shop.
+15864	Tap one of your powers to put it here.
+15866	You took away {0}. Choose another one!
+15870	<b>You don't have this power yet.</b> It's a gift from {0}.
+15871	the Earth dragon
+15872	the Water dragon
+15873	the Sun dragon
+15874	the Lightning dragon
+15875	the Earth dragon, when you close the first rift
+15876	the nine dragons in the cell
+15877	the sea elementals
+15879	You took away {0}.
+15881	<b>{0}, level {1}.</b> {2}{3}{4}
+15882	 To grow: {0}.
+15885	You already carry three powers! Tap one of them to take it away, and then tap {0}.
+15887	<b>{0} Dragon.</b>{1}
+15894	<b>Turn into a Dragon</b><span>{0}</span>
+15896	<b>Turn into a Dragon</b><em>Close the first rift!</em>
+15901	{0}: this is your weapon now!
+15902	{0}! It aims by itself at the nearest enemy.
+15903	It's in your bag.
+15904	New weapon!
+15905	Use it now
+15906	Keep it in the bag
+15909	Puzzle Stone
+15910	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p><b>{0}</b></p>{1}<p class="premio">Prize: a card of your choice</p>
+15911	Solve it
+15920	Great! You won 4 coins.
+15924	<p>Floor {0}: <b>{1}</b></p>{2}<p class="premio">Prize: a card of your choice</p>
+15925	<p>You climbed the whole tower! Mistress Aurora is very proud.</p>
+15926	<p>You climbed {0} floors! Close one more rift to open the next ones.</p>
+15928	Change puzzle
+15932	Repeat a puzzle
+15933	Leave the tower
+15938	Your parents are up there! {0}
+15939	One lock left.
+15940	Two locks left.
+15941	The door has three locks, and each one is a puzzle.
+15942	The door is open. The dragon is level {0}.
+15943	Open the {0} lock
+15946	last
+15947	Lock {0}: {1}
+15948	Go up the tower
+15957	<p>What will your dragon be called?</p><input id="cNome" type="text" maxlength="14" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Write here" aria-label="Dragon's name"><div class="nomes"></div>
+15964	Ruby
+15966	Moon
+15976	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><p><b>{0}</b></p><div class="conta"><div>Level<b>{1}</b></div><div>Prize<b>{2}</b>coins</div></div><p>{3}</p>
+15977	You have beaten everyone! Want to do it again?
+15978	It's a play fight: you win Strength points and lose nothing.
+15980	Endless crowd{0}
+15981	 (record: {0})
+15989	Almost!
+15990	<p>{0} won this time. You didn't lose any points.</p>
+15992	Leave the arena
+15996	<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas><div class="conta"><div>Monsters<b>Level {0} to {1}</b></div><div>{2}<b>Level {3}</b></div></div><p>{4}</p><p class="elF">Enemies of {5} <b>{6}</b></p>
+15997	Close the four cracks, beat Big Axe and then the guardian.
+15998	Ice is slippery and icicles fall from the roof. Look at the shadows!
+15999	Lava, bombs and geysers. Never stand still for long.
+16000	This is where Baron Raven keeps the princess. Be ready!
+16014	Think carefully!
+16015	<p>The enemies here are <b>{0}</b> {1}</p><p>Which element beats them?</p><div class="elOps">{2}</div><p class="elR" role="status"></p>
+16022	{0}{1} Choose powers with the {2} symbol.
+16023	<b class="bom">Right! +10 coins.</b> 
+16024	<b class="mal">Almost!</b> 
+16029	Go into the rift
+16030	Change my bag
+16032	{0} took {1} of your Strength points. Win the fight to get them back!
+16033	You lost half of your Strength bar: {0} points. They are waiting for you where you fought.
+16034	Get up and try again.
+16035	You fell!
+16036	<p>{0}</p><p>Choose a lucky chest:</p><div class="baus">{1}</div>
+16042	+{0} Strength
+16044	Potion
+16050	Back to the fight
+16053	The enemy with the crown has your points. Beat it!
+16055	{0} closed!
+16056	<div class="conta"><div>You came in at level<b>{0}</b></div><div>You leave at level<b>{1}</b></div><div>Time<b>{2}</b></div></div><p>{3}{4}</p>
+16057	Flowers are growing in the village again.
+16058	The first houses are standing.
+16059	Next comes the Baron's castle.
+16060	You have the Sea Key! The Thunder Key is missing.
+16061	You have both keys to the Heart of the Rifts!
+16062	 And you didn't fall even once!
+16068	Continue
+16069	My levels
+16073	Settings
+16076	Give up the crowd
+16081	Pause
+16082	<div class="conta"><div>Wins<b>{0}</b></div><div>Puzzles<b>{1}</b></div><div>Right sums<b>{2}</b></div></div>
+16083	How to play
+16084	<ul><li>{0}</li><li>{1}</li><li>{2}</li><li>{3} In the air, attack to come down with all your strength!</li><li>Your sword uses up light when you fight. When the light runs out, time stops: get the answers right to light it again.</li><li>Red on the ground? A hit is coming. {4}</li><li>You carry one weapon and three powers. Change them in your bag.</li><li class="liEl">Use the right power! {5} Water puts out fire, fire burns earth, earth swallows lightning, and lightning runs through water.</li><li>You train six things: Strength, Logic, Maths, Portuguese, World knowledge and Village. Every 100 points is a level. Tap your level to see the bars.</li><li>Rifts, powers and weapons need levels. The more you learn, the stronger you get!</li>{6}<li>Eat and drink! The orange and blue bars show hunger and thirst. Tap them.</li><li>In the village, plant, pick and sell. The people you help start working with you.</li><li>Tap the face with the number of people: that's the Village Hall. Take care of everyone's food, water, health and happiness, and hire workers.</li><li>The wall goes all around the village. There are four gates: north, south, east and west. If one side is weak, the bandits get in and destroy houses.</li><li>What gets destroyed has to be rebuilt: with coins or, for free, by putting the pieces together.</li><li>Before each boss comes a crowd. Go through the gates that give you more power!</li><li>The higher level hits harder. If you lose, you keep half of your Strength bar.</li><li>Two players: with the phone upright, one sits at each end. On its side, you sit next to each other. You can also play each on your own device.</li>{7}</ul>
+16085	Drag your finger on the left side to walk.
+16086	Walk with WASD or the arrow keys.
+16087	Drag your finger on the right side to look around.
+16088	Drag with the right mouse button, or use Z and X, to look around.
+16089	The big button attacks with your weapon. You can hold it down.
+16090	Attack with the mouse or J.
+16091	The green button jumps. Press it again in the air to jump higher.
+16092	Jump with space. Press it again in the air to go higher.
+16093	Press the boot to dodge.
+16094	Dodge with Shift or K.
+16100	<li>Azrakh lives in your shadow and eats your right answers. With him, you stay a dragon for longer.</li><li>The Academy is always open: train in the rooms and race on Golias's track.</li>
+16101	<li>Powers: 1, 2 and 3. Potion: Q. Special potion: E. Eat: F. Drink: G. Change weapon: R. Bag: M. Map: V. Pause: P.</li>
+16102	Got it
+16105	Sound: 
+16110	{0}, from {1}
+16116	Play
+16128	End of part one
+16129	{0}<div class="conta"><div>Time<b>{1}</b></div><div>Level<b>{2}</b></div><div>Puzzles<b>{3}</b></div></div><p>{4}</p>
+16130	<p class="premio">New rank: Champion</p>
+16133	Who can do it faster?
+16141	Dad's Sword!
+16145	+{0} coins
+16146	Tap the map to see the missions and how strong the village is.
+16151	Go to anyone with a yellow sign. The map shows all the missions!
+16152	Spend your coins. When you're ready, talk to Inês.
+16153	The Dragon Tower is to the north, outside the wall.
+16154	The village is standing again, and so is your family!
+16155	The story goes on! The map shows what you still need to be {king|queen}.
+16156	There are new floors in the Puzzle Tower!
+16158	Drag your finger on the left side to walk. Go to the Slime!
+16159	Walk with WASD or the arrow keys. Go to the Slime!
+16163	Explore as you like! The blue portal takes you back to the village.
+16164	The dragon is asleep. When you get close, it wakes up!
+16165	Here it is. When you get close, the Beast wakes up!
+16166	The cracks you closed are still closed.
+16167	Follow the pink arrows to the four cracks.
+16168	Four cracks, one lieutenant and one guardian. Good luck!
+16177	Bandits: {0}
+16179	Stars {0}/{1} · {2} s
+16182	Watch closely...
+16183	Your turn! {0}/{1}
+16187	Group {0}/{1}
+16189	Dragons {0}
+16190	Exploring
+16191	Cracks {0}/4
+16381	Start from the beginning?
+16382	<p>You go back to level 1, choose another character and the story starts again.</p>
+16383	No, continue
+16384	Yes, start
+16393	The princess is free! Go to her.
+16398	Go to your mum and dad!
+16403	Press the sword button to attack!
+16404	Attack with the mouse or J!
+16406	Go up to the well to drink some water.
+16409	A yellow sign is a mission! Get close and press {0}.
+16410	TALK
+16411	space
+16413	You're getting hungry! Tap the orange bar to eat.
+16415	You're getting thirsty! Tap the blue bar to drink.
+16417	A crack! Go to the middle and press {0}.
+16418	CLOSE
+16421	A golden enemy! It's stronger, but it guards a treasure.
+16424	This knight is always your level. If you touch him, it's a duel!
+16427	Break the pots: sometimes they have coins or life.
+16429	A Puzzle Stone! Solve it to win points and a card.

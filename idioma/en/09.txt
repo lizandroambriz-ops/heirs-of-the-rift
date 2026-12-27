@@ -1,0 +1,334 @@
+10087	Nameless dragon
+10109	Arrr! Another little fish in my net!
+10111	I'm no fish. I'm the {king|queen}.
+10113	{King|Queen}? Ha ha ha! At sea, whoever has the biggest anchor is in charge!
+10115	Glug, glug... Take the anchor, Majesty. My back was hurting anyway.
+10117	GLUUUUB! EIGHT ARMS TO CATCH YOU!
+10119	Eight arms? Well, I have nine dragons. Do the maths!
+10121	GLUUUUB! THE SEA IS ALL MINE!
+10123	And the first key is behind you. Excuse me!
+10125	Zap! I'm faster than lightning, little {king|queen}.
+10127	And I'm more stubborn than the rain.
+10129	Very funny. Let's see if you're still laughing in a minute!
+10131	I lost... to the rain. Keep my spear. It likes you.
+10133	BRRRUUUUM! WHO WOKE THE THUNDER?
+10135	I did. And I haven't even started making noise!
+10137	BRRRUUUUM! I AM TALLER THAN THE CLOUDS!
+10139	The taller you are, the harder you fall. Give me the second key!
+10141	LITTLE {KING|QUEEN}... ALL THE MONSTERS IN THE WORLD ARE MINE.
+10143	Then today I beat all the monsters in the world.
+10145	I AM THE BEGINNING AND THE END OF ALL THE RIFTS.
+10147	Level 100. When I started, mine was 1.
+10149	AND NOW?
+10151	Now you do the counting. And I didn't come alone!
+10153	Majesty! We have a {king|queen}. But there is still one promise to keep.
+10155	The nine dragons. They are still locked in the castle cell.
+10157	They are my brothers. Each one is level 43. They have been in the dark for so long...
+10159	Only I know the way there. Come with me, deep down under the Baron's castle!
+10160	Who's there? Another bandit?
+10162	I'm {N}. I'm the one who beat Baron Raven.
+10163	It's {him|her}! I told you {he|she} would come!
+10164	I am the Spirit Dragon. This cell opens in two ways, young {king|queen}.
+10165	With your head: three puzzles. Or with strength: you fight us, all nine, and become even stronger.
+10166	You choose. We respect both.
+10167	Enough, enough! You win. What strength!
+10169	Did I hurt you?
+10170	I fell on my bottom! Again, again!
+10171	The winner gets stronger. That's the rule, and you beat nine dragons!
+10173	And you go free. That's my rule.
+10174	Three puzzles, three right. The door opened all by itself!
+10175	FREE! FREE! FREE!
+10176	You could have fought us, and you chose to use your head. Take three powers of your choice!
+10178	Thank you. But the best prize is seeing you out here.
+10179	{N}... I can't remember my name. The collar took it away.
+10180	Mine too. And the little one's.
+10182	Then I'll give you new names. Beautiful names!
+10183	{0}, {1} and {2}. We love them!
+10184	Now listen carefully, because this is very important.
+10185	The Baron never knew how to open rifts. The one who opens them is the RIFT BEAST.
+10187	And what level is it?
+10188	One hundred.
+10190	ONE HUNDRED?! That's much more than me!
+10191	For now. It lives in the Heart of the Rifts, behind a door with two keys.
+10192	One is at the bottom of the Sea Rift.
+10193	And the other is at the top of the Storm Rift!
+10195	So that's two more rifts. And then it's over, for ever.
+10196	Take a part of us with you. Do you want to be half dragon or full dragon?
+10198	Zzt! Zzt! The Kraken had us trapped inside a bottle!
+10200	We are the elementals... I'm Pebble... I talk slowly...
+10202	And I'm Eight. Lying down, I'm Infinity!
+10204	Do you want to come with me?
+10206	Only one of us fits in your bag. Choose! Choose! Choose!
+10208	Both keys! I've never seen metal like this. They even hum.
+10210	Careful, {N}. The Beast knows you are coming. It will attack first.
+10212	Prepare the walls! When you're ready for the great battle, talk to me, Majesty.
+10214	HERE THEY COME! There are hundreds! And in front is... it can't be!
+10216	{N}... Do you remember me?
+10218	Baron Raven?! You fell into the rift!
+10220	And the Beast filled me with shadow. I only hear its voice. GIVE ME THE KEYS!
+10222	Soldiers! Dragons! Friends! FOR OUR VILLAGE!
+10224	The shadow... it's gone. Where am I? What have I done?
+10226	You did silly things! Lots and lots and lots!
+10228	Forgive me. I wanted to rule everything, and I ended up being ruled by it.
+10230	What do we do with him, {N}?
+10232	He'll help to mend what he broke. And he'll start in the kitchen.
+10234	I... can peel potatoes.
+10236	Majesty, the door of the Heart has opened on the battlefield, south of the gate. Finish this!
+10237	The time has come, little {king|queen}. The Beast is level 100.
+10239	And I'm {0}. That's still so far away...
+10240	There are nine of us. And each of us will give you three levels.
+10241	Three, plus three, plus three, plus... I'm lost!
+10243	Nine times three. Let's do it!
+10245	I CAN'T... BE... BEATEN BY... A {BOY|GIRL} WHO STARTED AT LEVEL 1...
+10247	That's what I was. And I still am. But I was never alone again.
+10249	The Beast's men are arriving at the battlefield. Have you eaten? Have the soldiers eaten? Then just say the word, Majesty.
+10250	I am Mistress Aurora. There are {0} puzzles in my tower. Each one you solve gives you more power!
+10251	You smell of fish, Majesty. But your sword shines like never before!
+10252	With both keys in my hand, even I would tremble. Don't you?
+10253	I don't need to make swords any more. Now I make saucepans!
+10254	The nine dragons snore on the barracks roof. Nobody can sleep!
+10255	Talk to me when you want to start the great battle.
+10256	No bandits today. None tomorrow either. How wonderful!
+10257	The littlest dragon is my best friend. Don't tell Inês!
+10258	If you're scared, hold my hand. I'll hold yours too.
+10259	Will you tell me again how you beat the Beast? From the beginning!
+10260	I made coconut potions. Take them all. And come back soon.
+10261	Whatever happens, I'll be waiting for you here.
+10262	Want to dance? I'll teach you. I promise not to step on your toes.
+10263	An elemental by your side and a dragon in your heart. And your head, don't forget your head!
+10264	Nine times three. Think about that tonight.
+10265	The best student I ever had. Now go and teach the others!
+10266	Did you wipe your feet before coming in? You're covered in sand!
+10267	A kiss before the battle. Even if you are the {king|queen}.
+10268	{My son, the king|My daughter, the queen}. But you still have to do the washing-up!
+10269	When I was your age, I was afraid of crabs.
+10270	{It isn't the sword that makes the man, son. It's who he fights for|It isn't the sword that makes the woman, my girl. It's who she fights for}.
+10271	Shall we go fishing tomorrow? Just the two of us.
+10272	My brothers won't stop talking! I missed this so much.
+10273	On the battlefield, look up at the sky. We'll be there.
+10274	Fancy a ride to the clouds? I'll take you whenever you like.
+10275	Sand is no good for planting, dear. But the shells are pretty!
+10276	Take a snack to the battle. And a coat.
+10277	These days the seeds even grow on the roof.
+10278	The dragons eat twelve loaves each. That's a hundred and eight loaves a day!
+10279	Today I baked a crown-shaped loaf. It's lucky.
+10280	The Baron is very good at peeling potatoes. Who would have thought?
+10281	Mimosa has fallen in love with a dragon. I don't know what to do.
+10282	The goats are nervous. A storm is coming.
+10283	Can you hear it? It's silence. It's the best sound in the world.
+10284	I have nine new pupils. The littlest one ate the chalk!
+10285	A hundred is ten times ten. It isn't a monster: it's just a number.
+10286	Conseguiste! You did it! Now come and help me teach.
+10287	I saw crab footprints the size of a table.
+10288	The arrows are ready. And so am I.
+10289	Today I only came to listen to the birds.
+10290	You beat the Kraken! Tell me everything, and don't make things up!
+10291	A true sailor never runs from a storm.
+10292	I'm going to build a new boat. Will you come around the world?
+10293	GOLIAS GAVE THE DRAGON A KISS. DRAGON BLUSHED!
+10294	GOLIAS HOLDS THE GATE!
+10295	GOLIAS HAS NEVER BEEN SO HAPPY!
+10296	I'm on potato number four hundred. Who knew this would do me so much good.
+10297	Bubbles
+10299	The bubbles go round, each one with a number. Pop only the multiples of the number asked. Multiples are the numbers in the times table!
+10300	Pop only the bubbles in the times table!
+10303	Hit the crystal with the right word. You need three right answers.
+10304	Hit the crystal with the right word!
+10306	Questions
+10307	Hit the crystal with the right answer. You need three right answers.
+10309	Sequence
+10311	Find the rule for the numbers and hit the crystal that comes next. You need three right.
+10314	Majesty, three soldiers were enough for a village. But now we have a kingdom!
+10316	How many do you need?
+10318	Eight soldiers. The barracks must be at level three. And the barn must be full, because they eat a lot!
+10320	We don't have eight soldiers yet, Majesty.
+10322	Eight soldiers in a row! One, two, three... eight! Beautiful!
+10324	When the great battle comes, we'll be ready.
+10326	Nine dragons at my table, and me with only three tomatoes! Dear, this is embarrassing.
+10328	What do dragons eat?
+10330	Fish! Eight fish are enough, because the littlest one only eats biscuits. Rosa catches them.
+10332	We need more fish. Rosa brings some while you fight.
+10334	It smells so good! Nobody burns my fish... Hey! YOU THERE, no spitting fire in the kitchen!
+10336	They ate everything and licked their plates. They're sweethearts.
+10338	The nine dragons want to learn to read! But they are too shy to come alone.
+10340	What if I go with them?
+10342	That's just what I was going to ask. Play games in five different subjects, and they'll learn with you.
+10344	Five different subjects. The dragons are writing everything down!
+10346	The littlest one can write his name now. Backwards, but he can write it!
+10348	If you teach, you learn twice. Thank you, Majesty.
+10350	In the Sea Rift there are shells that sing. My grandma used to tell me that story at bedtime.
+10352	Do they really sing?
+10354	Bring me four and we'll find out. If you don't see them, go back and explore a rift.
+10356	The shells shine. Follow the white arrow!
+10358	Listen! Put your ear here... It's my grandma's song!
+10360	Tonight I'll sleep like a baby. Thank you, sailor.
+10362	They say that in the Storm Rift there are stones with thunder inside.
+10364	What are they for?
+10366	To make a bell that the whole kingdom can hear! Bring me four.
+10368	Thunder stones are purple and they tickle your hands.
+10370	Cover your ears! Three, two, one... DOOOONG!
+10372	They heard it all the way to the sea. What a bell, {N}, what a bell!
+10375	thunder stone
+10376	thunder stones
+10386	See that burnt sign? It had our village's name on it. It burned on the night of the dragons.
+10388	A village can't be without a name.
+10390	No, it can't. You choose a new name, and I'll make the sign!
+10392	{0}! What a lovely name. Now it's written for ever.
+10394	Now, a present. I made a new weapon, but I only give it to someone who uses their head. Can you put this picture together?
+10396	I am Mistress Aurora. There are lots of puzzles in my tower. Each one you solve gives you more power!
+10398	The first rift is to the north. But it's too late to go there today.
+10400	Before nightfall, three people need help: Grandma Kiesse, Bia and Tomás, the baker.
+10402	I'm on my way!
+10404	{N}, my {boy|girl}! Help me count the harvest. My eyes aren't what they used to be.
+10406	Hello! I'm Bia. I'm learning Portuguese by myself! Do you want to learn with me?
+10408	Good afternoon! New people are coming to the village, and I have to tell them who does what. Will you help me?
+10410	You counted everything right! Take some corn and tomatoes, and never go on an adventure with an empty tummy.
+10412	See the orange and blue bars in the corner? They are hunger and thirst. Tap them to eat and drink.
+10414	Obrigada! That means thank you. Take five coins that I found on the ground!
+10416	That's it! In a village, everybody matters. Take two loaves, they are still warm.
+10417	Never mind. You can come back whenever you like.
+10418	That night, {N} couldn't sleep.
+10419	The fire crackled. And {his|her} shadow flapped its wings.
+10421	Wings?! But I don't have wings!
+10422	Two orange eyes opened on the wall. And closed again right away.
+10424	Great. Now I really won't sleep.
+10425	One quiet night, {N} sat down by the fire.
+10428	Wings?! That shadow isn't mine!
+10431	Welcome to the Academy, {N}! Here you train your strength and your mind. Always both together.
+10432	Look at {his|her} shadow! Are those wings?!
+10433	And it has eyes! I'm not sitting next to {him|her}!
+10435	What nonsense. It's only a shadow. Sit here with me! I'm Darian, the strongest in the Academy.
+10437	Thanks, Darian. I'm {N}.
+10439	We're going to be best friends! I just don't like studying. If I'm already strong, why do I need books?
+10441	We'll see about that, Darian. The entrance exam has five tests. You can do them in any order you like.
+10443	Olá! Olá!
+10445	Hello! Did you come from the sea, in that boat?
+10447	Olá! Chamo-me Mira!
+10449	She only speaks Portuguese. I'll try to work out what she's saying!
+10451	Good memory and sharp eyes! That's what Logic is: looking closely and thinking calmly.
+10453	The sums are right! When the number is big, make a group of ten first.
+10455	Very good! If you know the world, you never get lost in it.
+10457	Falas português! Obrigada, {meu amigo|minha amiga}!
+10459	Amigo... means friend. I made a friend!
+10461	GOLIAS SAYS RUN! Get the eight flags, in order. And watch out for the sacks!
+10463	GOLIAS LIKES IT! Fast legs, sharp mind!
+10465	Not bad! Almost as fast as me.
+10467	Five tests done! Only the last one is left: the Wooden Dummy.
+10469	GOLIAS MADE THE DUMMY. DUMMY SPINS AND HITS! When it gets dizzy, attack!
+10471	Go, {N}! Finish it off!
+10472	The Wooden Dummy is still standing. But it's getting tired!
+10474	YUM! What delicious answers! Are there any more?
+10476	Who said that?! Was it... my shadow?
+10478	My name is Azrakh. I hid in your shadow on the day the sky opened.
+10480	You eat... answers?
+10482	Only the right ones! When you learn, I grow. And when you turn into a dragon, I help you last longer!
+10484	Uau! Ele é tão fofo!
+10486	A dragon in your shadow... And here I am, with just a hammer.
+10488	He is a dragon of Chaos. Listen well, {N}: someone is looking for him. His name is Malakar, and he is the one who opens the rifts.
+10490	Never forget: strength without thinking is just chaos.
+10492	I'll be good! I promise! And now... are there more answers?
+10494	The Root Rift! If you want company, choose me in your bag.
+10496	Boa sorte! Tem cuidado!
+10498	She said: good luck and be careful.
+10500	I smell roots... and sums! Come on, come on!
+10502	Halt, {N}! Nobody goes into a rift without passing the Academy exam.
+10504	The path starts at the east gate. You can also get there in a flash from the map.
+10506	It's too late to go to the rift today, {N}. And people are waiting for you in the village.
+10508	{N}! Have you heard the news? The Apprentices' Tournament is coming!
+10510	Eight students, one against one. Each round has a fight and a duel of five questions.
+10512	Strength and mind.
+10514	Questions... there they are again. Well, see you in the final!
+10516	The winner goes from Apprentice to Warrior. And only Warriors can enter the Ice Rift.
+10518	Halt, {N}! The Ice Rift is only for Warriors.
+10520	First win the Apprentices' Tournament, at the Academy. The path starts at the east gate.
+10522	Welcome to the Apprentices' Tournament!
+10524	GOLIAS BROUGHT POPCORN!
+10526	The rules are simple. Each round has a fight and a duel of questions. If it's one all, we settle it Wild West style.
+10528	Lots of questions! Lots of answers! What a feast!
+10529	Hello, {N}! I'm {1}. I won't make it easy for you!~
+10531	Good. Neither will I!
+10533	Olá, {N}! Estás {pronto|pronta}?
+10535	Sim! Estou {pronto|pronta}!
+10537	Her questions are all in Portuguese. Yummy!
+10539	I said I'd see you in the final.
+10541	And here we are! May the best one win.
+10543	The best one is me. It always was.
+10545	He's different today...
+10546	What a great fight! You have strength and you have brains. I'll be cheering for you!
+10548	És {o maior|a maior}! Boa sorte na final!
+10550	Obrigad{o|a}, Mira!
+10551	Darian held out his hand. But he didn't smile.
+10553	Congratulations. You won.
+10555	It was so close! We're still friends, aren't we?
+10557	... Sure. Of course we are.
+10559	His hand was cold. Very cold.
+10560	This time I won. But it was so close! Will you try again?
+10562	Boa luta! Tenta outra vez!
+10564	She said: good fight, try again. I'll try!
+10566	I warned you. I'm the strongest.
+10568	But you learn from every fight. He doesn't! Shall we go again?
+10570	Attention, Academy! The new Apprentices' champion is... {N}!
+10572	GOLIAS IS CRYING HAPPY TEARS!
+10574	From today you are a Warrior. This is your champion's cape: it has a star and a golden edge.
+10576	Parabéns, {meu amigo|minha amiga}!
+10578	Yum. That was the best feast of my life.
+10579	At the back, under the trees, someone in a hood clapped. Very slowly.
+10581	{N}! I tidied up your points. Now Maths has its own bar.
+10583	Half of your Logic points went to Maths. You didn't lose anything, and your level is the same.
+10585	And there is something else: our village still has no name! Will you choose one?
+10587	{N}, our village still has no name! Will you choose one?
+10589	Stop right there, kid! This rift is ours.
+10591	Ours? Whose?
+10593	The Seven Abysses'! Seven chairs, seven chiefs. I'm Big Axe, and the first one is mine!
+10595	Then one chair is going to be empty.
+10599	Ouch... Take the axe, I don't want it any more. But there are more like me. And they are worse!
+10601	There's a seventh chair, did you know? It's empty. Malakar is looking for someone to sit in it...
+10603	I'm Cold Arrow, the second chair of the Seven Abysses.
+10605	Third chair of the Seven Abysses: me! Gunpowder!
+10607	Want the Spark Pistol? Then put my picture together!
+10609	And listen well: the next rift doesn't open with strength alone. It asks for six things: Strength, Logic, Maths, Portuguese, World knowledge and Village!
+10611	Tap your level, in the corner of the screen. There you can see the six bars, and train each one. Vamos a isso! Let's go!
+10613	And you have six bars to fill: Strength, Logic, Maths, Portuguese, World knowledge and Village. When a bar is full, you go up a level!
+10614	You'll pass the exam in no time! I got... well, some of them right.
+10615	When there's a tournament, I'll see you in the final!
+10616	Congratulations on the cape. Really.
+10617	Olá, {N}! Como estás?
+10618	És {o meu melhor amigo|a minha melhor amiga}!
+10619	És {um campeão|uma campeã}! A champion... is that how you say it?
+10620	Each room has a colour. Go into any one you like!
+10621	The exam is over, but the rooms stay open. If you train, you grow!
+10622	A Warrior never stops being a student.
+10623	Your shadow... it moved!
+10624	Stay there, please. It's looking at me.
+10625	Does it bite?
+10626	I'm not scared. I'm just walking backwards.
+10627	Azrakh is so cute! Can I stroke him?
+10628	Yesterday he ate the answers to my homework!
+10629	Do you want to play with us at break time?
+10630	Azrakh has grown, hasn't he?
+10631	Look, the champion!
+10632	That was the best final ever!
+10633	One day I'll have a cape like that.
+10634	Will you teach me that move?
+10636	Tenho saudades do Darian! I miss Darian. Shall we bring him back?
+10637	Yum!
+10638	So good!
+10639	Another one!
+10640	Delicious!
+10641	Mmmm!
+10642	More, more!
+10643	Never mind! Try again.
+10644	Easy. Think slowly.
+10645	Almost! I'll wait.
+10646	Mistakes teach you too!
+10647	Now we're talking! We're HUGE!
+10648	Look at us! What wings!
+10649	I'm with you! Hang on!
+10656	a tree
+10657	an animal
+10658	a plant
+10659	a fruit
+10661	a medal
+10698	The lesson
+10701	Next
+10703	Animals and Plants of Angola

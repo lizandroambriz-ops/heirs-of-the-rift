@@ -1,0 +1,29 @@
+{
+ "id": 12, "nome": "Yara", "idade": 9,
+ "voltava_amanha": 6,
+ "melhor_momento": "dia 1 (1/12): a conta 8 mais 5 com as bolinhas, percebi logo e fiquei contente",
+ "pior_momento": "dia 2 (2/03): o mapa de Angola, os nomes estavam pequenos e tapados, nao via onde ia cada peca",
+ "gostei": ["dia 1 (1/06): os tomates, contei um a um e acertei", "dia 1 (1/07): hello e ola, ingles facil", "dia 2 (2/02): a balanca, duas estrelas pesam 8 logo uma e 4", "dia 2 (2/13): o padrao das figuras, as colunas tinham a mesma cor"],
+ "aborreceu": ["dia 1 (1/05): o quadro da Ferreira, as pecas pequenas e a fala tapava a imagem", "dia 2 (2/03): o mapa, nomes pequenos e tapados", "dia 2 (2/05): a piramide, as contas nao batem e fiquei sem saber"],
+ "nao_percebi": ["dia 2 (2/05): a piramide, a regra das pedras nao bate com os numeros", "dia 2 (2/04): os canos, nao percebo para que serve a agua da torneira", "dia 2 (2/08): o plano do dragao, os circulos verdes tapam o caminho e nao sei por onde ele passa"],
+ "tres_desejos": ["Deixar escrever o meu nome, a Yara, em vez de escolher um boneco com outro nome", "Puzzles com pecas grandes e a imagem de referencia sempre a vista", "Regras escritas bem claras, sobretudo na piramide"],
+ "aprendi": [],
+ "perguntas": {"matematica": "boas", "ingles": "fáceis", "cultura": "fáceis", "logica": "boas"},
+ "perguntas_seguidas": 8,
+ "luta": "pouca", "falas": "boas", "menus": "bons",
+ "espada_apaga": "não vi",
+ "adulto": {
+   "problemas": [
+     {"ecra": "1/05", "o_que": "a fala da Ferreira tapa a parte de cima do quadro que se tem de montar", "gravidade": 2, "ideia": "pôr a fala pequena no fundo ou por baixo das pecas"},
+     {"ecra": "2/03", "o_que": "nomes das provincias pequenos e sobrepostos (Cuanza Norte e Cuanza Sul, Namibe cortado, Luanda cortado)", "gravidade": 3, "ideia": "mapa maior ou zoom, e mostrar o nome ao passar a peca"},
+     {"ecra": "2/05", "o_que": "a regra do enunciado (cada pedra e a soma das duas de baixo) nao bate com os numeros visiveis, por exemplo 9 nao e 17 mais 5", "gravidade": 3, "ideia": "validar os dados do puzzle antes de publicar e escrever a regra com um exemplo"},
+     {"ecra": "2/04", "o_que": "canos sem explicacao do que e a torneira e a fonte, e tiles pequenos", "gravidade": 2, "ideia": "um exemplo resolvido ou uma dica animada no primeiro canto"},
+     {"ecra": "2/08", "o_que": "circulos verdes parecem obstaculos e nao se percebe se sao arvores, buracos ou caminho", "gravidade": 2, "ideia": "legenda no canto ou cores distintas para caminho e obstaculo"}
+   ],
+   "mudancas": [
+     "1. Deixar a criança escrever o nome e ver-se como personagem: é a primeira coisa que ela quer e prende-a ao jogo",
+     "2. Puzzles com peças grandes e imagem de referência visível: a frustração corta a aprendizagem mais do que a dificuldade",
+     "3. Validar e explicar as regras dos puzzles (pirâmide, mapa): se a regra não bate, ela desiste e não aprende nada"
+   ]
+ }
+}

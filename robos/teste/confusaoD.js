@@ -1,0 +1,18 @@
+// Confusão no modo a dois: comandos à sorte, todas as armas e poderes, todos os níveis. Uso: node confusaoD.js segundos
+const abre = require('./nav.js'), fs = require('fs'); const SEG = +(process.argv[2] || 60);
+(async () => {
+  const { p, erros, fim } = await abre({ w: 390, h: 760, dpr: 1 }); await p.evaluate(b => (0, eval)(b), fs.readFileSync(__dirname + '/base7.js', 'utf8')); await p.evaluate(b => (0, eval)(b), fs.readFileSync(__dirname + '/robo2.js', 'utf8'));
+  const r = await p.evaluate(seg => {
+    const st = { jogos: 0, passos: 0, niveis: {}, fases: {}, contra: 0, vence: 0, perde: 0, eventos: {} }, t0 = performance.now(), A = l => l[Math.floor(Math.random() * l.length)], T9 = trata2, mau = v => typeof v === 'number' && !Number.isFinite(v); window.trata2 = undefined;
+    base7(5, {}); const ficha = () => ({ nome: A(['Zé', 'Ana Rita', 'Wwwwwwwwwwww']), p: Math.floor(Math.random() * 10), c: Math.floor(Math.random() * 6), arma: A(Object.keys(ARMAS)), poderes: baralha(PODERES_2).slice(0, 2), grau: Math.floor(Math.random() * 4), vida: Math.floor(Math.random() * 3) }); window.trata2 = T9;
+    while (performance.now() - t0 < seg * 1000) {
+      fecha(); temAventura = true; J.feitos.chegada = 1; conf2(); CONF2.ps = [ficha(), ficha()]; CONF2.modo = A(['juntos', 'juntos', 'contra']); CONF2.max = 30; CONF2.nivel = 1 + Math.floor(Math.random() * 14); const nv = CONF2.nivel; st.jogos++; st.niveis[nv] = (st.niveis[nv] || 0) + 1; comecaDois(); const rb = [ROBO2(0, .6, .7), ROBO2(1, .6, .7)], jXP = JSON.stringify(J.xp), dura = 60 * (20 + Math.random() * 60); let foi = false;
+      for (let i = 0; i < dura; i++) {
+        if (!DOIS || !M) throw new Error('sumiu'); const cs = [rb[0](), rb[1]()]; for (const k of [0, 1]) { man2[k].dx = cs[k].x; man2[k].dy = cs[k].y; seg2[k] = cs[k].ataca; if (Math.random() < 0.03) faz2(k, A(['es', 'p0', 'p1', 'at'])); } if (Math.random() < 0.004) { const m = A(M.monstros); if (m) vez(0, () => { fereBicho(m, 60, { dx: 1, dy: 0 }); trata2(); }); }
+        avancaDois(1 / 60); relogio += 1 / 60; if (tremor > 0) tremor = Math.max(0, tremor - 0.6); if (clarao > 0) clarao = Math.max(0, clarao - 0.04); st.passos++; if (!DOIS) break; st.fases[DOIS.fase] = (st.fases[DOIS.fase] || 0) + 1; if (i % 7 === 0) { pinta1(1 / 60); const l = window.rafs || []; window.rafs = []; for (const f of l) if (f !== quadro) try { f(0); } catch (e) { } }
+        for (const P of DOIS.ps) for (const [n, v] of [['x', P.L.x], ['y', P.L.y], ['vida', P.L.vida], ['pts', P.pts]]) if (mau(v)) throw new Error('estragado ' + n + ' ' + P.q.arma + ' ' + P.q.poderes); for (const m of M.monstros) if (mau(m.x) || mau(m.vida)) throw new Error('monstro ' + m.esp); if (DOIS.k !== 0 || J.nome === DOIS.ps[1].q.nome && J === DOIS.ps[1].j) throw new Error('J trocado');
+        if (!$('fundo').hidden) { const t = $('cTitulo').textContent; if (/vencido/.test(t)) st.vence++; if (/Caíram/.test(t)) st.perde++; if (/venceu/.test(t)) st.contra++; if (/undefined|NaN|\{/.test($('cartao').innerText)) throw new Error('texto: ' + $('cartao').innerText); if (Math.random() < 0.7) { $('cartao').querySelector('.bt').click(); } else { foi = true; break; } }
+      } saiDois(); if (estado !== 'capa' || DOIS || REDE) throw new Error('não saiu bem'); if (M) throw new Error('M ficou'); if (Object.values(JSON.parse(localStorage.getItem('herdeiros-3d-2') || '{}').xp || {}).some(mau)) throw new Error('guardado estragado'); void jXP; void foi; J = novoLuis(); base7(5, {});
+    } return JSON.stringify(st);
+  }, SEG).catch(e => 'FALHOU ' + e.message.split('\n').slice(0, 6).join('\n')); console.log(r, 'erros', erros.slice(0, 4)); await fim();
+})();

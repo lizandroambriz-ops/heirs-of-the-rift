@@ -1,0 +1,52 @@
+{
+ "id": 15, "nome": "Hélder", "idade": 10,
+ "voltava_amanha": 6,
+ "melhor_momento": "Ganhei o chefe e subi para o nível 6, a espada a bater a sério, fixe (1/15)",
+ "pior_momento": "A pirâmide tem a conta errada, 9 e 12 não dão 6, e o tabuleiro do dragão tem bolinhas verdes que não percebo (2/09 e 2/12)",
+ "gostei": [
+   "Lutar e ganhar o chefe, com os números a subir (1/15)",
+   "Os ovos e o inglês, sei tudo, é fácil (1/06 e 1/07)",
+   "Fazer 47 com 9, 6 e 7, esta é a minha, conta rápida (2/13)",
+   "A arma nova, o bumerangue, bate duas vezes (2/05)"
+ ],
+ "aborreceu": [
+   "Muito tempo a andar pela quinta sem lutar, nada acontece (2/03 e 2/04)",
+   "Os canos, mexo e mexo sem saber o que é para fazer (2/08)",
+   "O quartel com refeições e soldados, é tudo chato de ler (2/02)",
+   "Os puzzles de olhar muito, o plano do dragão demora e não sei se ganho (2/12)"
+ ],
+ "nao_percebi": [
+   "O que é o nível 61 e faltam 53, de quê? Os números não dizem nada (2/02)",
+   "Falta 81 de quê, no nível 6? (1/15)",
+   "Os nomes do mapa de Angola estão misturados em cima, não consigo ler (2/07)",
+   "A pirâmide: a pedra dourada tem 6 e 6 por baixo, mas as de baixo não batem certo (2/09)"
+ ],
+ "tres_desejos": [
+   "Menos andar sem fazer nada, e mais luta quando estou a jogar",
+   "Dizer em palavras curtas o que é o nível e o que falta, e porquê subi tanto de repente",
+   "Um ranking para ver quem tem mais pontos, para ganhar a sério contra os outros"
+ ],
+ "aprendi": ["Quase nada de novo: já sabia as coisas de inglês, os dias e as contas. Só confirmei o que já sabia"],
+ "perguntas": {"matematica": "fáceis", "ingles": "fáceis", "cultura": "fáceis", "logica": "boas"},
+ "perguntas_seguidas": 3,
+ "luta": "pouca", "falas": "muitas", "menus": "muitos",
+ "espada_apaga": "tarde",
+ "adulto": {
+   "problemas": [
+     {"ecra": "2/07", "o_que": "Os nomes das províncias do canto noroeste (Luanda, Icolo e Bengo, Cuanza Norte, Zaire) estão tão pequenos e encavalitados que não se lêem, e os nomes partidos em duas linhas (Luanda, e Bengo) confundem", "gravidade": 3, "ideia": "Mapa maior ou zoom ao arrastar, e cada peça com o nome inteiro numa linha"},
+     {"ecra": "2/09", "o_que": "A pirâmide não cumpre a regra que escreve: 9 mais 12 dá 21, não 6. A criança não consegue confiar no enunciado", "gravidade": 3, "ideia": "Gerar a pirâmide a partir da regra, ou corrigir os números antes de publicar"},
+     {"ecra": "2/12", "o_que": "O tabuleiro do dragão tem bolinhas verdes sem explicação (paredes? sítios?) e as setas são pequenas. O texto diz escreve o plano e depois toca na seta", "gravidade": 3, "ideia": "Legenda no ecrã para as bolinhas verdes e setas maiores; alinhar o texto com o gesto que se pede"},
+     {"ecra": "2/02", "o_que": "Quartel com 241 refeições, Melhorar (230) e O quartel está cheio: texto denso e números sem unidade. Também o salto de nível 8 no dia 1 para 61 no dia 2 não se explica", "gravidade": 2, "ideia": "Uma frase curta por ecrã e uma explicação de porque o nível subiu entre capítulos"},
+     {"ecra": "1/09", "o_que": "Ecrã da Escola com Agora e Depois, e Dá 32 pontos de Aldeia. A palavra pontos não chega para perceber o que ganho", "gravidade": 2, "ideia": "Mostrar o ganho em ícones e cores, com um exemplo"},
+     {"ecra": "1/04", "o_que": "Nível 2 faltam 100 sem unidade no canto", "gravidade": 2, "ideia": "Escrever faltam 100 de XP, ou mostrar a barra com o número"},
+     {"ecra": "2/03", "o_que": "Os nomes flutuantes (Torre, ajuda, Tratado) estão cortados na borda e sobrepostos aos edifícios", "gravidade": 2, "ideia": "Afastar as etiquetas dos edifícios e não as cortar no ecrã"},
+     {"ecra": "1/08", "o_que": "As figuras das opções são pequenas, parecidas e sem nome; a pergunta exige reconhecer personagens", "gravidade": 2, "ideia": "Pôr o nome por baixo de cada figura"},
+     {"ecra": "2/05", "o_que": "O bumerangue parece uma meia amarela", "gravidade": 1, "ideia": "Desenhar a arma mais reconhecível ou acrescentar o nome do objeto no ecrã"}
+   ],
+   "mudancas": [
+     "Cortar o tempo de andar sem nada a acontecer: a criança competitiva larga quando passa minutos sem luta nem número a subir (2/03 e 2/04, 38 segundos a andar num só ecrã); pôr um combate ou um objetivo visível a cada minuto",
+     "Explicar o nível e o que falta em palavras curtas, com unidade, e mostrar porque subiu tanto entre dias (de 8 para 61): é o número que a prende e hoje é um número sem sentido",
+     "Puzzles com regra verificável e legível: pirâmide com soma certa, mapa com nomes inteiros, dragão com legenda; sem regra clara a criança adivinha e larga, e aprende menos do que o jogo promete"
+   ]
+ }
+}
