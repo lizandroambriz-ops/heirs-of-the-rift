@@ -1,4 +1,4 @@
-# Heirs of the Rifts 3D
+# Heirs of the Rifts
 
 *Os Herdeiros das Fendas*: a 3D adventure for the browser, for children aged 5 to 12, designed by a family. You protect a village, close eight rifts, turn into a dragon and fly to the islands. Maths, English and general culture are part of every chapter. It has 20 chapters, in Portuguese and English, with every line read aloud.
 
@@ -46,7 +46,7 @@ npm install
 npm test
 ```
 
-That runs the flight and the caves. The other tests are listed in `PLANO-3D.md`.
+That runs the flight and the caves. `npm run test:full` plays the whole story, closing the browser and carrying on from the saved game after every chapter (about ten minutes). The other tests are listed in `PLANO-3D.md`.
 
 ## Not in this repository
 

@@ -1,4 +1,4 @@
-# Os Herdeiros das Fendas 3D: notas de quem constrói
+# Os Herdeiros das Fendas: notas de quem constrói
 
 O jogo 3D é o jogo 2D inteiro, desenhado de outra maneira. As regras, a história, os cartões, as
 perguntas e as missões são as do 2D, sem mudar. Só se troca quem desenha.
@@ -27,7 +27,7 @@ sítio que tem remendo, ele avisa. Depois:
 
 ## Continuar noutra máquina
 
-Está tudo no GitHub, neste repositório (`heirs-of-the-rifts-3d`). Depois de o clonar: `node servir.cjs` para jogar, `node montar.cjs` para refazer o jogo, e `npm install` só para
+Está tudo no GitHub, neste repositório (`heirs-of-the-rifts`). Depois de o clonar: `node servir.cjs` para jogar, `node montar.cjs` para refazer o jogo, e `npm install` só para
 os testes e a tradução.
 
 Se o GitHub não estiver à mão, o artefacto também leva uma cópia (faz-se com `node oficina.cjs`, antes de atualizar o link). Leva em `oficina/` tudo o que não faz parte da página (quase tudo dentro de `tudo.json`). Tiram-se os ficheiros do artefacto
@@ -92,6 +92,7 @@ Os robôs do 2D jogam no 3D sem mudar nada: estão em `robos/teste/`, e `nav.js`
 - `node teste/perfil.cjs "<código>"`: o que gasta mais tempo em cada quadro.
 - `node teste/dedos.cjs`: andar, rodar a câmara e atacar ao mesmo tempo, com dedos.
 - `node teste/lembra.cjs`: o começo de um capítulo nunca se perde.
+- `node teste/completo.cjs`: a história toda em sessões separadas, com o jogo aberto por `servir.cjs`. No fim de cada capítulo fecha o navegador, abre-o outra vez, carrega em «Continuar» e confirma que nada se perdeu.
 - `node teste/jornada.cjs`: a estrada do herói e as cenas dentro do mundo.
 - `node teste/grutas.cjs`: as entradas das ilhas, os túneis, os segredos e a espada dos elementos (Etapa N).
 - `node teste/acao.cjs`: saltar, a batalha da chegada, a luz da espada em dez sítios com os três desafios, sair a meio, o cartão
@@ -416,11 +417,14 @@ dentro) e ir logo para a fenda; buracos secretos com mistérios no polo e na mon
 
 ## No GitHub (27-12-2026)
 
-- O jogo 3D tem o seu próprio repositório, público: `heirs-of-the-rifts-3d`. O do 2D é outro, privado, e não foi mexido.
+- O jogo 3D tem o seu próprio repositório, público: `heirs-of-the-rifts`. O do 2D é outro, privado, e não foi mexido.
 - **Regra da casa:** como é público, aqui não se escrevem nomes, idades nem frases da família, nem ligações privadas.
 - **O que mudou:** os caminhos das ferramentas funcionam em qualquer computador, há uma cópia do 2D em `base2d/`, e o herói de quem nunca escolheu nome chama-se só «Luís», que é uma das
   personagens do jogo. O resto do jogo está igual ao que está no link.
 - **Não está cá:** as fotografias dos testes, o modelo da voz (Kokoro) e os instrumentos gravados (VSCO 2 CE e VCSL). Só fazem falta para gravar vozes ou música nova.
+
+- **Título:** saiu o «3D» do título da página, das notas e do nome do repositório (`heirs-of-the-rifts`; o nome no GitHub muda-se nas definições dele).
+- **Teste novo:** `teste/completo.cjs`. Joga com as gravações a sério, o que nenhum robô da história fazia. O relógio do robô deixou de tocar temporizadores já cancelados.
 
 ### O que falta
 

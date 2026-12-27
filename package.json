@@ -1,12 +1,13 @@
 {
-  "name": "heirs-of-the-rifts-3d",
+  "name": "heirs-of-the-rifts",
   "version": "1.0.0",
   "private": true,
-  "description": "Heirs of the Rifts 3D (Os Herdeiros das Fendas)",
+  "description": "Heirs of the Rifts (Os Herdeiros das Fendas)",
   "scripts": {
     "start": "node servir.cjs",
     "build": "node montar.cjs",
-    "test": "node teste/voo.cjs && node teste/grutas.cjs"
+    "test": "node teste/voo.cjs && node teste/grutas.cjs",
+    "test:full": "node teste/completo.cjs"
   },
   "devDependencies": {
     "@fontsource/grenze": "5.3.1",
