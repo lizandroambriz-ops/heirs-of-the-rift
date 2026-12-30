@@ -502,3 +502,5 @@ pronto, o III e o IV estão só planeados (em baixo).
 **Testes novos:** `teste/setas.cjs` (há seta no chão e no ar em cada passo), `teste/magias.cjs` (todos os poderes fazem qualquer coisa numa luta), `teste/cartas.cjs` (cartões, jogos antigos, pistas da mochila). O `grutas.cjs` prova também o reino e os ninhos.
 
 **Falta:** experimentar num tablet verdadeiro e afinar a força das magias com quem joga; a estrada do herói até ao 30; os capítulos 31 a 40.
+
+**Feito:** todos os testes passaram (também os 118 jogos antigos e a aplicação 1.4); o jogo no link e a aplicação têm os mesmos ficheiros.
