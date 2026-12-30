@@ -1,11 +1,11 @@
 /* O que muda nas partes do 2D quando vêm para o 3D. Cada remendo tem de encontrar o seu sítio: se o 2D mudar, o montar.cjs avisa. */
 exports.js = {
-  '8d-niveis.js': [['return q ? `Ganha-se no nível', 'return PODERES[p] && PODERES[p].cap ? `Ganha-se na história, no capítulo ${PODERES[p].cap}.` : q ? `Ganha-se no nível'], ['J.equip.filter(Boolean).length > 2', 'J.equip.filter(Boolean).length > 4']],
+  '8d-niveis.js': [['return q ? `Ganha-se no nível', 'return PODERES[p] && PODERES[p].ilha ? `Ganha-se a voar, no desafio desta ilha: ${MAGIAS3.onde(PODERES[p].ilha)}.` : PODERES[p] && PODERES[p].cap ? `Ganha-se na história, no capítulo ${PODERES[p].cap}.` : q ? `Ganha-se no nível'], ['J.equip.filter(Boolean).length > 2', 'J.equip.filter(Boolean).length > 4']],
   '7-historia.js': [['escolher a tua arma e três poderes.', 'escolher a tua arma e cinco poderes.'], ['Só podes levar uma arma e três poderes.', 'Só podes levar uma arma e cinco poderes.']],
   /* errar numa pergunta não magoa: ver site/tres/pergunta3.js */
   /* os capítulos depois do 20 e os dois poderes novos: ver saga3.js */
   '1h-livro.js': [['for (let n = 1; n <= 20; n++) if (capExiste', 'for (let n = 1; n < CAPITULOS.length; n++) if (capExiste']],
-  '8l-livro.js': [['capAgora() || 21', 'capAgora() || 999'], ["'Os 20 capítulos'", "'Todos os capítulos'"], ['for (let c = 0; c < 5; c++) { let l = \'\'; for (let n = c * 4 + 1; n < c * 4 + 5; n++) {', 'for (let c = 0; c < 6; c++) { if (c > 4 && a <= 20) break; let l = \'\'; for (let n = c * 4 + 1; n < (c > 4 ? CAPITULOS.length : c * 4 + 5); n++) {'], ['<p class="mTit2">${NOMES_CAT[c]}</p>', '<p class="mTit2">${c > 4 ? \'A Vingança do Conde\' : NOMES_CAT[c]}</p>']],
+  '8l-livro.js': [['capAgora() || 21', 'capAgora() || 999'], ["'Os 20 capítulos'", "'Todos os capítulos'"], ['for (let c = 0; c < 5; c++) { let l = \'\'; for (let n = c * 4 + 1; n < c * 4 + 5; n++) {', 'for (let c = 0; c < 6; c++) { let l = \'\'; for (let n = c * 4 + 1; n < (c > 4 ? CAPITULOS.length : c * 4 + 5); n++) {'], ['<p class="mTit2">${NOMES_CAT[c]}</p>', '<p class="mTit2">${c > 4 ? \'A Vingança do Conde\' : NOMES_CAT[c]}</p>']],
   '2b-multidao.js': [['  if (p === \'sopro\') { q.sopro = 1.9', '  if (window.PODER9M) PODER9M(p, f, gr, q, vis);\n  if (p === \'sopro\') { q.sopro = 1.9']],
   '2-mundo.js': [['  if (p === \'sopro\') { L.sopro = 1.9', '  if (window.PODER9) PODER9(p, f, gr, L, perto);\n  if (p === \'sopro\') { L.sopro = 1.9'], ['const erra = (o, dano) =>', 'let erra = (o, dano) =>']],
   /* o mapa de Angola era pequeno: quando há poucas peças, ocupa o ecrã todo de lado a lado */

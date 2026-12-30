@@ -1,0 +1,17 @@
+// Usa todos os poderes numa luta: cada um tem de fazer qualquer coisa, sem erros. node teste/magias.cjs     FOTOS=pasta
+const abre = require('../robos/teste/nav.js'), fs = require('fs'), path = require('path'), FO = process.env.FOTOS;
+(async () => {
+  const { p, erros, fim } = await abre({ w: 844, h: 560, dpr: 1 }); const base = JSON.parse(fs.readFileSync(path.join(__dirname, '../site/tres/capitulos3.json'), 'utf8'))[19]; let mal = 0;
+  await p.evaluate(base => { window.requestAnimationFrame = () => 0; if (window.ECRA3) ECRA3.lentos = -1e9; window.BASE9 = base; }, base); const l = await p.evaluate(() => Object.keys(PODERES).filter(q => q !== 'dragao'));
+  for (const q of l) {
+    const r = await p.evaluate(q => {
+      J = carrega(JSON.parse(JSON.stringify(BASE9))); J.livro = 20; J.idade3 = 8; J.nome = 'Weza'; J.heroi = J.heroi || { p: 0, c: 0, f: '' }; J.vila.nome = 'Kimbo'; J.novos = []; SAGA3.poeNaSaga(21); if (!J.poderes.includes(q)) recebePoder(q); J.equip = [q, 'escudo', null, null, null]; if (!J.poderes.includes('escudo')) recebePoder('escudo'); J.voo3 = { m: 0, s: [], n: [] };
+      conversa = null; enigma = null; fecha(); SAGA3.criarCampo(); mostraLugar(); estado = 'jogo'; comecaPeleja({ lugar: SAGA3.SA.arena, nossos: [], deles: ['espectro', 'cavaleiro', 'diabrete'].map(e => ({ esp: e, nome: '', nivel: 5, vida: 999, murro: 0.01, golpes: [], perto: 60, r: CORPOS[e].r })), max: 3, vence() {}, perde() {} }); M.parado = null; for (let i = 0; i < 100; i++) avanca(1 / 60);
+      const L = M.luis; L.x = 0; L.y = 20; L.dx = 0; L.dy = -1; const m = M.monstros.filter(b => !b.aliado); m.forEach((b, i) => { b.x = -70 + i * 70; b.y = -70; b.casa = { x: b.x, y: b.y }; b.vida = b.vidaMax = 99999; b.nasce = 0; }); L.vida = Math.round(vidaMax() * 0.5); const v0 = L.vida, cd = Object.assign({}, L.cds); if (q !== 'escudo') L.cds.escudo = 9; const vs = m.map(b => b.vida), ok = usaPoder(0); window.VIDA9 = [vs, v0, ok, cd]; window.INI9 = m; return { ok, n: m.length };
+    }, q);
+    let fotos = 0; const res = await p.evaluate(() => { for (let i = 0; i < 22; i++) avanca(1 / 60); desenhaMundo(1 / 60); return 1; }); void res; if (FO) { fs.mkdirSync(FO, { recursive: true }); await p.screenshot({ path: `${FO}/${q}.png` }).catch(() => {}); fotos++; }
+    const f = await p.evaluate(() => { let forte = 0, tonto = 0; for (let i = 0; i < 540; i++) { avanca(1 / 60); if (i % 20 === 0) desenhaMundo(1 / 60); forte = Math.max(forte, M.luis.forte || 0); tonto = Math.max(tonto, ...INI9.map(b => b.tonto || 0)); } const L = M.luis; return { dano: Math.round(INI9.reduce((a, b, i) => a + VIDA9[0][i] - b.vida, 0) / 3), golpe: Math.round(danoBase9()), cura: Math.round(L.vida - VIDA9[1]), escudo: +(L.cds.escudo || 0).toFixed(1), forte: +forte.toFixed(1), tonto: +tonto.toFixed(1) }; function danoBase9() { try { const b = INI9[0], v = b.vida; fereBicho(b, 1, { dx: 1, dy: 0 }); return v - b.vida; } catch (e) { return 0; } } });
+    const bom = r.ok && (f.dano > 0 || f.cura > 5 || f.forte > 1 || f.escudo < 0.1 || ['escudo', 'gigante', 'soma', 'tempo', 'infinito', 'clone', 'nove'].includes(q)); if (!bom) mal++; console.log(bom ? ' ok' : 'MAL', q, JSON.stringify(f), f.golpe ? `= ${(f.dano / f.golpe).toFixed(1)} golpes por inimigo` : '');
+  }
+  console.log(erros.slice(0, 4).join(' | ').slice(0, 900)); console.log(mal || erros.length ? 'FALHOU' : 'MAGIAS: tudo bem'); await fim(); process.exit(mal || erros.length ? 1 : 0);
+})();

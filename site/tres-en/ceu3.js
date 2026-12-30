@@ -17,7 +17,7 @@ const el9 = id => document.getElementById(id);
 /* ---------- As cores ---------- */
 export const CORES = {
   ouro: ['#ffc22e', '#fff6c9', 'Gold'], polo: ['#a8dcf8', '#ffffff', 'Snow'], neve: ['#b9c0d6', '#ffffff', 'Silver'], cascata: ['#2fb87a', '#c8ffd8', 'Emerald'], trovao: ['#3b3f94', '#fff27a', 'Night'], poco: ['#b8683a', '#ffe0a8', 'Copper'], kianda: ['#ff8fc4', '#fff0f8', 'Pearl'],
-  c0: ['#25b8c8', '#d8fffa', 'Turquoise'], c1: ['#e8447a', '#ffd0e4', 'Ruby'], c2: ['#8a5cd0', '#ecdcff', 'Amethyst'], c3: ['#2f2638', '#ff5a3c', 'Coal'], torreD: ['#e8dcff', '#ffc93a', 'Royal'], coracaoD: ['#1c1320', '#ff2e8e', 'Shadow'], coliseuD: ['#e2333f', '#ffd84a', 'Champion'],
+  c0: ['#25b8c8', '#d8fffa', 'Turquoise'], c1: ['#e8447a', '#ffd0e4', 'Ruby'], c2: ['#8a5cd0', '#ecdcff', 'Amethyst'], c3: ['#2f2638', '#ff5a3c', 'Coal'], torreD: ['#e8dcff', '#ffc93a', 'Royal'], coracaoD: ['#1c1320', '#ff2e8e', 'Shadow'], coliseuD: ['#e2333f', '#ffd84a', 'Champion'], reinoD: ['#12a8a0', '#ffe27a', 'Treasure'],
 };
 const G9 = () => (typeof J !== 'undefined' && J && J.voo3) || {};
 export const tenhoCor = k => { const q = G9(); return k === 'ouro' ? (q.s || []).length >= 15 : /^c\d$/.test(k) ? (q.p || []).includes(+k[1]) : /D$/.test(k) ? !!(q.d && q.d[k.slice(0, -1)]) : (q.x || []).includes(k); };
@@ -57,7 +57,7 @@ export const textoCeu = () => { const q = L.VOO.prova; return q ? `Ring ${q.j}/$
 ${Math.max(0, Math.ceil(q.t))} s` : ''; };
 /* para onde apontam as setas: [x, y, z, cor, palavra] */
 export function setasCeu(P) {
-  const V = L.VOO, q = V.prova; if (q) { const o = q.c.l[q.j]; return { so: 1, l: [[o.x, o.y, o.z, '#ffc22e', 'ring']] }; } const l = [], sg = window.SAGA3 && SAGA3.seta(); if (sg) return { so: 1, l: [sg] }; let E = Object.values(L.ENTRADAS).find(e => L.est(e.I.i) === 'aberta'); const tr = E && trancada(E); if (tr) { const t = minhasK(E.id), k = chavesDe(E).filter((c, i) => !t.includes(i)).sort((a, b) => Math.hypot(a[0] - P.x, a[2] - P.z) - Math.hypot(b[0] - P.x, b[2] - P.z))[0]; if (k) l.push([k[0], k[1], k[2], '#ff7ab8', 'key']); }
+  const V = L.VOO, q = V.prova; if (q) { const o = q.c.l[q.j]; return { so: 1, l: [[o.x, o.y, o.z, '#ffc22e', 'ring']] }; } const l = [], sg = window.SAGA3 && SAGA3.seta(P); if (sg) return { so: 1, l: [sg] }; let E = Object.values(L.ENTRADAS).find(e => L.est(e.I.i) === 'aberta'); const tr = E && trancada(E); if (tr) { const t = minhasK(E.id), k = chavesDe(E).filter((c, i) => !t.includes(i)).sort((a, b) => Math.hypot(a[0] - P.x, a[2] - P.z) - Math.hypot(b[0] - P.x, b[2] - P.z))[0]; if (k) l.push([k[0], k[1], k[2], '#ff7ab8', 'key']); }
   const c = corridas().filter(c => !L.minhas().p.includes(c.k)).map(c => c.l[0]).sort((a, b) => Math.hypot(a.x - P.x, a.z - P.z) - Math.hypot(b.x - P.x, b.z - P.z))[0]; if (c && Math.hypot(c.x - P.x, c.z - P.z) < 120) l.push([c.x, c.y, c.z, '#8fe8ff', 'race']); return { so: 0, tr, l };
 }
 export function desenhaCeu(c, t, aros) {

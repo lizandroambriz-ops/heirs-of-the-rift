@@ -440,3 +440,57 @@ Ganha-se na história, no capítulo {0}.	You win it in the story, in chapter {0}
 @8l-livro.js
 Todos os capítulos	All the chapters
 A Vingança do Conde	The Count's Revenge
+@tres/magias3.js
+Ganha-se a voar, no desafio desta ilha: {0}.	You win it by flying, in this island's challenge: {0}.
+Cipós Mágicos	Magic Vines
+Os cipós saem do chão e prendem os inimigos.	Vines burst out of the ground and hold the enemies.
+Nevasca	Blizzard
+Cai neve à tua volta e gela quem se aproxima.	Snow falls around you and freezes whoever comes close.
+Vulcão	Volcano
+O chão abre-se e deita fogo debaixo dos inimigos.	The ground opens and shoots fire under the enemies.
+Espada Gigante	Giant Sword
+Uma espada enorme cai à tua frente.	A huge sword falls in front of you.
+Farol de Luz	Beam of Light
+Um raio de luz atravessa tudo à tua frente.	A ray of light goes through everything in front of you.
+Maré Gigante	Giant Tide
+Uma onda enorme empurra todos para longe.	A huge wave pushes everyone away.
+Corrente de Raios	Chain Lightning
+Um raio salta de inimigo em inimigo.	A lightning bolt jumps from enemy to enemy.
+Buraco de Estrelas	Star Hole
+Puxa todos para o mesmo sítio, e depois rebenta.	It pulls everyone to the same place, and then it bursts.
+Grito de Campeão	Champion's Roar
+Os inimigos ficam tontos, e tu bates com mais força.	The enemies get dizzy, and you hit harder.
+Eco Mágico	Magic Echo
+Os teus outros poderes ficam logo prontos outra vez.	Your other powers are ready again right away.
+Tridente do Mar	Sea Trident
+Três lanças de água atravessam os inimigos.	Three water spears go through the enemies.
+Bebé Dragão	Baby Dragon
+Um dragão bebé voa contigo e cospe fogo.	A baby dragon flies with you and breathes fire.
+Bolha Mágica	Magic Bubble
+Dentro da bolha nada te magoa, e recuperas vida.	Inside the bubble nothing hurts you, and you get life back.
+Cometa	Comet
+Cai um cometa enorme em cima dos inimigos.	A huge comet falls on the enemies.
+Arco-Íris	Rainbow
+Sete raios de cores, e cada um dá-te um bocadinho de vida.	Seven colourful rays, and each one gives you a little life.
+Magia nova: {0}! Está na mochila.	New magic: {0}! It is in your backpack.
+Tens magias novas na mochila! Escolhe as tuas preferidas.	You have new magic in your backpack! Pick your favourites.
+Voa até ao Reino do Mar! Cada ilha guarda uma magia para ti.	Fly to the Sea Kingdom! Each island keeps a magic power for you.
+magia	magic
+segredo	secret
+corrida	race
+desafio	challenge
+@tres/saga3.js
+corrida	race
+@tres/voo3.js
+Um ninho de dragão! Entra por cima, com cuidado.	A dragon nest! Go in from above, carefully.
+O Reino do Mar! Mergulha na luz do castelo.	The Sea Kingdom! Dive into the light of the castle.
+@tres/ilhas3.js
+Reino do Mar	Sea Kingdom
+Ninho do Fogo	Fire Nest
+Ninho do Gelo	Ice Nest
+Ninho das Estrelas	Star Nest
+Ninho do Arco-Íris	Rainbow Nest
+@8d-niveis.js
+Ganha-se a voar, no desafio desta ilha: {0}.	You win it by flying, in this island's challenge: {0}.
+@tres/ceu3.js
+Tesouro	Treasure

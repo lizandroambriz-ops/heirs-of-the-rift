@@ -22,6 +22,7 @@ import { azr3 } from './aldeia3.js';
 import { FORMAS } from './formas.js';
 import { ARENA, ENTRADAS } from './ilhas3.js';
 import { VOO, aterra } from './voo3.js';
+import { corridas } from './ceu3.js';
 
 export const PRIMEIRO = 21;
 export const LIVRO2 = [
@@ -151,12 +152,12 @@ const gruta = id => { if (!naSaga() || saga().v !== id) return null; return { pa
 const desce = () => setTimeout(() => { if (estado === 'voo' && VOO.fase !== 'gruta') aterra(null, () => { if (estado === 'jogo') novidades(); }); }, 2200);
 const feitoVoo = () => { marca(); desce(); }, feitaCorrida = () => { if (naSaga() && saga().r) { marca(); desce(); } };
 const ninhoAberto = () => !!(J && ((J.saga && J.saga.ninho) || J.feitos['cap' + (PRIMEIRO + 6)]));
-const seta = () => { if (!naSaga() || !saga().v) return null; const E = ARENA[saga().v] || ENTRADAS[saga().v]; return E ? [E.x, E.y, E.z, '#ffd84a', 'missão'] : null; };
+const seta = P => { if (!naSaga()) return null; if (saga().r && P) { /* a corrida mais perto que ainda não se ganhou; se já se ganharam todas, a mais perto */ const l = corridas(), por = l.filter(c => !(J.voo3 && J.voo3.p || []).includes(c.k)), o = (por.length ? por : l).map(c => c.l[0]).sort((a, b) => Math.hypot(a.x - P.x, a.z - P.z) - Math.hypot(b.x - P.x, b.z - P.z))[0]; return [o.x, o.y, o.z, '#ffd84a', 'corrida']; } if (!saga().v) return null; const E = ARENA[saga().v] || ENTRADAS[saga().v]; return E ? [E.x, E.y, E.z, '#ffd84a', 'missão'] : null; };
 
 /* ---------- Os dois sítios das lutas ---------- */
 const SA = { arena: { x: 0, y: -20, r: 216 } };
 function criarCampo(onde) { const k = onde === 'ninho' ? 'ninho' : 'campo', m = criarLugar(k, { A: 440, B: 410, semente: k === 'ninho' ? 271 : 263, entrada: { x: 0, y: 290 }, saida: { x: -150, y: 306 }, dz: 7, pele: k === 'ninho' ? 'abismo' : 'raizes', enf: 'ruina', nEnf: 50, limpo: SA.arena, pessoas: [] }); return m; }
-for (const [k, nome] of [['campo', 'Campo das Penas'], ['ninho', 'Ninho do Conde']]) LUGAR[k] = { nome, musica: () => 'final', larg: 96, chao() {}, passo(dt) { passoPessoas(dt); }, contexto() {}, texto: () => (M.peleja ? textoPeleja() : M.chefe ? '' : nome), setas() {} };
+for (const [k, nome] of [['campo', 'Campo das Penas'], ['ninho', 'Ninho do Conde']]) LUGAR[k] = { nome, musica: () => 'final', larg: 96, chao() {}, passo(dt) { passoPessoas(dt); }, contexto() {}, texto: () => (M.peleja ? textoPeleja() : M.chefe ? '' : nome), setas(alvos) { /* o inimigo mais perto, para nunca se andar à procura */ const m = M.monstros.filter(q => !q.aliado && q.vida > 0 && !(q.nasce > 0)).sort((a, b) => dist(a, M.luis) - dist(b, M.luis))[0]; if (m) alvos.push([m, '#ff8a6a', '']); else if (!M.peleja && !M.chefe && M.saida) alvos.push([M.saida, '#ffd84a', 'Saída']); } };
 TEMAS.campo = { ...TEMAS.semfim, chao: '#5b6b52', fora: '#1d2430' }; TEMAS.ninho = { ...TEMAS.semfim, chao: '#4a3a34', fora: '#141018' };
 T3.campo = { ...T3.semfim, ceu: ['#141a33', '#3d3f6e', '#c98a7a'], hemi: ['#dfe4ff', '#2c3350', 1.6], sol: ['#ffd9b0', 2.1, [-0.5, 0.9, 0.4]], nevoa: ['#4a4a70', 20, 62], chao: ['#55704a', '#4a6340', '#668457'], trilho: ['#8a7a5a', '#4a4434'], rocha: ['#3a3f52', '#6a7088'], mar: ['#1b2340', '#3a4a78', '#8a90c0'], borda: '#b9a6ff', lajes: 0, estrelas: 1, nuvens: 0.5 };
 T3.ninho = { ...T3.semfim, ceu: ['#0c0e1c', '#262a4a', '#6a5a8c'], hemi: ['#d8dcff', '#241d2c', 1.6], sol: ['#e8e0ff', 1.9, [0.4, 1, 0.5]], nevoa: ['#2a2a44', 18, 56], chao: ['#6b5344', '#5c4639', '#7d6350'], trilho: ['#8a6f58', '#3a2c26'], rocha: ['#2a2230', '#54465e'], mar: ['#14162a', '#2c3052', '#6a70a8'], borda: '#8fe0d8', lajes: 0 };

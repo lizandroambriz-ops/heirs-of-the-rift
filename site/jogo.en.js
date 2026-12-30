@@ -8898,7 +8898,7 @@ const ICONES_H = {
 const svgHab = (h, t) => `<svg class="icH" viewBox="0 0 48 48" width="${t || 30}" height="${t || 30}" aria-hidden="true">${ICONES_H[h]}</svg>`;
 const fichaHab = (h, n) => `<p class="fichaH" style="--c:${HAB[h].cor}">${svgHab(h, 26)}<b>${HAB[h].nome}</b><span>level ${n}</span></p>`;
 const nivelDesafio = t => ({ palavras: grauH('ingles') + 1, mundo: grauH('cultura') + 1, onda: Math.max(1, M.i + 1), corrida: Math.max(1, M.i + 1) }[t] || grauConta());
-const textoAbre = p => { const q = ONDE_ABRE[p]; return PODERES[p] && PODERES[p].cap ? `You win it in the story, in chapter ${PODERES[p].cap}.` : q ? `You get it at ${HAB[q[0]].nome} level ${q[1]}. You are at level ${nivelH(q[0])}.` : 'Win it by closing cracks and solving puzzles!'; };
+const textoAbre = p => { const q = ONDE_ABRE[p]; return PODERES[p] && PODERES[p].ilha ? `You win it by flying, in this island's challenge: ${MAGIAS3.onde(PODERES[p].ilha)}.` : PODERES[p] && PODERES[p].cap ? `You win it in the story, in chapter ${PODERES[p].cap}.` : q ? `You get it at ${HAB[q[0]].nome} level ${q[1]}. You are at level ${nivelH(q[0])}.` : 'Win it by closing cracks and solving puzzles!'; };
 
 /* ---------- A placa do canto: nível e barra ---------- */
 function painelNivel() {
@@ -9834,7 +9834,7 @@ const extraN = n => capSolto(n) && !capFeito(n) && capExiste(n) && CAP_NOVOS.inc
 const botaoLivro = () => { const n = capJoga(); return `<button class="livroB" id="bLivro"><b>${n ? `Chapter ${n}` : 'The storybook'}</b><span>${n ? CAPITULOS[n] : temExtra() ? 'There are new chapters!' : 'All the chapters'}</span></button>`; };
 function cartaLivro(volta) {
   if (M) M.parado = 'carta'; const a = capAgora() || 999, sai = volta || segue, g9 = [];
-  for (let c = 0; c < 6; c++) { if (c > 4 && a <= 20) break; let l = ''; for (let n = c * 4 + 1; n < (c > 4 ? CAPITULOS.length : c * 4 + 5); n++) { const feito = capFeito(n), ex = extraN(n), aqui = n === capJoga(), ve = feito || ex || aqui || n < a; l += `<button data-n="${n}" class="${aqui ? 'aqui' : feito ? 'ok' : ex ? 'extra' : ''}" ${ve ? '' : 'disabled'}><b>${n}</b><span>${ve ? CAPITULOS[n] : '?'}</span><i>${feito ? '✓' : aqui ? 'Now' : ex ? 'New!' : ''}</i></button>`; } g9.push(`<p class="mTit2">${c > 4 ? 'The Count\'s Revenge' : NOMES_CAT[c]}</p><div class="livroL">${l}</div>`); }
+  for (let c = 0; c < 6; c++) { let l = ''; for (let n = c * 4 + 1; n < (c > 4 ? CAPITULOS.length : c * 4 + 5); n++) { const feito = capFeito(n), ex = extraN(n), aqui = n === capJoga(), ve = feito || ex || aqui || n < a; l += `<button data-n="${n}" class="${aqui ? 'aqui' : feito ? 'ok' : ex ? 'extra' : ''}" ${ve ? '' : 'disabled'}><b>${n}</b><span>${ve ? CAPITULOS[n] : '?'}</span><i>${feito ? '✓' : aqui ? 'Now' : ex ? 'New!' : ''}</i></button>`; } g9.push(`<p class="mTit2">${c > 4 ? 'The Count\'s Revenge' : NOMES_CAT[c]}</p><div class="livroL">${l}</div>`); }
   abre({ titulo: 'The storybook', semFoco: true, fixo: true, corpo: `${temExtra() ? '<p>The chapters marked “New!” weren\'t there when you went by. You can play them now!</p>' : ''}${g9.join('')}`, botoes: [['Close', sai, 'outro']] });
   for (const b of $('cartao').querySelectorAll('.livroL button')) b.onclick = () => { Som.toca('toque'); cartaCapitulo(+b.dataset.n, volta); };
 }

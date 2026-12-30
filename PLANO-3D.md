@@ -488,3 +488,17 @@ pronto, o III e o IV estão só planeados (em baixo).
 - Dos 9 aos 12 anos quase ninguém cai nos primeiros capítulos. Ver com quem joga se as lutas do princípio parecem fáceis de mais (`leve9` e `DIFS`).
 - Ficou para depois (razões em `AVALIACAO.md`): nomes por baixo dos poderes, menos letras nos cartões do mercado e do quartel.
 - Se quiserem mais: mais monstros grandes no céu, um dragão para o segundo jogador.
+
+## Etapa R: setas em todo o lado, magias das ilhas e o Reino do Mar
+
+**O que mudou**
+- **Há sempre uma seta.** No ar, `setasCeu` só mostrava o que estava perto e nada quando tudo estava feito. Agora: o passo da história (também o da corrida, com a mais perto que falta ganhar) e, senão, `MAGIAS3.setaLivre`: a magia mais perto por ganhar → um segredo → uma corrida → o Coliseu. Nas lutas do campo e do ninho, a seta mostra o inimigo mais perto e, no fim, a saída.
+- **O livro mostra logo os 30 capítulos.** A «estrada do herói» (`estrada3.js`) continua a ter só 20 ilhas.
+- **Quinze magias novas** (`site/tres/magias3.js`), uma por ilha: ganham-se na primeira vitória do desafio escondido dessa ilha. Quem já o tinha vencido recebe-as ao abrir o jogo. Na mochila, as que faltam dizem em que ilha se ganham. Continuam a ser cinco poderes de cada vez.
+- **Reino do Mar** (`reino`) e quatro **ninhos de dragão** a voar à volta (`ninhoF/G/T/A`), em `ilhas3.js`; cada um com o seu desafio (`ROTA_D`), nível (`nivelD`) e magia. O céu ficou maior (`LIMITE` 290).
+
+**Juntar uma magia:** uma ficha em `MAGIAS` (com `ilha`), a tradução em `idioma/en/`, e as vozes.
+
+**Testes novos:** `teste/setas.cjs` (há seta no chão e no ar em cada passo), `teste/magias.cjs` (todos os poderes fazem qualquer coisa numa luta), `teste/cartas.cjs` (cartões, jogos antigos, pistas da mochila). O `grutas.cjs` prova também o reino e os ninhos.
+
+**Falta:** experimentar num tablet verdadeiro e afinar a força das magias com quem joga; a estrada do herói até ao 30; os capítulos 31 a 40.

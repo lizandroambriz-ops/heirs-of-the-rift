@@ -1455,7 +1455,7 @@
   "t": "Está na mochila.",
   "como": "inteira",
   "onde": "voo",
-  "n": 1
+  "n": 16
  },
  {
   "voz": "n",
@@ -8606,6 +8606,15 @@
  {
   "voz": "n",
   "en": 0,
+  "k": "tesouro",
+  "t": "Tesouro.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
   "k": "do elemento",
   "t": "Do elemento",
   "como": "salta 1",
@@ -8768,6 +8777,42 @@
  {
   "voz": "n",
   "en": 0,
+  "k": "o reino do mar",
+  "t": "O Reino do Mar!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mergulha na luz do castelo",
+  "t": "Mergulha na luz do castelo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um ninho de dragão",
+  "t": "Um ninho de dragão!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "entra por cima com cuidado",
+  "t": "Entra por cima, com cuidado.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
   "k": "sair da gruta",
   "t": "Sair da gruta",
   "como": "salta 1",
@@ -8799,7 +8844,7 @@
   "t": "Arco-íris",
   "como": "salta 1",
   "onde": "voo",
-  "n": 1
+  "n": 2
  },
  {
   "voz": "n",
@@ -11471,6 +11516,573 @@
   "k": "carrega em continuar para jogar",
   "t": "Carrega em Continuar para jogar.",
   "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voa até ao reino do mar",
+  "t": "Voa até ao Reino do Mar!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada ilha guarda uma magia para ti",
+  "t": "Cada ilha guarda uma magia para ti.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tens magias novas na mochila",
+  "t": "Tens magias novas na mochila!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "escolhe as tuas preferidas",
+  "t": "Escolhe as tuas preferidas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cipós mágicos",
+  "t": "Cipós Mágicos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os cipós saem do chão e prendem os inimigos",
+  "t": "Os cipós saem do chão e prendem os inimigos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova cipós mágicos",
+  "t": "Magia nova: Cipós Mágicos!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha ilha das raízes",
+  "t": "Ganha-se a voar, no desafio desta ilha: Ilha das Raízes.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nevasca",
+  "t": "Nevasca.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cai neve à tua volta e gela quem se aproxima",
+  "t": "Cai neve à tua volta e gela quem se aproxima.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova nevasca",
+  "t": "Magia nova: Nevasca!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha ilha do gelo",
+  "t": "Ganha-se a voar, no desafio desta ilha: Ilha do Gelo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vulcão",
+  "t": "Vulcão.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o chão abre se e deita fogo debaixo dos inimigos",
+  "t": "O chão abre-se e deita fogo debaixo dos inimigos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova vulcão",
+  "t": "Magia nova: Vulcão!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha ilha do fogo",
+  "t": "Ganha-se a voar, no desafio desta ilha: Ilha do Fogo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espada gigante",
+  "t": "Espada Gigante.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma espada enorme cai à tua frente",
+  "t": "Uma espada enorme cai à tua frente.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova espada gigante",
+  "t": "Magia nova: Espada Gigante!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha castelo do barão",
+  "t": "Ganha-se a voar, no desafio desta ilha: Castelo do Barão.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "farol de luz",
+  "t": "Farol de Luz.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um raio de luz atravessa tudo à tua frente",
+  "t": "Um raio de luz atravessa tudo à tua frente.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova farol de luz",
+  "t": "Magia nova: Farol de Luz!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha torre dos dragões",
+  "t": "Ganha-se a voar, no desafio desta ilha: Torre dos Dragões.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "maré gigante",
+  "t": "Maré Gigante.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma onda enorme empurra todos para longe",
+  "t": "Uma onda enorme empurra todos para longe.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova maré gigante",
+  "t": "Magia nova: Maré Gigante!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha atol das ondas",
+  "t": "Ganha-se a voar, no desafio desta ilha: Atol das Ondas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "corrente de raios",
+  "t": "Corrente de Raios.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um raio salta de inimigo em inimigo",
+  "t": "Um raio salta de inimigo em inimigo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova corrente de raios",
+  "t": "Magia nova: Corrente de Raios!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha rocha do trovão",
+  "t": "Ganha-se a voar, no desafio desta ilha: Rocha do Trovão.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "buraco de estrelas",
+  "t": "Buraco de Estrelas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "puxa todos para o mesmo sítio e depois rebenta",
+  "t": "Puxa todos para o mesmo sítio, e depois rebenta.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova buraco de estrelas",
+  "t": "Magia nova: Buraco de Estrelas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha coração das fendas",
+  "t": "Ganha-se a voar, no desafio desta ilha: Coração das Fendas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "grito de campeão",
+  "t": "Grito de Campeão.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os inimigos ficam tontos e tu bates com mais força",
+  "t": "Os inimigos ficam tontos, e tu bates com mais força.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova grito de campeão",
+  "t": "Magia nova: Grito de Campeão!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha coliseu",
+  "t": "Ganha-se a voar, no desafio desta ilha: Coliseu.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "eco mágico",
+  "t": "Eco Mágico.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os teus outros poderes ficam logo prontos outra vez",
+  "t": "Os teus outros poderes ficam logo prontos outra vez.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova eco mágico",
+  "t": "Magia nova: Eco Mágico!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha ninho do conde",
+  "t": "Ganha-se a voar, no desafio desta ilha: Ninho do Conde.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tridente do mar",
+  "t": "Tridente do Mar.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três lanças de água atravessam os inimigos",
+  "t": "Três lanças de água atravessam os inimigos.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova tridente do mar",
+  "t": "Magia nova: Tridente do Mar!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha reino do mar",
+  "t": "Ganha-se a voar, no desafio desta ilha: Reino do Mar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "bebé dragão",
+  "t": "Bebé Dragão.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um dragão bebé voa contigo e cospe fogo",
+  "t": "Um dragão bebé voa contigo e cospe fogo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova bebé dragão",
+  "t": "Magia nova: Bebé Dragão!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha ninho do fogo",
+  "t": "Ganha-se a voar, no desafio desta ilha: Ninho do Fogo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "bolha mágica",
+  "t": "Bolha Mágica.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dentro da bolha nada te magoa e recuperas vida",
+  "t": "Dentro da bolha nada te magoa, e recuperas vida.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova bolha mágica",
+  "t": "Magia nova: Bolha Mágica!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha ninho do gelo",
+  "t": "Ganha-se a voar, no desafio desta ilha: Ninho do Gelo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cometa",
+  "t": "Cometa.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cai um cometa enorme em cima dos inimigos",
+  "t": "Cai um cometa enorme em cima dos inimigos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova cometa",
+  "t": "Magia nova: Cometa!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha ninho das estrelas",
+  "t": "Ganha-se a voar, no desafio desta ilha: Ninho das Estrelas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete raios de cores e cada um dá te um bocadinho de vida",
+  "t": "Sete raios de cores, e cada um dá-te um bocadinho de vida.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova arco íris",
+  "t": "Magia nova: Arco-Íris!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha ninho do arco íris",
+  "t": "Ganha-se a voar, no desafio desta ilha: Ninho do Arco-Íris.",
+  "como": "falta",
   "onde": "voo",
   "n": 1
  },
