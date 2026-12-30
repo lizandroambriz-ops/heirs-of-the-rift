@@ -285,7 +285,7 @@
   "t": "Campeão",
   "como": "inteira",
   "onde": "carta Onde queres começar?",
-  "n": 1
+  "n": 2
  },
  {
   "voz": "n",
@@ -821,9 +821,9 @@
  {
   "voz": "n",
   "en": 0,
-  "k": "levas uma arma e três poderes",
-  "t": "Levas uma arma e três poderes.",
-  "como": "inteira",
+  "k": "levas uma arma e cinco poderes",
+  "t": "Levas uma arma e cinco poderes.",
+  "como": "salta 1",
   "onde": "carta Como se joga",
   "n": 1
  },
@@ -1253,9 +1253,18 @@
  {
   "voz": "n",
   "en": 0,
-  "k": "o teu dragão agora é de ouro",
-  "t": "O teu dragão agora é de ouro.",
-  "como": "salta 1",
+  "k": "ganhaste a cor de ouro para o dragão",
+  "t": "Ganhaste a cor de ouro para o dragão.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "está na mochila",
+  "t": "Está na mochila.",
+  "como": "inteira",
   "onde": "voo",
   "n": 1
  },
@@ -7238,6 +7247,204 @@
  {
   "voz": "n",
   "en": 0,
+  "k": "há mais",
+  "t": "Há mais!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "onde é que isto vai dar ?",
+  "t": "Onde é que isto vai dar?",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quase lá",
+  "t": "Quase lá!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o segredo está perto",
+  "t": "O segredo está perto.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um guardião",
+  "t": "Um guardião!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cospe lhe fogo e foge das bolas",
+  "t": "Cospe-lhe fogo e foge das bolas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "venceste o guardião",
+  "t": "Venceste o guardião!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e ganhaste uma cor nova para o dragão",
+  "t": "E ganhaste uma cor nova para o dragão!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "escolhe a na mochila",
+  "t": "Escolhe-a na mochila.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há aqui um desafio escondido",
+  "t": "Há aqui um desafio escondido!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vence o monstro lá do fundo",
+  "t": "Vence o monstro lá do fundo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a torre guardava um desafio escondido",
+  "t": "A Torre guardava um desafio escondido!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vai até ao fundo",
+  "t": "Vai até ao fundo.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o coração ainda esconde um segredo um monstro de nível cem",
+  "t": "O Coração ainda esconde um segredo: um monstro de nível cem!",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o coliseu do céu",
+  "t": "O Coliseu do céu!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três campeões esperam por ti",
+  "t": "Três campeões esperam por ti.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "boa",
+  "t": "Boa!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ainda há mais lá à frente",
+  "t": "Ainda há mais lá à frente!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "venceste o desafio escondido",
+  "t": "Venceste o desafio escondido!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "da próxima vez o monstro será mais forte",
+  "t": "Da próxima vez, o monstro será mais forte.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "venceste",
+  "t": "Venceste!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e ganhaste uma cor nova para o dragão está na mochila",
+  "t": "E ganhaste uma cor nova para o dragão: está na mochila.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
   "k": "descobriste todos os segredos",
   "t": "Descobriste todos os segredos!",
   "como": "falta",
@@ -8003,6 +8210,285 @@
  {
   "voz": "n",
   "en": 0,
+  "k": "a entrada está trancada",
+  "t": "A entrada está trancada!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "apanha as três chaves à volta da ilha",
+  "t": "Apanha as três chaves à volta da ilha.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as chaves têm guardas",
+  "t": "As chaves têm guardas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cospe fogo",
+  "t": "Cospe fogo!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "já tens as três chaves",
+  "t": "Já tens as três chaves!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a entrada abriu se",
+  "t": "A entrada abriu-se.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "corrida",
+  "t": "Corrida!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "passa em todas as argolas antes do tempo acabar",
+  "t": "Passa em todas as argolas antes do tempo acabar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o tempo acabou",
+  "t": "O tempo acabou!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "volta à primeira argola e tenta outra vez",
+  "t": "Volta à primeira argola e tenta outra vez.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganhaste a corrida",
+  "t": "Ganhaste a corrida!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma cor nova para o dragão está na mochila",
+  "t": "E uma cor nova para o dragão: está na mochila.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganhaste outra vez",
+  "t": "Ganhaste outra vez!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os buracos secretos cresceram",
+  "t": "Os buracos secretos cresceram!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "têm monstros guardiões e cores novas para o dragão",
+  "t": "Têm monstros, guardiões e cores novas para o dragão.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ouro",
+  "t": "Ouro.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "neve",
+  "t": "Neve.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "prata",
+  "t": "Prata.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "esmeralda",
+  "t": "Esmeralda.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "noite",
+  "t": "Noite.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cobre",
+  "t": "Cobre.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pérola",
+  "t": "Pérola.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "turquesa",
+  "t": "Turquesa.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "rubi",
+  "t": "Rubi.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ametista",
+  "t": "Ametista.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "carvão",
+  "t": "Carvão.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "realeza",
+  "t": "Realeza.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sombra",
+  "t": "Sombra.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "do elemento",
+  "t": "Do elemento",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o teu dragão fica com esta cor no ar e na terra",
+  "t": "O teu dragão fica com esta cor, no ar e na terra!",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o teu dragão fica com a cor do elemento no ar e na terra",
+  "t": "O teu dragão fica com a cor do elemento, no ar e na terra!",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
   "k": "explora à vontade",
   "t": "Explora à vontade!",
   "como": "inteira",
@@ -8111,6 +8597,24 @@
  {
   "voz": "n",
   "en": 0,
+  "k": "o coliseu tem uma entrada por cima",
+  "t": "O Coliseu tem uma entrada por cima!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mergulha na luz",
+  "t": "Mergulha na luz.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
   "k": "sair da gruta",
   "t": "Sair da gruta",
   "como": "salta 1",
@@ -8141,15 +8645,6 @@
   "k": "arco íris",
   "t": "Arco-íris",
   "como": "salta 1",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "neve",
-  "t": "Neve",
-  "como": "inteira",
   "onde": "voo",
   "n": 1
  },
@@ -8609,15 +9104,6 @@
   "k": "carrega em continuar para jogar",
   "t": "Carrega em Continuar para jogar.",
   "como": "salta 1",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "boa",
-  "t": "Boa!",
-  "como": "inteira",
   "onde": "voo",
   "n": 1
  },
@@ -9497,9 +9983,9 @@
  {
   "voz": "n",
   "en": 0,
-  "k": "poderes um dois e três",
-  "t": "Poderes: um, dois e três.",
-  "como": "inteira",
+  "k": "poderes um dois três quatro e cinco",
+  "t": "Poderes: um, dois, três, quatro e cinco.",
+  "como": "salta 1",
   "onde": "carta Como se joga",
   "n": 1
  },

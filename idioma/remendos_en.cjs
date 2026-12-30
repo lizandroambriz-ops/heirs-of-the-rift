@@ -78,5 +78,6 @@ exports.js = {
     ["const curada9 = (i, s = 'curad') => s + (/^(Castelo|Coração)/.test(FENDAS[i].nome) ? 'o' : 'a');", "const curada9 = (i, s = 'healed') => s;"], ["curada9(I.i, 'trancad')", "'locked'"], ["curada9(i, 'trancad')", "'locked'"], ["curada9(I.i, 'abert') + '! '", "'open! '"], ["'#ffd84a', 'estrela']", "'#ffd84a', 'star']"], ["s[0] === 'a' ? '#ff9cc2' : s[0] === 'c'", "s[0] === 'o' ? '#ff9cc2' : s[0] === 'h'"],
     ['<span>Força</span>', '<span>Strength</span>'], ['<span>Aterrar</span>', '<span>Land</span>'], ['data-t="Espaço" aria-label="Cuspir fogo"', 'data-t="Space" aria-label="Breathe fire"'],
   ],
+  'tres/ceu3.js': [["'#ffc22e', 'argola']", "'#ffc22e', 'ring']"], ["'#ff7ab8', 'chave']", "'#ff7ab8', 'key']"], ["'#8fe8ff', 'corrida']", "'#8fe8ff', 'race']"]],
   'tres/opcoes3.js': [["'Português.', ", ''], ["['English', '', 1]", "['English', ''], ['Português', '', 1]"]],
 };

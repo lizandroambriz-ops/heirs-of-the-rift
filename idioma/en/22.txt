@@ -191,3 +191,69 @@ Voltar	Back
 Boa!	Great!
 @tres/opcoes3.js
 Mudar de aparelho	Move to another device
+@8-jogo.js
+Já está num dos teus botões.	It is already on one of your buttons.
+Está na mochila. Podes levar cinco poderes de cada vez.	It is in your bag. You can carry five powers at a time.
+Cinco poderes	Five powers
+@tres/ceu3.js
+Ouro	Gold
+Neve	Snow
+Prata	Silver
+Esmeralda	Emerald
+Noite	Night
+Cobre	Copper
+Pérola	Pearl
+Turquesa	Turquoise
+Rubi	Ruby
+Ametista	Amethyst
+Carvão	Coal
+Do elemento	Element colour
+O teu dragão fica com esta cor, no ar e na terra!	Your dragon is this colour now, in the air and on the ground!
+O teu dragão fica com a cor do elemento, no ar e na terra!	Your dragon is the colour of its element now, in the air and on the ground!
+A entrada está trancada! Apanha as 3 chaves à volta da ilha.	The way in is locked! Grab the 3 keys around the island.
+As chaves têm guardas! Cospe fogo!	The keys have guards! Breathe fire!
+Já tens as 3 chaves! A entrada abriu-se.	You have all 3 keys! The way in is open.
+Corrida! Passa em todas as argolas antes do tempo acabar.	Race! Fly through all the rings before time runs out.
+O tempo acabou! Volta à primeira argola e tenta outra vez.	Time is up! Go back to the first ring and try again.
+Ganhaste a corrida! E uma cor nova para o dragão: está na mochila.	You won the race! And a new dragon colour: it is in your bag.
+Ganhaste outra vez!	You won again!
+Os buracos secretos cresceram! Têm monstros, guardiões e cores novas para o dragão.	The secret holes have grown! They have monsters, guardians and new dragon colours.
+Chave {0} de 3!	Key {0} of 3!
++{0} moedas	+{0} coins
+Argola {0}/{1}\n{2} s	Ring {0}/{1}\n{2} s
+@tres/voo3.js
+Encontraste todas as estrelas! Ganhaste a cor de ouro para o dragão. Está na mochila. +200 moedas	You found all the stars! You won the gold colour for your dragon. It is in your bag. +200 coins
+@tres/grutas3.js
+Há mais! Onde é que isto vai dar?	There is more! Where does this go?
+Quase lá! O segredo está perto.	Almost there! The secret is near.
+Um guardião! Cospe-lhe fogo e foge das bolas!	A guardian! Breathe fire at it and dodge the balls!
+Venceste o guardião!	You beat the guardian!
+E ganhaste uma cor nova para o dragão! Escolhe-a na mochila.	And you won a new dragon colour! Choose it in your bag.
++25 moedas	+25 coins
++120 moedas	+120 coins
+@7-historia.js
+Agora podes escolher a tua arma e cinco poderes. E eu fiz uma arma nova: vem falar comigo!	Now you can choose your weapon and five powers. And I made a new weapon: come and talk to me!
+Só podes levar uma arma e cinco poderes. Escolhe-os na mochila antes de cada fenda.	You can only carry one weapon and five powers. Choose them in your bag before each rift.
+@8-jogo.js
+<p class="mTit">{0}</p><div class="mArmas">{1}</div>\n      <p class="mTit">Cinco poderes</p><div class="mSlots">{2}</div>\n      {3}<div class="mPods">{4}</div>{5}	<p class="mTit">{0}</p><div class="mArmas">{1}</div>\n      <p class="mTit">Five powers</p><div class="mSlots">{2}</div>\n      {3}<div class="mPods">{4}</div>{5}
+Já levas cinco poderes! Toca num deles para o tirares, e depois em {0}.	You already carry five powers! Tap one of them to take it away, and then tap {0}.
+<ul><li>{0}</li><li>{1}</li><li>{2}</li><li>{3} No ar, ataca para caíres com toda a força!</li><li>A espada gasta luz a lutar. Quando a luz acaba, o tempo pára: acerta nas respostas para a acenderes outra vez.</li><li>Vermelho no chão? Vem aí um golpe. {4}</li><li>Levas uma arma e cinco poderes. Muda-os na mochila.</li><li class="liEl">Usa o poder certo! {5} A água apaga o fogo, o fogo queima a terra, a terra engole o raio e o raio passa pela água.</li><li>Treinas seis coisas: Força, Lógica, Matemática, Inglês, Cultura geral e Aldeia. Cada 100 pontos são um nível. Toca no teu nível para veres as barras.</li><li>As fendas, os poderes e as armas pedem níveis. Quanto mais aprendes, mais forte ficas!</li>{6}<li>Come e bebe! As barras laranja e azul mostram a fome e a sede. Toca nelas.</li><li>Na aldeia, semeia, colhe e vende. Quem ajudas passa a trabalhar contigo.</li><li>Toca na cara com o número de pessoas: é a Casa do Povo. Cuida da comida, da água, da saúde e da alegria de todos, e contrata trabalhadores.</li><li>A muralha dá a volta à aldeia. Há quatro portões: norte, sul, leste e oeste. Se um lado estiver fraco, os bandidos entram e destroem casas.</li><li>O que for destruído tem de ser reconstruído: com moedas ou, de graça, a montar as peças.</li><li>Antes de cada chefe vem uma multidão. Passa pelas portas que te dão mais poder!</li><li>Quem tem o nível maior bate mais forte. Quem perde fica com metade da barra da Força.</li><li>Jogar a dois: com o telemóvel em pé, fica um em cada ponta. Deitado, ficam lado a lado. Também podem jogar cada um no seu aparelho.</li>{7}</ul>	<ul><li>{0}</li><li>{1}</li><li>{2}</li><li>{3} In the air, attack to come down with all your strength!</li><li>Your sword uses up light when you fight. When the light runs out, time stops: get the answers right to light it again.</li><li>Red on the ground? A hit is coming. {4}</li><li>You carry one weapon and five powers. Change them in your bag.</li><li class="liEl">Use the right power! {5} Water puts out fire, fire burns earth, earth swallows lightning, and lightning runs through water.</li><li>You train six things: Strength, Logic, Maths, Portuguese, World knowledge and Village. Every 100 points is a level. Tap your level to see the bars.</li><li>Rifts, powers and weapons need levels. The more you learn, the stronger you get!</li>{6}<li>Eat and drink! The orange and blue bars show hunger and thirst. Tap them.</li><li>In the village, plant, pick and sell. The people you help start working with you.</li><li>Tap the face with the number of people: that's the Village Hall. Take care of everyone's food, water, health and happiness, and hire workers.</li><li>The wall goes all around the village. There are four gates: north, south, east and west. If one side is weak, the bandits get in and destroy houses.</li><li>What gets destroyed has to be rebuilt: with coins or, for free, by putting the pieces together.</li><li>Before each boss comes a crowd. Go through the gates that give you more power!</li><li>The higher level hits harder. If you lose, you keep half of your Strength bar.</li><li>Two players: with the phone upright, one sits at each end. On its side, you sit next to each other. You can also play each on your own device.</li>{7}</ul>
+<li>Poderes: 1, 2, 3, 4 e 5. Poção: Q. Poção especial: E. Comer: F. Beber: G. Trocar de arma: R. Mochila: M. Mapa: V. Pausa: P.</li>	<li>Powers: 1, 2, 3, 4 and 5. Potion: Q. Special potion: E. Eat: F. Drink: G. Change weapon: R. Bag: M. Map: V. Pause: P.</li>
+<b>Virar Dragão</b><span>{0}</span>{1}	<b>Turn into a Dragon</b><span>{0}</span>{1}
+@tres/ceu3.js
+<div class="cor3"><button data-k3="" class="{0}">Do elemento</button>{1}</div>	<div class="cor3"><button data-k3="" class="{0}">Element colour</button>{1}</div>
+@tres/grutas3.js
+Há aqui um desafio escondido! Vence o monstro lá do fundo.	There's a hidden challenge here! Beat the monster at the end.
+A Torre guardava um desafio escondido! Vai até ao fundo.	The Tower was hiding a challenge! Go all the way to the end.
+O Coração ainda esconde um segredo: um monstro de nível 100!	The Heart still hides a secret: a level 100 monster!
+O Coliseu do céu! Três campeões esperam por ti.	The Coliseum in the sky! Three champions are waiting for you.
+Boa! Ainda há mais lá à frente!	Great! There's more up ahead!
+Venceste o desafio escondido! Da próxima vez, o monstro será mais forte.	You beat the hidden challenge! Next time, the monster will be stronger.
+Venceste! E ganhaste uma cor nova para o dragão: está na mochila.	You won! And you got a new colour for your dragon: it's in your bag.
+Nível {0}	Level {0}
+@tres/voo3.js
+O Coliseu tem uma entrada por cima! Mergulha na luz.	The Coliseum has a way in from above! Dive into the light.
+@tres/ceu3.js
+Realeza	Royal
+Sombra	Shadow
+Campeão	Champion

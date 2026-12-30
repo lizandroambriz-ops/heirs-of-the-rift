@@ -401,7 +401,7 @@ dentro) e ir logo para a fenda; buracos secretos com mistérios no polo e na mon
   a pergunta é lida, e quem não mexe espera à porta. Falhar fecha esse buraco, diz porquê e volta-se atrás; nunca se perde. Ficar sem vida é voltar à última porta.
   A velocidade, o dano e a distância entre obstáculos dependem da idade (`DIF`).
 - **Fendas pelo ar:** uma pergunta de Matemática, Inglês ou Cultura a meio e, no fim, «Qual é o maior inimigo do gelo?» com três elementos. Depois entra-se logo na fenda (`chegaFenda`). A torre e
-  o Coração abrem primeiro o cartão das fechaduras. Quem já atravessou o túnel e volta à mesma fenda entra logo. Uma fenda curada dá o túnel outra vez e depois o passeio.
+  o Coração abrem primeiro o cartão das fechaduras. Quem já atravessou o túnel e volta à mesma fenda entra logo. Uma fenda curada dá um desafio escondido (etapa P).
 - **Segredos** (`SECRETAS` e `SEG`): polo (mamute bebé), montanha de neve (Iéti), cascata (mapa: setas douradas para as estrelas), rocha do trovão, poço das ruínas (zimbo, o dinheiro do Reino
   do Kongo) e gruta do mar (a Kianda). Três pistas, uma pergunta e uma sala com quem lá mora. Cada um dá 60 moedas e um rasto para o dragão; os seis dão um arco-íris. O rasto escolhe-se na pausa do
   voo. Guarda-se em `J.voo3`: `e` entradas atravessadas, `g` segredos, `r` rasto.
@@ -437,6 +437,24 @@ Pedido: uma aplicação de Android para um tablet, sem internet e sem depender d
 - Sem o Claude, «Cada um no seu» não aparece. A dois joga-se no mesmo aparelho.
 - **Testado:** `teste/app.cjs` (os ficheiros tirados do .apk, sem internet, num ecrã de tablet), a história toda, voo, grutas de fogo, som, vozes, sete tamanhos de ecrã.
 - **Não testado:** um Android a sério. Aqui não há emulador: a casca em Java foi construída e assinada, mas nunca correu. Ver primeiro se abre, se o som toca e se a imagem é fluida.
+
+## Etapa P (30-12-2026): cinco poderes, chaves, corridas e desafios escondidos
+
+- **Cinco poderes** em vez de três (`remendos.cjs`: `bP3` e `bP4`, teclas 1 a 5). Os jogos antigos ganham os lugares novos já cheios com poderes que têm. Em dragão continuam a ser três.
+- **O dragão tem sempre a mesma cor**, no ar e na terra. O ouro das 15 estrelas já não se põe sozinho: é uma das cores que se escolhem na mochila (`CORES` em `ceu3.js`, escolha em `J.voo3.c`).
+  Trocar o elemento do dragão volta à cor do elemento.
+- **Três chaves** à volta de cada ilha com uma fenda ainda aberta (`chavesDe`, `J.voo3.k`). Sem elas a entrada está trancada. A segunda chave chama três guardas a voar. Só na primeira vez.
+- **Quatro corridas** de argolas contra o tempo no céu (`corridas`, `J.voo3.p`). Cada uma dá uma cor.
+- **Os segredos têm três lugares** (`ROTA`): monstros, uma porta com pergunta, um guardião com vida (`t:'guarda'`) e a sala do fim. Quem já os tinha pode fazê-los outra vez na versão grande
+  (`J.voo3.x`). O túnel da primeira entrada numa fenda também tem guardião.
+- **Desafios escondidos** (`ROTA_D`, `J.voo3.d`): voar para dentro de uma fenda, do castelo, da torre ou do coração já vencidos abre um desafio com monstros e um guardião com o nível à vista:
+  30 na primeira fenda, 100 no Coração. Sobe 10 de cada vez que se vence. Já não se passeia na fenda a partir do céu; o portal da aldeia continua a dar o passeio.
+- **O Coliseu do céu tem entrada** (`ARENA` em `ilhas3.js`), no altar do meio, sempre aberta: três campeões, o último de nível 100.
+- **Testado:** todas as entradas, segredos, chaves, corridas, desafios e o Coliseu do princípio ao fim, a acertar, a falhar e ao calhas (`teste/grutas.cjs`); a história toda (`completo`), voo, som, ação, percurso,
+  vozes e ecrãs nas duas línguas, e 118 aberturas de jogos antigos.
+- **Vozes em inglês:** as frases das horas são sorteadas; estão agora todas em `ouvidas_en.json`. Não correr `colhe_en.cjs` depois de gravar, porque a lista muda e as gravações não.
+  Com `LINGUA=en`, o `voz20.js` dá sempre 4 avisos que são do próprio teste (procura botões em português); só conta «frases sem gravação».
+- **Não testado:** um tablet a sério (fluidez) e crianças. A vida e os tiros dos guardiões (`guarda`, `passoGuarda`) e o tempo das corridas são um palpite.
 
 ### O que falta
 
