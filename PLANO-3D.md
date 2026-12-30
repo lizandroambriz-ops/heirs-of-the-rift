@@ -456,6 +456,28 @@ Pedido: uma aplicação de Android para um tablet, sem internet e sem depender d
   Com `LINGUA=en`, o `voz20.js` dá sempre 4 avisos que são do próprio teste (procura botões em português); só conta «frases sem gravação».
 - **Não testado:** um tablet a sério (fluidez) e crianças. A vida e os tiros dos guardiões (`guarda`, `passoGuarda`) e o tempo das corridas são um palpite.
 
+## Etapa Q (30-12-2026): o Livro II, capítulos 21 a 30
+
+Pedido: mais 20 a 30 capítulos. O irmão do Barão Corvo quer vingança, a princesa é levada, há que fechar, proteger e reconstruir, e ganhar poderes novos. Fazem-se por livros de dez: o II está
+pronto, o III e o IV estão só planeados (em baixo).
+- **`site/tres/saga3.js`**: cada capítulo é uma lista de passos (falar, lutar, chefe, lição, enigma, voar até uma ilha, corrida no céu, defender a aldeia, poder novo). Juntar um capítulo é juntar uma
+  ficha a `LIVRO2`, a tradução e as vozes. O que já se fez guarda-se em `J.saga`, passo a passo: quem fecha o jogo a meio continua no mesmo passo.
+- **Quando começa:** quando acaba o capítulo 20, com qualquer dos três finais. Por isso as falas não contam com o Azrakh nem com o Malakar. Quem já tinha acabado a história encontra o 21 na aldeia.
+- **Novo:** o Conde Corvo, dois sítios de luta (Campo das Penas e Ninho do Conde), a ilha do ninho no céu (abre no fim do 27), a cópia do herói, e dois poderes: Chuva de Penas (cap. 25) e Força
+  da Aldeia (cap. 30). A Inês luta ao lado do herói.
+- **«Já conheço a história»** deixa começar em qualquer capítulo do 21 ao 30 (`poeNaSaga`).
+- **Teste novo:** `node teste/saga.cjs [primeiro] [último]`, com `JEITO`, `IDADE` e `FOTOS`. Fecha e abre o jogo a meio de cada capítulo.
+- **Testado:** os dez capítulos do princípio ao fim, com um robô que joga mal (cai 4 vezes no Conde e passa) e com um que joga bem, em português e em inglês; a história toda, voo, grutas, som, ação, percurso,
+  vozes, ecrãs e 118 jogos antigos.
+- **Não testado:** crianças, e um tablet a sério. A força dos inimigos (`inimigo`, `n` e `vida` em cada passo) é um palpite.
+
+### Os livros que faltam (só ideias, para quem joga escolher)
+
+- **Livro III, A Rainha do Espelho (31 a 40):** uma rainha sem cara rouba as cores do mundo, uma ilha de cada vez, e tudo fica cinzento. Dentro do espelho há uma aldeia ao contrário, com uma cópia de
+  cada pessoa. Cada cor que se recupera dá uma pedra e um poder. No fim, ela mostra a cara: foi esquecida por todos, e só queria que alguém se lembrasse dela.
+- **Livro IV, A Primeira Fenda (41 a 50):** quem abriu a primeira fenda, há mil anos? Viaja-se ao tempo dos primeiros Guardiões, os inimigos de antes lutam ao lado do herói, e o herói ensina um aluno
+  novo. A última batalha é de nível 200, com a aldeia inteira.
+
 ### O que falta
 
 - Saber por quem joga se as grutas são fáceis ou difíceis de mais, e que outros segredos gostava de encontrar.

@@ -22,7 +22,7 @@ for v, e, k, t in L:
     h = G.marca(f"{'e' if e else 'p'}|{v}|{k}")
     if h in ja: continue
     ja.add(h); d = open(G.cache(v, e, t), 'rb').read()
-    if at is None or at['n'] + len(d) > G.POR_FICHEIRO: at = {'h': [], 'l': [], 'd': [], 'n': 0}; fs.append(at)
+    if at is None or at['n'] + len(d) > 700_000: at = {'h': [], 'l': [], 'd': [], 'n': 0}; fs.append(at)
     at['h'].append(h); at['l'].append(len(d)); at['d'].append(d); at['n'] += len(d)
 ind = []
 for i, f in enumerate(fs):

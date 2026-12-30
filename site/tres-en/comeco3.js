@@ -7,6 +7,7 @@
 import { guardaAntes } from './nuvem3.js';
 import { descola, VOO, universo9 } from './voo3.js';
 import { pedeIdade } from './medida3.js';
+import { PRIMEIRO, LIVRO2, poeNaSaga } from './saga3.js';
 
 const el = id => document.getElementById(id); let FEITOS = null;
 const busca = async () => { if (!FEITOS) { const r = await fetch('tres/capitulos3.json'); if (!r.ok) throw new Error('capitulos'); FEITOS = await r.json(); } return FEITOS; };
@@ -14,13 +15,14 @@ export const PARTES = ['Apprentice', 'Warrior', 'Elite', 'Champion', 'Heir'];
 /* o cartão dos 20 capítulos */
 export function cartaSei() {
   Som.toca('toque'); busca().catch(() => {}); let g9 = ''; for (let c = 0; c < 5; c++) { let l = ''; for (let n = c * 4 + 1; n < c * 4 + 5; n++) l += `<button data-n="${n}"><b>${n}</b><span>${CAPITULOS[n]}</span><i></i></button>`; g9 += `<p class="mTit2">${typeof NOMES_CAT !== 'undefined' ? NOMES_CAT[c] : PARTES[c]}</p><div class="livroL">${l}</div>`; }
+  g9 += `<p class="mTit2">The Count's Revenge</p><div class="livroL">${LIVRO2.map((C, k) => `<button data-n="${PRIMEIRO + k}"><b>${PRIMEIRO + k}</b><span>${C.nome}</span><i></i></button>`).join('')}</div>`;
   abre({ titulo: 'Where do you want to start?', semFoco: true, fixo: true, corpo: `<p>Choose a chapter. Your hero is strong already and can turn into a <b>dragon</b>. You start flying!</p>${g9}`, botoes: [['Back', fecha, 'outro']] }); el('cartao').classList.add('sei');
   for (const b of el('cartao').querySelectorAll('.livroL button')) b.onclick = () => { Som.toca('toque'); escolheCap(+b.dataset.n); };
 }
 async function escolheCap(n) {
   let l; try { l = await busca(); } catch (x) { abre({ titulo: 'No internet?', corpo: '<p>I couldn\'t get this chapter. Check the internet and try again.</p>', botoes: [['Try again', () => escolheCap(n)], ['Back', fecha, 'outro']] }); return; }
   fecha(); const s = leCaixa(CHAVE), antes = valido(s) ? s : null, h = antes && antes.heroi, nome = antes && antes.nome; if (antes) guardaAntes(antes);
-  abreJogo(JSON.parse(JSON.stringify(l[n - 1]))); J.livro = 20; J.id3 = undefined; delete J.id3; J.heroi = h ? { p: h.p, c: h.c, f: '' } : null; J.nome = nome || ''; if (!J.espada) J.espada = { ...ESPADA_DO_PAI };
+  abreJogo(JSON.parse(JSON.stringify(l[Math.min(n, 20) - 1]))); J.livro = 20; if (n >= PRIMEIRO) poeNaSaga(n); J.id3 = undefined; delete J.id3; J.heroi = h ? { p: h.p, c: h.c, f: '' } : null; J.nome = nome || ''; if (!J.espada) J.espada = { ...ESPADA_DO_PAI };
   /* o tamanho das perguntas passa do jogo de antes para este */ delete J.idade3; delete J.med3; if (antes && antes.idade3 !== undefined) { J.idade3 = antes.idade3; J.med3 = antes.med3 ? JSON.parse(JSON.stringify(antes.med3)) : {}; }
   pedeIdade(() => { vaiHeroi(() => comecaAVoar(n)); el('heTitulo').textContent = 'Who is going to fly?'; el('heVai').textContent = 'Start flying!'; });
 }

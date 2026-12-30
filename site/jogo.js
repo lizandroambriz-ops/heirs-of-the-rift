@@ -1251,7 +1251,7 @@ const FEITO_C = [() => 1,
 const CAP_NOVOS = [5, 8, 9, 11, 16, 18, 19], PRONTOS = 20;
 const capExiste = n => !CAP_NOVOS.includes(n) || n <= PRONTOS, capFeito = n => !!FEITO_C[n](), capSolto = n => !!J.feitos['sem' + n];
 /* Em que capítulo vai a história. 0 = já acabou tudo o que há */
-const capAgora = () => { for (let n = 1; n <= 20; n++) if (capExiste(n) && !capSolto(n) && !capFeito(n)) return n; return 0; };
+const capAgora = () => { for (let n = 1; n < CAPITULOS.length; n++) if (capExiste(n) && !capSolto(n) && !capFeito(n)) return n; return 0; };
 /* O capítulo que se está a jogar: o da história, ou um dos extras, se ele o escolheu no livro */
 const capJoga = () => J.extra || capAgora();
 const catDe = n => Math.min(4, Math.floor((n - 1) / 4));
@@ -2474,6 +2474,7 @@ function usaPoder(k) {
   if (p === 'tempo') M.paraT = 2.5 + gr * 0.3;
   if (p === 'cura') { const v = Math.round(vidaMax() * (0.38 + gr * 0.05)); L.vida = Math.min(vidaMax(), L.vida + v); L.lento = 0; diz('cura', { v }); }
   if (p === 'meteoro') { const al = perto(330), n = 6 + gr * 2; for (let q = 0; q < n; q++) { const o = al.length ? al[q % al.length] : null, a = Math.random() * TAU, d = o ? entre(0, 26) : entre(50, 170); M.meteoros.push({ x: (o || L).x + Math.cos(a) * d, y: (o || L).y + Math.sin(a) * d, alvo: q < al.length ? o : null, t: -q * 0.16, cai: 0.5, raio: 48, mult: 3 * f }); } }
+  if (window.PODER9) PODER9(p, f, gr, L, perto);
   if (p === 'sopro') { L.sopro = 1.9 + gr * 0.2; L.soproT = 0; }
   if (p === 'soma') { L.soma = 6 + gr * 0.6; L.somaN = 0; }
   if (p === 'nove') { const al = perto(420); M.socorro = { ks: baralha([0, 1, 2, 3, 4, 5, 6, 7, 8]).slice(0, 3 + (gr > 2 ? 1 : 0) + (gr > 4 ? 1 : 0)), t: 0, foi: 0, m: al.find(chefao) || al[0] || null, f, meu: true }; }
@@ -2859,6 +2860,7 @@ function poderM(k) {
   if (p === 'clone') q.clones = 6 + gr * 0.8; if (p === 'gigante') q.gigante = 4.5 + gr * 0.8; if (p === 'tempo') q.tempo = 2.5 + gr * 0.3;
   if (p === 'cura') { const v = Math.max(5, Math.round(q.P * (0.24 + gr * 0.05))); q.P += v; diz('mCura', { v }); }
   if (p === 'meteoro') for (let j = 0; j < 6 + gr * 2 && vis.length; j++) { const o = escolhe(vis); vis.filter(b => Math.abs(b.x - o.x) < 0.25 && Math.abs(b.z - o.z) < 0.08).forEach(b => fereM(b, q.P * 0.9 * f, false, 'luz')); diz('mEstrela', { x: o.x, z: o.z }); }
+  if (window.PODER9M) PODER9M(p, f, gr, q, vis);
   if (p === 'sopro') { q.sopro = 1.9 + gr * 0.2; q.soproT = 0; }
   if (p === 'soma') Object.assign(q, { somaB: q.P, somaK: 1, somaT: 0, somaF: f });      // soma 1, 2, 3 e 4 partes do poder que tinha
   if (p === 'nove') { vis.forEach(b => fereM(b, q.P * 1.5 * f, false, null)); for (let j = 0; j < 5 && vis.length; j++) { const o = escolhe(vis); diz('mBum', { x: o.x, z: o.z }); } }
@@ -6422,7 +6424,7 @@ function unidadesV(t, dica) {
 const PASTA_V = 'voz/', OUTRAS_V = 'smlfjvbgpdkthoia';
 const QUEM_V = Object.fromEntries(Object.entries({
   l: 'luis', f: 'ferreira marinheira trovoada flecha r0 r3', j: 'ines princesa nzinga auroraN r4', s: 'mestra', v: 'avo', m: 'mae', b: 'menina', i: 'mira', g: 'guarda soldado cacador faca polvora espiao9 malaNovo r1 r2', p: 'pai padeiro baraoB', k: 'kiala malakarB', d: 'darian darianC golias2 r5',
-  a: 'azrakh sombra9 eraio einfinito', t: 'terra agua sol raio dragaoL eterra d0 d1 d2 d3 d4 d5 d6 d7 d8', h: 'barao baraoS machadao barbatana malakar gigante cavaleiroN', o: 'tronco mamute golem devorador dragaoG vigia besta kraken tita pedraG sombraG g0 g1 g2 g3 g4',
+  a: 'azrakh sombra9 eraio einfinito', t: 'terra agua sol raio dragaoL eterra d0 d1 d2 d3 d4 d5 d6 d7 d8', h: 'barao conde baraoS machadao barbatana malakar gigante cavaleiroN', o: 'tronco mamute golem devorador dragaoG vigia besta kraken tita pedraG sombraG g0 g1 g2 g3 g4',
 }).flatMap(([v, l]) => l.split(' ').map(q => [q, v])));
 /* Os colegas da Academia mudam com a personagem escolhida: rapariga ou rapaz */
 const vozDe = q => (/^c\d$/.test(q || '') && typeof colega === 'function' ? (colega(q).f ? 'b' : 'd') : QUEM_V[q] || 'n');
@@ -8860,7 +8862,7 @@ const ICONES_H = {
 const svgHab = (h, t) => `<svg class="icH" viewBox="0 0 48 48" width="${t || 30}" height="${t || 30}" aria-hidden="true">${ICONES_H[h]}</svg>`;
 const fichaHab = (h, n) => `<p class="fichaH" style="--c:${HAB[h].cor}">${svgHab(h, 26)}<b>${HAB[h].nome}</b><span>nível ${n}</span></p>`;
 const nivelDesafio = t => ({ palavras: grauH('ingles') + 1, mundo: grauH('cultura') + 1, onda: Math.max(1, M.i + 1), corrida: Math.max(1, M.i + 1) }[t] || grauConta());
-const textoAbre = p => { const q = ONDE_ABRE[p]; return q ? `Ganha-se no nível ${q[1]} de ${HAB[q[0]].nome}. Estás no nível ${nivelH(q[0])}.` : 'Ganha-o a vencer brechas e enigmas!'; };
+const textoAbre = p => { const q = ONDE_ABRE[p]; return PODERES[p] && PODERES[p].cap ? `Ganha-se na história, no capítulo ${PODERES[p].cap}.` : q ? `Ganha-se no nível ${q[1]} de ${HAB[q[0]].nome}. Estás no nível ${nivelH(q[0])}.` : 'Ganha-o a vencer brechas e enigmas!'; };
 
 /* ---------- A placa do canto: nível e barra ---------- */
 function painelNivel() {
@@ -9793,10 +9795,10 @@ function faltaExtra(n) {
   const a = CAP_NOVOS.find(x => x < n && capExiste(x) && !capFeito(x)); return a ? `Joga primeiro o capítulo ${a}.` : '';
 }
 const extraN = n => capSolto(n) && !capFeito(n) && capExiste(n) && CAP_NOVOS.includes(n), temExtra = () => CAP_NOVOS.some(extraN);
-const botaoLivro = () => { const n = capJoga(); return `<button class="livroB" id="bLivro"><b>${n ? `Capítulo ${n}` : 'O livro da história'}</b><span>${n ? CAPITULOS[n] : temExtra() ? 'Há capítulos novos!' : 'Os 20 capítulos'}</span></button>`; };
+const botaoLivro = () => { const n = capJoga(); return `<button class="livroB" id="bLivro"><b>${n ? `Capítulo ${n}` : 'O livro da história'}</b><span>${n ? CAPITULOS[n] : temExtra() ? 'Há capítulos novos!' : 'Todos os capítulos'}</span></button>`; };
 function cartaLivro(volta) {
-  if (M) M.parado = 'carta'; const a = capAgora() || 21, sai = volta || segue, g9 = [];
-  for (let c = 0; c < 5; c++) { let l = ''; for (let n = c * 4 + 1; n < c * 4 + 5; n++) { const feito = capFeito(n), ex = extraN(n), aqui = n === capJoga(), ve = feito || ex || aqui || n < a; l += `<button data-n="${n}" class="${aqui ? 'aqui' : feito ? 'ok' : ex ? 'extra' : ''}" ${ve ? '' : 'disabled'}><b>${n}</b><span>${ve ? CAPITULOS[n] : '?'}</span><i>${feito ? '✓' : aqui ? 'Agora' : ex ? 'Novo!' : ''}</i></button>`; } g9.push(`<p class="mTit2">${NOMES_CAT[c]}</p><div class="livroL">${l}</div>`); }
+  if (M) M.parado = 'carta'; const a = capAgora() || 999, sai = volta || segue, g9 = [];
+  for (let c = 0; c < 6; c++) { if (c > 4 && a <= 20) break; let l = ''; for (let n = c * 4 + 1; n < (c > 4 ? CAPITULOS.length : c * 4 + 5); n++) { const feito = capFeito(n), ex = extraN(n), aqui = n === capJoga(), ve = feito || ex || aqui || n < a; l += `<button data-n="${n}" class="${aqui ? 'aqui' : feito ? 'ok' : ex ? 'extra' : ''}" ${ve ? '' : 'disabled'}><b>${n}</b><span>${ve ? CAPITULOS[n] : '?'}</span><i>${feito ? '✓' : aqui ? 'Agora' : ex ? 'Novo!' : ''}</i></button>`; } g9.push(`<p class="mTit2">${c > 4 ? 'A Vingança do Conde' : NOMES_CAT[c]}</p><div class="livroL">${l}</div>`); }
   abre({ titulo: 'O livro da história', semFoco: true, fixo: true, corpo: `${temExtra() ? '<p>Os capítulos com «Novo!» não existiam quando lá passaste. Podes jogá-los agora!</p>' : ''}${g9.join('')}`, botoes: [['Fechar', sai, 'outro']] });
   for (const b of $('cartao').querySelectorAll('.livroL button')) b.onclick = () => { Som.toca('toque'); cartaCapitulo(+b.dataset.n, volta); };
 }

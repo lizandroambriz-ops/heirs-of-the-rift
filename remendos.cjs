@@ -1,9 +1,13 @@
 /* O que muda nas partes do 2D quando vêm para o 3D. Cada remendo tem de encontrar o seu sítio: se o 2D mudar, o montar.cjs avisa. */
 exports.js = {
-  '8d-niveis.js': [['J.equip.filter(Boolean).length > 2', 'J.equip.filter(Boolean).length > 4']],
+  '8d-niveis.js': [['return q ? `Ganha-se no nível', 'return PODERES[p] && PODERES[p].cap ? `Ganha-se na história, no capítulo ${PODERES[p].cap}.` : q ? `Ganha-se no nível'], ['J.equip.filter(Boolean).length > 2', 'J.equip.filter(Boolean).length > 4']],
   '7-historia.js': [['escolher a tua arma e três poderes.', 'escolher a tua arma e cinco poderes.'], ['Só podes levar uma arma e três poderes.', 'Só podes levar uma arma e cinco poderes.']],
   /* errar numa pergunta não magoa: ver site/tres/pergunta3.js */
-  '2-mundo.js': [['const erra = (o, dano) =>', 'let erra = (o, dano) =>']],
+  /* os capítulos depois do 20 e os dois poderes novos: ver saga3.js */
+  '1h-livro.js': [['for (let n = 1; n <= 20; n++) if (capExiste', 'for (let n = 1; n < CAPITULOS.length; n++) if (capExiste']],
+  '8l-livro.js': [['capAgora() || 21', 'capAgora() || 999'], ["'Os 20 capítulos'", "'Todos os capítulos'"], ['for (let c = 0; c < 5; c++) { let l = \'\'; for (let n = c * 4 + 1; n < c * 4 + 5; n++) {', 'for (let c = 0; c < 6; c++) { if (c > 4 && a <= 20) break; let l = \'\'; for (let n = c * 4 + 1; n < (c > 4 ? CAPITULOS.length : c * 4 + 5); n++) {'], ['<p class="mTit2">${NOMES_CAT[c]}</p>', '<p class="mTit2">${c > 4 ? \'A Vingança do Conde\' : NOMES_CAT[c]}</p>']],
+  '2b-multidao.js': [['  if (p === \'sopro\') { q.sopro = 1.9', '  if (window.PODER9M) PODER9M(p, f, gr, q, vis);\n  if (p === \'sopro\') { q.sopro = 1.9']],
+  '2-mundo.js': [['  if (p === \'sopro\') { L.sopro = 1.9', '  if (window.PODER9) PODER9(p, f, gr, L, perto);\n  if (p === \'sopro\') { L.sopro = 1.9'], ['const erra = (o, dano) =>', 'let erra = (o, dano) =>']],
   /* o mapa de Angola era pequeno: quando há poucas peças, ocupa o ecrã todo de lado a lado */
   '7d-jogos.js': [['parte: gr > 3 ? 0.55 : 0.62, maxK: 0.95', 'parte: [0.74, 0.68, 0.62, 0.6, 0.55][lim(gr, 0, 4)], maxK: 0.95']],
   /* havia contas com «-2 moedas» */
@@ -25,7 +29,7 @@ exports.js = {
   '5d-lugares.js': [['const portaCena = (q, x, y, k, acesos, t) =>', 'let portaCena = (q, x, y, k, acesos, t) =>'], ['const pedrasCaem = (q, t, n) =>', 'let pedrasCaem = (q, t, n) =>']],
   '5f-reinos.js': [['const F9torre = (X, Y, u, s) =>', 'let F9torre = (X, Y, u, s) =>']],
   '5g-ultimos.js': [['const ESPELHO_C = (q, t, dentro) =>', 'let ESPELHO_C = (q, t, dentro) =>']],
-  '6b-voz.js': [["const CHAVE_VOZ = 'luis-e-as-fendas-voz';", "const CHAVE_VOZ = 'herdeiros-3d-voz';"], ["const semNomeV = (t, nome, vila, menina, dragoes) => {\n", "/* um herói ou uma aldeia que se chame «A» ou «Eu»: não se pode trocar essa palavra em todas as frases */\nconst COMUM9 = /^(\\p{L}|eu|tu|um|os|as|de|da|do|em|no|na|se|ou|ir|já|aí|ao|não|sim|que|com|por|uma|ele|ela|the|you|is|to|it)$/iu;\nconst semNomeV = (t, nome, vila, menina, dragoes) => {\n  t = t.replace(/\u2060/g, ''); if (nome && COMUM9.test(nome)) nome = ''; if (vila && COMUM9.test(vila)) vila = '';\n  if (/^(Chamo-me|My name is) Luís\\.?$/.test(t)) return t; /* no jogo dos pares esta frase está gravada inteira */\n"]],
+  '6b-voz.js': [["h: 'barao baraoS", "h: 'barao conde baraoS"], ["const CHAVE_VOZ = 'luis-e-as-fendas-voz';", "const CHAVE_VOZ = 'herdeiros-3d-voz';"], ["const semNomeV = (t, nome, vila, menina, dragoes) => {\n", "/* um herói ou uma aldeia que se chame «A» ou «Eu»: não se pode trocar essa palavra em todas as frases */\nconst COMUM9 = /^(\\p{L}|eu|tu|um|os|as|de|da|do|em|no|na|se|ou|ir|já|aí|ao|não|sim|que|com|por|uma|ele|ela|the|you|is|to|it)$/iu;\nconst semNomeV = (t, nome, vila, menina, dragoes) => {\n  t = t.replace(/\u2060/g, ''); if (nome && COMUM9.test(nome)) nome = ''; if (vila && COMUM9.test(vila)) vila = '';\n  if (/^(Chamo-me|My name is) Luís\\.?$/.test(t)) return t; /* no jogo dos pares esta frase está gravada inteira */\n"]],
   '7c-multidao.js': [['for (let k = 0; k < 3; k++) botaoPoder(k, Q', 'for (let k = 0; k < 5; k++) botaoPoder(k, Q'], ['const vista = () =>', 'let vista = () =>'], ['const emZ = (v, x, z) =>', 'let emZ = (v, x, z) =>']],
   /* no 3D há sempre uma muralha: antes da primeira paliçada, são as ruínas da antiga */
   '8i-vila.js': [["'Não há muralha: corre para as casas!'", "'A muralha está em ruínas: corre para as casas!'"]],

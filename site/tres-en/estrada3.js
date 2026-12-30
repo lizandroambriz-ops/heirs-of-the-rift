@@ -139,7 +139,7 @@ export function desenhaEstrada(dt) {
 { const a0 = avanca; avanca = dt => { if (EST.on) { passaEstrada(dt); return; } a0(dt); }; const p0 = pinta1; pinta1 = dt => { if (EST.on) { g = pincel; passe = 0; desenhaEstrada(dt); return; } p0(dt); };
   const f0 = fala; fala = (l, d, f) => { if (EST.on) { EST.fila.push(() => fala(l, d, f)); return; } f0(l, d, f); };
   const t0 = tituloCap; window.TITULO1 = () => t0(1); /* o capítulo 1 começa logo com luta: o nome dele só aparece quando a aldeia está salva */
-  tituloCap = n => { if (n === 1 && window.RITMO3 && RITMO3.curto()) return; if (!podeEstrada() || pausado || G.semEstrada) { t0(n); return; } abreEstrada('cap', n); };
+  tituloCap = n => { if (n > N9) { t0(n); return; } if (n === 1 && window.RITMO3 && RITMO3.curto()) return; if (!podeEstrada() || pausado || G.semEstrada) { t0(n); return; } abreEstrada('cap', n); };
   const c0 = cartaFinal2; cartaFinal2 = () => { if (EST.on || !G.render || G.semEstrada || J.feitos.viuEstrada) { c0(); return; } J.feitos.viuEstrada = 1; guarda(); abreEstrada('fim', N9, c0); };
   /* no livro da história, um botão para a ver com calma */
   const l0 = cartaLivro; cartaLivro = volta => { l0(volta); const b = document.createElement('button'); b.type = 'button'; b.className = 'bt verEstrada'; b.textContent = 'See the hero\'s road'; b.onclick = () => { Som.toca('toque'); fecha(); abreEstrada('livre', Math.min(N9, capJoga() || (J.feitos.fim2 ? N9 : 1)), () => cartaLivro(volta)); }; const h2 = el('cartao').querySelector('h2'); if (h2) h2.after(b); };

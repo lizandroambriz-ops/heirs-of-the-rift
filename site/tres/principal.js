@@ -28,6 +28,7 @@ import { passaCena } from './cena3.js';
 import { vigiaMuro } from './muralha3.js';
 import './cinema3.js';
 import './cenas3.js';
+import { passaSaga } from './saga3.js';
 import './ritmo3.js';
 import './medida3.js';
 import { passaAcao } from './acao3.js';
@@ -69,7 +70,7 @@ const roda = {}; addEventListener('keydown', ev => { roda[ev.key.toLowerCase()] 
 /* Uma vez só, quando está tudo calmo na aldeia, diz-se como se olha à volta */
 let calmo = 0; const ensinaOlhar = dt => { if (!J || !J.feitos || J.feitos.olha3 || estado !== 'jogo' || !M) return; if (CAM.livre > 0) { J.feitos.olha3 = 1; return; } if (M.i >= 0 || M.parado || conversa || M.raide || !J.feitos.treino || el('dica').classList.contains('ve')) { calmo = 0; return; } calmo += dt; if (calmo > 4) { J.feitos.olha3 = 1; dica(dedo ? 'Arrasta o dedo no lado direito para olhares à volta!' : 'Arrasta com o botão direito do rato para olhares à volta!', 5); } };
 /* O começo de um capítulo pode perder-se, se nesse instante se estiver noutra coisa (num treino, por exemplo). Na aldeia, com tudo calmo, volta-se a tentar */
-const COMECOS = [5, 9, 11, 16, 18, 19]; let paz = 0; const lembraCap = dt => { if (estado !== 'jogo' || !M || !J || !J.livro || M.i >= 0 || M.lugar || M.academia || M.parado || M.raide || conversa || enigma || !el('fundo').hidden) { paz = 0; return; } paz += dt; if (paz < 12) return; paz = 0; const n = capJoga(), c = capV(); if (COMECOS.includes(n) && !J.feitos['cap' + n + 'v'] && c.novidades) c.novidades(); };
+const COMECOS = [5, 9, 11, 16, 18, 19]; let paz = 0; const lembraCap = dt => { if (estado !== 'jogo' || !M || !J || !J.livro || M.i >= 0 || M.lugar || M.academia || M.parado || M.raide || conversa || enigma || !el('fundo').hidden) { paz = 0; return; } paz += dt; if (paz < 12) return; paz = 0; const n = capJoga(), c = capV(); if (((COMECOS.includes(n) && !J.feitos['cap' + n + 'v']) || (n > 20 && !J.feitos['tit' + n])) && c.novidades) c.novidades(); };
 const avanca0 = avanca; avanca = dt => { if (!(dt >= 0)) dt = 0; if (estado === 'voo') { avanca0(dt); passoVoo(dt); vigiaRitmo(dt); return; } if (estado === 'jogo' && (roda.z || roda.x)) rodaCam((roda.z ? -1 : 1) * dt * 2.2, 0); avanca0(passaPeso(dt)); passaMolas(dt); passaAcao(dt); passaLuz(dt); passaResp(dt); passaAjuda(dt); passaCena(dt); vigiaMuro(dt); vigiaJornada(dt); vigiaEspada(); ensinaOlhar(dt); lembraCap(dt); vigiaRitmo(dt); };
 /* ---------- Voar: um botão na aldeia, para quem já se transforma em dragão ---------- */
 const bVoar = document.createElement('button'); bVoar.id = 'bVoar'; bVoar.hidden = true; bVoar.setAttribute('aria-label', 'Voar'); bVoar.innerHTML = '<canvas width="132" height="132"></canvas>Voar'; el('hud').insertBefore(bVoar, el('chefe')); bVoar.onclick = () => { if (podeVoar()) { bVoar.classList.add('visto'); descola(); } };

@@ -443,6 +443,195 @@
  {
   "voz": "n",
   "en": 0,
+  "k": "a vingança do conde",
+  "t": "A Vingança do Conde",
+  "como": "salta 1",
+  "onde": "carta Onde queres começar?",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e um",
+  "t": "vinte e um.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "penas negras",
+  "t": "Penas Negras.",
+  "como": "salta 1",
+  "onde": "carta Onde queres começar?",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e dois",
+  "t": "vinte e dois.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a muralha partida",
+  "t": "A Muralha Partida.",
+  "como": "salta 1",
+  "onde": "carta Onde queres começar?",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e três",
+  "t": "vinte e três.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a princesa desaparece",
+  "t": "A Princesa Desaparece.",
+  "como": "salta 1",
+  "onde": "carta Onde queres começar?",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e quatro",
+  "t": "vinte e quatro.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o rasto das poções",
+  "t": "O Rasto das Poções.",
+  "como": "falta",
+  "onde": "carta Onde queres começar?",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e cinco",
+  "t": "vinte e cinco.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o segredo do barão",
+  "t": "O Segredo do Barão.",
+  "como": "salta 1",
+  "onde": "carta Onde queres começar?",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e seis",
+  "t": "vinte e seis.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o outro eu",
+  "t": "O Outro Eu.",
+  "como": "falta",
+  "onde": "carta Onde queres começar?",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e sete",
+  "t": "vinte e sete.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a corrida contra o corvo",
+  "t": "A Corrida contra o Corvo.",
+  "como": "montada",
+  "onde": "carta Onde queres começar?",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e oito",
+  "t": "vinte e oito.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o ninho do conde",
+  "t": "O Ninho do Conde.",
+  "como": "falta",
+  "onde": "carta Onde queres começar?",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e nove",
+  "t": "vinte e nove.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a fuga da inês",
+  "t": "A Fuga da Inês.",
+  "como": "salta 1",
+  "onde": "carta Onde queres começar?",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta",
+  "t": "trinta.",
+  "como": "inteira",
+  "onde": "carta Onde queres começar?",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os dois irmãos",
+  "t": "Os Dois Irmãos.",
+  "como": "salta 1",
+  "onde": "carta Onde queres começar?",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
   "k": "voltar",
   "t": "Voltar",
   "como": "inteira",
@@ -1312,6 +1501,24 @@
   "como": "falta",
   "onde": "voo",
   "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o ninho ainda está fechado",
+  "t": "O ninho ainda está fechado.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "abre se no capítulo vinte e oito",
+  "t": "Abre-se no capítulo vinte e oito.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 2
  },
  {
   "voz": "n",
@@ -4574,96 +4781,6 @@
  {
   "voz": "n",
   "en": 0,
-  "k": "vinte e um",
-  "t": "vinte e um",
-  "como": "inteira",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "vinte e dois",
-  "t": "vinte e dois",
-  "como": "inteira",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "vinte e três",
-  "t": "vinte e três",
-  "como": "inteira",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "vinte e quatro",
-  "t": "vinte e quatro",
-  "como": "inteira",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "vinte e cinco",
-  "t": "vinte e cinco",
-  "como": "inteira",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "vinte e seis",
-  "t": "vinte e seis",
-  "como": "inteira",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "vinte e sete",
-  "t": "vinte e sete",
-  "como": "inteira",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "vinte e oito",
-  "t": "vinte e oito",
-  "como": "inteira",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "vinte e nove",
-  "t": "vinte e nove",
-  "como": "inteira",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "trinta",
-  "t": "trinta",
-  "como": "inteira",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
   "k": "trinta e um",
   "t": "trinta e um",
   "como": "inteira",
@@ -6756,7 +6873,7 @@
   "t": "Look!",
   "como": "inteira",
   "onde": "voo",
-  "n": 1
+  "n": 2
  },
  {
   "voz": "i",
@@ -7359,7 +7476,7 @@
   "t": "Vai até ao fundo.",
   "como": "salta 1",
   "onde": "voo",
-  "n": 1
+  "n": 2
  },
  {
   "voz": "n",
@@ -7403,6 +7520,33 @@
   "k": "ainda há mais lá à frente",
   "t": "Ainda há mais lá à frente!",
   "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é por aqui",
+  "t": "É por aqui!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "conseguiste",
+  "t": "Conseguiste!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vamos contar à aldeia",
+  "t": "Vamos contar à aldeia.",
+  "como": "falta",
   "onde": "voo",
   "n": 1
  },
@@ -8574,7 +8718,7 @@
   "t": "Mergulha no remoinho!",
   "como": "falta",
   "onde": "voo",
-  "n": 1
+  "n": 2
  },
  {
   "voz": "n",
@@ -8611,6 +8755,15 @@
   "como": "falta",
   "onde": "voo",
   "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "entra por cima",
+  "t": "Entra por cima.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 2
  },
  {
   "voz": "n",
@@ -8737,6 +8890,2220 @@
   "como": "montada",
   "onde": "carta Pausa",
   "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma sombra nova",
+  "t": "Uma sombra nova.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "caíram penas pretas do céu",
+  "t": "Caíram penas pretas do céu.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o barão corvo tinha um irmão e ele quer vingança",
+  "t": "O Barão Corvo tinha um irmão, e ele quer vingança!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "numa manhã tranquila começaram a cair penas pretas do céu",
+  "t": "Numa manhã tranquila, começaram a cair penas pretas do céu.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "que giras",
+  "t": "Que giras!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "posso ficar com uma ?",
+  "t": "Posso ficar com uma?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "não lhes toques",
+  "t": "Não lhes toques!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "há soldados estranhos no campo e foram eles que as trouxeram",
+  "t": "Há soldados estranhos no campo, e foram eles que as trouxeram.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fala com o guarda",
+  "t": "Fala com o Guarda.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "estão a cair penas pretas do céu",
+  "t": "Estão a cair penas pretas do céu!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro soldados das penas andam à volta da aldeia",
+  "t": "Quatro soldados das penas andam à volta da aldeia.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "um deles deixou cair uma carta",
+  "t": "Um deles deixou cair uma carta.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "está em código",
+  "t": "Está em código!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "tiraram me o meu irmão",
+  "t": "Tiraram-me o meu irmão.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "agora eu tiro vos tudo",
+  "t": "Agora eu tiro-vos tudo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "assinado o conde corvo",
+  "t": "Assinado: o Conde Corvo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "o barão tem um irmão",
+  "t": "O Barão tem um irmão?!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a carta das penas",
+  "t": "A carta das penas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "um irmão zangado é mais perigoso do que um exército",
+  "t": "Um irmão zangado é mais perigoso do que um exército.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "temos de estar prontos",
+  "t": "Temos de estar prontos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o capitão das penas ficou para trás e não quer sair",
+  "t": "O capitão das penas ficou para trás, e não quer sair.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "reconstruir",
+  "t": "Reconstruir.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o conde partiu a muralha de noite",
+  "t": "O Conde partiu a muralha de noite.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o herói fez as contas a aldeia trabalhou e ela ficou de pé outra vez",
+  "t": "o herói fez as contas, a aldeia trabalhou, e ela ficou de pé outra vez.",
+  "como": "salta 5",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "vieram de noite sem fazer barulho",
+  "t": "Vieram de noite, sem fazer barulho.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "olha o que fizeram à nossa muralha",
+  "t": "Olha o que fizeram à nossa muralha!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "então vamos reconstruí la",
+  "t": "Então vamos reconstruí-la.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "quantos tijolos são precisos ?",
+  "t": "Quantos tijolos são precisos?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "contas certas muralha direita",
+  "t": "Contas certas, muralha direita!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "já está de pé",
+  "t": "Já está de pé.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fala com a ferreira",
+  "t": "Fala com a Ferreira.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a muralha está partida",
+  "t": "A muralha está partida!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os tijolos da muralha",
+  "t": "Os tijolos da muralha.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "eles vêm aí outra vez",
+  "t": "Eles vêm aí outra vez.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "desta vez estamos à espera deles",
+  "t": "Desta vez, estamos à espera deles!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "eles vão voltar",
+  "t": "Eles vão voltar!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "protege a aldeia",
+  "t": "Protege a aldeia!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não deixes arder nenhuma casa",
+  "t": "Não deixes arder nenhuma casa.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "uma aldeia também se reconstrói com ideias",
+  "t": "Uma aldeia também se reconstrói com ideias.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "ajudas me a arrumar os livros ?",
+  "t": "Ajudas-me a arrumar os livros?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "ficou ainda mais bonita do que antes",
+  "t": "Ficou ainda mais bonita do que antes!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fala com a mestra aurora",
+  "t": "Fala com a Mestra Aurora.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os livros da aldeia",
+  "t": "Os livros da aldeia.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o plano da inês",
+  "t": "O plano da Inês.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o conde levou a inês",
+  "t": "O Conde levou a Inês.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mas foi ela que se deixou apanhar para descobrir onde ele se esconde",
+  "t": "Mas foi ela que se deixou apanhar, para descobrir onde ele se esconde.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "o conde anda à minha procura",
+  "t": "O Conde anda à minha procura.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "quer usar me para te apanhar",
+  "t": "Quer usar-me para te apanhar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "desta vez ninguém te leva",
+  "t": "Desta vez, ninguém te leva!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "eu tenho um plano",
+  "t": "Eu tenho um plano.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "confias em mim ?",
+  "t": "Confias em mim?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "sempre",
+  "t": "Sempre.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o conde desceu do céu agarrou a inês e levou a",
+  "t": "O Conde desceu do céu, agarrou a Inês e levou-a.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e ela",
+  "t": "E ela…",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "piscou te o olho",
+  "t": "piscou-te o olho.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "a princesa é minha",
+  "t": "A princesa é minha!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "segue as minhas poções",
+  "t": "Segue as minhas poções!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fala com a princesa inês",
+  "t": "Fala com a Princesa Inês.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ela tem um plano",
+  "t": "Ela tem um plano.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "são muitos",
+  "t": "São muitos!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a inês luta ao teu lado",
+  "t": "A Inês luta ao teu lado.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "i",
+  "en": 1,
+  "k": "she left",
+  "t": "She left",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "i",
+  "en": 0,
+  "k": "a note",
+  "t": "a note,",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "i",
+  "en": 1,
+  "k": "in english",
+  "t": "in English!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "i",
+  "en": 1,
+  "k": "she let him",
+  "t": "She let him",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "i",
+  "en": 0,
+  "k": "catch her",
+  "t": "catch her.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "i",
+  "en": 1,
+  "k": "she",
+  "t": "She",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "i",
+  "en": 0,
+  "k": "wants",
+  "t": "wants",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "i",
+  "en": 1,
+  "k": "to find his",
+  "t": "to find his",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "i",
+  "en": 0,
+  "k": "nest",
+  "t": "nest!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "a inês não foi raptada",
+  "t": "A Inês não foi raptada.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "a inês está a espiar",
+  "t": "A Inês está a espiar!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o bilhete da inês",
+  "t": "O bilhete da Inês.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seguir as pistas",
+  "t": "Seguir as pistas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a voar o herói encontrou as três poções que a inês deixou cair",
+  "t": "A voar, o herói encontrou as três poções que a Inês deixou cair.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "elas apontavam para o mesmo sítio",
+  "t": "Elas apontavam para o mesmo sítio.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "vi uma coisa a brilhar na ilha das raízes",
+  "t": "Vi uma coisa a brilhar na Ilha das Raízes.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "parecia uma poção",
+  "t": "Parecia uma poção!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "uma poção verde da inês",
+  "t": "Uma poção verde da Inês!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "e tem um número colado um",
+  "t": "E tem um número colado: um.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fala com o caçador",
+  "t": "Fala com o Caçador.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ele viu qualquer coisa a brilhar",
+  "t": "Ele viu qualquer coisa a brilhar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voa até à ilha das raízes e entra na toca",
+  "t": "Voa até à Ilha das Raízes e entra na toca.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "a segunda",
+  "t": "A segunda!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "só falta uma",
+  "t": "Só falta uma.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a segunda poção caiu no atol das ondas",
+  "t": "A segunda poção caiu no Atol das Ondas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "k",
+  "en": 0,
+  "k": "três poções três ilhas",
+  "t": "Três poções, três ilhas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "k",
+  "en": 0,
+  "k": "junta as no mapa e vês para onde ele foi",
+  "t": "Junta-as no mapa e vês para onde ele foi.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a terceira está na ilha do gelo",
+  "t": "A terceira está na Ilha do Gelo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "é ali",
+  "t": "É ali!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "um ninho gigante no meio das nuvens",
+  "t": "Um ninho gigante, no meio das nuvens!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o mapa das três poções",
+  "t": "O mapa das três poções.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um poder novo",
+  "t": "Um poder novo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o barão contou a verdade o conde pensa que ele morreu",
+  "t": "O Barão contou a verdade: o Conde pensa que ele morreu.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e ensinou a herói a chuva de penas",
+  "t": "E ensinou a herói a Chuva de Penas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "não é da cebola",
+  "t": "Não é da cebola.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "é do meu irmão mais novo",
+  "t": "É do meu irmão mais novo.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "ele viu me cair na fenda",
+  "t": "Ele viu-me cair na fenda.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "pensa que eu morri",
+  "t": "Pensa que eu morri.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "e pensa que a culpa é tua",
+  "t": "E pensa que a culpa é tua.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "então vamos dizer lhe a verdade",
+  "t": "Então vamos dizer-lhe a verdade!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "ele não vai acreditar",
+  "t": "Ele não vai acreditar.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "mas posso ensinar te o golpe da nossa família",
+  "t": "Mas posso ensinar-te o golpe da nossa família.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fala com o barão na cozinha",
+  "t": "Fala com o Barão, na cozinha.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ele está a chorar",
+  "t": "Ele está a chorar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o brasão dos corvos",
+  "t": "O brasão dos Corvos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "muito bem",
+  "t": "Muito bem!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "o meu irmão nunca acertou tantas à primeira",
+  "t": "O meu irmão nunca acertou tantas à primeira.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "experimenta a chuva de penas",
+  "t": "Experimenta a Chuva de Penas!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o barão luta contigo",
+  "t": "O Barão luta contigo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem és tu ?",
+  "t": "Quem és tu?",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o conde mandou uma cópia do herói",
+  "t": "O Conde mandou uma cópia do herói.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "era igual por fora mas não sabia responder a nada",
+  "t": "Era igual por fora, mas não sabia responder a nada.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "como é que estás aqui se estás ali ?",
+  "t": "Como é que estás aqui, se estás ali?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "ali onde",
+  "t": "Ali onde?!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "do outro lado da praça estava alguém igualzinho a herói",
+  "t": "Do outro lado da praça estava alguém igualzinho a herói.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "quem é o verdadeiro ?",
+  "t": "Quem é o verdadeiro?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "o verdadeiro sabe pensar",
+  "t": "O verdadeiro sabe pensar!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "és tu",
+  "t": "És tu!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "o outro nem sabe as tabuadas",
+  "t": "O outro nem sabe as tabuadas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fala com a bia",
+  "t": "Fala com a Bia.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ela diz que te viu em dois sítios",
+  "t": "Ela diz que te viu em dois sítios!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem é o verdadeiro ?",
+  "t": "Quem é o verdadeiro?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a cópia partiu se em mil penas pretas",
+  "t": "A cópia partiu-se em mil penas pretas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "um espelho mágico",
+  "t": "Um espelho mágico…",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "o conde não sabe fazer isto",
+  "t": "O Conde não sabe fazer isto.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "alguém o está a ajudar",
+  "t": "Alguém o está a ajudar.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a cópia tem os teus golpes",
+  "t": "A cópia tem os teus golpes.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mas não tem a tua cabeça",
+  "t": "Mas não tem a tua cabeça!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais depressa",
+  "t": "Mais depressa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o herói ganhou uma corrida no céu e as portas do ninho abriram se",
+  "t": "o herói ganhou uma corrida no céu, e as portas do ninho abriram-se.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "o ninho do conde só se abre a quem voa mais depressa do que um corvo",
+  "t": "O ninho do Conde só se abre a quem voa mais depressa do que um corvo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "então ainda bem que eu tenho um dragão",
+  "t": "Então ainda bem que eu tenho um dragão!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "que voo",
+  "t": "Que voo!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "até as gaivotas bateram palmas",
+  "t": "Até as gaivotas bateram palmas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fala com a marinheira",
+  "t": "Fala com a Marinheira.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o caminho do ninho está fechado",
+  "t": "O caminho do ninho está fechado.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha uma corrida de argolas no céu",
+  "t": "Ganha uma corrida de argolas no céu.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "procura uma argola azul",
+  "t": "Procura uma argola azul!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "agora já sabes de que lado sopra o vento",
+  "t": "Agora já sabes de que lado sopra o vento.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "o ninho está aberto",
+  "t": "O ninho está aberto!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as contas do vento",
+  "t": "As contas do vento.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a toca do corvo",
+  "t": "A toca do corvo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o herói entrou no ninho gigante no meio das nuvens e venceu os guardas do conde",
+  "t": "o herói entrou no ninho gigante, no meio das nuvens, e venceu os guardas do Conde.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "o ninho fica no meio das nuvens a oeste",
+  "t": "O ninho fica no meio das nuvens, a oeste.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "ninguém voltou de lá",
+  "t": "Ninguém voltou de lá.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "eu volto",
+  "t": "Eu volto.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "e não volto sozinho",
+  "t": "E não volto sozinho!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "está na hora de ir ao ninho",
+  "t": "Está na hora de ir ao ninho!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voa até ao ninho do conde e entra por cima",
+  "t": "Voa até ao Ninho do Conde e entra por cima.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "chegaste até aqui ?",
+  "t": "Chegaste até aqui?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "então vem buscar a princesa",
+  "t": "Então vem buscar a princesa…",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "se conseguires",
+  "t": "se conseguires!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os guardas do ninho estão à tua espera",
+  "t": "Os guardas do ninho estão à tua espera.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os dois juntos",
+  "t": "Os dois juntos.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a inês já tinha aberto a porta sozinha",
+  "t": "A Inês já tinha aberto a porta sozinha.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "lutaram os dois juntos e voltaram para defender a aldeia",
+  "t": "Lutaram os dois juntos, e voltaram para defender a aldeia.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "a porta da inês tem uma fechadura antiga",
+  "t": "A porta da Inês tem uma fechadura antiga.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "leva o que aprendeste",
+  "t": "Leva o que aprendeste.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "demoraste",
+  "t": "Demoraste!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "eu já tinha aberto a porta por dentro",
+  "t": "Eu já tinha aberto a porta por dentro.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "eu vim salvar te",
+  "t": "Eu vim salvar-te!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "então vamos salvar nos um ao outro",
+  "t": "Então vamos salvar-nos um ao outro.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "atrás de ti",
+  "t": "Atrás de ti!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fala com a mestra aurora e volta ao ninho",
+  "t": "Fala com a Mestra Aurora e volta ao ninho.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a fechadura do ninho",
+  "t": "A fechadura do ninho.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "o conde tem um espelho preto",
+  "t": "O Conde tem um espelho preto.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "alguém fala com ele lá de dentro",
+  "t": "Alguém fala com ele lá de dentro.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "majestade",
+  "t": "Majestade!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "atacam a aldeia pelo norte",
+  "t": "Atacam a aldeia pelo norte!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a inês e tu contra todos",
+  "t": "A Inês e tu, contra todos!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "todos aos seus lugares",
+  "t": "Todos aos seus lugares!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "hoje ninguém passa",
+  "t": "Hoje ninguém passa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a aldeia está a ser atacada",
+  "t": "A aldeia está a ser atacada!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o exército das penas vem do norte",
+  "t": "O exército das penas vem do norte.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a vingança acaba aqui",
+  "t": "A vingança acaba aqui.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o conde encontrou o irmão vivo e a vingança acabou",
+  "t": "O Conde encontrou o irmão vivo, e a vingança acabou.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mas o espelho preto continua a falar",
+  "t": "Mas o espelho preto continua a falar…",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "o conde está no ninho sozinho com o espelho",
+  "t": "O Conde está no ninho, sozinho com o espelho.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "é agora",
+  "t": "É agora!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "barão vens comigo ?",
+  "t": "Barão, vens comigo?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "tenho medo",
+  "t": "Tenho medo.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "mas vou",
+  "t": "Mas vou.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "podes vencer me",
+  "t": "Podes vencer-me!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "mas nunca me devolves o meu irmão",
+  "t": "Mas nunca me devolves o meu irmão!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "e se for eu a voltar ?",
+  "t": "E se for eu a voltar?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "tu",
+  "t": "Tu…",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "estás vivo",
+  "t": "estás vivo?!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "estou",
+  "t": "Estou.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "e sei descascar batatas",
+  "t": "E sei descascar batatas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "o herói salvou me em vez de me castigar",
+  "t": "o herói salvou-me, em vez de me castigar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "então a minha vingança",
+  "t": "Então a minha vingança…",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "era por nada",
+  "t": "era por nada.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "fica connosco",
+  "t": "Fica connosco.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "a muralha ainda precisa de braços",
+  "t": "A muralha ainda precisa de braços.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é a última batalha",
+  "t": "É a última batalha!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o conde corvo está furioso",
+  "t": "O Conde Corvo está furioso.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mas quem manda nele é a tristeza",
+  "t": "Mas quem manda nele é a tristeza.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "agora somos ainda mais",
+  "t": "Agora somos ainda mais!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "quando uma aldeia inteira confia em alguém nasce um poder novo",
+  "t": "Quando uma aldeia inteira confia em alguém, nasce um poder novo.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "conde quem te deu aquele espelho ?",
+  "t": "Conde, quem te deu aquele espelho?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "uma rainha sem cara",
+  "t": "Uma rainha sem cara.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "disse que me devolvia o meu irmão se eu lhe desse as cores do mundo",
+  "t": "Disse que me devolvia o meu irmão, se eu lhe desse as cores do mundo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "no ninho vazio o espelho preto acendeu se",
+  "t": "No ninho vazio, o espelho preto acendeu-se.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e alguém do outro lado sorriu",
+  "t": "E alguém, do outro lado, sorriu.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e um",
+  "t": "Capítulo vinte e um.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e dois",
+  "t": "Capítulo vinte e dois.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e três",
+  "t": "Capítulo vinte e três.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e quatro",
+  "t": "Capítulo vinte e quatro.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e cinco",
+  "t": "Capítulo vinte e cinco.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e seis",
+  "t": "Capítulo vinte e seis.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e sete",
+  "t": "Capítulo vinte e sete.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e oito",
+  "t": "Capítulo vinte e oito.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e nove",
+  "t": "Capítulo vinte e nove.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta",
+  "t": "Capítulo trinta.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e um feito",
+  "t": "Capítulo vinte e um feito!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e dois feito",
+  "t": "Capítulo vinte e dois feito!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e três feito",
+  "t": "Capítulo vinte e três feito!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e quatro feito",
+  "t": "Capítulo vinte e quatro feito!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e cinco feito",
+  "t": "Capítulo vinte e cinco feito!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e seis feito",
+  "t": "Capítulo vinte e seis feito!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e sete feito",
+  "t": "Capítulo vinte e sete feito!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e oito feito",
+  "t": "Capítulo vinte e oito feito!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo vinte e nove feito",
+  "t": "Capítulo vinte e nove feito!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta feito",
+  "t": "Capítulo trinta feito!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "chuva de penas",
+  "t": "Chuva de Penas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "penas mágicas saem à tua volta e vão atrás dos inimigos",
+  "t": "Penas mágicas saem à tua volta e vão atrás dos inimigos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "força da aldeia",
+  "t": "Força da Aldeia.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a aldeia inteira luta contigo recuperas vida e os inimigos voam para longe",
+  "t": "A aldeia inteira luta contigo: recuperas vida, e os inimigos voam para longe.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "foi por pouco",
+  "t": "Foi por pouco!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "eles já estão cansados",
+  "t": "Eles já estão cansados.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não faz mal",
+  "t": "Não faz mal!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "abre o mapa quando quiseres tentar outra vez",
+  "t": "Abre o mapa quando quiseres tentar outra vez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quando quiseres continuar abre o mapa",
+  "t": "Quando quiseres continuar, abre o mapa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "volta à aldeia e conta o que aconteceu",
+  "t": "Volta à aldeia e conta o que aconteceu.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fim do livro i i",
+  "t": "Fim do Livro i, i!",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a história continua vem aí a rainha do espelho",
+  "t": "A história continua: vem aí a Rainha do Espelho!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "próximo capítulo",
+  "t": "Próximo capítulo",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voar",
+  "t": "Voar!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "defender",
+  "t": "Defender!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capitão das penas ficou de pé",
+  "t": "Capitão das Penas ficou de pé.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mas já está cansado",
+  "t": "Mas já está cansado!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a cópia ficou de pé",
+  "t": "A Cópia ficou de pé.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "conde corvo ficou de pé",
+  "t": "Conde Corvo ficou de pé.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "o meu irmão descasca eu lavo",
+  "t": "O meu irmão descasca, eu lavo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "é justo",
+  "t": "É justo.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
  },
  {
   "voz": "n",
@@ -9913,6 +12280,87 @@
   "en": 0,
   "k": "a heroína treinou cresceu e voltou para lutar",
   "t": "A heroína treinou, cresceu e voltou para lutar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a heroína fez as contas a aldeia trabalhou e ela ficou de pé outra vez",
+  "t": "a heroína fez as contas, a aldeia trabalhou, e ela ficou de pé outra vez.",
+  "como": "salta 5",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a voar a heroína encontrou as três poções que a inês deixou cair",
+  "t": "A voar, a heroína encontrou as três poções que a Inês deixou cair.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e ensinou a heroína a chuva de penas",
+  "t": "E ensinou a heroína a Chuva de Penas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o conde mandou uma cópia da heroína",
+  "t": "O Conde mandou uma cópia da heroína.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "do outro lado da praça estava alguém igualzinho a heroína",
+  "t": "Do outro lado da praça estava alguém igualzinho a heroína.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a heroína ganhou uma corrida no céu e as portas do ninho abriram se",
+  "t": "a heroína ganhou uma corrida no céu, e as portas do ninho abriram-se.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a heroína entrou no ninho gigante no meio das nuvens e venceu os guardas do conde",
+  "t": "a heroína entrou no ninho gigante, no meio das nuvens, e venceu os guardas do Conde.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "e não volto sozinha",
+  "t": "E não volto sozinha!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "a heroína salvou me em vez de me castigar",
+  "t": "a heroína salvou-me, em vez de me castigar.",
   "como": "falta",
   "onde": "voo",
   "n": 1
