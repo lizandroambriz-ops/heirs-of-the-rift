@@ -522,3 +522,5 @@ pronto, o III e o IV estão só planeados (em baixo).
 
 **Falta:** experimentar num tablet verdadeiro e afinar a força; a estrada do herói até ao 30; os capítulos 31 a 40.
 - **Ficheiros:** o `site` tem agora 512, que é o máximo do link. Antes de juntar mais, aumentar o tamanho de cada ficheiro de voz em `voz3/grava3.py` e `voz3/grava_en.py`.
+
+**Feito:** todos os testes passaram (também os 118 jogos antigos e a aplicação 1.5); o jogo no link e a aplicação têm os mesmos ficheiros.
