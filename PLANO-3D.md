@@ -504,3 +504,21 @@ pronto, o III e o IV estão só planeados (em baixo).
 **Falta:** experimentar num tablet verdadeiro e afinar a força das magias com quem joga; a estrada do herói até ao 30; os capítulos 31 a 40.
 
 **Feito:** todos os testes passaram (também os 118 jogos antigos e a aplicação 1.4); o jogo no link e a aplicação têm os mesmos ficheiros.
+
+## Etapa S: sessenta poderes, o anel, armas novas e doze fendas perdidas
+
+**O que mudou**
+- **Vinte e oito poderes novos** (`site/tres/arsenal3.js`): com o dragão, são 61. As magias das ilhas batem com mais força (`FORTE` em `magias3.js`).
+- **O Anel do Imbondeiro** é um poder que abre uma barra própria, como a do dragão: martelão, arco, armadura, espadas e canhão (`FAZ_ANEL`). Dura uns 15 segundos (`ANEL.ate`).
+- **Catorze armas novas**, desenhadas por nós (`NOVAS_A`): regras, desenho para os botões, modelo para a mão, bala e efeito especial. O Lança-Cipós puxa o inimigo e acaba num pontapé.
+- **Doze fendas perdidas** a voar (`FENDAS_P` e `ILHAS_F` em `ilhas3.js`), cada uma com desafio, nível (`NIVEL_F` em `voo3.js`), um poder e uma arma. O Laboratório do Doutor Frasquinho dá as poções de veneno e dos gigantes.
+- **Prémio na segunda vitória** (`vez: 2`): as ilhas antigas dão outro poder a quem as vence outra vez. `MAGIAS3.PREM` diz o que há em cada uma.
+- A magia do reino chama-se agora `lancas3`: tinha o mesmo nome do tridente da loja, e um tapava o outro. Os jogos guardados passam sozinhos.
+- O céu ficou maior (`LIMITE` 322).
+
+**Cuidado:** não se copiam armas nem heróis de filmes ou livros. As ideias de quem joga entram com desenho, nome e poder inventados por nós.
+
+**Testes novos:** `teste/arsenal.cjs` (bate com todas as armas e constrói tudo com o anel). O `grutas.cjs` voa pelas doze fendas.
+
+**Falta:** experimentar num tablet verdadeiro e afinar a força; a estrada do herói até ao 30; os capítulos 31 a 40.
+- **Ficheiros:** o `site` tem agora 512, que é o máximo do link. Antes de juntar mais, aumentar o tamanho de cada ficheiro de voz em `voz3/grava3.py` e `voz3/grava_en.py`.

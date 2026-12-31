@@ -30,6 +30,7 @@ import './cinema3.js';
 import './cenas3.js';
 import './saga3.js';
 import './magias3.js';
+import './arsenal3.js';
 import './ritmo3.js';
 import './medida3.js';
 import { passaAcao } from './acao3.js';

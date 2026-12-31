@@ -1,6 +1,6 @@
 /* O que muda nas partes do 2D quando vêm para o 3D. Cada remendo tem de encontrar o seu sítio: se o 2D mudar, o montar.cjs avisa. */
 exports.js = {
-  '8d-niveis.js': [['return q ? `Ganha-se no nível', 'return PODERES[p] && PODERES[p].ilha ? `Ganha-se a voar, no desafio desta ilha: ${MAGIAS3.onde(PODERES[p].ilha)}.` : PODERES[p] && PODERES[p].cap ? `Ganha-se na história, no capítulo ${PODERES[p].cap}.` : q ? `Ganha-se no nível'], ['J.equip.filter(Boolean).length > 2', 'J.equip.filter(Boolean).length > 4']],
+  '8d-niveis.js': [['return q ? `Ganha-se no nível', 'return PODERES[p] && PODERES[p].ilha ? MAGIAS3.ondeT(p) : PODERES[p] && PODERES[p].cap ? `Ganha-se na história, no capítulo ${PODERES[p].cap}.` : q ? `Ganha-se no nível'], ['J.equip.filter(Boolean).length > 2', 'J.equip.filter(Boolean).length > 4']],
   '7-historia.js': [['escolher a tua arma e três poderes.', 'escolher a tua arma e cinco poderes.'], ['Só podes levar uma arma e três poderes.', 'Só podes levar uma arma e cinco poderes.']],
   /* errar numa pergunta não magoa: ver site/tres/pergunta3.js */
   /* os capítulos depois do 20 e os dois poderes novos: ver saga3.js */
@@ -59,7 +59,7 @@ exports.js = {
     ['${ARMAS[a].texto}${textoElem(elemArma())}`; }', "${ARMAS[a].texto}${textoElem(elemArma())}${a === 'espada' && window.ESPADA3 ? ESPADA3.fichas() : ''}`; }"],
     ["for (const b of c.querySelectorAll('[data-a]')) { const a = b.dataset.a, ok", "if (window.ESPADA3) ESPADA3.ligaFichas(c, x => { txt = x; mau = false; faz(); }); for (const b of c.querySelectorAll('[data-a]')) { const a = b.dataset.a, ok"],
     /* o nome da espada vai no jogo guardado: ao abrir na outra língua, passa para essa língua (é pelo nome que se sabe de que fenda ela é) */
-    ["const carrega = s => { const n = novoLuis(); s = JSON.parse(JSON.stringify(s));", "const ESPADAS9 = /*SD*/[['Espada', 'Sword'], ['Espada do Pai', \"Dad's Sword\"], ['Espada de Ferro', 'Iron Sword'], ['Espada de Gelo', 'Ice Sword'], ['Espada de Fogo', 'Fire Sword'], ['Espada do Rei', \"King's Sword\"], ['Espada das Marés', 'Sword of the Tides'], ['Espada do Trovão', 'Thunder Sword']]; const carrega = s => { const n = novoLuis(); s = JSON.parse(JSON.stringify(s)); if (s.espada) { const q9 = ESPADAS9.find(x => x.includes(s.espada.nome)); if (q9) s.espada.nome = q9[window.LINGUA9 === 'en' ? 1 : 0]; }"],
+    ["const carrega = s => { const n = novoLuis(); s = JSON.parse(JSON.stringify(s));", "const ESPADAS9 = /*SD*/[['Espada', 'Sword'], ['Espada do Pai', \"Dad's Sword\"], ['Espada de Ferro', 'Iron Sword'], ['Espada de Gelo', 'Ice Sword'], ['Espada de Fogo', 'Fire Sword'], ['Espada do Rei', \"King's Sword\"], ['Espada das Marés', 'Sword of the Tides'], ['Espada do Trovão', 'Thunder Sword']]; let carrega = s => { const n = novoLuis(); s = JSON.parse(JSON.stringify(s)); if (s.espada) { const q9 = ESPADAS9.find(x => x.includes(s.espada.nome)); if (q9) s.espada.nome = q9[window.LINGUA9 === 'en' ? 1 : 0]; }"],
     ["'Anda com WASD ou com as setas.'}</li>", "'Anda com WASD ou com as setas.'}</li><li>${dedo ? 'Arrasta o dedo no lado direito para olhares à volta.' : 'Arrasta com o botão direito do rato, ou usa Z e X, para olhares à volta.'}</li>"],
     ["pincel = tela.getContext('2d', { alpha: false });", "pincel = tela.getContext('2d');"],
     ['const cenasAgora = () =>', 'let cenasAgora = () =>'],

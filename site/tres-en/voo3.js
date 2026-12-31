@@ -26,7 +26,7 @@ import { ligaCeu, passoCeu, textoCeu, setasCeu, desenhaCeu, corEscolhida, tranca
 
 const el = id => document.getElementById(id), GM = FORMAS.gema(), LZ = { luz: 1, fino: 1 };
 export const VOO = { fase: '', p: null, l: [], tiros: [], argolas: [], moedas: [], pops: [], n: 1, som: null };
-const LIMITE = 290, TETO = 74;
+const LIMITE = 322, TETO = 74;
 /* ---------- As estrelas escondidas no universo: [x, y, z] ---------- */
 export const ESTRELAS = [[0, 9.5, -4.8], [-96, 29, -56], [-60, 27, -158], [98, 24, -96], [176, 34, -22], [24, 56, -212], [106, 18.5, 84], [-98, 49, 142], [12, 63, 232], [-156, 43, 24], [34, 9, 148], [-84, 14.5, 62], [-46, 1.6, 14], [52, 14.5, 34], [-30, 40, -100]];
 /* m = missões feitas; s = estrelas; e = entradas já atravessadas; g = segredos descobertos; r = o rasto que o dragão deixa */
@@ -240,10 +240,12 @@ const curada9 = (i, s = 'healed') => s;
 /* a história já deixa entrar nesta fenda, ou ainda falta alguma coisa na aldeia? (as mesmas regras do portal: REACOES.portal) */
 function historiaDeixa(i) { if (i < J.fechadas) return true; if (!J.feitos.treino || !M.portais[i]) return false; const q = i === 1 && J.feitos.porCapitulos && J.torneio < 3 ? 0 : faltaCap(i); return !(q || faltaPara(i).length || (i === 1 && J.raides < 1) || (i === 2 && (!J.feitos.noite || !J.feitos.rapto))); }
 const LUZ_E = { raizes: '#b0ffc8', gelo: '#dff4ff', fogo: '#ffb04a', final: '#ff8ac0', torre: '#ffe8a8', mar: '#a8f0ff', tempestade: '#dfe6ff', coracao: '#ffc0d8' };
+const NIVEL_F = { fImbondeiro: 50, fCogumelo: 55, fAreia: 60, fTambor: 65, fCipo: 70, fNavio: 75, fColmeia: 80, fPipoca: 85, fRobo: 95, fMetal: 105, fDoutor: 115, fLua: 150 };
+const FENDA_T = 'A lost rift! Fly into the light.';
 const NINHO_T = 'A dragon nest! Go in from above, carefully.';
-const ENTRA_T = { raizes: 'Go in through the hollow in the tree!', gelo: 'Go in through the ice cave!', fogo: 'Go in through the hole in the volcano!', final: 'Go in through the gate!', torre: 'Go in through the tower door!', mar: 'Dive into the whirlpool!', tempestade: 'Go in through the eye of the storm!', coracao: 'Go in through the crack in the heart!', coliseu: 'The Coliseum has a way in from above! Dive into the light.', ninho: 'The Count\'s Nest! Go in from above.', reino: 'The Sea Kingdom! Dive into the light of the castle.', ninhoF: NINHO_T, ninhoG: NINHO_T, ninhoT: NINHO_T, ninhoA: NINHO_T };
+const ENTRA_T = { raizes: 'Go in through the hollow in the tree!', gelo: 'Go in through the ice cave!', fogo: 'Go in through the hole in the volcano!', final: 'Go in through the gate!', torre: 'Go in through the tower door!', mar: 'Dive into the whirlpool!', tempestade: 'Go in through the eye of the storm!', coracao: 'Go in through the crack in the heart!', coliseu: 'The Coliseum has a way in from above! Dive into the light.', ninho: 'The Count\'s Nest! Go in from above.', reino: 'The Sea Kingdom! Dive into the light of the castle.', ninhoF: NINHO_T, ninhoG: NINHO_T, ninhoT: NINHO_T, ninhoA: NINHO_T, ...Object.fromEntries(Object.keys(NIVEL_F).map(k => [k, FENDA_T])) };
 /* o nível do monstro escondido: sobe de cada vez que se vence */
-const nivelD = (id, i) => Math.min(300, ({ ninho: 130, reino: 140, ninhoF: 90, ninhoG: 100, ninhoT: 120, ninhoA: 110 }[id] || (id === 'coliseu' ? 100 : [30, 40, 50, 60, 70, 80, 90, 100][i])) + 10 * (minhas().d[id] || 0));
+const nivelD = (id, i) => Math.min(300, ({ ninho: 130, reino: 140, ninhoF: 90, ninhoG: 100, ninhoT: 120, ninhoA: 110, ...NIVEL_F }[id] || (id === 'coliseu' ? 100 : [30, 40, 50, 60, 70, 80, 90, 100][i])) + 10 * (minhas().d[id] || 0));
 const BURACO = 'There is a secret hole near here. Look closely!';
 function passoEntradas(P, dt) {
   if (VOO.fase || VOO.t < VOO.foiX || VOO.l.length || VOO.missao || VOO.prova) return; const y = P.y + 0.9, cp = Math.cos(P.pit), vx = Math.sin(P.yaw) * cp, vy = Math.sin(P.pit), vz = Math.cos(P.yaw) * cp;
@@ -253,7 +255,7 @@ function passoEntradas(P, dt) {
     if (d > 26) continue; const vai = (dx * vx + dy * vy + dz * vz) / d, pode = tipo !== 'fenda' || est(i) !== 'fechada';
     /* quem vai direito ao buraco é levado para o meio dele */ if (pode && vai > 0.8 && d > E.r) { const k = chega(dt, 1.1) * (1 - d / 26); const f = d * 0.8; P.x += (E.x - vx * f - P.x) * k; P.z += (E.z - vz * f - P.z) * k; P.y += (E.y - 0.9 - vy * f - P.y) * k; }
     /* os buracos virados para cima (ou para baixo) puxam quem lhes passa por cima, se ainda há alguma coisa por fazer lá dentro */
-    const falta = tipo === 'arena' ? !minhas().d[id] : tipo === 'segredo' ? !minhas().x.includes(id) : est(i) === 'aberta', chupa = E.n[1] && falta && Math.hypot(dx, dz) < E.r * 0.85 && -dy * E.n[1] > 0 && -dy * E.n[1] < 12; if (!chupa && (d > E.r || (d > E.r * 0.6 && vai < 0.3))) continue; VOO.foiX = VOO.t + 6;
+    const falta = tipo === 'arena' ? (window.MAGIAS3 ? MAGIAS3.falta(id) : !minhas().d[id]) : tipo === 'segredo' ? !minhas().x.includes(id) : est(i) === 'aberta', chupa = E.n[1] && falta && Math.hypot(dx, dz) < E.r * 0.85 && -dy * E.n[1] > 0 && -dy * E.n[1] < 12; if (!chupa && (d > E.r || (d > E.r * 0.6 && vai < 0.3))) continue; VOO.foiX = VOO.t + 6;
     if (tipo === 'fenda' && (est(i) === 'fechada' || (i === J.fechadas && !J.feitos.treino))) { dicaVoo(`${FENDAS[i].nome}: still ${'locked'}.`, 3); Som.toca('nao'); P.yaw += Math.PI * 0.9; P.pit = 0.2; return; }
     if (id === 'ninho' && !(window.SAGA3 && SAGA3.ninhoAberto())) { dicaVoo('The nest is still closed. It opens in chapter 28.', 4); Som.toca('nao'); P.yaw += Math.PI * 0.9; P.pit = 0.2; return; }
     if (tipo === 'fenda' && trancada(E)) { dicaVoo(T9.chaves, 4); Som.toca('nao'); P.yaw += Math.PI * 0.9; P.pit = 0.2; return; }

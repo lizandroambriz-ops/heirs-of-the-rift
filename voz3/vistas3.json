@@ -1455,7 +1455,7 @@
   "t": "Está na mochila.",
   "como": "inteira",
   "onde": "voo",
-  "n": 16
+  "n": 44
  },
  {
   "voz": "n",
@@ -7490,6 +7490,24 @@
  {
   "voz": "n",
   "en": 0,
+  "k": "entraste numa fenda perdida",
+  "t": "Entraste numa fenda perdida!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "lá no fundo há um monstro e um prémio",
+  "t": "Lá no fundo há um monstro e um prémio.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
   "k": "o coliseu do céu",
   "t": "O Coliseu do céu!",
   "como": "montada",
@@ -8809,6 +8827,24 @@
   "como": "montada",
   "onde": "voo",
   "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma fenda perdida",
+  "t": "Uma fenda perdida!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 12
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voa para dentro da luz",
+  "t": "Voa para dentro da luz.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 12
  },
  {
   "voz": "n",
@@ -11522,18 +11558,18 @@
  {
   "voz": "n",
   "en": 0,
-  "k": "voa até ao reino do mar",
-  "t": "Voa até ao Reino do Mar!",
-  "como": "salta 1",
+  "k": "voa e procura as fendas perdidas",
+  "t": "Voa e procura as fendas perdidas!",
+  "como": "falta",
   "onde": "voo",
   "n": 1
  },
  {
   "voz": "n",
   "en": 0,
-  "k": "cada ilha guarda uma magia para ti",
-  "t": "Cada ilha guarda uma magia para ti.",
-  "como": "salta 2",
+  "k": "cada uma guarda uma magia e uma arma",
+  "t": "Cada uma guarda uma magia e uma arma.",
+  "como": "salta 1",
   "onde": "voo",
   "n": 1
  },
@@ -11918,27 +11954,27 @@
  {
   "voz": "n",
   "en": 0,
-  "k": "tridente do mar",
-  "t": "Tridente do Mar.",
-  "como": "inteira",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "três lanças de água atravessam os inimigos",
-  "t": "Três lanças de água atravessam os inimigos.",
-  "como": "salta 2",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "magia nova tridente do mar",
-  "t": "Magia nova: Tridente do Mar!",
+  "k": "lanças do mar",
+  "t": "Lanças do Mar.",
   "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco lanças de água atravessam os inimigos todos",
+  "t": "Cinco lanças de água atravessam os inimigos todos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova lanças do mar",
+  "t": "Magia nova: Lanças do Mar!",
+  "como": "falta",
   "onde": "voo",
   "n": 1
  },
@@ -12082,6 +12118,1482 @@
   "en": 0,
   "k": "ganha se a voar no desafio desta ilha ninho do arco íris",
   "t": "Ganha-se a voar, no desafio desta ilha: Ninho do Arco-Íris.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "floresta de bambu",
+  "t": "Floresta de Bambu.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "bambus gigantes rebentam do chão duas vezes seguidas",
+  "t": "Bambus gigantes rebentam do chão, duas vezes seguidas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova floresta de bambu",
+  "t": "Magia nova: Floresta de Bambu!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha ilha das raízes",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Ilha das Raízes.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "chuva de gelo",
+  "t": "Chuva de Gelo.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "caem pontas de gelo do céu e os inimigos ficam gelados",
+  "t": "Caem pontas de gelo do céu e os inimigos ficam gelados.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova chuva de gelo",
+  "t": "Magia nova: Chuva de Gelo!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha ilha do gelo",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Ilha do Gelo.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "rio de lava",
+  "t": "Rio de Lava.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um rio de lava corre à tua frente e queima quem lá está",
+  "t": "Um rio de lava corre à tua frente e queima quem lá está.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova rio de lava",
+  "t": "Magia nova: Rio de Lava!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha ilha do fogo",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Ilha do Fogo.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "punho de pedra",
+  "t": "Punho de Pedra.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um punho gigante cai em cima dos inimigos",
+  "t": "Um punho gigante cai em cima dos inimigos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova punho de pedra",
+  "t": "Magia nova: Punho de Pedra!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha castelo do barão",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Castelo do Barão.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sino gigante",
+  "t": "Sino Gigante.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o sino toca três vezes e todos ficam tontos",
+  "t": "O sino toca três vezes e todos ficam tontos.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova sino gigante",
+  "t": "Magia nova: Sino Gigante!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha torre dos dragões",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Torre dos Dragões.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "salto da baleia",
+  "t": "Salto da Baleia.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma baleia salta do nada e cai em cima deles",
+  "t": "Uma baleia salta do nada e cai em cima deles.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova salto da baleia",
+  "t": "Magia nova: Salto da Baleia!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha atol das ondas",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Atol das Ondas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tornado",
+  "t": "Tornado.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um tornado anda atrás dos inimigos e apanha os todos",
+  "t": "Um tornado anda atrás dos inimigos e apanha-os todos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova tornado",
+  "t": "Magia nova: Tornado!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha rocha do trovão",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Rocha do Trovão.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "abraço de luz",
+  "t": "Abraço de Luz.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "recuperas muita vida e a luz empurra os inimigos",
+  "t": "Recuperas muita vida e a luz empurra os inimigos.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova abraço de luz",
+  "t": "Magia nova: Abraço de Luz!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha coração das fendas",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Coração das Fendas.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "palancas negras",
+  "t": "Palancas Negras.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três palancas negras correm e levam tudo à frente",
+  "t": "Três palancas negras correm e levam tudo à frente.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova palancas negras",
+  "t": "Magia nova: Palancas Negras!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha coliseu",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Coliseu.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dança das sombras",
+  "t": "Dança das Sombras.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "bates em todos tão depressa que ninguém te vê",
+  "t": "Bates em todos tão depressa que ninguém te vê.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova dança das sombras",
+  "t": "Magia nova: Dança das Sombras!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha ninho do conde",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Ninho do Conde.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "polvo gigante",
+  "t": "Polvo Gigante.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito braços saem do chão e batem em toda a gente",
+  "t": "Oito braços saem do chão e batem em toda a gente.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova polvo gigante",
+  "t": "Magia nova: Polvo Gigante!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha reino do mar",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Reino do Mar.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fénix",
+  "t": "Fénix.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma ave de fogo vai e volta e no fim cura te",
+  "t": "Uma ave de fogo vai e volta, e no fim cura-te.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova fénix",
+  "t": "Magia nova: Fénix!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha ninho do fogo",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Ninho do Fogo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "bola de neve",
+  "t": "Bola de Neve.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma bola de neve que cresce cresce e atropela tudo",
+  "t": "Uma bola de neve que cresce, cresce e atropela tudo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova bola de neve",
+  "t": "Magia nova: Bola de Neve!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha ninho do gelo",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Ninho do Gelo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "chuva de estrelas",
+  "t": "Chuva de Estrelas.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "caem muitas estrelas do céu umas atrás das outras",
+  "t": "Caem muitas estrelas do céu, umas atrás das outras.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova chuva de estrelas",
+  "t": "Magia nova: Chuva de Estrelas!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha ninho das estrelas",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Ninho das Estrelas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "borboletas mágicas",
+  "t": "Borboletas Mágicas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte borboletas voam atrás dos inimigos e cada uma dá te vida",
+  "t": "Vinte borboletas voam atrás dos inimigos, e cada uma dá-te vida.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova borboletas mágicas",
+  "t": "Magia nova: Borboletas Mágicas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha ninho do arco íris",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Ninho do Arco-Íris.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tempestade de areia",
+  "t": "Tempestade de Areia.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a areia gira à tua volta e os inimigos ficam lentos",
+  "t": "A areia gira à tua volta e os inimigos ficam lentos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova tempestade de areia",
+  "t": "Magia nova: Tempestade de Areia!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha fenda da areia",
+  "t": "Ganha-se a voar, no desafio desta ilha: Fenda da Areia.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cogumelos bum",
+  "t": "Cogumelos Bum.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nascem cogumelos ao pé dos inimigos e depois rebentam",
+  "t": "Nascem cogumelos ao pé dos inimigos, e depois rebentam.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova cogumelos bum",
+  "t": "Magia nova: Cogumelos Bum!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha fenda dos cogumelos",
+  "t": "Ganha-se a voar, no desafio desta ilha: Fenda dos Cogumelos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "enxame de abelhas",
+  "t": "Enxame de Abelhas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as abelhas picam os inimigos durante cinco segundos",
+  "t": "As abelhas picam os inimigos durante cinco segundos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova enxame de abelhas",
+  "t": "Magia nova: Enxame de Abelhas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha fenda da colmeia",
+  "t": "Ganha-se a voar, no desafio desta ilha: Fenda da Colmeia.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "batida do ngoma",
+  "t": "Batida do Ngoma.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o tambor bate cinco vezes e o chão treme com ele",
+  "t": "O tambor bate cinco vezes, e o chão treme com ele.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova batida do ngoma",
+  "t": "Magia nova: Batida do Ngoma!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha fenda dos tambores",
+  "t": "Ganha-se a voar, no desafio desta ilha: Fenda dos Tambores.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "íman gigante",
+  "t": "Íman Gigante.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "puxa todos os inimigos para ti e depois dá lhes um choque",
+  "t": "Puxa todos os inimigos para ti, e depois dá-lhes um choque.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova íman gigante",
+  "t": "Magia nova: Íman Gigante!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha fenda do metal",
+  "t": "Ganha-se a voar, no desafio desta ilha: Fenda do Metal.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "rede de cipós",
+  "t": "Rede de Cipós.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma rede de cipós cai no chão e ninguém se consegue mexer",
+  "t": "Uma rede de cipós cai no chão e ninguém se consegue mexer.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova rede de cipós",
+  "t": "Magia nova: Rede de Cipós!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha fenda dos cipós",
+  "t": "Ganha-se a voar, no desafio desta ilha: Fenda dos Cipós.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "robô amigo",
+  "t": "Robô Amigo.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um robô luta ao teu lado e dispara sem parar",
+  "t": "Um robô luta ao teu lado e dispara sem parar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova robô amigo",
+  "t": "Magia nova: Robô Amigo!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha fenda dos robôs",
+  "t": "Ganha-se a voar, no desafio desta ilha: Fenda dos Robôs.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "navio pirata",
+  "t": "Navio Pirata.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um navio aparece no ar e dispara os canhões todos",
+  "t": "Um navio aparece no ar e dispara os canhões todos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova navio pirata",
+  "t": "Magia nova: Navio Pirata!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha fenda do navio pirata",
+  "t": "Ganha-se a voar, no desafio desta ilha: Fenda do Navio Pirata.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "poção de veneno",
+  "t": "Poção de Veneno.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "atiras a poção e quem pisa a poça verde perde vida",
+  "t": "Atiras a poção, e quem pisa a poça verde perde vida.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova poção de veneno",
+  "t": "Magia nova: Poção de Veneno!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha laboratório do doutor frasquinho",
+  "t": "Ganha-se a voar, no desafio desta ilha: Laboratório do Doutor Frasquinho.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "poção dos gigantes",
+  "t": "Poção dos Gigantes.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "bebes a poção ficas gigante e cada passo faz tremer o chão",
+  "t": "Bebes a poção, ficas gigante e cada passo faz tremer o chão.",
+  "como": "salta 4",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova poção dos gigantes",
+  "t": "Magia nova: Poção dos Gigantes!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar na segunda vitória nesta ilha laboratório do doutor frasquinho",
+  "t": "Ganha-se a voar, na segunda vitória nesta ilha: Laboratório do Doutor Frasquinho.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pipocas malucas",
+  "t": "Pipocas Malucas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pipocas gigantes saltam por todo o lado e rebentam",
+  "t": "Pipocas gigantes saltam por todo o lado e rebentam.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova pipocas malucas",
+  "t": "Magia nova: Pipocas Malucas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha fenda das pipocas",
+  "t": "Ganha-se a voar, no desafio desta ilha: Fenda das Pipocas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "queda da lua",
+  "t": "Queda da Lua.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a lua cai do céu",
+  "t": "A Lua cai do céu!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é a magia mais forte de todas",
+  "t": "É a magia mais forte de todas.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova queda da lua",
+  "t": "Magia nova: Queda da Lua!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha fenda da lua",
+  "t": "Ganha-se a voar, no desafio desta ilha: Fenda da Lua.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "anel do imbondeiro",
+  "t": "Anel do Imbondeiro.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o anel abre uma barra só dele constrói martelos arcos armaduras espadas e canhões",
+  "t": "O anel abre uma barra só dele: constrói martelos, arcos, armaduras, espadas e canhões!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "magia nova anel do imbondeiro",
+  "t": "Magia nova: Anel do Imbondeiro!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ganha se a voar no desafio desta ilha fenda do imbondeiro",
+  "t": "Ganha-se a voar, no desafio desta ilha: Fenda do Imbondeiro.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma arco das três flechas",
+  "t": "E uma arma: Arco das Três Flechas!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma leque do vento",
+  "t": "E uma arma: Leque do Vento!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma martelo do arco íris",
+  "t": "E uma arma: Martelo do Arco-Íris!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma argola do sol",
+  "t": "E uma arma: Argola do Sol!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma martelo do terramoto",
+  "t": "E uma arma: Martelo do Terramoto!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma martelo de mel",
+  "t": "E uma arma: Martelo de Mel!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma ngoma o tambor mágico",
+  "t": "E uma arma: Ngoma, o Tambor Mágico!",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma martelo meteorito",
+  "t": "E uma arma: Martelo Meteorito!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma lança cipós",
+  "t": "E uma arma: Lança-Cipós!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma luvas foguetão",
+  "t": "E uma arma: Luvas-Foguetão!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma espadas gémeas",
+  "t": "E uma arma: Espadas Gémeas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma canhão de pipocas",
+  "t": "E uma arma: Canhão de Pipocas!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma foice da lua",
+  "t": "E uma arma: Foice da Lua!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e uma arma machadinha da rainha njinga",
+  "t": "E uma arma: Machadinha da Rainha Njinga!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o anel brilha",
+  "t": "O anel brilha!",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "carrega nos botões para construíres o que quiseres",
+  "t": "Carrega nos botões para construíres o que quiseres.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "martelo do arco íris",
+  "t": "Martelo do Arco-Íris.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada pancada faz um arco íris que bate em todos e te dá vida",
+  "t": "Cada pancada faz um arco-íris que bate em todos e te dá vida.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "martelo meteorito",
+  "t": "Martelo Meteorito.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma pedra que caiu do céu",
+  "t": "Uma pedra que caiu do céu.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada pancada rebenta em fogo",
+  "t": "Cada pancada rebenta em fogo.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "martelo do terramoto",
+  "t": "Martelo do Terramoto.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o chão treme e todos os inimigos ali à volta caem",
+  "t": "O chão treme e todos os inimigos ali à volta caem.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "martelo de mel",
+  "t": "Martelo de Mel.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é um favo de mel",
+  "t": "É um favo de mel.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem leva com ele fica colado ao chão",
+  "t": "Quem leva com ele fica colado ao chão.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "lança cipós",
+  "t": "Lança-Cipós.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agarra um inimigo puxa o para ti e dás lhe um pontapé com os dois pés",
+  "t": "Agarra um inimigo, puxa-o para ti e dás-lhe um pontapé com os dois pés!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "arco das três flechas",
+  "t": "Arco das Três Flechas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "atira três flechas de cada vez e atravessam tudo",
+  "t": "Atira três flechas de cada vez, e atravessam tudo.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "argola do sol",
+  "t": "Argola do Sol.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma argola de fogo que vai volta e passa por todos",
+  "t": "Uma argola de fogo que vai, volta e passa por todos.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ngoma o tambor mágico",
+  "t": "Ngoma, o Tambor Mágico.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada batida faz uma onda de som à tua volta",
+  "t": "Cada batida faz uma onda de som à tua volta.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é arma com ginga",
+  "t": "É arma com ginga!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "luvas foguetão",
+  "t": "Luvas-Foguetão.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "murros rapidíssimos",
+  "t": "Murros rapidíssimos!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o terceiro manda o inimigo pelo ar",
+  "t": "O terceiro manda o inimigo pelo ar.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espadas gémeas",
+  "t": "Espadas Gémeas.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas espadas de capitão",
+  "t": "Duas espadas de capitão.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "bate a dobrar e muito depressa",
+  "t": "Bate a dobrar, e muito depressa.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "leque do vento",
+  "t": "Leque do Vento.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "abanas o leque e saem três rajadas de vento",
+  "t": "Abanas o leque e saem três rajadas de vento.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "canhão de pipocas",
+  "t": "Canhão de Pipocas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dezasseis pipocas quentes seguidas",
+  "t": "Dezasseis pipocas quentes seguidas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "depois recarrega sozinho",
+  "t": "Depois recarrega sozinho.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "foice da lua",
+  "t": "Foice da Lua.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma lua afiada que chega longe e te dá um bocadinho de vida",
+  "t": "Uma lua afiada que chega longe e te dá um bocadinho de vida.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "machadinha da rainha njinga",
+  "t": "Machadinha da Rainha Njinga.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a rainha njinga lutava com um machado assim",
+  "t": "A Rainha Njinga lutava com um machado assim.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o terceiro golpe é fortíssimo",
+  "t": "O terceiro golpe é fortíssimo!",
   "como": "falta",
   "onde": "voo",
   "n": 1
