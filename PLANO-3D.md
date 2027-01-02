@@ -524,3 +524,15 @@ pronto, o III e o IV estão só planeados (em baixo).
 - **Ficheiros:** o `site` tem agora 512, que é o máximo do link. Antes de juntar mais, aumentar o tamanho de cada ficheiro de voz em `voz3/grava3.py` e `voz3/grava_en.py`.
 
 **Feito:** todos os testes passaram (também os 118 jogos antigos e a aplicação 1.5); o jogo no link e a aplicação têm os mesmos ficheiros.
+
+## Etapa 0 (2-1-2027): as imagens certas, falas que dão tempo de ler, e o capítulo 27 em inglês
+
+**O que mudou**
+- **As cenas de palco voltam a mostrar a sua imagem** (`palco9`, em `ritmo3.js`). Nas conversas curtas, cada frase fica com o número que tinha na conversa inteira, e é por esse número que a cena sabe o que mostrar. Onze de 43 cenas nunca mostravam a imagem principal. `volta19` e `chegada` ficam de fora, de propósito.
+- **Um cartão ou um enigma que se abre enquanto alguém fala espera, escondido, até a frase acabar** (`RAD.espera` e a classe `falaprimeiro9`). As frases em espera já não se deitam fora. Um toque em qualquer sítio passa a frase, e esse toque nunca carrega no cartão que aparece. Se o som do aparelho parar a meio, o cartão abre-se na mesma ao fim de algum tempo.
+- **Em inglês, o capítulo 27 rebentava e não se podia acabar.** O passo `corrida` tinha sido traduzido para `race` dentro do código. Chama-se agora `argolasS`. Uma palavra que é código nunca pode ser igual a uma do dicionário.
+
+**Testes novos:** `teste/espera.cjs`. Os robôs que carregam em cartões (`partida20`, `antigos20`) esperam pela fala no relógio do jogo. Correr sempre `node robos/teste/en.js saga.cjs 21 30`: foi o que apanhou o erro do capítulo 27.
+
+**Testado:** a lista toda: a história do princípio ao fim nas duas línguas, os capítulos 21 a 30 (robô médio, robô fraco de 6 anos, e em inglês), voo, grutas, ação, percurso, som, vozes, ecrãs, jogos à sorte, dois aparelhos e os 118 jogos antigos. O `voz20.js` em inglês dá os mesmos 4 avisos de antes, que são do próprio teste.
+**Não testado:** um tablet a sério e crianças.
