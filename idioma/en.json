@@ -7026,4 +7026,6 @@
 "tres/opcoes3.js::Força":"Strength",
 "tres/opcoes3.js::Brisa":"Breeze",
 "tres/opcoes3.js::Vento":"Wind",
-"tres/opcoes3.js::Trovão":"Thunder"}
+"tres/opcoes3.js::Trovão":"Thunder",
+"tres/licoes3.js::O buraco tem ${0} metros de largura e ${1} e meio de altura. Cada metro quadrado leva ${2} tijolos. Quantos são ao todo?":"The hole is ${0} metres wide and ${1} and a half metres high. Each square metre takes ${2} bricks. How many is that in all?",
+"tres/licoes3.js::São ${0} metros quadrados. ${1} × ${2} = ${3}.":"That is ${0} square metres. ${1} × ${2} = ${3}."}
