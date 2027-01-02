@@ -28,12 +28,18 @@ const cab = fs.readFileSync(path.join(AQUI, 'pecas/cabeca.html'), 'utf8').replac
 fs.writeFileSync(path.join(AQUI, 'site/index.html'), cab + '\n<body>\n' + corpo.trim() + '\n' + pe);
 /* os textos da página têm de estar todos no dicionário dela */
 { const D = JSON.parse(pagEn), limpo = corpo.replace(/<svg[\s\S]*?<\/svg>/g, ''); for (const m of limpo.matchAll(/>([^<>]*[A-Za-zÀ-ú]{2}[^<>]*)</g)) if (!D.t[m[1].trim()]) { console.log('SEM INGLÊS na página:', m[1].trim()); faltas++; } for (const m of corpo.matchAll(/(?:aria-label|data-t)="([^"]*[A-Za-zÀ-ú]{2}[^"]*)"/g)) if (!D.a[m[1]] && m[1] !== 'Shift') { console.log('SEM INGLÊS na página (etiqueta):', m[1]); faltas++; } }
-/* as vozes gravadas: as do 2D (voz/) e, em voz3/, as frases que só existem no 3D. Na lista ficam as duas juntas */
+/* as vozes gravadas: as do 2D (voz/) e, em voz3/, as frases que só existem no 3D. Na lista ficam as duas juntas.
+   O link leva no máximo 512 ficheiros: os pequenos (cerca de 300 KB) vão três a três num só. Junta-se pelo número que o ficheiro tem no nome,
+   e não pelo tamanho, para que gravar uma frase nova só mude um ficheiro do link. Nas pastas de onde vêm fica tudo como estava */
 {
   const V2 = path.join(DE, 'voz'), V3 = path.join(AQUI, 'voz3'), PARA = path.join(AQUI, 'site/voz'); if (fs.existsSync(V2 + '/indice.json')) {
-    fs.mkdirSync(PARA, { recursive: true }); const I = JSON.parse(fs.readFileSync(V2 + '/indice.json', 'utf8')), ha3 = fs.existsSync(V3 + '/indice.json') ? JSON.parse(fs.readFileSync(V3 + '/indice.json', 'utf8')).f : [], quer = new Map(); for (const [f] of I.f) quer.set(f, V2 + '/' + f); for (const [f] of ha3) quer.set(f, V3 + '/' + f);
-    for (const f of fs.readdirSync(PARA)) if (f !== 'indice.json' && !quer.has(f)) fs.rmSync(PARA + '/' + f); for (const [f, de] of quer) { const p = PARA + '/' + f; if (!fs.existsSync(p) || fs.statSync(p).size !== fs.statSync(de).size) fs.copyFileSync(de, p); }
-    const nova = JSON.stringify({ v: 1, f: [...I.f, ...ha3] }), ja = PARA + '/indice.json'; if (!fs.existsSync(ja) || fs.readFileSync(ja, 'utf8') !== nova) fs.writeFileSync(ja, nova); console.log(quer.size + ' ficheiros de voz, ' + ha3.length + ' só do 3D');
+    fs.mkdirSync(PARA, { recursive: true }); const I = JSON.parse(fs.readFileSync(V2 + '/indice.json', 'utf8')), ha3 = fs.existsSync(V3 + '/indice.json') ? JSON.parse(fs.readFileSync(V3 + '/indice.json', 'utf8')).f : [], grupos = new Map();
+    for (const x of I.f) { const k = Math.floor(parseInt(x[0], 10) / 3); if (!grupos.has(k)) grupos.set(k, []); grupos.get(k).push(x); }
+    const sha = d => require('crypto').createHash('sha1').update(d).digest('hex').slice(0, 6), quer = new Map(), lista = [];
+    for (const [k, l] of [...grupos].sort((a, b) => a[0] - b[0])) { const d = Buffer.concat(l.map(x => fs.readFileSync(V2 + '/' + x[0]))), nome = `pt-${String(k).padStart(3, '0')}-${sha(d)}.mp3`; quer.set(nome, d); lista.push([nome, l.map(x => x[1]).join(''), l.flatMap(x => x[2])]); }
+    for (const x of ha3) { quer.set(x[0], fs.readFileSync(V3 + '/' + x[0])); lista.push(x); }
+    for (const f of fs.readdirSync(PARA)) if (f !== 'indice.json' && !quer.has(f)) fs.rmSync(PARA + '/' + f); for (const [f, d] of quer) { const p = PARA + '/' + f; if (!fs.existsSync(p) || !d.equals(fs.readFileSync(p))) fs.writeFileSync(p, d); }
+    const nova = JSON.stringify({ v: 1, f: lista }), ja = PARA + '/indice.json'; if (!fs.existsSync(ja) || fs.readFileSync(ja, 'utf8') !== nova) fs.writeFileSync(ja, nova); console.log(quer.size + ' ficheiros de voz, ' + ha3.length + ' só do 3D');
   }
 }
 /* as da versão inglesa, feitas por voz3/grava_en.py */
@@ -43,4 +49,5 @@ fs.writeFileSync(path.join(AQUI, 'site/index.html'), cab + '\n<body>\n' + corpo.
     for (const f of quer) { const d = fs.readFileSync(V + '/' + f), p = PARA + '/' + f; if (!fs.existsSync(p) || !d.equals(fs.readFileSync(p))) fs.writeFileSync(p, d); } console.log(L.length + ' ficheiros de voz em inglês');
   }
 }
+{ let n = 0; const conta = p => { for (const e of fs.readdirSync(p, { withFileTypes: true })) if (e.isDirectory()) { if (e.name !== 'oficina') conta(path.join(p, e.name)); } else n++; }; conta(path.join(AQUI, 'site')); console.log(n + ' ficheiros em site/ (o link leva 512)'); if (n > 500) { console.log('FICHEIROS A MAIS'); faltas++; } }
 console.log(partes.length + ' partes do 2D,', faltas ? faltas + ' remendos falhados' : 'remendos todos aplicados'); process.exitCode = faltas ? 1 : 0;
