@@ -163,7 +163,7 @@ export function universo(v) {
 export const est = i => (typeof J === 'undefined' || !J ? 'fechada' : i < J.fechadas ? 'curada' : i === J.fechadas && i < portaisAbertos() ? 'aberta' : 'fechada');
 /* A cada quadro: fumo, lava, relâmpagos, os rasgões das fendas e as ilhas que baloiçam. perto(x, y, z) diz a distância à câmara */
 export function passaUniverso(t, op = {}) {
-  if (!UNIV.v || !UNIV.g) return; const F = FX.F, c = G.camara.position, S = F.sopa, longe = I => Math.hypot(I.x - c.x, I.z - c.z); for (const [o, y, k] of UNIV.voam) o.position.y = y + Math.sin(t * 0.5 + k * 1.7) * 0.5;
+  if (!UNIV.v || !UNIV.g) return; if (window.FOGUEIRA3) FOGUEIRA3.pintaIlhas(); const F = FX.F, c = G.camara.position, S = F.sopa, longe = I => Math.hypot(I.x - c.x, I.z - c.z); for (const [o, y, k] of UNIV.voam) o.position.y = y + Math.sin(t * 0.5 + k * 1.7) * 0.5;
   for (const I of ILHAS) {
     const d = longe(I), y0 = MAR_Y + (I.voa || 0); if (d > 420) continue;
     if (I.id === 'fogo') { for (let i = 0; i < 10; i++) { const f = (t * 0.04 + i / 10) % 1, r = (1.7 + f * 6) * Math.min(1, (1 - f) * 3.2) * Math.min(1, f * 9 + 0.2); F.gota(I.x + Math.sin(f * 4 + i) * 1.2 + 5.5 + f * 15, y0 + 21 + f * 27, I.z - 4 - f * 6, r * 0.86, f < 0.16 ? '#c2502e' : i % 2 ? '#6a4650' : '#7d5660', r * 0.86); } F.veu(I.x, y0 + 17, I.z, 6.6 + Math.sin(t * 2) * 0.4, '#ff7a2a', 0.2, 2.2); for (let i = 0; i < 8; i++) { const f = (t * 0.32 + i * 0.37) % 1, a = i * 2.4; F.gota(I.x + Math.sin(a) * f * 9, y0 + 18 + Math.sin(f * Math.PI) * (7 + (i % 3) * 3), I.z + Math.cos(a) * f * 9, 0.42 * (1 - f * 0.6), i % 2 ? '#ffb52e' : '#ff6a1f'); } }

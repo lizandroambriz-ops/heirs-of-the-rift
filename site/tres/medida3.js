@@ -64,8 +64,8 @@ const CONTAS = [
 /* uma conta para esta idade: { txt, certa, opcoes } como a do jogo */
 /* quem escolhe a conta e quem fica a saber qual foi: a memória (memoria3.js). escolhe() devolve [conta, resposta, idade] ou nada */
 export const CONTAS9 = { escolhe: null, saiu: null }; export const respostas9 = 0;
-export function contaDe(a) {
-  const q9 = CONTAS9.escolhe && CONTAS9.escolhe(a), [b0, faz] = perto9(CONTAS, a), b = q9 ? q9[2] : b0, [txt, certa] = q9 || faz(), er = new Set(), n = a < 6.4 ? 2 : 3; if (CONTAS9.saiu) CONTAS9.saiu(txt, certa, b); for (const d of baralha([1, -1, 2, -2, 3, ...(Math.abs(certa) > 14 ? [10, -10, 5] : []), ...(certa < 0 ? [-2 * certa] : [])])) { const v = certa + d; if ((v > 0 || (certa < 1 && v !== certa)) && v !== certa) er.add(v); if (er.size === n) break; }
+export function contaDe(a, pede9) {
+  const q9 = pede9 || (CONTAS9.escolhe && CONTAS9.escolhe(a)), [b0, faz] = perto9(CONTAS, a), b = q9 ? q9[2] : b0, [txt, certa] = q9 || faz(), er = new Set(), n = a < 6.4 ? 2 : 3; if (CONTAS9.saiu) CONTAS9.saiu(txt, certa, b); for (const d of baralha([1, -1, 2, -2, 3, ...(Math.abs(certa) > 14 ? [10, -10, 5] : []), ...(certa < 0 ? [-2 * certa] : [])])) { const v = certa + d; if ((v > 0 || (certa < 1 && v !== certa)) && v !== certa) er.add(v); if (er.size === n) break; }
   marca9('matematica', b); return { txt, certa, opcoes: baralha([certa, ...er]), b9: b };
 }
 { const c0 = conta; conta = (g, igual) => (igual || !mede() ? c0(g) : contaDe(alvo('matematica') + acaso(0.7))); }
@@ -101,7 +101,7 @@ function figuraEn(k, usadas) { const c = novas9(PRIMEIRAS, usadas, x => x), o = 
 function contaEn(k, usadas) { let v, t = 0; do v = sorte(1, 6); while (usadas.includes('n' + v) && t++ < 9); usadas.push('n' + v); const o = porOps(v, [1, 2, 3, 4, 5, 6].filter(x => x !== v && Math.abs(x - v) < 4), 2); return { diz: 'Quantos são? Conta em inglês!', topo: { fotos: [[escolhe(['maca', 'banana', 'ovo', 'bola', 'estrela']), v]] }, ops: o.ops.map(x => NUMEROS_EN[x]), certa: o.certa, porque: `São ${v}: ${NUMEROS_EN[v]}.`, cls: 'palavras' }; }
 /* a colheita da Avó também cresce: primeiro conta-se, depois são cestos todos iguais, depois reparte-se */
 const COLHE = ['milho', 'tomate', 'banana', 'ovo', 'cenoura', 'maca'], cestos = (a, b) => { const q = escolhe(COLHE), v = a * b; return { diz: `${CESTO[q]} são ao todo?`, topo: { cestos: [q, a, b] }, ...comNumeros(v, 1, 200, 3), porque: `${a} × ${b} = ${v}.` }; }, reparte = (a, b) => ({ diz: 'Quantas ficam em cada cesto, se forem todos iguais?', topo: { conta: `${a * b} ÷ ${a}` }, ...comNumeros(b, 1, 99, 3), porque: `${a} × ${b} = ${a * b}. Por isso, ${a * b} ÷ ${a} = ${b}.` });
-const contaL = a => { const q = contaDe(a), o = porOps(q.certa, q.opcoes.filter(v => v !== q.certa), 3); return { diz: /\?/.test(q.txt) ? 'Que número falta?' : 'Quanto é?', topo: { conta: /\?/.test(q.txt) ? q.txt : `${q.txt} = ?` }, ops: o.ops.map(String), certa: o.certa, porque: `A resposta certa é: ${q.certa}`, cls: 'numeros', b9: q.b9 }; };
+export const contaL = (a, pede9) => { const q = contaDe(a, pede9), o = porOps(q.certa, q.opcoes.filter(v => v !== q.certa), 3); return { diz: /\?/.test(q.txt) ? 'Que número falta?' : 'Quanto é?', topo: { conta: /\?/.test(q.txt) ? q.txt : `${q.txt} = ?` }, ops: o.ops.map(String), certa: o.certa, porque: `A resposta certa é: ${q.certa}`, cls: 'numeros', b9: q.b9 }; };
 
 /* ---------- 7. Todas as lições do jogo, com a idade para que servem ---------- */
 const L0 = { ...LICAO }, FONTES = { matematica: [], ingles: [], cultura: [] }, fonte = (h, n, g, b, faz) => { if (b) FONTES[h].push({ h, n, g, b, faz }); };

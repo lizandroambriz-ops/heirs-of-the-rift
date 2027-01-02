@@ -16,10 +16,10 @@ import { PALCO } from './palco3.js';
 import { brilho } from './cinema3.js';
 import { CENA } from './cena3.js';
 
-const CICLO = 420; export const DIA = { n: 0, vez: -1, f: -1, forca: null }; let ultimaM = null;
+const CICLO = 420; export const DIA = { n: 0, vez: -1, f: -1, forca: null, voo: 0 }; let ultimaM = null;
 /* 0 = dia, 1 = noite. As contas são as do 2D */
 export function noiteDe(s) { const f = (s % CICLO) / CICLO; return f < 0.6 ? 0 : f < 0.7 ? (f - 0.6) / 0.1 : f < 0.92 ? 1 : 1 - (f - 0.92) / 0.08; }
-const haDia = () => !!(M && !DOIS && estado === 'jogo' && (M.i < 0 || M.academia) && !M.lugar && !M.mem && !M.cela);
+const haDia = () => !!(M && !DOIS && estado === 'voo' && DIA.voo) || !!(M && !DOIS && estado === 'jogo' && (M.i < 0 || M.academia) && !M.lugar && !M.mem && !M.cela);
 const agora9 = () => (DIA.forca !== null ? DIA.forca : !haDia() || !J.feitos.treino || primeiroDia() ? 0 : noiteDe(J.tempo));
 
 const TARDE = { ceu: ['#3a4ca8', '#ee8a5e', '#ffd08a'], hemi: ['#ffdcc2', '#946f7e', 1.3], sol: ['#ff9e54', 2.6, [-0.92, 0.38, 0.22]], nevoa: ['#f0b690', 60, 380], mar: ['#2f63b4', '#e58e6c', '#ffeccc'], raso: '#ffb890', borda: '#ffdcae', nv: '#ffcfa6', ns: '#b8667e', est: 0.12, luaF: 0.5, solf: 1 };

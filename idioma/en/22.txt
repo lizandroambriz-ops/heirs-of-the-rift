@@ -916,3 +916,58 @@ Caiu mais vezes no capítulo {0}: {1}.	Fell most often in chapter {0}: {1}.
 Ainda não há quedas escritas.	No falls noted yet.
 @tres/opcoes3.js
 Para os crescidos	For grown-ups
+@tres/fogueira3.js
+Eu contava uma história ao meu irmão, e já não me lembro do fim.	I used to tell my brother a story, and I can't remember the end.
+As batatas estão ao lume. Há tempo para mais uma história!	The potatoes are cooking. There's time for one more story!
+Ouvi metade de uma história, lá no ninho. Quero saber o resto.	I heard half a story, back in the nest. I want to know the rest.
+Dantes, eu estragava histórias. Agora quero ajudar a acabá-las.	I used to spoil stories. Now I want to help finish them.
+Encontrei um livro sem a última página. Vamos procurá-la?	I found a book with no last page. Shall we look for it?
+A poção está pronta. Só falta saber como a história acaba!	The potion is ready. Now we just need to know how the story ends!
+Aposto que esta acaba numa grande aventura. Vai lá ver!	I bet this one ends in a big adventure. Go and see!
+O meu martelo não chega tão alto. Mas tu chegas!	My hammer can't reach that high. But you can!
+Sonhei com uma ilha cinzenta. O que é que aconteceu depois?	I dreamed about a grey island. What happened next?
+Conta-me o fim! Assim não consigo dormir.	Tell me the end! I can't sleep without it.
+A minha avó contava-me esta à volta da fogueira. Falta-me o fim.	My grandma told me this one by the fire. I'm missing the end.
+As histórias são como as sementes: é preciso cuidar delas.	Stories are like seeds: you have to look after them.
+Abriu-se lá uma fenda pequena, e os monstros não deixam ninguém passar.	A small rift opened there, and the monsters won't let anyone pass.
+Alguém ficou a guardar o caminho. A história parou ali.	Someone is guarding the path. The story stopped there.
+O vento levou três páginas. Andam a voar à volta da ilha!	The wind took three pages. They're flying around the island!
+Perderam-se três lanternas no céu, mesmo ao pé da ilha.	Three lanterns got lost in the sky, right by the island.
+O fim da história foge de quem voa devagar. Passa em todas as argolas!	The end of the story runs away from slow flyers. Go through every ring!
+O sino da ilha vai tocar. Passa nas argolas antes dele!	The island's bell is about to ring. Get through the rings first!
+A resposta está escondida no fundo da gruta.	The answer is hidden deep in the cave.
+Lá dentro há portas que só se abrem a quem pensa.	Inside, there are doors that only open for someone who thinks.
+Por hoje é tudo. Amanhã há mais.	That's all for today. Tomorrow there's more.
+Fogueira das Histórias	Story Fire
+A Fogueira das Histórias	The Story Fire
+Três lanternas, três histórias.	Three lanterns, three stories.
+Vai à fogueira e escolhe uma lanterna.	Go to the fire and choose a lantern.
+Histórias	Stories
+Uma história	One story
+{0} histórias	{0} stories
+Escolhe uma lanterna.	Choose a lantern.
+Esta história está a meio.	This story is half told.
+Agora não	Not now
+Acaba primeiro o que estás a fazer na história.	First finish what you're doing in the main story.
+história	story
+Ficou de noite! Segue as luzes.	Night has come! Follow the lights.
+Cuidado: vêm inimigos em três ondas!	Careful: enemies are coming in three waves!
+O chão é de gelo. Escorrega!	The ground is ice. It's slippery!
+Há armadilhas no chão. Olha antes de andar!	There are traps on the ground. Look before you step!
+Conseguiste! Volta à fogueira.	You did it! Back to the fire.
+Falta uma!	One left!
+Faltam duas!	Two left!
+Como acaba a história?	How does the story end?
+Não faz mal! A fogueira espera por ti.	Never mind! The fire will wait for you.
+A história acabou bem!	The story ended well!
+Hoje treinaste isto:	Today you practised this:
+Já acendeste {0} lanternas.	You have lit {0} lanterns.
+Já acendeste uma lanterna.	You have lit one lantern.
+Sair	Leave
+Ficar na aldeia	Stay in the village
+Mais uma história	Another story
+Há três lanternas acesas na fogueira!	There are three lanterns lit at the fire!
+Foi por pouco! Eles já estão cansados.	That was close! They're tired now.
+Voar!	Fly!
+Escolher arma e poderes	Choose weapon and powers
+Ainda não	Not yet

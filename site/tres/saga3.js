@@ -25,6 +25,7 @@ import { VOO, aterra, saiVoo } from './voo3.js';
 import { BIL, comecaBilhete, pintaBilhete } from './licoes3.js';
 import { poeChao, pintaLuta } from './luta3.js';
 import { pintaCeu } from './memoria3.js';
+import { pintaFogo } from './fogueira3.js';
 import { corridas } from './ceu3.js';
 
 export const PRIMEIRO = 21;
@@ -209,7 +210,7 @@ window.PODER9M = (p, f, gr, q, vis) => { if (p === 'penas') for (let j = 0; j < 
 const RISCOS = []; Object.assign(REACOES_V, { pena9({ x, y, de }) { faiscas(x, y - 16, 7, ['#7a5cd0', '#efe4ff', '#2a2038'], 170, 5); Som.toca('disparo'); RISCOS.push({ x, y, de, t: relogio }); } });
 { const r0 = REACOES.poder; REACOES.poder = ev => { r0(ev); if (ev.p === 'penas') Som.toca('p_vento'); if (ev.p === 'aldeia') { Som.toca('p_cura'); const L = M.luis; for (const r of [120, 190, 250]) anel(L.x, L.y - 20, r, '#ffb52e', 0.7, 14); treme(12); } }; }
 /* as penas a voar, do herói até ao inimigo */
-export function passaSaga() { pintaBilhete(); pintaLuta(); pintaCeu(); if (!RISCOS.length || !G.camara) return; const F = FX.F; for (let i = RISCOS.length - 1; i >= 0; i--) { const q = RISCOS[i], f = (relogio - q.t) / 0.22; if (f >= 1 || f < 0) { RISCOS.splice(i, 1); continue; } const x = lerp(q.de.x, q.x, f), y = lerp(q.de.y, q.y, f); F.usa('sg.pena', PENA, x * U, FX.H(x, y) + 0.8 + Math.sin(f * Math.PI) * 0.7, y * U, Math.atan2(q.x - q.de.x, q.y - q.de.y), 1.7, { tinta: 0.02, sombra: false }); } }
+export function passaSaga() { pintaBilhete(); pintaLuta(); pintaCeu(); pintaFogo(); if (!RISCOS.length || !G.camara) return; const F = FX.F; for (let i = RISCOS.length - 1; i >= 0; i--) { const q = RISCOS[i], f = (relogio - q.t) / 0.22; if (f >= 1 || f < 0) { RISCOS.splice(i, 1); continue; } const x = lerp(q.de.x, q.x, f), y = lerp(q.de.y, q.y, f); F.usa('sg.pena', PENA, x * U, FX.H(x, y) + 0.8 + Math.sin(f * Math.PI) * 0.7, y * U, Math.atan2(q.x - q.de.x, q.y - q.de.y), 1.7, { tinta: 0.02, sombra: false }); } }
 
 /* ---------- Começar já num destes capítulos (comeco3.js) ---------- */
 /* põe um jogo do capítulo 20 no princípio do capítulo n */

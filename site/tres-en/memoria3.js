@@ -55,11 +55,22 @@ export function respondeu(certo, ajuda) {
   const f = M9.f[txt]; if (!certo) { M9.f[txt] = [v, b, 0, d + VOLTA[0]]; const ks = Object.keys(M9.f); if (ks.length > 60) delete M9.f[ks.sort((a, z) => M9.f[z][2] - M9.f[a][2])[0]]; } else if (f && !ajuda && f[3] <= d) { f[2]++; if (f[2] >= VOLTA.length) delete M9.f[txt]; else f[3] = d + VOLTA[f[2]]; }
   for (const id of l) { const s = fichaS(id); if (!certo) { s[2] = 0; if (s[4]) { s[7] = 0; s[6] = d + 1; } continue; } if (ajuda) continue; s[1]++; s[2]++; if (s[3] !== d) { s[3] = d; if (!s[4]) s[0]++; } if (!s[4] && s[0] >= PRECISA && s[1] >= PRECISA && s[2] >= 2) { s[4] = 1; s[7] = 2; s[6] = d + VOLTA[2]; if (M9.q === id) M9.q = ''; if (!M9.a.includes(id)) M9.a.push(id); } else if (s[4] && s[6] && s[6] <= d) { s[7] = Math.min(VOLTA.length - 1, s[7] + 1); s[6] = d + VOLTA[s[7]]; if (s[5] < 5) s[5]++; } } void anel;
 }
+/* a conta guardada, na língua de agora */
+const agora8 = f => [f[0].replace(/^(metade de|half of) (\d+)$/, (_, q, n) => `half of ${n}`).replace(/^(\S+) (de|of) (\d+)$/, (_, q, z, n) => `${q} of ${n}`), f[1][0], f[1][1]];
 /* a conta que volta hoje, se houver: primeiro as falhadas, depois as estrelas que já se acenderam há muito */
 function deVolta() {
-  const M9 = mem(), d = hoje(); if (M9.d[0] !== d) M9.d = [d, 0]; if (M9.d[1] >= 3) return null; const f = Object.entries(M9.f).filter(([, q]) => q[3] <= d).sort((a, b) => a[1][3] - b[1][3])[0]; if (f) { M9.d[1]++; return [f[0].replace(/^(metade de|half of) (\d+)$/, (_, q, n) => `half of ${n}`).replace(/^(\S+) (de|of) (\d+)$/, (_, q, z, n) => `${q} of ${n}`), f[1][0], f[1][1]]; }
+  const M9 = mem(), d = hoje(); if (M9.d[0] !== d) M9.d = [d, 0]; if (M9.d[1] >= 3) return null; const f = Object.entries(M9.f).filter(([, q]) => q[3] <= d).sort((a, b) => a[1][3] - b[1][3])[0]; if (f) { M9.d[1]++; return agora8(f); }
   const s = IDS.find(id => M9.s[id] && M9.s[id][4] && M9.s[id][6] && M9.s[id][6] <= d); if (!s) return null; M9.d[1]++; const [t, v] = ESTRELAS9[s][5](); return [t, v, ESTRELAS9[s][1]];
 }
+/* A Fogueira das Histórias pede três contas. k = volta (o que está na hora de voltar), estrela (a próxima a acender) ou novo (uma coisa que ainda não se experimentou). Conta para as três por dia */
+export function paraHistoria(k) {
+  const M9 = mem(), d = hoje(), a = alvo('matematica'), S = id => M9.s[id] || [0, 0, 0, 0, 0, 0, 0, 0], perto = l => l.sort((x, z) => Math.abs(ESTRELAS9[x][1] - a) - Math.abs(ESTRELAS9[z][1] - a))[0]; if (M9.d[0] !== d) M9.d = [d, 0]; let id = '', l = []; const cabe = Math.max(0, 3 - M9.d[1]);
+  if (k === 'volta') { const f = Object.entries(M9.f).filter(([, q]) => q[3] <= d).sort((x, z) => x[1][3] - z[1][3]).slice(0, cabe); if (f.length) { l = f.map(agora8); M9.d[1] += l.length; id = estrelasDe(l[0][0])[0] || ''; } else { const s = cabe && IDS.find(i => S(i)[4] && S(i)[6] && S(i)[6] <= d); if (s) { M9.d[1]++; id = s; } else id = IDS.filter(i => S(i)[1] && !S(i)[4] && ESTRELAS9[i][1] < a + 1 && ESTRELAS9[i][1] > a - 1.8).sort((x, z) => S(x)[3] - S(z)[3])[0] || ''; } }
+  if (k === 'novo') id = perto(IDS.filter(i => !S(i)[1] && !S(i)[4] && ESTRELAS9[i][1] < a + 0.9)) || '';
+  if (!id) id = M9.q && ESTRELAS9[M9.q][1] < a + 1.6 ? M9.q : perto(IDS.filter(i => !S(i)[4] && ESTRELAS9[i][1] < a + 0.9)) || perto(IDS.slice());
+  for (let n = 0; l.length < 3 && n < 40; n++) { const [t, v] = ESTRELAS9[id][5](); if (n > 30 || !l.some(q => q[0] === t)) l.push([t, v, ESTRELAS9[id][1]]); } return { id, l };
+}
+export const hoje9 = () => hoje(), ULT9 = ULT;
 let vez9 = 0;
 CONTAS9.escolhe = a => { if (!J || !so() || !mede()) return null; vez9++; if (vez9 % 2 === 1) { const q = deVolta(); if (q) return q; } const M9 = mem(), q = M9.q && ESTRELAS9[M9.q]; if (q && vez9 % 2 === 0 && q[1] < a + 2.6) { const [t, v] = q[5](); return [t, v, q[1]]; } return null; };
 CONTAS9.saiu = (txt, v, b) => { Object.assign(ULT, { txt: String(txt), v, b }); };
