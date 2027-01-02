@@ -554,3 +554,16 @@ pronto, o III e o IV estão só planeados (em baixo).
 
 **Testado:** a lista toda outra vez, nas duas línguas, com os 118 jogos antigos e dois aparelhos, e as cenas vistas em fotografias (telemóvel e tablet). O `confusao20.js` pode dizer «preso» quando o último toque foi mudar de língua: o robô não deixa a página abrir outra vez. Num navegador a sério abre bem.
 **Não testado:** um tablet a sério e crianças. Mostrar as cenas sem som e perguntar «o que aconteceu?» diz logo se se percebem.
+
+## Etapa 1, o resto (2-1-2027): menos ficheiros, lições certas, começo mais leve
+
+**O que mudou**
+- **As vozes portuguesas vão três a três** (`montar.cjs`, `voz3/indice.json`): o link passou de 512 ficheiros (o máximo) para 385. Há lugar para vozes novas. `teste/vozes_juntas.cjs` confirma que cada frase continua no seu sítio.
+- **Os enganos das lições estão corrigidos nas duas línguas.** As argolas do céu, o relógio do chão e o caminho às escuras seguem agora a idade de quem joga.
+- **O começo é mais leve:** escolhem-se três provas do exame, em vez de cinco.
+- **Uma só seta na aldeia**, sempre acima dos botões.
+
+**Testado:** a lista toda, com a história do princípio ao fim por um robô fraco, um médio e um forte, em inglês, e com a leitura em voz alta; dois aparelhos (`rede.js`); os 118 jogos antigos.
+**Três provas não servem aqui:** `app.cjs` precisa da aplicação assinada; `camaras.cjs` precisa do projeto 2D; `dois.js` procura um botão do 2D que já não existe (também falha no jogo que estava no link).
+O `voz20.js` em inglês dá avisos do próprio teste, que procura textos em português. São os mesmos antes e depois desta etapa. Só contam «frases sem gravação»: zero.
+**Não testado:** um tablet a sério e crianças.
