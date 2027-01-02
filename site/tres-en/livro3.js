@@ -168,6 +168,11 @@ function fila39() {
   const Q = M.rai9, m = Q.m, n = Q.parte < 2 ? 1 : Math.min(vento() > 2 ? 5 : 4, 3 + Q.n); const l = []; for (let i = 0; i < n; i++) { const c = Q.parte < 2 ? 'v' : um9(/*SD*/ ['v', 'l', 'r'].filter(x => x !== l[i - 1])); l.push(c); } Q.fila = l.slice(); m.casca9 = l.slice(); m.vc9 = 0; Q.ve = 2.2 + n * 0.5; Q.aberta = 0; if (Q.parte > 1) { Q.n++; Som.toca('sino'); if (!Q.d2) { Q.d2 = 1; dica(FALAS31['D39.2'][1], 5); } }
   m.aoErrar9 = c => { if (Q.parte < 2 || !c) return; m.casca9 = Q.fila.slice(); Q.ve = 2.6 + n * 0.5; if (!Q.d3) { Q.d3 = 1; dica(FALAS31['D39.3'][1], 5); } }; m.aoAbrir9 = () => { if (!m.casca9.length) { Q.aberta = 7; m.tonto = 1.4; letreiro('Now!', m.x, m.y - 110, '#ffe27a', 36, 1.2); } };
 }
+/* a fila da coroa, também no ecrã: vê-se inteira, e depois só o que já se abriu */
+let fl9 = ''; function mostraFila() {
+  const Q = M && M.rai9, m = Q && Q.m, on = !!(Q && Q.parte === 2 && m && m.casca9 && m.casca9.length && !(Q.aberta > 0) && !M.parado && !pausado), ve = on && (Q.ve > 0 || vento() < 2), k = on ? [Q.fila.join(''), m.casca9.length, ve ? 1 : 0].join('|') : ''; if (k === fl9) return; fl9 = k; let d = el('fila39'); if (!on) { if (d) d.hidden = true; return; } if (!d) { d = document.createElement('div'); d.id = 'fila39'; document.body.append(d); }
+  const ja = Q.fila.length - m.casca9.length; d.innerHTML = Q.fila.map((c, i) => `<i class="${i < ja ? 'ja' : i === ja ? 'vez' : ''}">${i < ja || ve ? svgC(c, 38) : '<b>?</b>'}</i>`).join(''); pintaSinais(d); d.hidden = false;
+}
 function passoRainha(dt) {
   const Q = M.rai9, m = Q.m; if (!m || m.morto || M.parado) return; Q.t += dt; if (Q.ve > 0) Q.ve -= dt; m.semSinal9 = Q.parte > 2 || (Q.parte > 1 && Q.ve <= 0 && vento() > 1); m.oculta9 = m.semSinal9; m.fila9 = Q.parte === 2;
   if (Q.parte < 3 && Q.aberta > 0) { Q.aberta -= dt; const meta = Q.parte < 2 ? 0.7 : 0.33; if (m.vida <= m.vidaMax * meta + 0.01) { m.vida = m.vidaMax * meta; Q.parte++; Q.aberta = 0; Som.toca('grande'); treme(10); if (Q.parte > 2) { parte3(); return; } fila39(); } else if (Q.aberta <= 0) fila39(); }
@@ -193,7 +198,7 @@ VOZES.copia = { nome: 'Copy', fn: luis, esc: 2.5, tom: 300, o: () => ({ patamar:
 /* a pergunta sem resposta errada: o que queres que os outros lembrem de ti? Só fica neste aparelho, e ninguém a vê */
 export const fim = () => `<p>${FALAS31['C40.1'][1]}</p><p>${FALAS31['C40.2'][1]}</p><p>${FALAS31['C40.3'][1]}</p>`;
 /* ---------- A cada passo ---------- */
-export function passaLivro3(dt) { passaCores(dt); const b = el('baixa9'); if (b && !b.hidden && !(M && M.rai9)) b.hidden = true; if (M && !M.lugar && CO.on) acaba9(); }
+export function passaLivro3(dt) { passaCores(dt); if (fl9 || (M && M.rai9)) mostraFila(); const b = el('baixa9'); if (b && !b.hidden && !(M && M.rai9)) b.hidden = true; if (M && !M.lugar && CO.on) acaba9(); }
 const TX = ['Now!', 'Caught!', 'Turn me!', 'They saw you!', 'The guards are sleepy now. This is easy!', 'Eat my answers!', 'Who goes?', 'Orange shells at the gate. Who has blue?', 'Purple shells at the gate. Who has yellow?', 'Lower the sword', 'The shadow slipped into another corner. But it\'s tired now!', 'The Queen went for another mask. But she\'s tired now!', 'Lampless Shadow', 'Queen of the Mirror', 'End of Book 3!'];
 export const textos9 = () => [...TX.map(t => [t, '', 0, 1]), ...Object.values(SITIO).map(s => [s.nome, '', 0, 1]), ...Object.keys(FALAS31).map(k => [FALAS31[k][1], FALAS31[k][0], 0, 1]), [P40, '', 0, 1]];
 /* a mesma sombra, com os espelhos baralhados, para a Fogueira das Histórias */
