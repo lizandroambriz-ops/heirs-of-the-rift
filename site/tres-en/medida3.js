@@ -62,8 +62,10 @@ const CONTAS = [
   [12.0, () => { const x = sorte(3, 12), a = sorte(2, 7), b = sorte(3, 25); return [`${a} × ? + ${b} = ${a * x + b}`, x]; }], [12.3, () => { const a = sorte(6, 12), b = sorte(3, 6), c = sorte(3, 6); return [`${a}² − ${b} × ${c}`, a * a - b * c]; }], [12.6, () => { const a = sorte(2, 9), b = a + sorte(2, 9); return [`${a} − ${b}`, a - b]; }], [12.9, () => { const [p, k] = escolhe([[15, 20], [30, 10], [35, 20], [75, 4], [5, 20]]), n = k * sorte(2, 9); return [`${p}% of ${n}`, p * n / 100]; }],
 ];
 /* uma conta para esta idade: { txt, certa, opcoes } como a do jogo */
+/* quem escolhe a conta e quem fica a saber qual foi: a memória (memoria3.js). escolhe() devolve [conta, resposta, idade] ou nada */
+export const CONTAS9 = { escolhe: null, saiu: null }; export const respostas9 = 0;
 export function contaDe(a) {
-  const [b, faz] = perto9(CONTAS, a), [txt, certa] = faz(), er = new Set(), n = a < 6.4 ? 2 : 3; for (const d of baralha([1, -1, 2, -2, 3, ...(Math.abs(certa) > 14 ? [10, -10, 5] : []), ...(certa < 0 ? [-2 * certa] : [])])) { const v = certa + d; if ((v > 0 || (certa < 1 && v !== certa)) && v !== certa) er.add(v); if (er.size === n) break; }
+  const q9 = CONTAS9.escolhe && CONTAS9.escolhe(a), [b0, faz] = perto9(CONTAS, a), b = q9 ? q9[2] : b0, [txt, certa] = q9 || faz(), er = new Set(), n = a < 6.4 ? 2 : 3; if (CONTAS9.saiu) CONTAS9.saiu(txt, certa, b); for (const d of baralha([1, -1, 2, -2, 3, ...(Math.abs(certa) > 14 ? [10, -10, 5] : []), ...(certa < 0 ? [-2 * certa] : [])])) { const v = certa + d; if ((v > 0 || (certa < 1 && v !== certa)) && v !== certa) er.add(v); if (er.size === n) break; }
   marca9('matematica', b); return { txt, certa, opcoes: baralha([certa, ...er]), b9: b };
 }
 { const c0 = conta; conta = (g, igual) => (igual || !mede() ? c0(g) : contaDe(alvo('matematica') + acaso(0.7))); }

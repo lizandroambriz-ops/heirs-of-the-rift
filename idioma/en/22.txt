@@ -813,3 +813,106 @@ Força	Strength
 Brisa	Breeze
 Vento	Wind
 Trovão	Thunder
+@tres/memoria3.js
+Somar até 5	Adding up to 5
+Já sei somar até 5.	I can add up to 5.
+Somar até 10	Adding up to 10
+Já sei somar até 10.	I can add up to 10.
+Somar até 20	Adding up to 20
+Já sei somar até 20, sem dedos!	I can add up to 20, with no fingers!
+Somar dezenas	Adding tens
+Já sei somar dezenas.	I can add tens.
+Somar até 100	Adding up to 100
+Já sei somar até 100 de cabeça.	I can add up to 100 in my head.
+Somar centenas	Adding hundreds
+Já sei somar centenas.	I can add hundreds.
+Tirar até 5	Taking away, up to 5
+Já sei tirar, até 5.	I can take away, up to 5.
+Tirar até 10	Taking away, up to 10
+Já sei tirar, até 10.	I can take away, up to 10.
+Tirar até 20	Taking away, up to 20
+Já sei tirar, até 20.	I can take away, up to 20.
+Tirar até 100	Taking away, up to 100
+Já sei tirar, até 100.	I can take away, up to 100.
+Metades	Halves
+Já sei achar a metade.	I can find a half.
+Dividir	Sharing out
+Já sei dividir.	I can divide.
+Um terço, um quarto	A third, a quarter
+Já sei achar um terço e um quarto.	I can find a third and a quarter.
+Frações	Fractions
+Já sei achar três quartos de um número.	I can find three quarters of a number.
+Percentagens	Percentages
+Já sei fazer percentagens.	I can work out percentages.
+O número que falta	The missing number
+Já sei descobrir o número que falta.	I can find the missing number.
+Duas contas numa	Two sums in one
+Já sei fazer duas contas seguidas.	I can do two sums in a row.
+Vezes com números grandes	Times with big numbers
+Já sei multiplicar números grandes.	I can multiply big numbers.
+Contas com parênteses	Sums with brackets
+Já sei o que se faz primeiro.	I know which part comes first.
+Quadrados	Squares
+Já sei os quadrados.	I know the squares.
+Abaixo de zero	Below zero
+Já sei contar abaixo de zero.	I can count below zero.
+A tabuada do 2	The 2 times table
+Já sei a tabuada do 2.	I know the 2 times table.
+A tabuada do 3	The 3 times table
+Já sei a tabuada do 3.	I know the 3 times table.
+A tabuada do 4	The 4 times table
+Já sei a tabuada do 4.	I know the 4 times table.
+A tabuada do 5	The 5 times table
+Já sei a tabuada do 5.	I know the 5 times table.
+A tabuada do 6	The 6 times table
+Já sei a tabuada do 6.	I know the 6 times table.
+A tabuada do 7	The 7 times table
+Já sei a tabuada do 7.	I know the 7 times table.
+A tabuada do 8	The 8 times table
+Já sei a tabuada do 8.	I know the 8 times table.
+A tabuada do 9	The 9 times table
+Já sei a tabuada do 9.	I know the 9 times table.
+A tabuada do 10	The 10 times table
+Já sei a tabuada do 10.	I know the 10 times table.
+metade de {0}	half of {0}
+{0} de {1}	{0} of {1}
+1/{0} de {1}	1/{0} of {1}
+{0}/{1} de {2}	{0}/{1} of {2}
+{0}% de {1}	{0}% of {1}
+Somar	Add
+Tirar	Take away
+Vezes	Times
+Partes	Parts
+Pensar	Think
+O Céu da Torre	The Tower's Sky
+Uma estrela nova!	A new star!
+Esta estrela é para mais tarde.	This star is for later.
+Está quase! Acerta nela noutro dia.	Nearly there! Get it right on another day.
+Esta ainda não acendeu.	This one is not lit yet.
+Quero esta!	I want this one!
+É esta que queres!	This is the one you want!
+E não te esqueceste!	And you have not forgotten!
+Já acendeste {0} estrelas. Toca numa!	You have lit {0} stars. Tap one!
+Já acendeste uma estrela. Toca nela!	You have lit one star. Tap it!
+Cada estrela é uma coisa que já sabes fazer. Toca numa!	Each star is something you can do. Tap one!
+Torre dos Enigmas	Puzzle Tower
+Voltar	Back
+Para os crescidos	For grown-ups
+<p>Acerta em {0} de cada 100 perguntas. Entre 75 e 90 é o tamanho certo.</p>	<p>Right answers: {0} out of every 100. Between 75 and 90 is the right size.</p>
+<p>Ainda há poucas respostas. Volte daqui a uns dias.</p>	<p>There are still only a few answers. Come back in a few days.</p>
+Já sabe	Already knows
+Está a aprender	Learning now
+Vai voltar	Coming back
+As primeiras estrelas acendem ao terceiro dia.	The first stars light up on the third day.
+Nada a meio.	Nothing half done.
+Nenhuma conta por repetir.	No sums to repeat.
+hoje	today
+noutro dia	another day
+<p class="mTit">Para experimentar em casa</p><p>Pergunte ao jantar: quanto é {0}?</p>	<p class="mTit">To try at home</p><p>Ask at dinner: how much is {0}?</p>
+Para experimentar em casa	To try at home
+<p class="mTit">Lutas</p><p>{0}</p>	<p class="mTit">Fights</p><p>{0}</p>
+Pontos e portas	Points and gates
+Caiu mais vezes no capítulo {0}: {1}.	Fell most often in chapter {0}: {1}.
+Ainda não há quedas escritas.	No falls noted yet.
+@tres/opcoes3.js
+Para os crescidos	For grown-ups
