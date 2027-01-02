@@ -25441,5 +25441,8699 @@
   "como": "falta",
   "onde": "capa",
   "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "tenho uma pergunta nova",
+  "t": "Tenho uma pergunta nova.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "vens procurar a resposta comigo ?",
+  "t": "Vens procurar a resposta comigo?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "por hoje é tudo",
+  "t": "Por hoje é tudo.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "amanhã há mais",
+  "t": "Amanhã há mais.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "e tenho mais três perguntas",
+  "t": "E tenho mais três perguntas!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "o sino da ilha vai tocar",
+  "t": "O sino da ilha vai tocar.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "há uma ilha que perdeu uma cor",
+  "t": "Há uma ilha que perdeu uma cor.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "desta vez não fui eu",
+  "t": "Desta vez, não fui eu.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "por hoje é tudo",
+  "t": "Por hoje é tudo.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "amanhã há mais",
+  "t": "Amanhã há mais.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "lembraste te de mim",
+  "t": "Lembraste-te de mim.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "esta lanterna é tua",
+  "t": "Esta lanterna é tua.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "o sino da ilha vai tocar",
+  "t": "O sino da ilha vai tocar.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há cascas de cor",
+  "t": "Há cascas de cor!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pisa as poças",
+  "t": "Pisa as poças.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma sombra sem candeeiro",
+  "t": "Uma sombra sem candeeiro!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vira os espelhos",
+  "t": "Vira os espelhos.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "presa",
+  "t": "Presa!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vira me",
+  "t": "Vira-me!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os guardas ficaram com sono",
+  "t": "Os guardas ficaram com sono.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora é fácil",
+  "t": "Agora é fácil!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "come as minhas respostas",
+  "t": "Come as minhas respostas!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem vai lá ?",
+  "t": "Quem vai lá?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cascas laranja à porta",
+  "t": "Cascas laranja à porta.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem tem azul ?",
+  "t": "Quem tem azul?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cascas roxas à porta",
+  "t": "Cascas roxas à porta.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem tem amarelo ?",
+  "t": "Quem tem amarelo?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "baixar a espada",
+  "t": "Baixar a espada",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a sombra fugiu para outro canto",
+  "t": "A sombra fugiu para outro canto.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mas já está cansada",
+  "t": "Mas já está cansada!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a rainha foi buscar outra máscara",
+  "t": "A Rainha foi buscar outra máscara.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sombra sem candeeiro",
+  "t": "Sombra Sem Candeeiro",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "rainha do espelho",
+  "t": "Rainha do Espelho",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fim do livro três",
+  "t": "Fim do Livro três!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "prado sem azul",
+  "t": "Prado sem azul",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "aldeia do avesso",
+  "t": "Aldeia do Avesso",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "salão do baile",
+  "t": "Salão do Baile",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sala dos frascos",
+  "t": "Sala dos Frascos",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "torre da rainha",
+  "t": "Torre da Rainha",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pontes de vidro",
+  "t": "Pontes de Vidro",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "alguém roubou o céu",
+  "t": "Alguém roubou o céu!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "o mar também está branco",
+  "t": "O mar também está branco.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "e o meu casaco",
+  "t": "E o meu casaco!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "bati com força e a casca nem mexeu",
+  "t": "Bati com força, e a casca nem mexeu!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "só a cor contrária a parte",
+  "t": "Só a cor contrária a parte.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "pisa a poça laranja",
+  "t": "Pisa a poça laranja!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "laranja é a cor do meu fogo",
+  "t": "Laranja é a cor do meu fogo.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "que sorte",
+  "t": "Que sorte!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "aquele espelho estava no meu ninho",
+  "t": "Aquele espelho estava no meu ninho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "eu mostro te o caminho",
+  "t": "Eu mostro-te o caminho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "amanhã o verde",
+  "t": "Amanhã, o verde.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "o verde tem azul lá dentro",
+  "t": "O verde tem azul lá dentro.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "é por isso que ela o quer",
+  "t": "É por isso que ela o quer.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "essa cor não a parte",
+  "t": "Essa cor não a parte.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "olha para o chão",
+  "t": "Olha para o chão!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espada laranja",
+  "t": "Espada laranja!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora sim",
+  "t": "Agora, sim.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o pintor atira tinta",
+  "t": "O Pintor atira tinta.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "foge e depois usa a",
+  "t": "Foge, e depois usa-a!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "vermelho com amarelo",
+  "t": "Vermelho com amarelo.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "vê o que nasce",
+  "t": "Vê o que nasce!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "agora és tu a misturar",
+  "t": "Agora és tu a misturar.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "sei fazer três cores novas com três tintas",
+  "t": "Sei fazer três cores novas com três tintas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "v",
+  "en": 0,
+  "k": "a minha horta fugiu",
+  "t": "A minha horta fugiu!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "v",
+  "en": 0,
+  "k": "só ficou a terra",
+  "t": "Só ficou a terra.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "passou aqui um rio verde",
+  "t": "Passou aqui um rio verde.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "mas ia a voar",
+  "t": "Mas ia a voar!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "casca verde parte se com vermelho",
+  "t": "Casca verde parte-se com vermelho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "já percebi",
+  "t": "Já percebi!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "azrakh atrás daquele rio",
+  "t": "Azrakh, atrás daquele rio!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "já vou",
+  "t": "Já vou!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "para uma cor corre muito",
+  "t": "Para uma cor, corre muito.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "segura te bem",
+  "t": "Segura-te bem!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "esta aldeia",
+  "t": "Esta aldeia…",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "é a minha",
+  "t": "é a minha!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "verde e vermelho são contrários",
+  "t": "Verde e vermelho são contrários.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas cascas duas poças",
+  "t": "Duas cascas, duas poças.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual vai primeiro ?",
+  "t": "Qual vai primeiro?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "duas azuis uma amarela",
+  "t": "Duas azuis, uma amarela.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "ele gosta assim",
+  "t": "Ele gosta assim!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "agora escolhes tu as argolas",
+  "t": "Agora escolhes tu as argolas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "sei fazer uma receita maior sem lhe mudar o sabor",
+  "t": "Sei fazer uma receita maior sem lhe mudar o sabor.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "volta aqui sombra",
+  "t": "Volta aqui, sombra!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "estou bem",
+  "t": "Estou bem!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "é redondo e cheira a compota",
+  "t": "É redondo, e cheira a compota!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "quero dizer olá",
+  "t": "Quero dizer, olá.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "onde está a tua sombra ?",
+  "t": "Onde está a tua sombra?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "ficou em casa",
+  "t": "Ficou em casa.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "está constipada",
+  "t": "Está constipada.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "quero dizer",
+  "t": "Quero dizer…",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "atrás daquela criança",
+  "t": "atrás daquela criança!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "aqui tudo é ao contrário",
+  "t": "Aqui tudo é ao contrário.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "até as portas",
+  "t": "Até as portas!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "entrei numa poça e saí noutra",
+  "t": "Entrei numa poça e saí noutra!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "esquiva em cima da poça e mergulhas",
+  "t": "Esquiva em cima da poça, e mergulhas!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "roxo parte se com amarelo",
+  "t": "Roxo parte-se com amarelo.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ele anda para trás",
+  "t": "Ele anda para trás.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espera que se vire",
+  "t": "Espera que se vire!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "diz uma coisa e abre com a outra",
+  "t": "Diz uma coisa e abre com a outra!",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "qual é o contrário desta ?",
+  "t": "Qual é o contrário desta?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "sei os contrários em inglês",
+  "t": "Sei os contrários em inglês:",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "l",
+  "en": 1,
+  "k": "small open",
+  "t": "small, open",
+  "como": "montada",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "és a cópia",
+  "t": "És a Cópia!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "desculpa aquilo das penas",
+  "t": "Desculpa aquilo das penas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 4
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "repetes tudo ?",
+  "t": "Repetes tudo?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "aprende uma palavra só tua não",
+  "t": "Aprende uma palavra só tua: não.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "cópia",
+  "t": "Cópia!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "vai já varrer a torre",
+  "t": "Vai já varrer a torre!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "essa não fui eu que te ensinei",
+  "t": "Essa não fui eu que te ensinei!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "eu varria ali",
+  "t": "Eu varria ali.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a tua cor é a cor da cópia",
+  "t": "A tua cor é a cor da Cópia.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "escolhe bem",
+  "t": "Escolhe bem!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a cópia defendeu te sem ninguém mandar",
+  "t": "A Cópia defendeu-te, sem ninguém mandar!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "não também ajuda a escolher",
+  "t": "Não também ajuda a escolher.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "vê só",
+  "t": "Vê só!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "agora pensamos os dois",
+  "t": "Agora pensamos os dois.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "sei usar o não para descobrir o que é",
+  "t": "Sei usar o não para descobrir o que é.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "quem pediu ajuda ?",
+  "t": "Quem pediu ajuda?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "o amarelo também já foi",
+  "t": "O amarelo também já foi.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "lá em casa só resta o vermelho",
+  "t": "Lá em casa, só resta o vermelho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "a culpa do espelho é minha",
+  "t": "A culpa do espelho é minha.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "eu vou à frente",
+  "t": "Eu vou à frente.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "ladrões honestos ?",
+  "t": "Ladrões honestos?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "eu só sei ser dos outros",
+  "t": "Eu só sei ser dos outros!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "porque é que vocês andam sempre juntos ?",
+  "t": "Porque é que vocês andam sempre juntos?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "porque já estivemos separados",
+  "t": "Porque já estivemos separados.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "a porta soma sete",
+  "t": "A porta soma sete.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "eu tiro sete e ela abre",
+  "t": "Eu tiro sete, e ela abre!",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "só entra quem dança",
+  "t": "Só entra quem dança!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não há poça laranja",
+  "t": "Não há poça laranja.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "faz tu o laranja",
+  "t": "Faz tu o laranja!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espada vermelha",
+  "t": "Espada vermelha.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "falta o amarelo",
+  "t": "Falta o amarelo!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três cores são de mais",
+  "t": "Três cores são de mais.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "começa outra vez",
+  "t": "Começa outra vez!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "ela juntou duas",
+  "t": "Ela juntou duas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "eu tiro duas",
+  "t": "Eu tiro duas!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "o último a entrar é o primeiro a sair",
+  "t": "O último a entrar é o primeiro a sair.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "sei desfazer uma conta o que se juntou tira se",
+  "t": "Sei desfazer uma conta: o que se juntou, tira-se.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "máscaras",
+  "t": "Máscaras!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "aqui quem tem cara dá nas vistas",
+  "t": "Aqui, quem tem cara dá nas vistas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "eu toco violino",
+  "t": "Eu toco violino.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "toco mal mas toco alto",
+  "t": "Toco mal, mas toco alto!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "que horror",
+  "t": "Que horror!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "mais mais",
+  "t": "Mais, mais!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "ela vai à direita tu vais à esquerda",
+  "t": "Ela vai à direita, tu vais à esquerda.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "como um espelho",
+  "t": "Como um espelho!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "danças bem",
+  "t": "Danças bem.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "e vossa majestade ?",
+  "t": "E Vossa Majestade?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "também já não sei",
+  "t": "também já não sei.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas cascas",
+  "t": "Duas cascas!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espreita a cor de dentro",
+  "t": "Espreita a cor de dentro.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "eles dançam ao teu compasso",
+  "t": "Eles dançam ao teu compasso!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "repara na linha",
+  "t": "Repara na linha.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "os dois lados são iguais",
+  "t": "Os dois lados são iguais!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "ela mexe se e tu és o espelho",
+  "t": "Ela mexe-se, e tu és o espelho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "sei acabar um desenho com a outra metade",
+  "t": "Sei acabar um desenho com a outra metade.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "encolhi",
+  "t": "Encolhi!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "aqui quem é grande fica pequeno",
+  "t": "Aqui, quem é grande fica pequeno.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "come as minhas respostas",
+  "t": "Come as minhas respostas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "eu tiro te daí",
+  "t": "Eu tiro-te daí!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "de quem é aquela sombra tão grande ?",
+  "t": "De quem é aquela sombra tão grande?",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "cresceu sem mim",
+  "t": "Cresceu sem mim.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "ela foge da luz",
+  "t": "Ela foge da luz.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "e o azrakh está a brilhar",
+  "t": "E o Azrakh está a brilhar!",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "já caibo no céu",
+  "t": "Já caibo no céu!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "tragam o azul e o amarelo",
+  "t": "Tragam o azul e o amarelo!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "h",
+  "en": 0,
+  "k": "todos para a poça",
+  "t": "Todos para a poça!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a espada passa por ela",
+  "t": "A espada passa por ela.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "usa a luz",
+  "t": "Usa a luz!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "toca no espelho e ele vira",
+  "t": "Toca no espelho, e ele vira.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "está presa na luz",
+  "t": "Está presa na luz.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz anda sempre a direito",
+  "t": "A luz anda sempre a direito.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "segue a com os olhos",
+  "t": "Segue-a com os olhos.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "já é do teu tamanho",
+  "t": "Já é do teu tamanho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dá lhe a mão",
+  "t": "Dá-lhe a mão!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "a luz bate no espelho e salta",
+  "t": "A luz bate no espelho e salta.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "repara",
+  "t": "Repara!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "j",
+  "en": 0,
+  "k": "vira o tu e acorda a borboleta",
+  "t": "Vira-o tu, e acorda a borboleta.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "sei mandar a luz para onde eu quero",
+  "t": "Sei mandar a luz para onde eu quero.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "há um guarda na poça",
+  "t": "Há um guarda na poça.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "sou eu de pernas para o ar",
+  "t": "Sou eu, de pernas para o ar!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "g",
+  "en": 0,
+  "k": "nós somos vocês",
+  "t": "Nós somos vocês!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "ninguém vos conhece melhor do que vocês mesmos",
+  "t": "Ninguém vos conhece melhor do que vocês mesmos.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "o meu reflexo multiplica tudo",
+  "t": "O meu reflexo multiplica tudo.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "então eu divido",
+  "t": "Então eu divido!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "v",
+  "en": 0,
+  "k": "conheço te bem teimosa",
+  "t": "Conheço-te bem, teimosa.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "v",
+  "en": 0,
+  "k": "senta te e come a sopa",
+  "t": "Senta-te e come a sopa.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "o meu reflexo não vem",
+  "t": "O meu reflexo não vem.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "é meu amigo",
+  "t": "É meu amigo!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "levaram duas cores",
+  "t": "Levaram duas cores.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "o vermelho fica comigo",
+  "t": "O vermelho fica comigo!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "b",
+  "en": 0,
+  "k": "um fio",
+  "t": "um fio!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não lhe batas",
+  "t": "Não lhe batas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "empurra o banco",
+  "t": "Empurra o banco!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é agora",
+  "t": "É agora!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o reflexo engana se sempre aqui",
+  "t": "O reflexo engana-se sempre aqui.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "ele fez três vezes mais",
+  "t": "Ele fez três vezes mais.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "eu divido por três",
+  "t": "Eu divido por três!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "este tabuleiro é teu",
+  "t": "Este tabuleiro é teu.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "p",
+  "en": 0,
+  "k": "desfaz lá isso",
+  "t": "Desfaz lá isso!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "sei que dividir desfaz multiplicar",
+  "t": "Sei que dividir desfaz multiplicar.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "achei este fio no cesto dela",
+  "t": "Achei este fio no cesto dela.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "sobe",
+  "t": "Sobe!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "tantos retratos",
+  "t": "Tantos retratos!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "só este não tem cara",
+  "t": "Só este não tem cara.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "este é o último vermelho do mundo",
+  "t": "Este é o último vermelho do mundo.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "é meu",
+  "t": "É meu!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "vermelho parte se com verde",
+  "t": "Vermelho parte-se com verde.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "e amarelo",
+  "t": "e amarelo!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "que cara queres ?",
+  "t": "Que cara queres?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "a tua ?",
+  "t": "A tua?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "a da bia ?",
+  "t": "A da Bia?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "a do teu pai ?",
+  "t": "A do teu pai?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "qual é a tua ?",
+  "t": "Qual é a tua?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "esqueceram se de mim",
+  "t": "Esqueceram-se de mim.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "eu não me esqueço",
+  "t": "Eu não me esqueço.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não há poça verde",
+  "t": "Não há poça verde.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mas trouxeste duas cores",
+  "t": "Mas trouxeste duas cores!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três cores na coroa",
+  "t": "Três cores na coroa.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "decora a ordem",
+  "t": "Decora a ordem!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ela mostra outra vez",
+  "t": "Ela mostra outra vez.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "diz as cores em voz alta",
+  "t": "Diz as cores em voz alta!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "bater não adianta",
+  "t": "Bater não adianta.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "experimenta perguntar",
+  "t": "Experimenta perguntar!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "tem asas e adora compota",
+  "t": "Tem asas e adora compota.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "sou eu",
+  "t": "Sou eu!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "a",
+  "en": 0,
+  "k": "ouve as pistas todas antes de escolher",
+  "t": "Ouve as pistas todas antes de escolher.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "sei dizer em que palavras encontrei a resposta",
+  "t": "Sei dizer em que palavras encontrei a resposta.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "foste tu que rasgaste o céu ?",
+  "t": "Foste tu que rasgaste o céu?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "eu só queria que se lembrassem de mim",
+  "t": "Eu só queria que se lembrassem de mim.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "não posso sair",
+  "t": "Não posso sair.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "o espelho precisa de um de nós",
+  "t": "O espelho precisa de um de nós.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "então fica com o meu reflexo",
+  "t": "Então fica com o meu reflexo.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "tu vens comigo",
+  "t": "Tu vens comigo!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "adeus reflexo",
+  "t": "Adeus, reflexo.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "v",
+  "en": 0,
+  "k": "a família cresceu",
+  "t": "A família cresceu.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "v",
+  "en": 0,
+  "k": "ponham mais dois pratos",
+  "t": "Ponham mais dois pratos!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "a água já não te mostra",
+  "t": "A água já não te mostra.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "ficaste triste ?",
+  "t": "Ficaste triste?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "o céu foi cortado",
+  "t": "O céu foi cortado.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "f",
+  "en": 0,
+  "k": "do teu lado",
+  "t": "Do teu lado.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "todas as cores ao mesmo tempo",
+  "t": "Todas as cores ao mesmo tempo.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tu sabes isto",
+  "t": "Tu sabes isto!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "lembras te dele ?",
+  "t": "Lembras-te dele?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "já foi tão difícil",
+  "t": "Já foi tão difícil!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "esta ponte pede uma mistura",
+  "t": "Esta ponte pede uma mistura.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "olha para mim",
+  "t": "Olha para mim!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "e esta o que pede ?",
+  "t": "E esta, o que pede?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "l",
+  "en": 0,
+  "k": "sei escolher a ferramenta certa sem ninguém me dizer",
+  "t": "Sei escolher a ferramenta certa sem ninguém me dizer.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as cores voltaram e trouxeram amigos",
+  "t": "As cores voltaram, e trouxeram amigos.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "já és do outro lado também amigo do outro lado",
+  "t": "Já és do outro lado também: Amigo do Outro Lado.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "continua o barco que cosia o céu",
+  "t": "Continua: O Barco que Cosia o Céu.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que queres que os outros lembrem de ti ?",
+  "t": "O que queres que os outros lembrem de ti?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espada azul",
+  "t": "Espada: azul!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espada vermelho",
+  "t": "Espada: vermelho!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espada verde",
+  "t": "Espada: verde!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espada amarelo",
+  "t": "Espada: amarelo!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espada roxo",
+  "t": "Espada: roxo!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pisa uma poça",
+  "t": "Pisa uma poça!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "amarelo com vermelho",
+  "t": "Amarelo com vermelho.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que cor nasce ?",
+  "t": "Que cor nasce?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "amarelo com vermelho faz laranja",
+  "t": "Amarelo com vermelho faz laranja.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "azul com amarelo",
+  "t": "Azul com amarelo.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "azul com amarelo faz verde",
+  "t": "Azul com amarelo faz verde.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que perdeu a cor hoje ?",
+  "t": "O que perdeu a cor hoje?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o tomate",
+  "t": "o tomate",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o mar era azul",
+  "t": "O mar era azul.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quero laranja e já tenho amarelo",
+  "t": "Quero laranja e já tenho amarelo.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que tinta falta ?",
+  "t": "Que tinta falta?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "laranja é amarelo com vermelho",
+  "t": "Laranja é amarelo com vermelho.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "roxo é azul com vermelho",
+  "t": "Roxo é azul com vermelho.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tiram lhe o azul",
+  "t": "Tiram-lhe o azul.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que cor fica ?",
+  "t": "Que cor fica?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sem o azul só resta o vermelho",
+  "t": "Sem o azul, só resta o vermelho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a contrária do azul faz se com as outras duas vermelho e amarelo",
+  "t": "A contrária do azul faz-se com as outras duas: vermelho e amarelo.",
+  "como": "salta 4",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vermelho com amarelo faz laranja",
+  "t": "Vermelho com amarelo faz laranja.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "laranja claro uma parte de vermelho e três de amarelo",
+  "t": "Laranja claro: uma parte de vermelho e três de amarelo.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas partes são ao todo ?",
+  "t": "Quantas partes são ao todo?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um mais três igual a quatro",
+  "t": "um mais três igual a quatro.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um pote de vermelho para três de amarelo",
+  "t": "um pote de vermelho para três de amarelo.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com dois de vermelho quantos de amarelo ?",
+  "t": "Com dois de vermelho, quantos de amarelo?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o dobro do vermelho pede o dobro do amarelo",
+  "t": "O dobro do vermelho pede o dobro do amarelo.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "misturo vermelho azul e amarelo",
+  "t": "Misturo vermelho, azul e amarelo.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que tinta sai ?",
+  "t": "Que tinta sai?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um arco íris",
+  "t": "um arco-íris",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as três tintas juntas apagam se e dão castanho",
+  "t": "As três tintas juntas apagam-se e dão castanho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há doze potes",
+  "t": "Há doze potes.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um terço é azul",
+  "t": "Um terço é azul.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos são azuis ?",
+  "t": "Quantos são azuis?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "doze a dividir por três igual a quatro",
+  "t": "doze a dividir por três igual a quatro.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "roubaram vinte e cinco por cento dos oitenta potes",
+  "t": "Roubaram vinte e cinco por cento dos oitenta potes.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos foram ?",
+  "t": "Quantos foram?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e cinco por cento é um quarto e um quarto de oitenta é vinte",
+  "t": "vinte e cinco por cento é um quarto, e um quarto de oitenta é vinte.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque é que um ecrã mistura as cores de outra maneira ?",
+  "t": "Porque é que um ecrã mistura as cores de outra maneira?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque mistura luz e não tinta",
+  "t": "Porque mistura luz, e não tinta.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque é mais pequeno",
+  "t": "Porque é mais pequeno.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque a tinta secou",
+  "t": "Porque a tinta secou.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com luz todas juntas dão branco",
+  "t": "Com luz, todas juntas dão branco.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com tinta dão castanho",
+  "t": "Com tinta, dão castanho.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas gotas azuis e uma amarela",
+  "t": "Duas gotas azuis e uma amarela.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas gotas são ?",
+  "t": "Quantas gotas são?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois mais um igual a três",
+  "t": "dois mais um igual a três.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "preciso de dois azuis e só tenho um",
+  "t": "Preciso de dois azuis e só tenho um.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas faltam ?",
+  "t": "Quantas faltam?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um mais um igual a dois",
+  "t": "um mais um igual a dois.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que frasco tem mais azul do que amarelo ?",
+  "t": "Que frasco tem mais azul do que amarelo?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois azuis uma amarela",
+  "t": "dois azuis, uma amarela",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um azul duas amarelas",
+  "t": "um azul, duas amarelas",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um azul uma amarela",
+  "t": "um azul, uma amarela",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois é mais do que um",
+  "t": "Dois é mais do que um.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma receita leva dois azuis",
+  "t": "Uma receita leva dois azuis.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "faço duas receitas",
+  "t": "Faço duas receitas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas azuis ?",
+  "t": "Quantas azuis?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas vezes dois igual a quatro",
+  "t": "duas vezes dois igual a quatro.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada receita leva dois azuis e uma amarela",
+  "t": "Cada receita leva dois azuis e uma amarela.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "faço três",
+  "t": "Faço três.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas amarelas ?",
+  "t": "Quantas amarelas?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três vezes um igual a três",
+  "t": "três vezes um igual a três.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tenho dez azuis",
+  "t": "Tenho dez azuis.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é o dobro das amarelas",
+  "t": "É o dobro das amarelas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas são as amarelas ?",
+  "t": "Quantas são as amarelas?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "metade de dez é cinco",
+  "t": "Metade de dez é cinco.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois azuis para três amarelas",
+  "t": "dois azuis para três amarelas.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com oito azuis quantas amarelas ?",
+  "t": "Com oito azuis, quantas amarelas?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito é quatro vezes dois e quatro vezes três igual a doze",
+  "t": "oito é quatro vezes dois, e quatro vezes três igual a doze.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "são vinte frascos ao todo",
+  "t": "São vinte frascos ao todo.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada grupo tem cinco",
+  "t": "Cada grupo tem cinco.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há quatro grupos e quatro vezes dois igual a oito",
+  "t": "Há quatro grupos, e quatro vezes dois igual a oito.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que mistura dá o mesmo verde que uma para dois ?",
+  "t": "Que mistura dá o mesmo verde que uma para dois?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três para seis",
+  "t": "três para seis",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três para cinco",
+  "t": "três para cinco",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas para três",
+  "t": "duas para três",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o segundo tem de ser sempre o dobro do primeiro",
+  "t": "O segundo tem de ser sempre o dobro do primeiro.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "são sessenta litros duas partes de azul e três de amarelo",
+  "t": "São sessenta litros: duas partes de azul e três de amarelo.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos litros de amarelo ?",
+  "t": "Quantos litros de amarelo?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sessenta a dividir por cinco igual a doze e três vezes doze igual a trinta e seis",
+  "t": "sessenta a dividir por cinco igual a doze, e três vezes doze igual a trinta e seis.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há seis gotas azuis e quatro amarelas",
+  "t": "Há seis gotas azuis e quatro amarelas.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que percentagem é azul ?",
+  "t": "Que percentagem é azul?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sessenta por cento",
+  "t": "sessenta por cento",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quarenta por cento",
+  "t": "quarenta por cento",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e quatro por cento",
+  "t": "vinte e quatro por cento",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis em dez é sessenta em cem",
+  "t": "seis em dez é sessenta em cem.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "verde a dois azuis para três amarelas",
+  "t": "Verde A: dois azuis para três amarelas.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "verde b três para quatro",
+  "t": "Verde B: três para quatro.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual é mais azul ?",
+  "t": "Qual é mais azul?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "b",
+  "t": "B",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três em sete é mais do que dois em cinco",
+  "t": "três em sete é mais do que dois em cinco.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a porta diz",
+  "t": "A porta diz",
+  "como": "montada",
+  "onde": "capa",
+  "n": 8
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que é grande",
+  "t": "que é grande.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "abre com",
+  "t": "Abre com",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual é pequeno ?",
+  "t": "Qual é pequeno?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a casa",
+  "t": "a casa",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer pequeno",
+  "t": "quer dizer pequeno.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é para cima",
+  "t": "é para cima.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "para onde é",
+  "t": "Para onde é",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "para baixo",
+  "t": "para baixo",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "para cima",
+  "t": "para cima",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "para o lado",
+  "t": "para o lado",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é o contrário de",
+  "t": "é o contrário de",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o gelo",
+  "t": "o gelo",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o fogo",
+  "t": "o fogo",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é quente e o gelo é frio",
+  "t": "é quente, e o gelo é frio:",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que chave serve ?",
+  "t": "Que chave serve?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 6
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é aberto",
+  "t": "é aberto,",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é fechado",
+  "t": "é fechado.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é lento",
+  "t": "é lento.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "morning",
+  "t": "morning",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é dia",
+  "t": "é dia,",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é noite",
+  "t": "é noite.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "push",
+  "t": "PUSH.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que fazes ?",
+  "t": "O que fazes?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "pull",
+  "t": "pull",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "press",
+  "t": "press",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é empurrar",
+  "t": "é empurrar,",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é puxar",
+  "t": "é puxar.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o guarda diz",
+  "t": "O guarda diz:",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "aqui é ao contrário",
+  "t": "Aqui é ao contrário.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é esquerda e o contrário é direita",
+  "t": "é esquerda, e o contrário é direita.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "often",
+  "t": "often",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é sempre",
+  "t": "é sempre,",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é nunca",
+  "t": "é nunca.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "the empty room is dark",
+  "t": "The empty room is dark.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "troca",
+  "t": "Troca",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pelos contrários",
+  "t": "pelos contrários.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "the full room is bright",
+  "t": "The full room is bright.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "the full room is dark",
+  "t": "The full room is dark.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "the empty room is bright",
+  "t": "The empty room is bright.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mudam as duas palavras não só uma",
+  "t": "Mudam as duas palavras, não só uma.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que letras viram",
+  "t": "Que letras viram",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ao contrário ?",
+  "t": "ao contrário?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "un",
+  "t": "un-",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "re",
+  "t": "re-",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "over",
+  "t": "over-",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "unhappy",
+  "t": "Unhappy",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer infeliz",
+  "t": "quer dizer infeliz.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "forget",
+  "t": "forget",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "lose",
+  "t": "lose",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "leave",
+  "t": "leave",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é lembrar",
+  "t": "é lembrar,",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é esquecer",
+  "t": "é esquecer.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que fruta não é vermelha ?",
+  "t": "Que fruta não é vermelha?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o morango",
+  "t": "o morango",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a banana é amarela",
+  "t": "A banana é amarela.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual destes não voa ?",
+  "t": "Qual destes não voa?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o pássaro",
+  "t": "o pássaro",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a cobra não tem asas",
+  "t": "A cobra não tem asas.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem não tem chapéu ?",
+  "t": "Quem não tem chapéu?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a cópia",
+  "t": "a Cópia",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o cozinheiro",
+  "t": "o cozinheiro",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os outros dois têm chapéu",
+  "t": "Os outros dois têm chapéu.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não é o primeiro nem o último dos três",
+  "t": "Não é o primeiro, nem o último dos três.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o do meio",
+  "t": "o do meio",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o primeiro",
+  "t": "o primeiro",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o último",
+  "t": "o último",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tiras dois e fica um",
+  "t": "Tiras dois, e fica um.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o número não é cinco",
+  "t": "O número não é cinco.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é maior do que quatro e menor do que sete",
+  "t": "É maior do que quatro e menor do que sete.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "entre quatro e sete há cinco e seis",
+  "t": "Entre quatro e sete há cinco e seis.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o cinco não pode ser",
+  "t": "O cinco não pode ser.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que não é grande é sempre pequeno ?",
+  "t": "O que não é grande é sempre pequeno?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não pode ser médio",
+  "t": "Não: pode ser médio.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sim sempre",
+  "t": "Sim, sempre.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sim se for redondo",
+  "t": "Sim, se for redondo.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não grande e pequeno não são a mesma coisa",
+  "t": "Não grande e pequeno não são a mesma coisa.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não é verdade que a porta está fechada",
+  "t": "Não é verdade que a porta está fechada.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como está a porta ?",
+  "t": "Como está a porta?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "aberta",
+  "t": "aberta",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "partida",
+  "t": "partida",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o não é verdade vira a frase ao contrário",
+  "t": "O não é verdade vira a frase ao contrário.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o número é par e não está na tabuada do quatro",
+  "t": "O número é par, e não está na tabuada do quatro.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito é duas vezes quatro e sete é ímpar",
+  "t": "oito é duas vezes quatro, e sete é ímpar.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nem todos os guardas dormem",
+  "t": "Nem todos os guardas dormem.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que sabes ?",
+  "t": "O que sabes?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há pelo menos um acordado",
+  "t": "Há pelo menos um acordado.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "estão todos acordados",
+  "t": "Estão todos acordados.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dormem todos",
+  "t": "Dormem todos.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nem todos não quer dizer nenhum",
+  "t": "Nem todos não quer dizer nenhum.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "todos têm sombra",
+  "t": "Todos têm sombra.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quando é que esta frase é falsa ?",
+  "t": "Quando é que esta frase é falsa?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "se um não tiver",
+  "t": "Se um não tiver.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "só se ninguém tiver",
+  "t": "Só se ninguém tiver.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "basta um para a desmentir",
+  "t": "Basta um para a desmentir.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nesta sala se há luz há sombra",
+  "t": "Nesta sala, se há luz, há sombra.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora não há sombra",
+  "t": "Agora não há sombra.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não há luz",
+  "t": "Não há luz.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há luz",
+  "t": "Há luz.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não se pode saber",
+  "t": "Não se pode saber.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "se houvesse luz havia sombra",
+  "t": "Se houvesse luz, havia sombra.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "este guarda mente sempre",
+  "t": "Este guarda mente sempre.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "diz não tenho a chave",
+  "t": "Diz: Não tenho a chave.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que é verdade ?",
+  "t": "O que é verdade?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ele tem a chave",
+  "t": "Ele tem a chave.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ele não tem a chave",
+  "t": "Ele não tem a chave.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a chave não existe",
+  "t": "A chave não existe.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o contrário de uma mentira destas é a verdade",
+  "t": "O contrário de uma mentira destas é a verdade.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dei um passo para a frente",
+  "t": "Dei um passo para a frente.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como o desfaço ?",
+  "t": "Como o desfaço?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um passo para trás",
+  "t": "um passo para trás",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "outro para a frente",
+  "t": "outro para a frente",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um salto",
+  "t": "um salto",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "para trás é o contrário de para a frente",
+  "t": "Para trás é o contrário de para a frente.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tinha três pedras",
+  "t": "Tinha três pedras.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "juntei dois e tirei dois",
+  "t": "Juntei dois e tirei dois.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas tenho ?",
+  "t": "Quantas tenho?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "juntar dois e tirar duas deixa tudo igual",
+  "t": "Juntar dois e tirar duas deixa tudo igual.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "calcei a meia e depois o sapato",
+  "t": "Calcei a meia e depois o sapato.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que tiro primeiro ?",
+  "t": "O que tiro primeiro?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o sapato",
+  "t": "o sapato",
+  "como": "montada",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a meia",
+  "t": "a meia",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o chapéu",
+  "t": "o chapéu",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o último a calçar é o primeiro a descalçar",
+  "t": "O último a calçar é o primeiro a descalçar.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a porta diz mais sete",
+  "t": "A porta diz mais sete.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que chave a abre ?",
+  "t": "Que chave a abre?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tirar sete desfaz juntar sete",
+  "t": "Tirar sete desfaz juntar sete.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pensei num número juntei seis e deu catorze",
+  "t": "Pensei num número, juntei seis e deu catorze.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual era ?",
+  "t": "Qual era?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "catorze menos seis igual a oito",
+  "t": "catorze menos seis igual a oito.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tirei cinco e fiquei com nove",
+  "t": "Tirei cinco e fiquei com nove.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos tinha ?",
+  "t": "Quantos tinha?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove mais cinco igual a catorze",
+  "t": "nove mais cinco igual a catorze.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quanto mais vinte e sete igual a sessenta e três",
+  "t": "quanto mais vinte e sete igual a sessenta e três.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sessenta e três menos vinte e sete igual a trinta e seis",
+  "t": "sessenta e três menos vinte e sete igual a trinta e seis.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a porta junta quinze e depois tira oito",
+  "t": "A porta junta quinze e depois tira oito.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que chave desfaz as duas ?",
+  "t": "Que chave desfaz as duas?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "menos vinte e três",
+  "t": "menos vinte e três",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quinze menos oito igual a sete por isso tiro sete",
+  "t": "quinze menos oito igual a sete, por isso tiro sete.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "entrei assim direita direita esquerda",
+  "t": "Entrei assim: direita, direita, esquerda.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como volto para trás ?",
+  "t": "Como volto para trás?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "direita esquerda esquerda",
+  "t": "direita, esquerda, esquerda",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "esquerda esquerda direita",
+  "t": "esquerda, esquerda, direita",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "direita direita esquerda",
+  "t": "direita, direita, esquerda",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "começa se pela última curva e cada uma vira ao contrário",
+  "t": "Começa-se pela última curva, e cada uma vira ao contrário.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quanto menos quatro cinco igual a doze oito",
+  "t": "quanto menos quatro,cinco igual a doze,oito.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dezassete três",
+  "t": "dezassete,três",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito três",
+  "t": "oito,três",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dezasseis três",
+  "t": "dezasseis,três",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "doze oito mais quatro cinco igual a dezassete três",
+  "t": "doze,oito mais quatro,cinco igual a dezassete,três.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "juntei doze tirei trinta e fiquei com cinco",
+  "t": "Juntei doze, tirei trinta e fiquei com cinco.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com quantos comecei ?",
+  "t": "Com quantos comecei?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco mais trinta igual a trinta e cinco e trinta e cinco menos doze igual a vinte e três",
+  "t": "cinco mais trinta igual a trinta e cinco, e trinta e cinco menos doze igual a vinte e três.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "menos três mais quanto igual a quatro",
+  "t": "menos três mais quanto igual a quatro.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "de menos três a zero são três e de zero a quatro são quatro",
+  "t": "De menos três a zero são três, e de zero a quatro são quatro.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que metade falta à borboleta ?",
+  "t": "Que metade falta à borboleta?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a asa virada para o outro lado",
+  "t": "a asa virada para o outro lado",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma asa de outra cor",
+  "t": "uma asa de outra cor",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma folha",
+  "t": "uma folha",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as duas asas são iguais uma virada para a outra",
+  "t": "As duas asas são iguais, uma virada para a outra.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual destes é igual dos dois lados ?",
+  "t": "Qual destes é igual dos dois lados?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dobras a borboleta ao meio e as asas acertam",
+  "t": "Dobras a borboleta ao meio, e as asas acertam.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "chego me ao espelho",
+  "t": "Chego-me ao espelho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que faz o meu reflexo ?",
+  "t": "O que faz o meu reflexo?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "chega se também",
+  "t": "chega-se também",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "afasta se",
+  "t": "afasta-se",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fica parado",
+  "t": "fica parado",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o reflexo faz o mesmo ao mesmo tempo",
+  "t": "O reflexo faz o mesmo, ao mesmo tempo.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que letra fica igual ao espelho ?",
+  "t": "Que letra fica igual ao espelho?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "f",
+  "t": "F",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "r",
+  "t": "R",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o a tem os dois lados iguais",
+  "t": "O A tem os dois lados iguais.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "de quantas maneiras se dobra um coração em duas metades iguais ?",
+  "t": "De quantas maneiras se dobra um coração em duas metades iguais?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "só pelo meio de cima a baixo",
+  "t": "Só pelo meio, de cima a baixo.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "levanto a mão direita em frente ao espelho",
+  "t": "Levanto a mão direita em frente ao espelho.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "de que lado a vejo ?",
+  "t": "De que lado a vejo?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "do lado direito",
+  "t": "do lado direito",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "do lado esquerdo",
+  "t": "do lado esquerdo",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ao meio",
+  "t": "ao meio",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o espelho mostra cada coisa mesmo à frente dela",
+  "t": "O espelho mostra cada coisa mesmo à frente dela.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas linhas de dobra tem um quadrado ?",
+  "t": "Quantas linhas de dobra tem um quadrado?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas pelos lados e duas pelos cantos",
+  "t": "Duas pelos lados e duas pelos cantos.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que nome se lê igual ao contrário ?",
+  "t": "Que nome se lê igual ao contrário?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ana",
+  "t": "ana",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "começa e acaba da mesma maneira",
+  "t": "Começa e acaba da mesma maneira.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "no espelho o relógio parece marcar três horas",
+  "t": "No espelho, o relógio parece marcar três horas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o espelho troca o lado do três com o lado do nove",
+  "t": "O espelho troca o lado do três com o lado do nove.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o ponto três dois vê se ao espelho na linha vertical",
+  "t": "O ponto, três, dois, vê-se ao espelho na linha vertical",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "do zero",
+  "t": "do zero.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "onde aparece ?",
+  "t": "Onde aparece?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três dois",
+  "t": "−três, dois,",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três menos dois",
+  "t": "três, menos dois,",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "muda o lado não muda a altura",
+  "t": "Muda o lado, não muda a altura.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas linhas de dobra tem um hexágono regular ?",
+  "t": "Quantas linhas de dobra tem um hexágono regular?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três pelos cantos e três pelos lados",
+  "t": "Três pelos cantos e três pelos lados.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "no espelho o relógio marca sete e vinte",
+  "t": "No espelho, o relógio marca sete e vinte.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro e quarenta",
+  "t": "quatro e quarenta",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete e quarenta",
+  "t": "sete e quarenta",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco e vinte",
+  "t": "cinco e vinte",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as duas horas juntas dão doze sete e vinte mais quatro e quarenta",
+  "t": "As duas horas juntas dão doze: sete e vinte mais quatro e quarenta.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz bate em ti",
+  "t": "A luz bate em ti.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que aparece atrás de ti ?",
+  "t": "O que aparece atrás de ti?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma flor",
+  "t": "uma flor",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tu tapas a luz e fica escuro atrás",
+  "t": "Tu tapas a luz, e fica escuro atrás.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual destes dá luz ?",
+  "t": "Qual destes dá luz?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a chama da vela brilha",
+  "t": "A chama da vela brilha.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "chego a mão à lanterna",
+  "t": "Chego a mão à lanterna.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como fica a sombra na parede ?",
+  "t": "Como fica a sombra na parede?",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais pequena",
+  "t": "mais pequena",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fica azul",
+  "t": "fica azul",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "perto da luz a mão tapa mais",
+  "t": "Perto da luz, a mão tapa mais.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nada tapa a luz",
+  "t": "Nada tapa a luz.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "por onde vai ela ?",
+  "t": "Por onde vai ela?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a direito",
+  "t": "a direito",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "às curvas",
+  "t": "às curvas",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "em círculos",
+  "t": "em círculos",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz anda em linha reta",
+  "t": "A luz anda em linha reta.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz bate num espelho",
+  "t": "A luz bate num espelho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que faz ?",
+  "t": "O que faz?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "salta para outro lado",
+  "t": "salta para outro lado",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "apaga se",
+  "t": "apaga-se",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fica lá dentro",
+  "t": "fica lá dentro",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o espelho devolve a luz",
+  "t": "O espelho devolve a luz.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o sol está à tua frente",
+  "t": "O Sol está à tua frente.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "onde está a tua sombra ?",
+  "t": "Onde está a tua sombra?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "à tua frente",
+  "t": "à tua frente",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "em cima de ti",
+  "t": "em cima de ti",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a sombra fica sempre do lado contrário ao da luz",
+  "t": "A sombra fica sempre do lado contrário ao da luz.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz chega ao espelho com quarenta e cinco graus",
+  "t": "A luz chega ao espelho com quarenta e cinco graus.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com quantos sai ?",
+  "t": "Com quantos sai?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sai com o mesmo ângulo com que chega",
+  "t": "Sai com o mesmo ângulo com que chega.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois espelhos viram a luz noventa graus cada um para o mesmo lado",
+  "t": "Dois espelhos viram a luz noventa graus cada um, para o mesmo lado.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quanto virou ao todo ?",
+  "t": "Quanto virou ao todo?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cento e oitenta graus",
+  "t": "cento e oitenta graus",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "noventa graus",
+  "t": "noventa graus",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quarenta e cinco graus",
+  "t": "quarenta e cinco graus",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "noventa mais noventa igual a cento e oitenta a luz volta para trás",
+  "t": "noventa mais noventa igual a cento e oitenta: a luz volta para trás.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque é que a lua brilha ?",
+  "t": "Porque é que a Lua brilha?",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque reflete a luz do sol",
+  "t": "Porque reflete a luz do Sol.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque está a arder",
+  "t": "Porque está a arder.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque tem gelo quente",
+  "t": "Porque tem gelo quente.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a lua não tem luz própria",
+  "t": "A Lua não tem luz própria.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz faz trinta graus com o espelho ao chegar",
+  "t": "A luz faz trinta graus com o espelho ao chegar.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que ângulo há entre o raio que chega e o que sai ?",
+  "t": "Que ângulo há entre o raio que chega e o que sai?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cento e vinte graus",
+  "t": "cento e vinte graus",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sessenta graus",
+  "t": "sessenta graus",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta graus",
+  "t": "trinta graus",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cento e oitenta menos trinta menos trinta igual a cento e vinte",
+  "t": "cento e oitenta menos trinta menos trinta igual a cento e vinte.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma vara de um m faz dois m de sombra",
+  "t": "Uma vara de um m faz dois m de sombra.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "à mesma hora a torre faz trinta m",
+  "t": "À mesma hora, a torre faz trinta m.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que altura tem a torre ?",
+  "t": "Que altura tem a torre?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quinze m",
+  "t": "quinze m",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sessenta m",
+  "t": "sessenta m",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta e dois m",
+  "t": "trinta e dois m",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a sombra é o dobro da altura e metade de trinta é quinze",
+  "t": "A sombra é o dobro da altura, e metade de trinta é quinze.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "rodo o espelho dez graus",
+  "t": "Rodo o espelho dez graus.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quanto roda o raio que sai ?",
+  "t": "Quanto roda o raio que sai?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte graus",
+  "t": "vinte graus",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dez graus",
+  "t": "dez graus",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco graus",
+  "t": "cinco graus",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "muda o ângulo à chegada e muda outra vez à saída",
+  "t": "Muda o ângulo à chegada e muda outra vez à saída.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há quatro pães para duas pessoas",
+  "t": "Há quatro pães para duas pessoas.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos para cada uma ?",
+  "t": "Quantos para cada uma?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois mais dois igual a quatro",
+  "t": "dois mais dois igual a quatro.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o dobro de três é seis",
+  "t": "O dobro de três é seis.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quanto é metade de seis ?",
+  "t": "Quanto é metade de seis?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "metade desfaz o dobro",
+  "t": "Metade desfaz o dobro.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há dois pares de sapatos",
+  "t": "Há dois pares de sapatos.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos sapatos são ?",
+  "t": "Quantos sapatos são?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um par são dois e dois mais dois igual a quatro",
+  "t": "Um par são dois, e dois mais dois igual a quatro.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o reflexo multiplicou por três",
+  "t": "O reflexo multiplicou por três.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que faço para desfazer ?",
+  "t": "O que faço para desfazer?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "divido por três",
+  "t": "divido por três",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "multiplico por três",
+  "t": "multiplico por três",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tiro três",
+  "t": "tiro três",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dividir é o contrário de multiplicar",
+  "t": "Dividir é o contrário de multiplicar.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quanto vezes cinco igual a trinta",
+  "t": "quanto vezes cinco igual a trinta.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta a dividir por cinco igual a seis",
+  "t": "trinta a dividir por cinco igual a seis.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "metade de um número é oito",
+  "t": "Metade de um número é oito.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que número é ?",
+  "t": "Que número é?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito mais oito igual a dezasseis",
+  "t": "oito mais oito igual a dezasseis.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quanto a dividir por seis igual a sete",
+  "t": "quanto a dividir por seis igual a sete.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete vezes seis igual a quarenta e dois",
+  "t": "sete vezes seis igual a quarenta e dois.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "multipliquei por quatro juntei dois e deu trinta",
+  "t": "Multipliquei por quatro, juntei dois e deu trinta.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com que número comecei ?",
+  "t": "Com que número comecei?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "trinta menos dois igual a vinte e oito e vinte e oito a dividir por quatro igual a sete",
+  "t": "trinta menos dois igual a vinte e oito, e vinte e oito a dividir por quatro igual a sete.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o reflexo multiplicou o sal por dez e usou duzentos e cinquenta g",
+  "t": "O reflexo multiplicou o sal por dez e usou duzentos e cinquenta g.",
+  "como": "salta 4",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quanto era o certo ?",
+  "t": "Quanto era o certo?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e cinco g",
+  "t": "vinte e cinco g",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duzentos e quarenta g",
+  "t": "duzentos e quarenta g",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois mil e quinhentos g",
+  "t": "dois mil e quinhentos g",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duzentas e cinquenta a dividir por dez igual a vinte e cinco",
+  "t": "duzentas e cinquenta a dividir por dez igual a vinte e cinco.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três vezes quanto mais quatro igual a vinte e cinco",
+  "t": "três vezes quanto mais quatro igual a vinte e cinco.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vinte e cinco menos quatro igual a vinte e um e vinte e uma a dividir por três igual a sete",
+  "t": "vinte e cinco menos quatro igual a vinte e um, e vinte e uma a dividir por três igual a sete.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o preço do pão subiu para o dobro",
+  "t": "O preço do pão subiu para o dobro.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "depois desceu para metade",
+  "t": "Depois desceu para metade.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como ficou ?",
+  "t": "Como ficou?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "igual ao princípio",
+  "t": "igual ao princípio",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais caro",
+  "t": "mais caro",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais barato",
+  "t": "mais barato",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o preço subiu cinquenta por cento e depois desceu cinquenta por cento",
+  "t": "O preço subiu cinquenta por cento e depois desceu cinquenta por cento.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais baixo",
+  "t": "mais baixo",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "igual",
+  "t": "igual",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mais alto",
+  "t": "mais alto",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cem passa a cento e cinquenta e metade de cento e cinquenta é setenta e cinco",
+  "t": "cem passa a cento e cinquenta, e metade de cento e cinquenta é setenta e cinco.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tenho um capacete e guardo o portão",
+  "t": "Tenho um capacete e guardo o portão.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem sou ?",
+  "t": "Quem sou?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o capacete e o portão são do guarda",
+  "t": "O capacete e o portão são do Guarda.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "esta cara tem lágrimas e a boca para baixo",
+  "t": "Esta cara tem lágrimas e a boca para baixo.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como está ?",
+  "t": "Como está?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com fome",
+  "t": "com fome",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as lágrimas e a boca mostram tristeza",
+  "t": "As lágrimas e a boca mostram tristeza.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que palavra começa como rato ?",
+  "t": "Que palavra começa como rato?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pato",
+  "t": "pato",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "rato e rainha começam com o mesmo som",
+  "t": "Rato e rainha começam com o mesmo som.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "de quem é este retrato ?",
+  "t": "De quem é este retrato?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "do tomás",
+  "t": "do Tomás",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "do guarda",
+  "t": "do Guarda",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "da inês",
+  "t": "da Inês",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ele faz pão",
+  "t": "Ele faz pão.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que pista te diz o que ele faz ?",
+  "t": "Que pista te diz o que ele faz?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a farinha",
+  "t": "a farinha",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a noite",
+  "t": "a noite",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a farinha serve para fazer pão",
+  "t": "A farinha serve para fazer pão.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque se levanta ele tão cedo ?",
+  "t": "Porque se levanta ele tão cedo?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "para haver pão de manhã",
+  "t": "Para haver pão de manhã.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque tem medo do escuro",
+  "t": "Porque tem medo do escuro.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque perdeu o gato",
+  "t": "Porque perdeu o gato.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a aldeia acorda com o cheiro o pão já está pronto",
+  "t": "A aldeia acorda com o cheiro: o pão já está pronto.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que esperava ela ver no espelho ?",
+  "t": "O que esperava ela ver no espelho?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a cara dela",
+  "t": "a cara dela",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um ladrão",
+  "t": "um ladrão",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "num espelho procuramos a nossa cara",
+  "t": "Num espelho procuramos a nossa cara.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que palavra mostra que ninguém sabia disto ?",
+  "t": "Que palavra mostra que ninguém sabia disto?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sozinha",
+  "t": "sozinha",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "feios",
+  "t": "feios",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "espelhos",
+  "t": "espelhos",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sozinha quer dizer sem ninguém",
+  "t": "Sozinha quer dizer sem ninguém.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ela achava mesmo os espelhos feios ?",
+  "t": "Ela achava mesmo os espelhos feios?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não à noite destapava um",
+  "t": "Não: à noite destapava um.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sim foi o que ela disse",
+  "t": "Sim: foi o que ela disse.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sim partiu os todos",
+  "t": "Sim: partiu-os todos.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que ela fez diz mais do que o que ela disse",
+  "t": "O que ela fez diz mais do que o que ela disse.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem nos diz o que ela sentia ?",
+  "t": "Quem nos diz o que ela sentia?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o criado",
+  "t": "o criado",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o conde",
+  "t": "o Conde",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "só ele fala de a ver chorar",
+  "t": "Só ele fala de a ver chorar.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que é que estas três frases não provam ?",
+  "t": "O que é que estas três frases não provam?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que ela rasgou o céu",
+  "t": "que ela rasgou o céu",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que ela deu o espelho",
+  "t": "que ela deu o espelho",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que ela chorava",
+  "t": "que ela chorava",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ninguém falou do céu",
+  "t": "Ninguém falou do céu.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que pergunta ajudava mais a percebê la ?",
+  "t": "Que pergunta ajudava mais a percebê-la?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como te chamas ?",
+  "t": "Como te chamas?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos degraus tem a torre ?",
+  "t": "Quantos degraus tem a torre?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "de que cor é o conde ?",
+  "t": "De que cor é o Conde?",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ela chorava por causa dos nomes",
+  "t": "Ela chorava por causa dos nomes.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tenho azul e quero verde",
+  "t": "Tenho azul e quero verde.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que tinta junto ?",
+  "t": "Que tinta junto?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "subi três degraus",
+  "t": "Subi três degraus.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como volto ao princípio ?",
+  "t": "Como volto ao princípio?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "desço três",
+  "t": "desço três",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "subo três",
+  "t": "subo três",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "desço um",
+  "t": "desço um",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "descer três desfaz subir três",
+  "t": "Descer três desfaz subir três.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que metade falta à casa ?",
+  "t": "Que metade falta à casa?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a metade virada para o outro lado",
+  "t": "a metade virada para o outro lado",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "meia árvore",
+  "t": "meia árvore",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "meio barco",
+  "t": "meio barco",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os dois lados da casa são iguais",
+  "t": "Os dois lados da casa são iguais.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a porta juntou nove e deu quinze",
+  "t": "A porta juntou nove e deu quinze.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que número entrou ?",
+  "t": "Que número entrou?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quinze menos nove igual a seis",
+  "t": "quinze menos nove igual a seis.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "é cedo",
+  "t": "é cedo,",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três azuis para uma amarela",
+  "t": "três azuis para uma amarela.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com nove azuis quantas amarelas ?",
+  "t": "Com nove azuis, quantas amarelas?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove é três vezes três por isso três vezes um igual a três",
+  "t": "nove é três vezes três, por isso três vezes um igual a três.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dobrei um número tirei três e fiquei com treze",
+  "t": "Dobrei um número, tirei três e fiquei com treze.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que número era ?",
+  "t": "Que número era?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "treze mais três igual a dezasseis e metade de dezasseis é oito",
+  "t": "treze mais três igual a dezasseis, e metade de dezasseis é oito.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas vermelhas para cinco amarelas vinte e uma gotas ao todo",
+  "t": "duas vermelhas para cinco amarelas, vinte e uma gotas ao todo.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas são vermelhas ?",
+  "t": "Quantas são vermelhas?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada grupo tem sete",
+  "t": "Cada grupo tem sete.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há três grupos e três vezes dois igual a seis",
+  "t": "Há três grupos, e três vezes dois igual a seis.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "no espelho o relógio parece marcar duas horas",
+  "t": "No espelho, o relógio parece marcar duas horas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o espelho troca o dois com o dez",
+  "t": "O espelho troca o dois com o dez.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um frasco perdeu metade",
+  "t": "Um frasco perdeu metade.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "depois perdeu metade do resto",
+  "t": "Depois perdeu metade do resto.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ficaram seis gotas",
+  "t": "Ficaram seis gotas.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas tinha ?",
+  "t": "Quantas tinha?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis vezes dois igual a doze e doze vezes dois igual a vinte e quatro",
+  "t": "seis vezes dois igual a doze, e doze vezes dois igual a vinte e quatro.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três partes de azul para cinco de amarelo quarenta litros ao todo",
+  "t": "três partes de azul para cinco de amarelo, quarenta litros ao todo.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos litros de azul ?",
+  "t": "Quantos litros de azul?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quarenta a dividir por oito igual a cinco e três vezes cinco igual a quinze",
+  "t": "quarenta a dividir por oito igual a cinco, e três vezes cinco igual a quinze.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o ponto quatro um vê se ao espelho na linha vertical",
+  "t": "O ponto, −quatro, um, vê-se ao espelho na linha vertical",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro um",
+  "t": "quatro, um,",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro menos um",
+  "t": "−quatro, menos um,",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "de manhã o mar estava branco como leite",
+  "t": "De manhã, o mar estava branco como leite.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o nuno atirou uma pedra",
+  "t": "O Nuno atirou uma pedra.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a água fez ondas mas ninguém lhes via a cor",
+  "t": "A água fez ondas, mas ninguém lhes via a cor.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o mar parecia leite",
+  "t": "O mar parecia leite.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "era leite ?",
+  "t": "Era leite?",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não só tinha a mesma cor",
+  "t": "Não: só tinha a mesma cor.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o rio verde passou por cima da escola",
+  "t": "O rio verde passou por cima da escola.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três cabras olharam para o céu",
+  "t": "Três cabras olharam para o céu.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma abriu a boca à espera de que chovesse relva",
+  "t": "Uma abriu a boca, à espera de que chovesse relva.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que queria a cabra ?",
+  "t": "O que queria a cabra?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "comer relva",
+  "t": "Comer relva.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "na padaria do avesso o pão entra quente no forno e sai farinha",
+  "t": "Na padaria do avesso, o pão entra quente no forno e sai farinha.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o padeiro agradece a quem leva tudo sem pagar",
+  "t": "O padeiro agradece a quem leva tudo sem pagar.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que faz a nossa padaria ao contrário desta ?",
+  "t": "O que faz a nossa padaria, ao contrário desta?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "entra massa e sai pão",
+  "t": "Entra massa e sai pão.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a cópia tinha uma cama uma vassoura e um espelho tapado",
+  "t": "A Cópia tinha uma cama, uma vassoura e um espelho tapado.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nunca se tinha deitado na cama",
+  "t": "Nunca se tinha deitado na cama.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ninguém lhe tinha dito para que servia",
+  "t": "Ninguém lhe tinha dito para que servia.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque é que a cópia não usava a cama ?",
+  "t": "Porque é que a Cópia não usava a cama?",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não sabia para que servia",
+  "t": "Não sabia para que servia.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o plano tinha cinco partes",
+  "t": "O plano tinha cinco partes.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o barão fazia barulho",
+  "t": "O Barão fazia barulho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o conde abria caminho",
+  "t": "O Conde abria caminho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a inês dançava",
+  "t": "A Inês dançava.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a cópia sabia as escadas",
+  "t": "A Cópia sabia as escadas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e a heroína sabia desfazer portas",
+  "t": "E a heroína sabia desfazer portas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem fazia barulho ?",
+  "t": "Quem fazia barulho?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o barão",
+  "t": "O Barão.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o barão tocou uma nota tão feia que um candeeiro caiu",
+  "t": "O Barão tocou uma nota tão feia que um candeeiro caiu.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os convidados atiraram flores",
+  "t": "Os convidados atiraram flores.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o barão corou",
+  "t": "O Barão corou.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nunca ninguém lhe tinha atirado flores",
+  "t": "Nunca ninguém lhe tinha atirado flores.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como se sentiu o barão ?",
+  "t": "Como se sentiu o Barão?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "contente e um pouco envergonhado",
+  "t": "Contente, e um pouco envergonhado.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "no rótulo do frasco lia se compota de dragão",
+  "t": "No rótulo do frasco lia-se: Compota de dragão.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não abrir",
+  "t": "Não abrir.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o azrakh tinha lambido a compota toda",
+  "t": "O Azrakh tinha lambido a compota toda.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "só tinha deixado a palavra não",
+  "t": "Só tinha deixado a palavra não.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "para que servia o rótulo ?",
+  "t": "Para que servia o rótulo?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "para ninguém abrir o frasco",
+  "t": "Para ninguém abrir o frasco.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o reflexo da avó provou a sopa e fez uma careta",
+  "t": "O reflexo da Avó provou a sopa e fez uma careta.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "provou outra vez",
+  "t": "Provou outra vez.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "depois puxou o banco para mais perto da mesa",
+  "t": "Depois puxou o banco para mais perto da mesa.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "afinal ela gostou da sopa ?",
+  "t": "Afinal, ela gostou da sopa?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como sabes ?",
+  "t": "Como sabes?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sim chegou se mais à mesa",
+  "t": "Sim: chegou-se mais à mesa.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "à mesa a menina sem nome comeu três pratos",
+  "t": "À mesa, a menina sem nome comeu três pratos.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a bia fez lhe um cartão para pôr em frente ao lugar",
+  "t": "A Bia fez-lhe um cartão para pôr em frente ao lugar.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como não sabia o nome desenhou um sorriso",
+  "t": "Como não sabia o nome, desenhou um sorriso.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o que pôs a bia no cartão e porquê ?",
+  "t": "O que pôs a Bia no cartão, e porquê?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um sorriso porque não sabia o nome",
+  "t": "Um sorriso, porque não sabia o nome.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tem farinha nas mãos",
+  "t": "Tem farinha nas mãos.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "levanta se quando ainda é de noite",
+  "t": "Levanta-se quando ainda é de noite.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a aldeia acorda com o cheiro do que ele faz",
+  "t": "A aldeia acorda com o cheiro do que ele faz.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a rainha mandou tapar os espelhos",
+  "t": "A Rainha mandou tapar os espelhos.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "disse que eram feios",
+  "t": "Disse que eram feios.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "mas à noite sozinha destapava um e esperava",
+  "t": "Mas à noite, sozinha, destapava um e esperava.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o conde disse foi ela que me deu o espelho",
+  "t": "O Conde disse: Foi ela que me deu o espelho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a cópia disse nunca a vi sair da torre",
+  "t": "A Cópia disse: Nunca a vi sair da torre.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um criado disse ela chorava quando alguém chamava outra pessoa pelo nome",
+  "t": "Um criado disse: Ela chorava quando alguém chamava outra pessoa pelo nome.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vermelho com amarelo",
+  "t": "Vermelho com amarelo.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vê o que nasce",
+  "t": "Vê o que nasce!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora és tu a misturar",
+  "t": "Agora és tu a misturar.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sei fazer três cores novas com três tintas",
+  "t": "Sei fazer três cores novas com três tintas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas azuis uma amarela",
+  "t": "Duas azuis, uma amarela.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ele gosta assim",
+  "t": "Ele gosta assim!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora escolhes tu as argolas",
+  "t": "Agora escolhes tu as argolas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sei fazer uma receita maior sem lhe mudar o sabor",
+  "t": "Sei fazer uma receita maior sem lhe mudar o sabor.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "diz uma coisa e abre com a outra",
+  "t": "Diz uma coisa e abre com a outra!",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "qual é o contrário desta ?",
+  "t": "Qual é o contrário desta?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sei os contrários em inglês",
+  "t": "Sei os contrários em inglês:",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "small open",
+  "t": "small, open",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "não também ajuda a escolher",
+  "t": "Não também ajuda a escolher.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vê só",
+  "t": "Vê só!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora pensamos os dois",
+  "t": "Agora pensamos os dois.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sei usar o não para descobrir o que é",
+  "t": "Sei usar o não para descobrir o que é.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ela juntou duas",
+  "t": "Ela juntou duas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "eu tiro duas",
+  "t": "Eu tiro duas!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o último a entrar é o primeiro a sair",
+  "t": "O último a entrar é o primeiro a sair.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sei desfazer uma conta o que se juntou tira se",
+  "t": "Sei desfazer uma conta: o que se juntou, tira-se.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "repara na linha",
+  "t": "Repara na linha.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os dois lados são iguais",
+  "t": "Os dois lados são iguais!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ela mexe se e tu és o espelho",
+  "t": "Ela mexe-se, e tu és o espelho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sei acabar um desenho com a outra metade",
+  "t": "Sei acabar um desenho com a outra metade.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz bate no espelho e salta",
+  "t": "A luz bate no espelho e salta.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "repara",
+  "t": "Repara!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vira o tu e acorda a borboleta",
+  "t": "Vira-o tu, e acorda a borboleta.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sei mandar a luz para onde eu quero",
+  "t": "Sei mandar a luz para onde eu quero.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ele fez três vezes mais",
+  "t": "Ele fez três vezes mais.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "eu divido por três",
+  "t": "Eu divido por três!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "este tabuleiro é teu",
+  "t": "Este tabuleiro é teu.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "desfaz lá isso",
+  "t": "Desfaz lá isso!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sei que dividir desfaz multiplicar",
+  "t": "Sei que dividir desfaz multiplicar.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "tem asas e adora compota",
+  "t": "Tem asas e adora compota.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sou eu",
+  "t": "Sou eu!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ouve as pistas todas antes de escolher",
+  "t": "Ouve as pistas todas antes de escolher.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sei dizer em que palavras encontrei a resposta",
+  "t": "Sei dizer em que palavras encontrei a resposta.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "esta ponte pede uma mistura",
+  "t": "Esta ponte pede uma mistura.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "olha para mim",
+  "t": "Olha para mim!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e esta o que pede ?",
+  "t": "E esta, o que pede?",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sei escolher a ferramenta certa sem ninguém me dizer",
+  "t": "Sei escolher a ferramenta certa sem ninguém me dizer.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora eu",
+  "t": "Agora eu!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "já pensei",
+  "t": "Já pensei!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como sabes quem é ?",
+  "t": "Como sabes quem é?",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as palavras dizem",
+  "t": "As palavras dizem.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "volta a ler e procura",
+  "t": "Volta a ler e procura!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a lição",
+  "t": "A lição",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a rainha ouve e guarda a resposta",
+  "t": "A Rainha ouve e guarda a resposta.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que ajudo os outros",
+  "t": "Que ajudo os outros.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que faço rir",
+  "t": "Que faço rir.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que não desisto",
+  "t": "Que não desisto.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que invento histórias",
+  "t": "Que invento histórias.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a manhã sem azul",
+  "t": "A Manhã sem Azul.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "falta uma cor",
+  "t": "Falta uma cor.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma noite o espelho preto bebeu o azul todo",
+  "t": "Uma noite, o espelho preto bebeu o azul todo.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a heroína descobriu que a cor contrária parte as cascas",
+  "t": "a heroína descobriu que a cor contrária parte as cascas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o céu ficou branco",
+  "t": "O céu ficou branco!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há bichos com casca azul no campo",
+  "t": "Há bichos com casca azul no campo.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a mestra aurora tem três potes de tinta",
+  "t": "A Mestra Aurora tem três potes de tinta.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voa até ao ninho do conde e espreita o espelho",
+  "t": "Voa até ao ninho do Conde e espreita o espelho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o verde que fugiu",
+  "t": "O Verde que Fugiu.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "atrás do rio",
+  "t": "Atrás do rio.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o verde fugiu pelo céu como um rio",
+  "t": "O verde fugiu pelo céu como um rio.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a heroína agarrou lhe a ponta e entrou no espelho",
+  "t": "a heroína agarrou-lhe a ponta e entrou no espelho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "fala com a avó kiesse",
+  "t": "Fala com a Avó Kiesse.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a horta ficou cinzenta",
+  "t": "A horta ficou cinzenta!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os bichos de casca verde bebem as folhas",
+  "t": "Os bichos de casca verde bebem as folhas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voa atrás do rio verde e apanha as gotas certas",
+  "t": "Voa atrás do rio verde e apanha as gotas certas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agarra a ponta do rio",
+  "t": "Agarra a ponta do rio!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a aldeia do avesso",
+  "t": "A Aldeia do Avesso.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sem sombra",
+  "t": "Sem sombra.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "do outro lado as sombras passeiam as pessoas",
+  "t": "Do outro lado, as sombras passeiam as pessoas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a sombra da heroína fugiu com o azrakh lá dentro",
+  "t": "A sombra da heroína fugiu com o Azrakh lá dentro.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "procura a tua sombra na praça",
+  "t": "Procura a tua sombra na praça.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os guardas procuram quem não tem sombra",
+  "t": "Os guardas procuram quem não tem sombra.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "salta para a poça",
+  "t": "Salta para a poça!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada porta abre com o contrário do que diz",
+  "t": "Cada porta abre com o contrário do que diz.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os guardas viram te",
+  "t": "Os guardas viram-te.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "passa por eles",
+  "t": "Passa por eles!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quem me copiava",
+  "t": "Quem Me Copiava.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma palavra só",
+  "t": "Uma palavra só.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a cópia escondeu a heroína e aprendeu a dizer não",
+  "t": "A Cópia escondeu a heroína e aprendeu a dizer não.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "depois fez a sua primeira pergunta",
+  "t": "Depois fez a sua primeira pergunta.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ensina uma palavra à cópia",
+  "t": "Ensina uma palavra à Cópia.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os guardas vieram buscar a cópia",
+  "t": "Os guardas vieram buscar a Cópia.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sobe ao telhado com a cópia",
+  "t": "Sobe ao telhado com a Cópia.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco ladrões honestos",
+  "t": "Cinco Ladrões Honestos.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a inês o barão e o conde vieram pelo espelho",
+  "t": "A Inês, o Barão e o Conde vieram pelo espelho.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "com a cópia e a heroína são cinco",
+  "t": "Com a Cópia e a heroína, são cinco.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a poça do poço está a fazer bolhas",
+  "t": "A poça do poço está a fazer bolhas!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "desfaz as contas das portas uma a uma",
+  "t": "Desfaz as contas das portas, uma a uma.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "acordaste os guardas",
+  "t": "Acordaste os guardas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os cinco ao ataque",
+  "t": "Os cinco ao ataque!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "volta à",
+  "t": "Volta à",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "cave",
+  "t": "cave",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e faz o plano com os outros",
+  "t": "e faz o plano com os outros.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o baile sem caras",
+  "t": "O Baile sem Caras.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "de espelho em espelho",
+  "t": "De espelho em espelho.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o barão tocou muito mal e todos adoraram",
+  "t": "O Barão tocou muito mal, e todos adoraram.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a heroína dançou até à torre das cores",
+  "t": "a heroína dançou até à torre das cores.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "põe a máscara e entra no baile",
+  "t": "Põe a máscara e entra no baile.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dança como um espelho e ninguém te vê",
+  "t": "Dança como um espelho, e ninguém te vê.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "os bailarinos guardam as escadas",
+  "t": "Os bailarinos guardam as escadas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sobe à sala dos frascos",
+  "t": "Sobe à sala dos frascos.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o azrakh no frasco",
+  "t": "O Azrakh no Frasco.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a luz certa",
+  "t": "A luz certa.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a heroína virou os espelhos e apanhou a própria sombra com a luz do azrakh",
+  "t": "a heroína virou os espelhos e apanhou a própria sombra com a luz do Azrakh.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "voltaram com o azul e o amarelo",
+  "t": "Voltaram com o azul e o amarelo.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "chega te ao frasco de compota",
+  "t": "Chega-te ao frasco de compota.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vira os espelhos e apanha a sombra com a luz",
+  "t": "Vira os espelhos e apanha a sombra com a luz.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "leva os dois frascos até à poça",
+  "t": "Leva os dois frascos até à poça!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "deita as duas cores no poço da aldeia",
+  "t": "Deita as duas cores no poço da aldeia.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a invasão das poças",
+  "t": "A Invasão das Poças.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "eu contra mim",
+  "t": "Eu contra mim.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "saíram vizinhos ao contrário de todas as poças",
+  "t": "Saíram vizinhos ao contrário de todas as poças.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada um venceu o seu porque se conhecia bem",
+  "t": "Cada um venceu o seu, porque se conhecia bem.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há vizinhos a mais",
+  "t": "Há vizinhos a mais!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ajuda a bia a avó e o guarda",
+  "t": "Ajuda a Bia, a Avó e o Guarda.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "agora jogas com eles",
+  "t": "Agora jogas com eles!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o reflexo do tomás estragou as receitas",
+  "t": "O reflexo do Tomás estragou as receitas.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "vai ver o poço",
+  "t": "Vai ver o poço.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "está a brilhar",
+  "t": "Está a brilhar!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a cara da rainha",
+  "t": "A Cara da Rainha.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o último vermelho",
+  "t": "O último vermelho.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a rainha tinha a cara de toda a gente menos a dela",
+  "t": "A Rainha tinha a cara de toda a gente, menos a dela.",
+  "como": "salta 4",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a heroína baixou a espada e perguntou qual era a sua",
+  "t": "a heroína baixou a espada e perguntou qual era a sua.",
+  "como": "salta 3",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sobe pelo fio até à torre",
+  "t": "Sobe pelo fio até à torre.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "lê as pistas dos retratos",
+  "t": "Lê as pistas dos retratos.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a rainha tem o último vermelho do mundo",
+  "t": "A Rainha tem o último vermelho do mundo.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "baixa a espada",
+  "t": "Baixa a espada.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "adeus reflexo",
+  "t": "Adeus, Reflexo.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o caminho para casa",
+  "t": "O caminho para casa.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a heroína deu o seu reflexo ao espelho e a cópia pôde sair",
+  "t": "a heroína deu o seu reflexo ao espelho, e a Cópia pôde sair.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as cores voltaram mais vivas do que antes",
+  "t": "As cores voltaram mais vivas do que antes.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "leva o vermelho para casa",
+  "t": "Leva o vermelho para casa.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há cinco pontes",
+  "t": "Há cinco pontes.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o espelho está a fechar",
+  "t": "O espelho está a fechar.",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "abram caminho",
+  "t": "Abram caminho!",
+  "como": "salta 1",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "toca no espelho com a mão aberta",
+  "t": "Toca no espelho com a mão aberta.",
+  "como": "salta 2",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "há festa na praça",
+  "t": "Há festa na praça.",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "senta te à fogueira",
+  "t": "Senta-te à fogueira!",
+  "como": "falta",
+  "onde": "capa",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e um",
+  "t": "Capítulo trinta e um.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e dois",
+  "t": "Capítulo trinta e dois.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e três",
+  "t": "Capítulo trinta e três.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e quatro",
+  "t": "Capítulo trinta e quatro.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e cinco",
+  "t": "Capítulo trinta e cinco.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e seis",
+  "t": "Capítulo trinta e seis.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e sete",
+  "t": "Capítulo trinta e sete.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e oito",
+  "t": "Capítulo trinta e oito.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e nove",
+  "t": "Capítulo trinta e nove.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo quarenta",
+  "t": "Capítulo quarenta.",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e um feito",
+  "t": "Capítulo trinta e um feito!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e dois feito",
+  "t": "Capítulo trinta e dois feito!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e três feito",
+  "t": "Capítulo trinta e três feito!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e quatro feito",
+  "t": "Capítulo trinta e quatro feito!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e cinco feito",
+  "t": "Capítulo trinta e cinco feito!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e seis feito",
+  "t": "Capítulo trinta e seis feito!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e sete feito",
+  "t": "Capítulo trinta e sete feito!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e oito feito",
+  "t": "Capítulo trinta e oito feito!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo trinta e nove feito",
+  "t": "Capítulo trinta e nove feito!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "capítulo quarenta feito",
+  "t": "Capítulo quarenta feito!",
+  "como": "montada",
+  "onde": "capa",
+  "n": 1
  }
 ]

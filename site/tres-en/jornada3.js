@@ -101,19 +101,19 @@ export function cenaArmadura(p) {
    Cada plano tem d = segundos a sério; q é o tempo da história, que pára à espera da voz. As frases são as do livro: aqui não há nenhuma nova.
    ator() traz para a cena quem não está no mundo: p = [x, altura, z] em metros. */
 const CARA9 = { pele: '#c98a5e', pele2: '#a96f48', cabelo: '#1c1626', brilho: '#3a2f52', sobr: '#0c0814', semCapa: 1, coroa: 0, arma: null, extra: null };
-const poeCaras = () => { if (G3.condeF) return; G3.condeF = { ...G3.conde, ...CARA9, estilo: 'madeixa', madeixa: '#2fb8a8', alto: 1.2 }; G3.baraoF = { ...G3.barao, ...CARA9, estilo: 'crespo', bigode: '#1c1626', lenco: '#2f7fe0', avental: '#f3e2c4', alto: 1.24 }; G3.rainha9 = { nome: '', estilo: 'capuz', sombra: '#0c0614', roupa: '#3a1f5c', roupa2: '#1a0e2c', pele: '#0c0614', luva: '#0c0614', saia: 1, coroa: 1, cinto: '#c9a0ff', alto: 1.3 }; };
-const ator = (V, o, quem, s) => pessoa3(V, o, quem, { anda: 0, kr: 14, ...s, x: s.p[0] / U, y: s.p[2] / U, alto: s.p[1] });
+export const poeCaras = () => { if (G3.condeF) return; G3.condeF = { ...G3.conde, ...CARA9, estilo: 'madeixa', madeixa: '#2fb8a8', alto: 1.2 }; G3.baraoF = { ...G3.barao, ...CARA9, estilo: 'crespo', bigode: '#1c1626', lenco: '#2f7fe0', avental: '#f3e2c4', alto: 1.24 }; G3.rainha9 = { nome: '', estilo: 'capuz', sombra: '#0c0614', roupa: '#3a1f5c', roupa2: '#1a0e2c', pele: '#0c0614', luva: '#0c0614', saia: 1, coroa: 1, cinto: '#c9a0ff', alto: 1.3 }; };
+export const ator = (V, o, quem, s) => pessoa3(V, o, quem, { anda: 0, kr: 14, ...s, x: s.p[0] / U, y: s.p[2] / U, alto: s.p[1] });
 const PENA9 = m => m.esf(0, 0, 0, [0.09, 0.02, 0.3], ['#1c1626', '#4a3f66']).cil(0, 0.01, 0.26, 0.014, 0.34, '#8a82a0', { r: [Math.PI / 2, 0, 0], s: 5 }), OURO9 = m => m.esf(0, 0, 0, [0.09, 0.02, 0.3], ['#e8b040', '#fff0b0'], { luz: 0.5 });
 const pena9 = (x, y, z, t, i, e = 1, ouro) => FX.F.usa(ouro ? 'k.penaO' : 'k.pena', ouro ? OURO9 : PENA9, x, y, z, i * 2.4 + t * 1.3, e, { rx: Math.sin(t * 2.1 + i) * 0.8, rz: Math.cos(t * 1.7 + i * 2) * 0.6, tinta: 0.012, sombra: false });
-const heroi9 = (x, z, dx, dz) => { const L = M.luis; L.x = x / U; L.y = z / U; L.vx = L.vy = 0; const n = Math.hypot(dx, dz) || 1; L.dx = dx / n; L.dy = dz / n; }, mix9 = (a, b, f) => a.map((v, i) => lerp(v, b[i], f)), h9 = (x, z) => H(x / U, z / U);
-let ONDE9 = null, Q0 = 0, QD = 1; const q9 = () => Q0 + CENA.f * QD;
+export const heroi9 = (x, z, dx, dz) => { const L = M.luis; L.x = x / U; L.y = z / U; L.vx = L.vy = 0; const n = Math.hypot(dx, dz) || 1; L.dx = dx / n; L.dy = dz / n; }; export const mix9 = (a, b, f) => a.map((v, i) => lerp(v, b[i], f)), h9 = (x, z) => H(x / U, z / U);
+let ONDE9 = null, Q0 = 0, QD = 1; export const q9 = () => Q0 + CENA.f * QD;
 /* a frase fica até a voz acabar, ou o tempo de a ler (a cena nunca espera mais de 5 segundos: cena3.js) */
-const lida9 = txt => { const n = txt.split(/\s+/).length; return () => (Voz.auto ? Voz.aLer === 3 || CENA.t < 0.9 : CENA.t < 0.9 + n * 0.3); };
-function filme9(l, fim) {
+export const lida9 = txt => { const n = txt.split(/\s+/).length; return () => (Voz.auto ? Voz.aLer === 3 || CENA.t < 0.9 : CENA.t < 0.9 + n * 0.3); };
+export function filme9(l, fim) {
   let q = 0; const L = M.luis, m9 = M, antes = ONDE9 || [L.x, L.y, L.dx, L.dy, 0]; poeCaras(); cena(l.map(p => { const q0 = q, d = p.d, faz = p.faz; q += d; return { corta: 1, r: 0, ...p, s: d / 0.66, ...(p.leg && !p.espera ? { espera: lida9(p.leg) } : {}), faz: () => { Q0 = q0; QD = d; if (faz) faz(); } }; }), { corte: 1, fim: () => { L.alt = 0; LUZES.uOnda.value.w = 0; if (M === m9) [L.x, L.y, L.dx, L.dy, L.alt] = antes; if (fim) fim(); } });
 }
 /* limpa o campo de luta: só fica quem a cena chama */
-const limpo9 = () => { CAIDOS.limpa = 1; M.monstros = []; M.amigos = []; M.anel = null; M.peleja = null; M.tiros = []; M.marcas = []; M.ondas = []; M.pessoas = []; };
+export const limpo9 = () => { CAIDOS.limpa = 1; M.monstros = []; M.amigos = []; M.anel = null; M.peleja = null; M.tiros = []; M.marcas = []; M.ondas = []; M.pessoas = []; };
 export const LIVRO9 = {
   /* 23. O Conde leva a Inês, e ela pisca o olho. f = as frases: [quem, texto] */
   leva(f, fim) {

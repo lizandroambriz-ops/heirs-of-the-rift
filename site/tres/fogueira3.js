@@ -35,6 +35,9 @@ import { VOO, aterra, saiVoo } from './voo3.js';
 import { chavesDe } from './ceu3.js';
 import { poeChao } from './luta3.js';
 import { alvo, contaL } from './medida3.js';
+import { FALAS31, PERG31 } from './livro3dados.js';
+import { MAT31, faixa } from './licoes31.js';
+import { comeca9, ficha9, POCAS6 } from './cascas3.js';
 import { ESTRELAS9, paraHistoria, mem, hoje9, ULT9 } from './memoria3.js';
 
 const el = id => document.getElementById(id), so = () => !DOIS && !(typeof REDE !== 'undefined' && REDE && REDE.sala), um9 = l => l[Math.floor(Math.random() * l.length)];
@@ -46,6 +49,7 @@ export const QUEM = {
   princesa: ['Encontrei um livro sem a última página. Vamos procurá-la?', 'A poção está pronta. Só falta saber como a história acaba!'],
   darian: ['Aposto que esta acaba numa grande aventura. Vai lá ver!', 'O meu martelo não chega tão alto. Mas tu chegas!'],
   menina: ['Sonhei com uma ilha cinzenta. O que é que aconteceu depois?', 'Conta-me o fim! Assim não consigo dormir.'],
+  /* depois do Livro 3 também perguntam a Cópia e a menina sem nome */ copia: [FALAS31['F3.1'][1], FALAS31['F3.1'][1]], rainha: [FALAS31['F3.3'][1], FALAS31['F3.3'][1]],
   avo: ['A minha avó contava-me esta à volta da fogueira. Falta-me o fim.', 'As histórias são como as sementes: é preciso cuidar delas.'],
 };
 export const TROCA = {
@@ -66,7 +70,9 @@ export const ONDE = {
   fAreia: ['#d8b468', '#a8763c', ['faca', 'olho', 'diabrete']], fNavio: ['#d8c48c', '#8a6a4a', ['faca', 'morcego', 'espectro']], fColmeia: ['#c8a83c', '#8a5a1a', ['diabrete', 'aguia', 'gosma']], fMetal: ['#7a84a0', '#4a4a64', ['cavaleiro', 'espectro', 'olho']],
 };
 /* que surpresas cabem em cada uma */
-export const SURPRESA = { luta: ['armadilhas', 'gelo', 'noite', 'ondas'], busca: ['ondas', 'noite'], corrida: ['noite', 'ondas'], gruta: ['gelo', 'armadilhas', 'ondas', 'noite'] };
+export const SURPRESA = { luta: ['armadilhas', 'gelo', 'noite', 'ondas', 'cascas', 'espelho'], busca: ['ondas', 'noite'], corrida: ['noite', 'ondas'], gruta: ['gelo', 'armadilhas', 'ondas', 'noite'] };
+/* o que o Livro 3 traz: só aparece a quem o acabou */
+const L3 = () => !!(J && J.feitos && J.feitos.cap40), SO3 = /*SD*/ ['copia', 'rainha', 'cascas', 'espelho'], FIM9 = { copia: FALAS31['F3.2'][1], rainha: FALAS31['F3.4'][1] }, ha9 = l => (L3() ? l : l.filter(x => !SO3.includes(x)));
 const TIPOS = ['volta', 'estrela', 'novo'], ACABOU = 'Por hoje é tudo. Amanhã há mais.', nomeI = s => ARENA[s].I.nome, temF = () => !!(J && J.livro && !J.extra && J.feitos && J.feitos.cap30 && so());
 
 /* ---------- As três lanternas ---------- */
@@ -75,7 +81,7 @@ export function fog() { if (!J.fog || !J.fog.l) J.fog = { l: [], h: null, u: nul
 const menos = (F, l, vale = () => 0) => { const p = l.map(k => [k, vale(k) * 1e5 + (F.z[k] || 0)]), m = Math.min(...p.map(q => q[1])); return um9(p.filter(q => q[1] === m))[0]; };
 function nova(F) {
   const ja = F.u ? [...F.l, F.u] : F.l, livre9 = (l, k) => { const r = l.filter(x => !ja.some(q => q[k] === x)); return r.length ? r : l.filter(x => !F.u || F.u[k] !== x); };
-  const t = menos(F, livre9(Object.keys(TROCA), 't')), s = menos(F, livre9(Object.keys(ONDE), 's'), k => F.c[t + k] || 0), q = menos(F, livre9(Object.keys(QUEM), 'q')), w = menos(F, SURPRESA[t].map(x => t + '.' + x)).split('.')[1], k = TIPOS.find(x => !F.l.some(o => o.k === x)) || 'estrela';
+  const t = menos(F, livre9(Object.keys(TROCA), 't')), s = menos(F, livre9(Object.keys(ONDE), 's'), k => F.c[t + k] || 0), q = menos(F, livre9(ha9(Object.keys(QUEM)), 'q')), w = menos(F, ha9(SURPRESA[t]).map(x => t + '.' + x)).split('.')[1], k = TIPOS.find(x => !F.l.some(o => o.k === x)) || 'estrela';
   F.x++; F.c[t + s] = (F.c[t + s] || 0) + 1; for (const o of [t, s, q, t + '.' + w]) F.z[o] = F.x; const vez = o => { const v = (F.i[o] || 0) % 2; F.i[o] = v + 1; return v; }; return { q, t, s, w, k, a: vez(q), b: vez(t) };
 }
 export function enche() { const F = fog(); while (F.l.length < 3) F.l.push(nova(F)); return F.l; }
@@ -110,7 +116,7 @@ export function passaFogo(dt) {
   /* quem abre as lanternas encontra o fim da tarde, até se ir embora */
   perto9 = (perto9 && d < 420 && !M.raide && !M.ataque9) || (CENA.on && CENA.fog9) ? 1 : 0; if (perto9) { DIA.forca = Math.max(0.56, noiteDe(J.tempo)); DIA.fog = 1; } else if (DIA.fog) { DIA.forca = null; DIA.fog = 0; }
   if (M.raide || M.ataque9 || M.peleja || M.chefe || !podeCena() || (window.ESTRADA3 && ESTRADA3.EST.on) || (window.RITMO3 && RITMO3.RAD.q) || (J.mem && J.mem.a && J.mem.a.length) || L.dragao > 0) { calma9 = 0; return; } if ((calma9 += dt) < 1.2) return;
-  const F = J.fog; if (!J.feitos.viuFogo) { if (capAgora() && SAGA3.passoAgora() && SAGA3.saga().p > 0) return; calma9 = 0; J.feitos.viuFogo = 1; guarda(); cenaAcende(); return; }
+  const F = J.fog; if (!J.feitos.viuFogo) { if (capAgora() && (SAGA3.saga().v || SAGA3.saga().r || SAGA3.saga().f)) return; calma9 = 0; J.feitos.viuFogo = 1; guarda(); cenaAcende(); return; }
   if (F.h && F.h.f === 1 && d < 260) { calma9 = 0; perguntas(); }
 }
 /* o herói vê as cenas de lado, sem tapar a fogueira */
@@ -128,7 +134,7 @@ const sg9 = t => `<svg viewBox="0 0 36 36" aria-hidden="true">${DESENHO[t]}</svg
 export function cartaFogo() {
   const F = fog(), l = enche(), h = F.h; M.parado = 'carta'; perto9 = 1; const naoSaga = !(SAGA3.naSaga() && (SAGA3.saga().v || SAGA3.saga().r));
   abre({ titulo: 'A Fogueira das Histórias', corpo: `<p>${h ? 'Esta história está a meio.' : 'Escolhe uma lanterna.'}</p><div class="fogL">${l.map((q, i) => `<button type="button" data-i="${i}" class="${h && h.q === q.q && h.t === q.t ? 'on' : ''}" aria-label="${GENTE9(q.q)}. ${nomeI(q.s)}"><canvas width="200" height="180"></canvas>${sg9(q.t)}<b>${nomeI(q.s)}</b></button>`).join('')}</div>`, botoes: [['Agora não', () => segue(), 'outro']] });
-  [...el('cartao').querySelectorAll('.fogL button')].forEach((b, i) => { pintaEm(b.querySelector('canvas'), () => gente(1, { quem: l[i].q, ox: 0.2, oy: 0, vira: 1, humor: 'feliz' }), 3.2, 100, 172); b.onclick = () => { if (!naoSaga) { fecha(); segue(); dica('Acaba primeiro o que estás a fazer na história.', 5); return; } Som.toca('evolui'); comeca(i); }; });
+  [...el('cartao').querySelectorAll('.fogL button')].forEach((b, i) => { pintaEm(b.querySelector('canvas'), () => (SO3.includes(l[i].q) ? VOZES[l[i].q].fn(1, { ...VOZES[l[i].q].o(), ox: 0.2, oy: 0, vira: 1, humor: 'feliz' }) : gente(1, { quem: l[i].q, ox: 0.2, oy: 0, vira: 1, humor: 'feliz' })), 3.2, 100, 172); b.onclick = () => { if (!naoSaga) { fecha(); segue(); dica('Acaba primeiro o que estás a fazer na história.', 5); return; } Som.toca('evolui'); comeca(i); }; });
 }
 const GENTE9 = q => (VOZES[q] && VOZES[q].nome) || q;
 export function comeca(i) {
@@ -151,7 +157,7 @@ export function seta(P) {
   const h = H9(); if (!h) return null; const E = lugar9(h); if (h.t === 'corrida') { const o = corrida().l[0]; return [o.x, o.y, o.z, '#ffd84a', 'história']; }
   if (h.t === 'busca' && P && Math.hypot(E.I.x - P.x, E.I.z - P.z) < 70) { const q = chavesDe(E).map((c, k) => [c, k]).filter(([, k]) => !(h.g >> k & 1)).sort((a, b) => Math.hypot(a[0][0] - P.x, a[0][2] - P.z) - Math.hypot(b[0][0] - P.x, b[0][2] - P.z))[0]; if (q) return [q[0][0], q[0][1], q[0][2], '#ffd84a', 'história']; } return [E.x, E.y, E.z, '#ffd84a', 'história'];
 }
-const DIZ9 = { noite: 'Ficou de noite! Segue as luzes.', ondas: 'Cuidado: vêm inimigos em três ondas!', gelo: 'O chão é de gelo. Escorrega!', armadilhas: 'Há armadilhas no chão. Olha antes de andar!', volta: 'Conseguiste! Volta à fogueira.', uma: 'Falta uma!', duas: 'Faltam duas!' };
+const DIZ9 = { cascas: 'Há cascas de cor! Pisa as poças.', espelho: 'Uma sombra sem candeeiro! Vira os espelhos.', noite: 'Ficou de noite! Segue as luzes.', ondas: 'Cuidado: vêm inimigos em três ondas!', gelo: 'O chão é de gelo. Escorrega!', armadilhas: 'Há armadilhas no chão. Olha antes de andar!', volta: 'Conseguiste! Volta à fogueira.', uma: 'Falta uma!', duas: 'Faltam duas!' };
 export function passoVoo(P, dt) {
   const h = H9(); if (!h) { if (DIA.voo) DIA.forca = 0; return; } if (VOO.dicas < 2) VOO.dicas = 2; const E = lugar9(h), d = Math.hypot(E.I.x - P.x, E.I.z - P.z);
   /* a noite cai quando se chega perto */ if (h.w === 'noite' && d < 85 && !DIA.voo) { DIA.voo = 1; DIA.f = -1; DIA.forca = 1; VOO.noite9 = 1; VOO.noiteD = 0; } if (VOO.noite9 && !VOO.noiteD && !(VOO.dicaT > 0)) { VOO.noiteD = 1; VOO.dica9(DIZ9.noite, 4); }
@@ -183,8 +189,13 @@ function campo(h) {
 const bicho = (h, i) => { const l = ONDE[h.s][2], esp = l[i % l.length], C = CORPOS[esp]; return { esp, nome: '', nivel: Math.max(1, meuNivel() - 3), vida: lim(C.vida, 8, 17) * 1.35, murro: 0.62, golpes: C.golpes, perto: C.perto, r: C.r }; };
 function pousaLuta() { noiteFora(); saiVoo(); estado = 'jogo'; mostra('hud'); largaTudo(); Som.toca('aterra'); lutaF(); }
 export function lutaF() {
-  const h = J.fog.h; if (!h) return; campo(h); mostraLugar(); const grupo9 = (n, i0) => Array.from({ length: n }, (_, i) => bicho(h, i + i0)), tres = h.w === 'ondas'; if (DIZ9[h.w]) dica(DIZ9[h.w], 4.5);
+  const h = J.fog.h; if (!h) return; if (h.w === 'espelho' && window.LIVRO3) { LIVRO3.luzF(() => { M.parado = null; feito(); voltaF(); }, lutaF); dica(DIZ9.espelho, 4.5); return; } campo(h); mostraLugar(); if (h.w === 'cascas') { lutaCor(h); return; } const grupo9 = (n, i0) => Array.from({ length: n }, (_, i) => bicho(h, i + i0)), tres = h.w === 'ondas'; if (DIZ9[h.w]) dica(DIZ9[h.w], 4.5);
   comecaPeleja({ lugar: SAGA3.SA.arena, nossos: [], deles: grupo9(tres ? 3 : 4, 0), ondas: tres ? [grupo9(4, 1), grupo9(5, 2)] : [], max: 4, tentou: J.feitos.tentouF || 0, vence() { J.feitos.tentouF = 0; ganha('forca', 20); J.moedas += 20; M.parado = null; feito(); voltaF(); }, perde() { J.feitos.tentouF = (J.feitos.tentouF || 0) + 1; guarda(); cartaQuaseL('Foi por pouco! Eles já estão cansados.', () => {}, lutaF); } });
+}
+/* a ilha com cascas: primeiro as que uma poça resolve, depois as que pedem mistura */
+function lutaCor(h) {
+  const A = SAGA3.SA.arena, l = ONDE[h.s][2], f = (i, c) => ficha9(`${l[i % l.length]}:${c}`, -4), n = J.fog.n, [a, b, c] = baralha(/*SD*/ ['l', 'g', 'r']), [d, e] = baralha(/*SD*/ ['z', 'v', 'y']), g1 = [f(0, a), f(1, a), f(2, b)], g2 = [f(n, d), f(n, d), f(n + 1, c), f(n + 2, e)]; comeca9({ arena: A, cap: 41, pocas: POCAS6, fichas: [...g1, ...g2] }); dica(DIZ9.cascas, 4.5);
+  comecaPeleja({ lugar: A, nossos: [], deles: g1, ondas: [g2], max: 3, tentou: J.feitos.tentouF || 0, vence() { J.feitos.tentouF = 0; ganha('forca', 20); J.moedas += 20; M.parado = null; feito(); voltaF(); }, perde() { J.feitos.tentouF = (J.feitos.tentouF || 0) + 1; guarda(); cartaQuaseL('Foi por pouco! Eles já estão cansados.', () => {}, lutaF); } });
 }
 /* da ilha para a fogueira */
 function voltaF() { vaiVila(); monta9(); Object.assign(M.luis, { x: LAR.x + 30, y: LAR.y + 108 }); }
@@ -195,6 +206,7 @@ export function perguntas() {
   const F = fog(), h = F.h; if (!h || enigma) return; const T = paraHistoria(h.k), l = T.l.map(q => ({ m: q })), d = hoje9(); h.e = T.id;
   /* o que se falhou há duas histórias volta primeiro; as outras matérias vêm a seguir às contas */
   { const k = F.v.findIndex(q => q.n <= F.n); if (k >= 0) { const [q] = F.v.splice(k, 1); l[0] = { m: q.q }; } } { const k = F.o.findIndex(q => (q.c ? q.d <= d : q.n <= F.n)), M9 = mem(); if (k >= 0 && M9.d[1] < 3) { M9.d[1]++; l[2] = { o: F.o[k] }; } }
+  /* e, de duas em duas histórias, uma pergunta do Livro 3: desfazer, contrários, simetrias e receitas */ if (L3() && F.n % 2 && !l[2].o) { const c = um9([31, 32, 33, 35, 36, 37, 40]), fx = faixa(MAT31[c]), P = um9(PERG31[c].filter(x => x[0] === fx && !x[5])); if (P) { const o = baralha([-1, ...baralha(P[3].map((_, i) => i)).slice(0, 2)]); l[2] = { o: { h: MAT31[c], P: { diz: adapta(P[1]), topo: null, ops: o.map(i => (i < 0 ? P[2] : P[3][i])), certa: o.indexOf(-1), porque: P[4], cls: 'resp31' } } }; } }
   M.parado = null; AGORA.on = 1; AGORA.l = l; let extra = 0;
   abreEnigma('aula', 1, ok => { AGORA.on = 0; if (!ok) { M.parado = null; dica('Não faz mal! A fogueira espera por ti.', 6); return; } J.enigmas++; ganha('matematica', 20); acabaF(); }, { titulo: 'Como acaba a história?', h: 'matematica', rondas: 3, semPontos: true, pergunta: (gr, k) => { const q = AGORA.k === k && extra === k + 1 ? null : l[k]; AGORA.k = k; extra = k + 1; void gr; AGORA.q = q; if (q && q.o) return { ...q.o.P, h: q.o.h }; const c = q ? q.m : paraHistoria('estrela').l[0]; return { ...contaL(alvo('matematica'), c), h: 'matematica' }; } });
 }
@@ -214,7 +226,7 @@ let CINZA = null, UCZ = null; const cinza = () => { if (CINZA) return CINZA; UCZ
 export function pintaIlhas() { if (!J || !J.fog || !temF()) { if (CINZA) for (const I of ILHAS) if (I.o && I.o.malha.material === CINZA) I.o.malha.material = COR_MUNDO; return; } const l = J.fog.l.map(q => q.s), ac = AGORA.ilha; for (const I of ILHAS) if (I.o && ONDE[I.id]) { const c = ac ? I.id === ac : l.includes(I.id), m = c ? cinza() : COR_MUNDO; if (I.o.malha.material !== m) I.o.malha.material = m; } if (UCZ) UCZ.value = ac ? AGORA.cz : 0.85; }
 function acabaF() {
   const F = fog(), h = F.h; F.l = F.l.filter(q => !(q.q === h.q && q.t === h.t)); F.u = { q: h.q, t: h.t, s: h.s, w: h.w }; F.h = null; F.n++; J.moedas += 30; enche(); guarda(); M.parado = null; perto9 = 1; const E = ARENA[h.s], I = E.I, X = LAR.x * U, Z = LAR.y * U, Y = FX.H(LAR.x, LAR.y), a = Math.atan2(-I.x, -I.z), i = Math.min(89, F.n - 1), alvo9 = naCopa(i), tx = X + ARV[0] + alvo9[0], ty = Y + alvo9[1], tz = Z + ARV[1] + alvo9[2], L = M.luis, ceu = [I.x + Math.sin(a) * 44, E.y + 9, I.z + Math.cos(a) * 44]; AGORA.ilha = h.s; AGORA.cz = 1; SUB.i = i; SUB.k = 0;
-  const fimF = () => { AGORA.ilha = ''; SUB.i = -1; CENA.fog9 = 0; fala([[h.q, ACABOU]], () => cartaFim(h)); };
+  const fimF = () => { AGORA.ilha = ''; SUB.i = -1; CENA.fog9 = 0; fala([...(FIM9[h.q] ? [[h.q, FIM9[h.q]]] : []), [h.q, ACABOU]], () => cartaFim(h)); };
   aoLado(); universo(true); void L;
   cena([{ s: 3.0 / 0.66, corta: 1, fov: 50, r: 0, longe: 400, som: 'voo', de: f => [ceu[0] + lerp(5, -3, f), ceu[1] + lerp(4, 1, f), ceu[2]], para: () => [I.x, E.y + 1.5, I.z], passa: f => { AGORA.cz = 1 - suave(lim((f - 0.35) / 0.4, 0, 1)); if (f > 0.35 && !SUB.k) { SUB.k = 1; Som.toca('coroa'); clareia(0.3, '#ffe27a'); } }, pinta: (f, t) => { const k = 1 - lim((f - 0.12) / 0.25, 0, 1); if (k > 0) { FX.F.veu(I.x, E.y + 9, I.z, 4.6 * k, '#ff2e7e', 0.35 * k); FX.F.gota(I.x, E.y + 9, I.z, 1.2 * k, '#2a0a2c', 2.4 * k); } else for (let j = 0; j < 26; j++) { const b = j * 2.4, r = (f - 0.37) * 34 + (j % 4); FX.F.gota(I.x + Math.cos(b) * r * 0.6, E.y + 2 + (j % 7) * 1.4 + (f - 0.37) * 6, I.z + Math.sin(b) * r * 0.6, 0.24 * (1.2 - f), j % 2 ? '#ffe27a' : '#ffffff'); } } },
     { s: 2.9 / 0.66, corta: 1, fov: 46, r: 0, tit: 'A história acabou bem!', sub: nomeI(h.s), faz() { CENA.fog9 = 1; }, de: f => [X + lerp(0.6, -0.4, f), Y + lerp(2.0, 2.5, f), Z + lerp(6.6, 6.0, f)], para: f => [X - 0.6, Y + lerp(1.3, 1.9, f), Z - 0.6], heroi: () => ({ festa: 1, humor: 'feliz' }), pinta: (f, t) => { const k = suave(lim((f - 0.1) / 0.55, 0, 1)), x = lerp(X + 0.3, tx, k), y = lerp(Y + 1.1, ty, k) + Math.sin(k * Math.PI) * 0.7, z = lerp(Z + 1.2, tz, k); FX.F.usa('fog.la2', LA2, x, y, z, t, lerp(1.1, 0.5, k), { tinta: 0.02, sombra: false }); brilho(x, y, z + 0.1, lerp(1.6, 0.7, k), '#ffd27a', 0.7); if (k >= 1 && SUB.k < 2) { SUB.k = 2; Som.toca('sino'); } } }], { fim: fimF });
@@ -230,6 +242,6 @@ const DICA = 'Há três lanternas acesas na fogueira!';
 { const a0 = aSeguir; aSeguir = () => (temF() && !capAgora() && J.feitos.viuFogo ? (J.fog && J.fog.h ? 'Esta história está a meio.' : DICA) : a0()); }
 
 export const textos9 = () => {
-  const l = [], d = (t, q = '') => l.push([t, q, 0, 1]); for (const q in QUEM) { for (const t of QUEM[q]) d(t, q); d(ACABOU, q); for (const k in TROCA) for (const t of TROCA[k]) d(t, q); } for (const t of [...Object.values(DIZ9), DICA, 'A Fogueira das Histórias', 'Fogueira das Histórias', 'Três lanternas, três histórias.', 'Vai à fogueira e escolhe uma lanterna.', 'Escolhe uma lanterna.', 'Esta história está a meio.', 'Acaba primeiro o que estás a fazer na história.', 'Como acaba a história?', 'A história acabou bem!', 'Não faz mal! A fogueira espera por ti.', 'Hoje treinaste isto:', 'Já acendeste uma lanterna.', 'Mais uma história', 'Ficar na aldeia', 'Sair', 'Agora não']) d(t); for (const s in ONDE) d(nomeI(s) + '.'); for (let n = 2; n <= 60; n++) d(`Já acendeste ${n} lanternas.`); return l;
+  const l = [], d = (t, q = '') => l.push([t, q, 0, 1]); for (const q in QUEM) { for (const t of QUEM[q]) d(t, q); d(ACABOU, q); if (FIM9[q]) d(FIM9[q], q); for (const k in TROCA) for (const t of TROCA[k]) d(t, q); } for (const t of [...Object.values(DIZ9), DICA, 'A Fogueira das Histórias', 'Fogueira das Histórias', 'Três lanternas, três histórias.', 'Vai à fogueira e escolhe uma lanterna.', 'Escolhe uma lanterna.', 'Esta história está a meio.', 'Acaba primeiro o que estás a fazer na história.', 'Como acaba a história?', 'A história acabou bem!', 'Não faz mal! A fogueira espera por ti.', 'Hoje treinaste isto:', 'Já acendeste uma lanterna.', 'Mais uma história', 'Ficar na aldeia', 'Sair', 'Agora não']) d(t); for (const s in ONDE) d(nomeI(s) + '.'); for (let n = 2; n <= 60; n++) d(`Já acendeste ${n} lanternas.`); return l;
 };
 window.FOGUEIRA3 = { QUEM, TROCA, ONDE, SURPRESA, LAR, fog, enche, nova, cartaFogo, comeca, corrida, gruta, seta, passoVoo, pintaVoo, pintaIlhas, feito, perguntas, lutaF, temF, textos9, AGORA }; void ECRA; void FORMAS;

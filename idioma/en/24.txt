@@ -1,0 +1,69 @@
+@tres/cascas3.js
+<b>Pisa uma poça!</b>	<b>Step in a puddle!</b>
+Pisa uma poça!	Step in a puddle!
+Espada: {0}!	Sword: {0}!
+@tres/cenas31.js
+Acena!	Wave!
+Diz que não!	Say no!
+Levanta o frasco!	Lift the jar!
+Mão no vidro	Hand on the glass
+Pousa a espada	Put down the sword
+Puxa o fio	Pull the thread
+Segura!	Hold on!
+Toca violino!	Play the violin!
+@tres/licoes31.js
+A lição	The lesson
+Agora eu!	My turn!
+As palavras dizem. Volta a ler e procura!	The words tell you. Read again and look!
+Como sabes quem é?	How do you know who it is?
+Já pensei!	I've thought about it!
+@tres/livro3.js
+A Rainha foi buscar outra máscara. Mas já está cansada!	The Queen went for another mask. But she's tired now!
+A sombra fugiu para outro canto. Mas já está cansada!	The shadow slipped into another corner. But it's tired now!
+Agora!	Now!
+Aldeia do Avesso	Inside-Out Village
+Baixar a espada	Lower the sword
+Cascas laranja à porta. Quem tem azul?	Orange shells at the gate. Who has blue?
+Cascas roxas à porta. Quem tem amarelo?	Purple shells at the gate. Who has yellow?
+Come as minhas respostas!	Eat my answers!
+Convidado	Guest
+Cópia	Copy
+Fim do Livro 3!	End of Book 3!
+Foi por pouco! Eles já estão cansados.	That was close! They're tired now.
+Guarda do Avesso	Inside-Out Guard
+Não faz mal! Abre o mapa quando quiseres tentar outra vez.	Never mind! Open the map when you want to try again.
+Os guardas ficaram com sono. Agora é fácil!	The guards are sleepy now. This is easy!
+Pontes de Vidro	Glass Bridges
+Prado sem azul	Meadow without blue
+Presa!	Caught!
+Quem vai lá?	Who goes?
+Rainha do Espelho	Queen of the Mirror
+Reflexo	Reflection
+Sala dos Frascos	Room of Jars
+Salão do Baile	Ballroom
+Sombra Sem Candeeiro	Lampless Shadow
+Torre da Rainha	Queen's Tower
+Vira-me!	Turn me!
+Viram-te!	They saw you!
+Voar!	Fly!
+Porta	Door
+@tres/saga3.js
+Cópia	Copy
+Conde	Count
+Fim do Livro 3!	End of Book 3!
+@tres/fogueira3.js
+Há cascas de cor! Pisa as poças.	There are coloured shells! Step in the puddles.
+Uma sombra sem candeeiro! Vira os espelhos.	A shadow without a lamp! Turn the mirrors.
+@tres/licoes31.js
+Que ajudo os outros.	That I help others.
+Que faço rir.	That I make people laugh.
+Que não desisto.	That I don't give up.
+Que invento histórias.	That I make up stories.
+A Rainha ouve e guarda a resposta.	The Queen listens, and keeps the answer.
+@tres/cascas3.js
+azul	blue
+laranja	orange
+vermelho	red
+verde	green
+amarelo	yellow
+roxo	purple

@@ -26,7 +26,9 @@ import { BIL, comecaBilhete, pintaBilhete } from './licoes3.js';
 import { poeChao, pintaLuta } from './luta3.js';
 import { pintaCeu } from './memoria3.js';
 import { pintaFogo } from './fogueira3.js';
+import { pintaCascas } from './cascas3.js';
 import { corridas } from './ceu3.js';
+import { LIVRO3 as LISTA31 } from './livro3lista.js';
 
 export const PRIMEIRO = 21;
 export const LIVRO2 = [
@@ -76,10 +78,10 @@ export const LIVRO2 = [
     { q: 'princesa', outra: 'mestra', dica: 'Talk to Princess Inês. It\'s the last battle!', antes: [['princesa', 'The Count is in the nest, alone with the mirror. It\'s now or never!'], ['luis', 'Baron, will you come with me?'], ['baraoB', 'I\'m scared. But I\'ll come.']], faz: { t: 'chefe', onde: 'ninho', txt: 'Count Raven is furious. But really, he\'s sad.', esp: 'aluno', quem: 'conde', nome: 'Count Raven', vida: 88, golpes: ['corteG', 'leque', 'some', 'investe', 'chuva'], perto: 96, r: 24, cortes: [0.75, 0.5, 0.25], chao: ['geiser', 4], n: 3, cena: 'irmaos', usa: [0, 1, 2, 3] }, depois: [['conde', 'You can beat me! But you can never give me back my brother!'], ['baraoB', 'What if I\'m the one who comes back?'], ['conde', 'You... you\'re alive?!'], ['baraoB', 'I am. And I can peel potatoes. {N} saved me, instead of punishing me.'], ['conde', 'Then my revenge... was for nothing.'], ['luis', 'Stay with us. The wall still needs strong arms.']] },
     { faz: { t: 'poder', p: 'aldeia' }, ultima: 'rainha', antes: [['menina', 'Now there are even more of us!'], ['mestra', 'When a whole village trusts someone, a new power is born.']], depois: [['princesa', 'Count, who gave you that mirror?'], ['conde', 'A queen with no face. She said she\'d give me back my brother, if I gave her the colours of the world.'], ['', 'In the empty nest, the black mirror lit up. And someone, on the other side, smiled.']] },
   ] },
-];
-const DEPOIS2 = LIVRO2.length, ULTIMO = PRIMEIRO + DEPOIS2 - 1, fichaC = n => LIVRO2[n - PRIMEIRO];
-const saga = () => { const n = capAgora(); if (!J.saga) J.saga = { c: n, p: 0, a: 0, f: 0, v: '', r: 0 }; const s = J.saga; if (n >= PRIMEIRO && s.c !== n) Object.assign(s, { c: n, p: 0, a: 0, f: 0, v: '', r: 0, ce: 0, b: 0, m: 0 }); return s; };
-const naSaga = () => !!J && !!J.livro && !J.extra && capAgora() >= PRIMEIRO, passoAgora = () => { const s = saga(); return fichaC(s.c) && fichaC(s.c).passos[s.p]; };
+].concat(LISTA31);
+const DEPOIS2 = LIVRO2.length, FINAIS = [30, 40], fichaC = n => LIVRO2[n - PRIMEIRO];
+export const saga = () => { const n = capAgora(); if (!J.saga) J.saga = { c: n, p: 0, a: 0, f: 0, v: '', r: 0 }; const s = J.saga; if (n >= PRIMEIRO && s.c !== n) Object.assign(s, { c: n, p: 0, a: 0, f: 0, v: '', r: 0, ce: 0, b: 0, m: 0 }); return s; };
+export const naSaga = () => !!J && !!J.livro && !J.extra && capAgora() >= PRIMEIRO, passoAgora = () => { const s = saga(); return fichaC(s.c) && fichaC(s.c).passos[s.p]; };
 const haPessoa = q => !!M && !!M.gente && M.gente.some(p => p.quem === q && !p.fora), comQuem = P => (!P.q || haPessoa(P.q) || !P.outra ? P.q : P.outra);
 
 /* ---------- Entram no livro ---------- */
@@ -95,41 +97,41 @@ for (const [k, C] of LIVRO2.entries()) {
 /* ---------- A máquina dos passos ---------- */
 /* Na aldeia: mostra o título, acaba o que ficou a meio, ou diz com quem se fala */
 function comecaDaqui() {
-  const s = saga(), n = s.c, P = passoAgora(); if (!P) return; if (!J.feitos['tit' + n]) { abreCap(n); if (P.chega) EFEITO[P.chega](); const diz9 = () => dica(P.dica, 7); quandoLivre(3200, () => { if (P.cena && window.MURO3 && !DOIS && !(REDE && REDE.sala) && J.obras.muralha > 0) MURO3.cenaNoite22(diz9); else diz9(); }, -1); return; }
+  const s = saga(), n = s.c, P = passoAgora(); if (!P) return; if (!J.feitos['tit' + n]) { abreCap(n); if (P.chega) EFEITO[P.chega](); const diz9 = () => { if (P.dica) dica(P.dica, 7); }; quandoLivre(3200, () => { if (P.cena && P.cena !== 'noite') { LIVRO3.chega(P, diz9); return; } if (P.cena && window.MURO3 && !DOIS && !(REDE && REDE.sala) && J.obras.muralha > 0) MURO3.cenaNoite22(diz9); else diz9(); }, -1); return; }
   if (s.f) { acabaPasso(); return; } if (!P.q || s.v || s.r) { quandoLivre(700, correPasso, -1); return; } dica(P.dica, 7);
 }
 function correPasso() {
   const s = saga(), P = passoAgora(); if (!P || !M || M.i >= 0) return; const vai = () => { s.a = 1; guarda(); FAZ[P.faz.t](P.faz, P); }; if (P.antes && !s.a) fala(P.antes, vai); else vai();
 }
 /* fez-se: fica escrito já, para quem feche o jogo a meio */
-const marca = () => { const s = saga(); s.f = 1; s.v = ''; s.r = 0; guarda(); };
+export const marca = () => { const s = saga(); s.f = 1; s.v = ''; s.r = 0; guarda(); };
 /* F.cena: o que se dizia depois da luta vê-se (jornada3.js), ainda no sítio dela. F.usa = as frases que se ouvem na cena. O que a cena já contou (até à última dessas) não se repete na aldeia.
    Quem fecha o jogo a meio da cena ouve tudo na aldeia, como dantes */
 function mostra9(F) { const P = passoAgora(); if (!F.cena || !window.JORNADA3 || !P || !P.depois) { vaiVila(); return; } JORNADA3.cenaLivro(F.cena, F.usa.map(i => P.depois[i]), () => { saga().ce = Math.max(...F.usa) + 1; guarda(); vaiVila(); }, () => vaiVila()); }
 /* a última frase de um passo, vista no ninho */
 function ultima9(P, segue9) { const l = P.depois, fim = l[l.length - 1]; fala(l.slice(0, -1), () => { const dita = () => fala([fim], segue9); if (!window.JORNADA3 || !M || M.i >= 0 || DOIS || (REDE && REDE.sala)) { dita(); return; } const m9 = M, t0 = relogio; M.parado = 'fala'; /* com as conversas curtas, isto corre logo que a conversa começa: a cena espera que o balão acabe. Se entretanto se mudar de sítio, fica tudo para quando se voltar à aldeia */
   const vai = () => { if (M !== m9) return; if (window.RITMO3 && RITMO3.RAD.q && relogio - t0 < 45) { M.parado = 'fala'; setTimeout(vai, 200); return; } M.parado = null; criarCampo('ninho'); mostraLugar(); JORNADA3.cenaLivro(P.ultima, [fim], segue9, dita); }; vai(); }); }
-function acabaPasso() {
-  const P = passoAgora(), segue9 = () => { const s = saga(); if (P.fim) EFEITO[P.fim](); Object.assign(s, { p: s.p + 1, a: 0, f: 0, v: '', r: 0, ce: 0, b: 0, m: 0 }); guarda(); if (s.p >= fichaC(s.c).passos.length) fimCapitulo(s.c); else { const Q = passoAgora(); if (Q.q) dica(Q.dica, 7); else quandoLivre(600, correPasso, -1); } };
+export function acabaPasso() {
+  const P = passoAgora(), segue9 = () => { const s = saga(); if (P.fim) EFEITO[P.fim](); Object.assign(s, { p: s.p + 1, a: 0, f: 0, v: '', r: 0, ce: 0, b: 0, m: 0 }); guarda(); if (s.p >= fichaC(s.c).passos.length) fimCapitulo(s.c); else { const Q = passoAgora(); if (M && M.lugar && Q.faz.la && window.LIVRO3) LIVRO3.segueLa(); else if (M && M.lugar) vaiVila(); else if (Q.q) dica(Q.dica, 7); else quandoLivre(600, correPasso, -1); } };
   marca(); const resto = P.depois && P.depois.slice(saga().ce || 0); if (P.ultima) ultima9(P, segue9); else if (resto && resto.length) fala(resto, segue9); else segue9();
 }
 function fimCapitulo(n) {
-  const ult = n === ULTIMO, mo = 60 + (n - PRIMEIRO) * 10; J.feitos['cap' + n] = 1; J.moedas += mo; J.escolhas++; ganha('forca', 20); guarda();
-  cartaCap(n, { titulo: ult ? 'End of Book II!' : `Chapter ${n} done!`, texto: `<p>${RESUMO_CAP[n]}</p><p>+${mo} coins and a power of your choice.</p>${ult ? '<p>The story goes on: the Mirror Queen is coming!</p>' : ''}`, desenho: () => { const l = n === ULTIMO ? ['baraoB', 'conde'] : n === 28 || n === 29 ? ['princesa'] : []; l.forEach((q, i) => grupo(i ? 40 : l.length > 1 ? -40 : 36, -2, 0, 1, 1, () => gente(1, { quem: q, ox: 0.3, oy: 0, vira: 1, humor: 'feliz' }))); grupo(l.length === 1 ? -28 : 0, 4, 0, 1, 1, () => luis(1, { ox: 0.3, oy: 0, vira: 1, humor: 'feliz', patamar: patamar(), rei: J.rei, espada: LAMINAS[qualEspada()] })); }, esc: 3.4, y: 306, botoes: [[ult ? 'Great!' : 'Next chapter', () => { if (ult) { fecha(); vaiVila(); return; } segue(); Som.musica('vila'); escolhePoderes(() => quandoDer(novidades, 2)); }]] });
+  const ult = FINAIS.includes(n), ult2 = n === 30, mo = 60 + (n - PRIMEIRO) * 10; J.feitos['cap' + n] = 1; J.moedas += mo; J.escolhas++; ganha('forca', 20); guarda();
+  cartaCap(n, { titulo: ult2 ? 'End of Book II!' : ult ? 'End of Book 3!' : `Chapter ${n} done!`, texto: `<p>${RESUMO_CAP[n]}</p><p>+${mo} coins and a power of your choice.</p>${ult2 ? '<p>The story goes on: the Mirror Queen is coming!</p>' : ult && window.LIVRO3 ? LIVRO3.fim() : ''}`, desenho: () => { const l = n === 30 ? ['baraoB', 'conde'] : n === 28 || n === 29 ? ['princesa'] : []; l.forEach((q, i) => grupo(i ? 40 : l.length > 1 ? -40 : 36, -2, 0, 1, 1, () => gente(1, { quem: q, ox: 0.3, oy: 0, vira: 1, humor: 'feliz' }))); grupo(l.length === 1 ? -28 : 0, 4, 0, 1, 1, () => luis(1, { ox: 0.3, oy: 0, vira: 1, humor: 'feliz', patamar: patamar(), rei: J.rei, espada: LAMINAS[qualEspada()] })); }, esc: 3.4, y: 306, botoes: [[ult ? 'Great!' : 'Next chapter', () => { if (ult) { fecha(); vaiVila(); return; } segue(); Som.musica('vila'); escolhePoderes(() => quandoDer(novidades, 2)); }]] });
 }
 /* o cartão antes de uma luta, de um voo ou de um ataque */
-function cartao(F, titulo, sim, vai, pinta, esc = 3.6, y = 316) {
+export function cartao(F, titulo, sim, vai, pinta, esc = 3.6, y = 316) {
   M.parado = 'carta'; const outra = () => cartao(F, titulo, sim, vai, pinta, esc, y); abre({ titulo, corpo: `${pinta ? '<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas>' : ''}<p>${F.txt}</p>`, botoes: [[sim, () => { segue(); vai(); }], ['Choose weapon and powers', () => cartaMochila(outra), 'outro'], ['Not yet', () => { segue(); if (M && M.lugar) vaiVila(); const P = passoAgora(); dica(P && P.dica ? P.dica : 'When you want to go on, open the map.', 6); }, 'outro']] }); if (pinta) pintaEm($('cRetrato'), pinta, esc, 220, y);
 }
-const maisVezes = () => { J.feitos.tentouS = (J.feitos.tentouS || 0) + 1; guarda(); }, naoDeu = () => { M.parado = null; dica('Never mind! Open the map when you want to try again.', 6); };
-const nivelS = d => Math.max(1, meuNivel() + (d || 0)), TITULO_C = () => `Chapter ${saga().c}`;
+export const maisVezes = () => { J.feitos.tentouS = (J.feitos.tentouS || 0) + 1; guarda(); }, naoDeu = () => { M.parado = null; dica('Never mind! Open the map when you want to try again.', 6); };
+export const nivelS = d => Math.max(1, meuNivel() + (d || 0)), TITULO_C = () => `Chapter ${saga().c}`;
 /* cada capítulo é um bocadinho mais difícil do que o anterior. Quem cai encontra-os mais cansados (tentou) */
 const sobe = () => 1 + (saga().c - PRIMEIRO) * 0.05;
 const inimigo = (F, e9) => { const velho = /\*$/.test(e9), esp = e9.replace('*', ''), C = CORPOS[esp]; return velho ? { esp, nome: '', nivel: { gosma: 2, cogumelo: 3, javali: 8, faca: 5 }[esp] || 4, vida: 2.2, murro: 0.3, golpes: C.golpes, perto: C.perto, r: C.r, velho9: 1 } : { esp, nome: '', nivel: nivelS(F.n), vida: lim(C.vida, 8, 19) * 1.05 * sobe(), murro: 0.62, golpes: C.golpes, perto: C.perto, r: C.r }; };
-const AMIGO_S = { princesa: () => ({ quem: 'princesa', nome: 'Inês', nivel: nivelS(0), vida: 28, golpes: ['onda', 'tiro3', 'corte'], perto: 125, bate: 1 }), baraoB: () => ({ quem: 'baraoB', nome: 'Baron', nivel: nivelS(0), vida: 30, golpes: ['corteG', 'gira'], perto: 76, r: 21, bate: 1 }) };
+export const AMIGO_S = { conde: () => ({ quem: 'conde', nome: 'Count', nivel: nivelS(0), vida: 30, golpes: ['corteG', 'leque'], perto: 90, r: 20, bate: 1 }), copia: () => ({ quem: 'copia', nome: 'Copy', nivel: nivelS(0), vida: 30, golpes: ['corte', 'gira'], perto: 70, r: 18, bate: 1 }), princesa: () => ({ quem: 'princesa', nome: 'Inês', nivel: nivelS(0), vida: 28, golpes: ['onda', 'tiro3', 'corte'], perto: 125, bate: 1 }), baraoB: () => ({ quem: 'baraoB', nome: 'Baron', nivel: nivelS(0), vida: 30, golpes: ['corteG', 'gira'], perto: 76, r: 21, bate: 1 }) };
 /* capítulo 22: cada resposta certa levanta um quarto da muralha, à vista (muralha3.js). saga().m = quartos já feitos: não se perdem */
 const entreM = segue9 => { const s = saga(), q = enigma; s.m = Math.min(4, (s.m || 0) + 1); guarda(); if (!q || estado !== 'jogo' || M.i >= 0 || M.lugar) { segue9(); return; } $('enigma').hidden = true; M.parado = null; const m9 = M; MURO3.cenaQuarto(s.m, () => { if (M !== m9 || enigma !== q) return; $('enigma').hidden = false; M.parado = 'enigma'; segue9(); }); };
-const FAZ = {
+export const FAZ = {
   nada() { acabaPasso(); },
   luta(F) {
     const vai = () => { criarCampo(F.onde, F.chao); mostraLugar(); comecaPeleja({ lugar: SA.arena, nossos: (F.nossos || []).map(q => AMIGO_S[q]()), deles: F.deles.map(q => inimigo(F, q)), ondas: (F.ondas || []).map(l => l.map(q => inimigo(F, q))), max: 4, tentou: J.feitos.tentouS || 0, vence: () => { J.feitos.tentouS = 0; ganha('forca', 26); J.moedas += 25; marca(); M.parado = null; mostra9(F); }, perde: () => { maisVezes(); cartaQuaseL('So close! They\'re already tired.', () => {}, vai); } }); };
@@ -152,7 +154,7 @@ const azulD = () => dragaoLuis(1, { el: J.corD, rei: J.rei, humor: 'calmo', ox: 
 
 /* ---------- O que muda na aldeia ---------- */
 const poeMuro = v => { if (J.obras.muralha < 1) return; for (const l of NOMES_L) J.vila.lados[l].v = v; guarda(); if (!M || M.i >= 0 || M.lugar || M.academia) return; M.muro = fazMuro(); for (const t of M.muro.torres) if (!M.obst.some(o => o.torre && Math.hypot(o.x - t.x, o.y - t.y) < 4)) M.obst.push({ x: t.x, y: t.y, r: 21, tipo: 'nada', torre: 1 }); poeGuardas(); };
-const EFEITO = {
+export const EFEITO = {
   parte() { poeMuro(0.2); treme(16); Som.toca('bum'); }, repara() { J.saga.m = 0; if (J.obras.muralha < 1) { J.obras.muralha = 1; refazMuro(); } poeMuro(1); if (window.MURO3) MURO3.fimObra(); Som.toca('evolui'); clareia(0.7, '#ffe27a'); J.moedas += 20; }, leva() { J.saga.ines = 1; if (M && M.gente) M.gente = M.gente.filter(p => p.quem !== 'princesa'); }, volta() { J.saga.ines = 0; }, abre() { J.saga.ninho = 1; },
 };
 { const P = PESSOAL.find(p => p.quem === 'princesa'), q0 = P.quando; P.quando = () => q0() && !(J.saga && J.saga.ines); const B = { quem: 'conde', x: -300, y: 352, nivel: 40, raio: 30, quando: () => !!J.feitos['cap' + (PRIMEIRO + 9)] }; PESSOAL.push(B); }
@@ -163,15 +165,15 @@ const RAIDE = { on: null }; { const R = REACOES.raideFim ? REACOES : REACOES_V, 
 /* a gruta que se pediu: devolve o que comecaGruta precisa de saber, ou nada */
 const ROTA_S = { raizes: ['raizes', 'musgo'], mar: ['mar', 'gelo'], gelo: ['gelo', 'tempestade'], ninho: ['torre', 'poco', 'final'] };
 const gruta = id => { if (!naSaga() || saga().v !== id) return null; return { passeio: true, des: { n: passoAgora().faz.n }, saga: 1, rota: ROTA_S[id] }; };
-const desce = () => setTimeout(() => { if (estado === 'voo' && VOO.fase !== 'gruta') aterra(null, () => { if (estado === 'jogo') novidades(); }); }, 2200);
+export const desce = () => setTimeout(() => { if (estado === 'voo' && VOO.fase !== 'gruta') aterra(null, () => { if (estado === 'jogo') novidades(); }); }, 2200);
 /* capítulo 28: quem entra no ninho fica no ninho. Não aterra em casa para lá voltar logo a seguir */
 const pousa9 = onde => setTimeout(() => { if (estado !== 'voo') return; if (VOO.fase === 'gruta' || VOO.fase === 'entra') { pousa9(onde); return; } saiVoo(); estado = 'jogo'; mostra('hud'); largaTudo(); Som.toca('aterra'); criarCampo(onde); mostraLugar(); acabaPasso(); const vai9 = () => { const P = passoAgora(); if (!M || M.lugar !== onde || !P) return; if (M.parado || conversa || !$('fundo').hidden) { setTimeout(vai9, 400); return; } saga().a = 1; guarda(); FAZ[P.faz.t](P.faz, P); }; setTimeout(vai9, 1100); }, 900);
 const feitoVoo = () => { const P = passoAgora(), onde = P && P.faz.fica; marca(); if (onde) pousa9(onde); else desce(); }, feitaCorrida = () => { if (naSaga() && saga().r) { marca(); desce(); } };
 const ninhoAberto = () => !!(J && ((J.saga && J.saga.ninho) || J.feitos['cap' + (PRIMEIRO + 6)]));
-const seta = P => { if (!naSaga()) return null; if (saga().r && P) { /* a corrida mais perto que ainda não se ganhou; se já se ganharam todas, a mais perto */ const l = corridas(), por = l.filter(c => !(J.voo3 && J.voo3.p || []).includes(c.k)), o = (por.length ? por : l).map(c => c.l[0]).sort((a, b) => Math.hypot(a.x - P.x, a.z - P.z) - Math.hypot(b.x - P.x, b.z - P.z))[0]; return [o.x, o.y, o.z, '#ffd84a', 'race']; } if (!saga().v) return null; const E = ARENA[saga().v] || ENTRADAS[saga().v]; return E ? [E.x, E.y, E.z, '#ffd84a', 'mission'] : null; };
+const seta = P => { if (!naSaga()) return null; if (saga().r === 2) return window.LIVRO3 ? LIVRO3.seta(P) : null; if (saga().r && P) { /* a corrida mais perto que ainda não se ganhou; se já se ganharam todas, a mais perto */ const l = corridas(), por = l.filter(c => !(J.voo3 && J.voo3.p || []).includes(c.k)), o = (por.length ? por : l).map(c => c.l[0]).sort((a, b) => Math.hypot(a.x - P.x, a.z - P.z) - Math.hypot(b.x - P.x, b.z - P.z))[0]; return [o.x, o.y, o.z, '#ffd84a', 'race']; } if (!saga().v) return null; const E = ARENA[saga().v] || ENTRADAS[saga().v]; return E ? [E.x, E.y, E.z, '#ffd84a', 'mission'] : null; };
 
 /* ---------- Os dois sítios das lutas ---------- */
-const SA = { arena: { x: 0, y: -20, r: 216 } };
+const SA = { arena: { x: 0, y: -20, r: 216 } }; export const SA_ = SA.arena;
 function criarCampo(onde, chao) { const k = onde === 'ninho' ? 'ninho' : 'campo', m = criarLugar(k, { A: 440, B: 410, semente: k === 'ninho' ? 271 : 263, entrada: { x: 0, y: 290 }, saida: { x: -150, y: 306 }, dz: 7, pele: k === 'ninho' ? 'abismo' : 'raizes', enf: 'ruina', nEnf: 50, limpo: SA.arena, pessoas: [] }); if (chao && !DOIS) poeChao(m, chao[0], chao[1], SA.arena); return m; }
 for (const [k, nome] of [['campo', 'Field of Feathers'], ['ninho', 'Count\'s Nest']]) LUGAR[k] = { nome, musica: () => 'final', larg: 96, chao() {}, passo(dt) { passoPessoas(dt); }, contexto() {}, texto: () => (M.peleja ? textoPeleja() : M.chefe ? '' : nome), setas(alvos) { /* o inimigo mais perto, para nunca se andar à procura */ const m = M.monstros.filter(q => !q.aliado && q.vida > 0 && !(q.nasce > 0)).sort((a, b) => dist(a, M.luis) - dist(b, M.luis))[0]; if (m) alvos.push([m, '#ff8a6a', '']); else if (!M.peleja && !M.chefe && M.saida) alvos.push([M.saida, '#ffd84a', 'Way out']); } };
 TEMAS.campo = { ...TEMAS.semfim, chao: '#5b6b52', fora: '#1d2430' }; TEMAS.ninho = { ...TEMAS.semfim, chao: '#4a3a34', fora: '#141018' };
@@ -210,11 +212,11 @@ window.PODER9M = (p, f, gr, q, vis) => { if (p === 'penas') for (let j = 0; j < 
 const RISCOS = []; Object.assign(REACOES_V, { pena9({ x, y, de }) { faiscas(x, y - 16, 7, ['#7a5cd0', '#efe4ff', '#2a2038'], 170, 5); Som.toca('disparo'); RISCOS.push({ x, y, de, t: relogio }); } });
 { const r0 = REACOES.poder; REACOES.poder = ev => { r0(ev); if (ev.p === 'penas') Som.toca('p_vento'); if (ev.p === 'aldeia') { Som.toca('p_cura'); const L = M.luis; for (const r of [120, 190, 250]) anel(L.x, L.y - 20, r, '#ffb52e', 0.7, 14); treme(12); } }; }
 /* as penas a voar, do herói até ao inimigo */
-export function passaSaga() { pintaBilhete(); pintaLuta(); pintaCeu(); pintaFogo(); if (!RISCOS.length || !G.camara) return; const F = FX.F; for (let i = RISCOS.length - 1; i >= 0; i--) { const q = RISCOS[i], f = (relogio - q.t) / 0.22; if (f >= 1 || f < 0) { RISCOS.splice(i, 1); continue; } const x = lerp(q.de.x, q.x, f), y = lerp(q.de.y, q.y, f); F.usa('sg.pena', PENA, x * U, FX.H(x, y) + 0.8 + Math.sin(f * Math.PI) * 0.7, y * U, Math.atan2(q.x - q.de.x, q.y - q.de.y), 1.7, { tinta: 0.02, sombra: false }); } }
+export function passaSaga() { pintaBilhete(); pintaLuta(); pintaCeu(); pintaFogo(); pintaCascas(relogio); if (!RISCOS.length || !G.camara) return; const F = FX.F; for (let i = RISCOS.length - 1; i >= 0; i--) { const q = RISCOS[i], f = (relogio - q.t) / 0.22; if (f >= 1 || f < 0) { RISCOS.splice(i, 1); continue; } const x = lerp(q.de.x, q.x, f), y = lerp(q.de.y, q.y, f); F.usa('sg.pena', PENA, x * U, FX.H(x, y) + 0.8 + Math.sin(f * Math.PI) * 0.7, y * U, Math.atan2(q.x - q.de.x, q.y - q.de.y), 1.7, { tinta: 0.02, sombra: false }); } }
 
 /* ---------- Começar já num destes capítulos (comeco3.js) ---------- */
 /* põe um jogo do capítulo 20 no princípio do capítulo n */
-export function poeNaSaga(n) { J.fechadas = CORACAO + 1; Object.assign(J.feitos, { fim2: 1, cap18: 1, cap19: 1, cerco: 1, nomeB: 1, regresso7: 1, viuEstrada: 1, tit20: 1 }); J.fim = true; J.final = J.final || 'guardar'; J.feitos.fim_guardar = 1; J.ines = 3; for (let k = PRIMEIRO; k < n; k++) { J.feitos['cap' + k] = 1; J.feitos['tit' + k] = 1; } if (n > 25) recebePoder('penas'); J.saga = { c: n, p: 0, a: 0, f: 0, v: '', r: 0, ines: n > 23 && n < 30 ? 1 : 0, ninho: n > 27 ? 1 : 0 }; }
+export function poeNaSaga(n) { J.fechadas = CORACAO + 1; Object.assign(J.feitos, { fim2: 1, cap18: 1, cap19: 1, cerco: 1, nomeB: 1, regresso7: 1, viuEstrada: 1, tit20: 1 }); J.fim = true; J.final = J.final || 'guardar'; J.feitos.fim_guardar = 1; J.ines = 3; for (let k = PRIMEIRO; k < n; k++) { J.feitos['cap' + k] = 1; J.feitos['tit' + k] = 1; } if (n > 25) recebePoder('penas'); if (n > 30) recebePoder('aldeia'); J.saga = { c: n, p: 0, a: 0, f: 0, v: '', r: 0, ines: n > 23 && n < 30 ? 1 : 0, ninho: n > 27 ? 1 : 0 }; }
 
 const falas9 = []; for (const C of LIVRO2) { falas9.push([C.nome + '.', ''], [C.etapa + '.', ''], [C.resumo, '']); for (const P of C.passos) { for (const [q, l] of [...(P.antes || []), ...(P.depois || [])]) falas9.push([l, q]); if (P.dica) falas9.push([P.dica, '']); if (P.faz.txt) falas9.push([P.faz.txt, '']); if (P.faz.titulo) falas9.push([P.faz.titulo + '.', '']); } }
 if (!window.TEXTOS3) window.TEXTOS3 = []; window.TEXTOS3.push(...falas9, ...LIVRO2.map((C, k) => [`Chapter ${PRIMEIRO + k}. ${C.nome}.`, '']), ...LIVRO2.map((C, k) => [`Chapter ${PRIMEIRO + k} done!`, '']), ...Object.values(PODERES).filter(p => p.cap).flatMap(p => [[p.nome + '.', ''], [p.dica, '']]), ...['So close! They\'re already tired.', 'Never mind! Open the map when you want to try again.', 'When you want to go on, open the map.', 'Go back to the village and tell them what happened.', 'End of Book II!', 'The story goes on: the Mirror Queen is coming!', 'Next chapter', 'Fly!', 'Defend!', 'The nest is still closed. It opens in chapter 28.', 'The Count\'s Nest! Go in from above.', 'Feather Captain is still standing. But getting tired!', 'The Copy is still standing. But getting tired!', 'Count Raven is still standing. But getting tired!'].map(t => [t, '']), [DIZ_CONDE, 'conde']);

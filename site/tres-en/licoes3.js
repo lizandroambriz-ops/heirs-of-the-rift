@@ -14,14 +14,14 @@ import { brilho } from './cinema3.js';
 
 const el = id => document.getElementById(id), entre9 = (a, b) => a + Math.floor(Math.random() * (b - a + 1)), um9 = l => l[Math.floor(Math.random() * l.length)];
 /* um da lista que ainda não saiu nesta lição */
-const novo9 = (q, l) => { const u = q.usadas || (q.usadas = []), r = l.filter(x => !u.includes(x)), x = um9(r.length ? r : l); u.push(x); return x; };
+export const novo9 = (q, l) => { const u = q.usadas || (q.usadas = []), r = l.filter(x => !u.includes(x)), x = um9(r.length ? r : l); u.push(x); return x; };
 /* três respostas, sem repetidas nem negativas, por ordem de tamanho */
 const tres9 = (v, erros) => { const s = new Set([v]); for (const e of erros) if (s.size < 3 && e > 0 && !s.has(e)) s.add(e); for (let k = 1; s.size < 3; k++) s.add(v + k); return [...s].sort((a, b) => a - b); };
 /* os botões: escolhe(i) mostra o que acontece e devolve a frase */
-function botoes9(mesa, api, l, certa, escolhe, cls) {
+export function botoes9(mesa, api, l, certa, escolhe, cls) {
   const cx = elem('div', 'opsE ' + (cls || '')), bs = l.map((o, i) => { const b = bot('opE', typeof o === 'string' ? o : '', () => { if (!api.vale() || mesa.classList.contains('feito') || b.disabled || bs.some(x => x.classList.contains('nao'))) return; const t = escolhe(i, bs); bs[certa].classList.add('sim'); if (i === certa) api.certo(t); else { b.classList.add('nao'); api.outra(t); } }); if (typeof o !== 'string') b.append(o); cx.append(b); return b; }); mesa.append(cx); return bs;
 }
-const tira9 = (bs, certa) => { const b = bs.find((x, i) => i !== certa && !x.disabled); if (b) b.disabled = true; };
+export const tira9 = (bs, certa) => { const b = bs.find((x, i) => i !== certa && !x.disabled); if (b) b.disabled = true; };
 
 /* ---------- 22. Os tijolos ----------
    Cada linha: [largura, altura] e mais o que o grau pede. São poucos, e todos têm voz gravada */
