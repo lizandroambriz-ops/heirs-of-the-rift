@@ -551,3 +551,6 @@ pronto, o III e o IV estão só planeados (em baixo).
 
 **Falta desta etapa:** a muralha do capítulo 22; quem perde ajoelhar-se em vez de rebentar; lições que pertencem à história.
 **Falta da etapa 1:** juntar as vozes em menos ficheiros; 20 dos 21 erros das lições, porque quase todos precisam de voz nova; o começo mais leve e o ecrã mais limpo. Os golpes mais justos ficaram para a etapa 3: só saem com as primeiras coisas novas para ver nas lutas.
+
+**Testado:** a lista toda outra vez, nas duas línguas, com os 118 jogos antigos e dois aparelhos, e as cenas vistas em fotografias (telemóvel e tablet). O `confusao20.js` pode dizer «preso» quando o último toque foi mudar de língua: o robô não deixa a página abrir outra vez. Num navegador a sério abre bem.
+**Não testado:** um tablet a sério e crianças. Mostrar as cenas sem som e perguntar «o que aconteceu?» diz logo se se percebem.
