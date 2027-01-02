@@ -21,7 +21,8 @@ import { pessoaL } from './lugares3.js';
 import { azr3 } from './aldeia3.js';
 import { FORMAS } from './formas.js';
 import { ARENA, ENTRADAS } from './ilhas3.js';
-import { VOO, aterra } from './voo3.js';
+import { VOO, aterra, saiVoo } from './voo3.js';
+import { BIL, comecaBilhete, pintaBilhete } from './licoes3.js';
 import { corridas } from './ceu3.js';
 
 export const PRIMEIRO = 21;
@@ -32,13 +33,13 @@ export const LIVRO2 = [
     { faz: { t: 'chefe', txt: 'The feather captain stayed behind, and he won\'t leave.', esp: 'armadura', nome: 'Feather Captain', vida: 52, golpes: ['corteG', 'investe', 'onda'], cortes: [0.5], n: 0 }, depois: [['mestra', 'An angry brother is more dangerous than an army. We must be ready.']] },
   ] },
   { nome: 'The Broken Wall', etapa: 'Rebuilding', resumo: 'The Count broke the wall at night. {N} did the sums, the village worked, and it stood tall again.', passos: [
-    { q: 'ferreira', dica: 'Talk to the Blacksmith. The wall is broken!', chega: 'parte', antes: [['ferreira', 'They came at night, without a sound. Look what they did to our wall!'], ['luis', 'Then let\'s rebuild it. How many bricks do we need?']], faz: { t: 'licao', c: 17, h: 'matematica', titulo: 'The bricks for the wall' }, depois: [['ferreira', 'Right sums, straight wall! It\'s standing again.']], fim: 'repara' },
+    { q: 'ferreira', dica: 'Talk to the Blacksmith. The wall is broken!', chega: 'parte', cena: 'noite', antes: [['ferreira', 'They came at night, without a sound. Look what they did to our wall!'], ['luis', 'Then let\'s rebuild it. How many bricks do we need?']], faz: { t: 'enigma', e: 'tijolos', h: 'matematica', titulo: 'The bricks for the wall', sobe: 1 }, depois: [['ferreira', 'Right sums, straight wall! It\'s standing again.']], fim: 'repara' },
     { q: 'guarda', dica: 'Talk to the Guard. They\'ll be back!', antes: [['guarda', 'They\'re coming again. This time, we\'re waiting for them!']], faz: { t: 'raide', lado: 'S', txt: 'Protect the village! Don\'t let any house burn.' } },
     { q: 'mestra', dica: 'Talk to Mistress Aurora.', antes: [['mestra', 'A village is rebuilt with ideas too. Will you help me tidy the books?']], faz: { t: 'licao', c: 18, h: 'cultura', titulo: 'The village books' }, depois: [['menina', 'It\'s even prettier than before!']] },
   ] },
   { nome: 'The Princess Disappears', etapa: 'Inês\'s plan', resumo: 'The Count took Inês. But she let him catch her, to find out where he hides.', passos: [
     { q: 'princesa', outra: 'mestra', dica: 'Talk to Princess Inês. She has a plan.', antes: [['princesa', 'The Count is looking for me. He wants to use me to catch you.'], ['luis', 'This time, nobody is taking you!'], ['princesa', 'I have a plan. Do you trust me?'], ['luis', 'Always.']], faz: { t: 'luta', txt: 'There are lots of them! Inês fights by your side.', deles: ['diabrete', 'espectro', 'aguia', 'espectro', 'diabrete'], nossos: ['princesa'], n: -3, cena: 'leva', usa: [1, 2] }, depois: [['', 'The Count swooped down from the sky, grabbed Inês and took her away. And she... winked at you.'], ['conde', 'The princess is mine!'], ['princesa', 'Follow my potions, {N}!']], fim: 'leva' },
-    { antes: [['mira', 'Look! She left a note, in Portuguese!']], faz: { t: 'licao', c: 16, h: 'ingles', titulo: 'Inês\'s note' }, depois: [['mira', 'She let him catch her. She wants to find his nest!'], ['luis', 'Inês wasn\'t kidnapped. Inês is spying!']] },
+    { antes: [['mira', 'Look! She left a note, in Portuguese!']], faz: { t: 'bilhete', txt: 'Read Inês\'s note and go where it tells you.' }, depois: [['mira', 'She let him catch her. She wants to find his nest!'], ['luis', 'Inês wasn\'t kidnapped. Inês is spying!']] },
   ] },
   { nome: 'The Potion Trail', etapa: 'Follow the clues', resumo: 'Flying around, {N} found the three potions Inês had dropped. They all pointed to the same place.', passos: [
     { q: 'cacador', outra: 'guarda', dica: 'Talk to the Hunter. He saw something shining.', antes: [['cacador', 'I saw something shining on Root Island. It looked like a potion!']], faz: { t: 'voo', ilha: 'raizes', n: 105, txt: 'Fly to Root Island and go into the burrow.' }, depois: [['luis', 'A green potion from Inês! And it has a number on it: 1.']] },
@@ -47,20 +48,20 @@ export const LIVRO2 = [
     { faz: { t: 'enigma', e: 'labirinto', h: 'logica', titulo: 'The three potions map' }, depois: [['luis', 'There it is! A giant nest, up in the clouds!']] },
   ] },
   { nome: 'The Baron\'s Secret', etapa: 'A new power', resumo: 'The Baron told the truth: the Count thinks he died. And he taught {N} the Feather Storm.', passos: [
-    { q: 'baraoB', outra: 'mestra', dica: 'Talk to the Baron, in the kitchen. He\'s crying.', antes: [['baraoB', 'It\'s not the onions. It\'s my little brother.'], ['baraoB', 'He saw me fall into the rift. He thinks I died. And he thinks it\'s your fault.'], ['luis', 'Then let\'s tell him the truth!'], ['baraoB', 'He won\'t believe it. But I can teach you our family\'s special move.']], faz: { t: 'enigma', e: 'padrao', h: 'logica', titulo: 'The Raven family crest' } },
+    { q: 'baraoB', outra: 'mestra', dica: 'Talk to the Baron, in the kitchen. He\'s crying.', antes: [['baraoB', 'It\'s not the onions. It\'s my little brother.'], ['baraoB', 'He saw me fall into the rift. He thinks I died. And he thinks it\'s your fault.'], ['luis', 'Then let\'s tell him the truth!'], ['baraoB', 'He won\'t believe it. But I can teach you our family\'s special move.'], ['luis', 'I tried with all my strength, and the feathers flew backwards!'], ['baraoB', 'It is not about strength. It is about the right order. Look at our crest!']], faz: { t: 'enigma', e: 'padrao', h: 'logica', titulo: 'The Raven family crest' } },
     { faz: { t: 'poder', p: 'penas' } },
     { faz: { t: 'luta', txt: 'Try the Feather Storm! The Baron fights with you.', deles: ['olho', 'olho', 'diabrete', 'morcego', 'morcego', 'olho'], nossos: ['baraoB'], n: -4 }, depois: [['baraoB', 'Well done! My brother never hit that many on his first try.']] },
   ] },
   { nome: 'The Other Me', etapa: 'Who are you?', resumo: 'The Count sent a copy of {N}. It looked the same on the outside, but it couldn\'t answer anything.', passos: [
-    { q: 'menina', dica: 'Talk to Bia. She says she saw you in two places!', antes: [['menina', '{N}! How can you be here, if you\'re over there?'], ['luis', 'Over where?!'], ['', 'Across the square stood someone who looked exactly like {N}.'], ['guarda', 'Which one is real? The real one can think!']], faz: { t: 'enigma', e: 'detetive', h: 'logica', titulo: 'Which one is real?' }, depois: [['menina', 'It\'s you! The other one doesn\'t even know the times tables!']] },
+    { q: 'menina', dica: 'Talk to Bia. She says she saw you in two places!', antes: [['menina', '{N}! How can you be here, if you\'re over there?'], ['luis', 'Over where?!'], ['', 'Across the square stood someone who looked exactly like {N}.'], ['guarda', 'Which one is real? The real one can think!']], faz: { t: 'enigma', e: 'eus', h: 'logica', titulo: 'Which one is real?' }, depois: [['menina', 'It\'s you! The other one doesn\'t even know the times tables!']] },
     { faz: { t: 'chefe', txt: 'The copy has your moves. But it doesn\'t have your brain!', esp: 'aluno', quem: 'copia', nome: 'The Copy', vida: 60, golpes: ['some', 'corteG', 'gira', 'tiro3'], cortes: [0.66, 0.33], n: 1, cena: 'copia', usa: [0] }, depois: [['', 'The copy broke into a thousand black feathers.'], ['mestra', 'A magic mirror... The Count can\'t do this. Someone is helping him.']] },
   ] },
   { nome: 'The Race against the Raven', etapa: 'Faster', resumo: '{N} won a race in the sky, and the doors of the nest opened.', passos: [
     { q: 'marinheira', outra: 'guarda', dica: 'Talk to the Sailor. The way to the nest is closed.', antes: [['marinheira', 'The Count\'s nest only opens for someone who flies faster than a raven.'], ['luis', 'Then it\'s a good thing I have a dragon!']], faz: { t: 'argolasS', txt: 'Win a ring race in the sky. Look for a blue ring!' }, depois: [['marinheira', 'What a flight! Even the seagulls clapped.']] },
-    { faz: { t: 'licao', c: 15, h: 'matematica', titulo: 'The wind sums' }, depois: [['marinheira', 'Now you know which way the wind blows. The nest is open!']], fim: 'abre' },
+    { antes: [['luis', 'The wind pushes me back, however hard I try!'], ['marinheira', 'Then don\'t push harder. Change height! Up there the wind is different.']], faz: { t: 'enigma', e: 'vento', h: 'matematica', titulo: 'The wind sums' }, depois: [['marinheira', 'Now you know which way the wind blows. The nest is open!']], fim: 'abre' },
   ] },
   { nome: 'The Count\'s Nest', etapa: 'The raven\'s den', resumo: '{N} went into the giant nest in the clouds, and beat the Count\'s guards.', passos: [
-    { q: 'guarda', dica: 'Talk to the Guard. It\'s time to go to the nest!', antes: [['guarda', 'The nest is up in the clouds, to the west. Nobody has ever come back from there.'], ['luis', 'I\'ll come back. And I won\'t come back alone!']], faz: { t: 'voo', ilha: 'ninho', n: 120, txt: 'Fly to the Count\'s Nest and go in from above.' } },
+    { q: 'guarda', dica: 'Talk to the Guard. It\'s time to go to the nest!', antes: [['guarda', 'The nest is up in the clouds, to the west. Nobody has ever come back from there.'], ['luis', 'I\'ll come back. And I won\'t come back alone!']], faz: { t: 'voo', ilha: 'ninho', fica: 'ninho', n: 120, txt: 'Fly to the Count\'s Nest and go in from above.' } },
     { faz: { t: 'luta', onde: 'ninho', txt: 'The nest guards are waiting for you.', deles: ['armadura', 'aguia', 'cavaleiro', 'aguia'], n: -2 }, depois: [['conde', 'You made it this far? Then come and get the princess... if you can!']] },
   ] },
   { nome: 'Inês Escapes', etapa: 'Side by side', resumo: 'Inês had already opened the door by herself. They fought side by side, and went back to defend the village.', passos: [
@@ -74,7 +75,7 @@ export const LIVRO2 = [
   ] },
 ];
 const DEPOIS2 = LIVRO2.length, ULTIMO = PRIMEIRO + DEPOIS2 - 1, fichaC = n => LIVRO2[n - PRIMEIRO];
-const saga = () => { const n = capAgora(); if (!J.saga) J.saga = { c: n, p: 0, a: 0, f: 0, v: '', r: 0 }; const s = J.saga; if (n >= PRIMEIRO && s.c !== n) Object.assign(s, { c: n, p: 0, a: 0, f: 0, v: '', r: 0, ce: 0 }); return s; };
+const saga = () => { const n = capAgora(); if (!J.saga) J.saga = { c: n, p: 0, a: 0, f: 0, v: '', r: 0 }; const s = J.saga; if (n >= PRIMEIRO && s.c !== n) Object.assign(s, { c: n, p: 0, a: 0, f: 0, v: '', r: 0, ce: 0, b: 0, m: 0 }); return s; };
 const naSaga = () => !!J && !!J.livro && !J.extra && capAgora() >= PRIMEIRO, passoAgora = () => { const s = saga(); return fichaC(s.c) && fichaC(s.c).passos[s.p]; };
 const haPessoa = q => !!M && !!M.gente && M.gente.some(p => p.quem === q && !p.fora), comQuem = P => (!P.q || haPessoa(P.q) || !P.outra ? P.q : P.outra);
 
@@ -83,15 +84,15 @@ for (const [k, C] of LIVRO2.entries()) {
   const n = PRIMEIRO + k; CAPITULOS[n] = C.nome; RESUMO_CAP[n] = C.resumo; FEITO_C[n] = () => J.feitos['cap' + n];
   CAPS_V[n] = {
     novidades: () => { if (!naSaga()) return false; comecaDaqui(); return true; }, aSeguir: () => { const P = passoAgora(); return !naSaga() || !P ? '' : saga().f ? 'Go back to the village and tell them what happened.' : P.dica || P.faz.txt || ''; },
-    sinal: q => { const P = passoAgora(); return !!P && !saga().f && !!J.feitos['tit' + n] && q === (comQuem(P) || 'mestra'); }, fala: q => { const P = passoAgora(); if (!P || saga().f || !J.feitos['tit' + n] || q !== (comQuem(P) || 'mestra')) return false; correPasso(); return true; },
-    sitio: () => (naSaga() && J.feitos['tit' + n] && !saga().f ? [`Chapter ${n}`, () => { if (M.i < 0 && !M.lugar && !M.academia) { M.parado = null; correPasso(); } else vaiVila(); }] : null),
+    sinal: q => { const P = passoAgora(); return !!P && P.faz.t !== 'bilhete' && !saga().f && !!J.feitos['tit' + n] && q === (comQuem(P) || 'mestra'); }, fala: q => { const P = passoAgora(); if (!P || saga().f || !J.feitos['tit' + n] || P.faz.t === 'bilhete' || q !== (comQuem(P) || 'mestra')) return false; correPasso(); return true; },
+    sitio: () => (naSaga() && J.feitos['tit' + n] && !saga().f && !BIL.on ? [`Chapter ${n}`, () => { if (M.i < 0 && !M.lugar && !M.academia) { M.parado = null; correPasso(); } else vaiVila(); }] : null),
   };
 }
 
 /* ---------- A máquina dos passos ---------- */
 /* Na aldeia: mostra o título, acaba o que ficou a meio, ou diz com quem se fala */
 function comecaDaqui() {
-  const s = saga(), n = s.c, P = passoAgora(); if (!P) return; if (!J.feitos['tit' + n]) { abreCap(n); if (P.chega) EFEITO[P.chega](); quandoLivre(3200, () => dica(P.dica, 7), -1); return; }
+  const s = saga(), n = s.c, P = passoAgora(); if (!P) return; if (!J.feitos['tit' + n]) { abreCap(n); if (P.chega) EFEITO[P.chega](); const diz9 = () => dica(P.dica, 7); quandoLivre(3200, () => { if (P.cena && window.MURO3 && !DOIS && !(REDE && REDE.sala) && J.obras.muralha > 0) MURO3.cenaNoite22(diz9); else diz9(); }, -1); return; }
   if (s.f) { acabaPasso(); return; } if (!P.q || s.v || s.r) { quandoLivre(700, correPasso, -1); return; } dica(P.dica, 7);
 }
 function correPasso() {
@@ -106,7 +107,7 @@ function mostra9(F) { const P = passoAgora(); if (!F.cena || !window.JORNADA3 ||
 function ultima9(P, segue9) { const l = P.depois, fim = l[l.length - 1]; fala(l.slice(0, -1), () => { const dita = () => fala([fim], segue9); if (!window.JORNADA3 || !M || M.i >= 0 || DOIS || (REDE && REDE.sala)) { dita(); return; } const m9 = M, t0 = relogio; M.parado = 'fala'; /* com as conversas curtas, isto corre logo que a conversa começa: a cena espera que o balão acabe. Se entretanto se mudar de sítio, fica tudo para quando se voltar à aldeia */
   const vai = () => { if (M !== m9) return; if (window.RITMO3 && RITMO3.RAD.q && relogio - t0 < 45) { M.parado = 'fala'; setTimeout(vai, 200); return; } M.parado = null; criarCampo('ninho'); mostraLugar(); JORNADA3.cenaLivro(P.ultima, [fim], segue9, dita); }; vai(); }); }
 function acabaPasso() {
-  const P = passoAgora(), segue9 = () => { const s = saga(); if (P.fim) EFEITO[P.fim](); Object.assign(s, { p: s.p + 1, a: 0, f: 0, v: '', r: 0, ce: 0 }); guarda(); if (s.p >= fichaC(s.c).passos.length) fimCapitulo(s.c); else { const Q = passoAgora(); if (Q.q) dica(Q.dica, 7); else quandoLivre(600, correPasso, -1); } };
+  const P = passoAgora(), segue9 = () => { const s = saga(); if (P.fim) EFEITO[P.fim](); Object.assign(s, { p: s.p + 1, a: 0, f: 0, v: '', r: 0, ce: 0, b: 0, m: 0 }); guarda(); if (s.p >= fichaC(s.c).passos.length) fimCapitulo(s.c); else { const Q = passoAgora(); if (Q.q) dica(Q.dica, 7); else quandoLivre(600, correPasso, -1); } };
   marca(); const resto = P.depois && P.depois.slice(saga().ce || 0); if (P.ultima) ultima9(P, segue9); else if (resto && resto.length) fala(resto, segue9); else segue9();
 }
 function fimCapitulo(n) {
@@ -115,7 +116,7 @@ function fimCapitulo(n) {
 }
 /* o cartão antes de uma luta, de um voo ou de um ataque */
 function cartao(F, titulo, sim, vai, pinta, esc = 3.6, y = 316) {
-  M.parado = 'carta'; const outra = () => cartao(F, titulo, sim, vai, pinta, esc, y); abre({ titulo, corpo: `${pinta ? '<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas>' : ''}<p>${F.txt}</p>`, botoes: [[sim, () => { segue(); vai(); }], ['Choose weapon and powers', () => cartaMochila(outra), 'outro'], ['Not yet', () => { segue(); const P = passoAgora(); dica(P && P.dica ? P.dica : 'When you want to go on, open the map.', 6); }, 'outro']] }); if (pinta) pintaEm($('cRetrato'), pinta, esc, 220, y);
+  M.parado = 'carta'; const outra = () => cartao(F, titulo, sim, vai, pinta, esc, y); abre({ titulo, corpo: `${pinta ? '<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas>' : ''}<p>${F.txt}</p>`, botoes: [[sim, () => { segue(); vai(); }], ['Choose weapon and powers', () => cartaMochila(outra), 'outro'], ['Not yet', () => { segue(); if (M && M.lugar) vaiVila(); const P = passoAgora(); dica(P && P.dica ? P.dica : 'When you want to go on, open the map.', 6); }, 'outro']] }); if (pinta) pintaEm($('cRetrato'), pinta, esc, 220, y);
 }
 const maisVezes = () => { J.feitos.tentouS = (J.feitos.tentouS || 0) + 1; guarda(); }, naoDeu = () => { M.parado = null; dica('Never mind! Open the map when you want to try again.', 6); };
 const nivelS = d => Math.max(1, meuNivel() + (d || 0)), TITULO_C = () => `Chapter ${saga().c}`;
@@ -123,6 +124,8 @@ const nivelS = d => Math.max(1, meuNivel() + (d || 0)), TITULO_C = () => `Chapte
 const sobe = () => 1 + (saga().c - PRIMEIRO) * 0.05;
 const inimigo = (F, k) => { const esp = F.deles[k], C = CORPOS[esp]; return { esp, nome: '', nivel: nivelS(F.n), vida: lim(C.vida, 8, 19) * 1.05 * sobe(), murro: 0.62 * sobe(), golpes: C.golpes, perto: C.perto, r: C.r }; };
 const AMIGO_S = { princesa: () => ({ quem: 'princesa', nome: 'Inês', nivel: nivelS(0), vida: 28, golpes: ['onda', 'tiro3', 'corte'], perto: 125, bate: 1 }), baraoB: () => ({ quem: 'baraoB', nome: 'Baron', nivel: nivelS(0), vida: 30, golpes: ['corteG', 'gira'], perto: 76, r: 21, bate: 1 }) };
+/* capítulo 22: cada resposta certa levanta um quarto da muralha, à vista (muralha3.js). saga().m = quartos já feitos: não se perdem */
+const entreM = segue9 => { const s = saga(), q = enigma; s.m = Math.min(4, (s.m || 0) + 1); guarda(); if (!q || estado !== 'jogo' || M.i >= 0 || M.lugar) { segue9(); return; } $('enigma').hidden = true; M.parado = null; const m9 = M; MURO3.cenaQuarto(s.m, () => { if (M !== m9 || enigma !== q) return; $('enigma').hidden = false; M.parado = 'enigma'; segue9(); }); };
 const FAZ = {
   nada() { acabaPasso(); },
   luta(F) {
@@ -134,7 +137,9 @@ const FAZ = {
     cartao(F, F.nome, 'Fight', vai, () => (F.quem ? gente(1, { quem: F.quem, armado: 1, humor: 'raiva', ox: 0.2, oy: 0, vira: 1 }) : BICHOS[F.esp](1, { humor: 'raiva', ox: 0.2, oy: 0, vira: 1 })), F.quem ? 4.2 : 3.4);
   },
   licao(F) { licao(F.c, F.h, g2 => { if (!g2) { naoDeu(); return; } J.enigmas++; ganha(F.h, 28); acabaPasso(); }, { titulo: F.titulo, rondas: 4 }); },
-  enigma(F) { abreEnigma(F.e, grauLicao(18, F.h), g2 => { if (!g2) { naoDeu(); return; } J.enigmas++; ganha(F.h, 28); acabaPasso(); }, { titulo: F.titulo, semPontos: true, ...(F.msg ? { msg: F.msg } : {}) }); },
+  /* o bilhete da Inês: lê-se, e vai-se lá a pé (licoes3.js). saga().b = em que frase vai */
+  bilhete() { M.parado = null; if (BIL.on && BIL.M === M) return; comecaBilhete(saga().b || 0, () => { J.enigmas++; ganha('ingles', 28); acabaPasso(); }); },
+  enigma(F) { const sobe9 = F.sobe && window.MURO3 && !DOIS && !(REDE && REDE.sala); abreEnigma(F.e, grauLicao(18, F.h), g2 => { if (!g2) { naoDeu(); return; } J.enigmas++; ganha(F.h, 28); acabaPasso(); }, { titulo: F.titulo, semPontos: true, ...(F.msg ? { msg: F.msg } : {}), ...(F.sobe ? { ja: saga().m || 0, entre: sobe9 ? entreM : null } : {}) }); },
   voo(F) { const s = saga(); s.v = F.ilha; guarda(); cartao(F, TITULO_C(), 'Fly!', () => { if (window.VOAR3) VOAR3(); }, () => azulD(), 4.2, 300); },
   argolasS(F) { const s = saga(); s.r = 1; guarda(); cartao(F, TITULO_C(), 'Fly!', () => { if (window.VOAR3) VOAR3(); }, () => azulD(), 4.2, 300); },
   raide(F) { cartao(F, TITULO_C(), 'Defend!', () => { RAIDE.on = M; comecaRaide(Math.max(3, J.raides), F.lado); }, () => COISAS[`pH.${Math.max(1, J.obras.muralha)}.1`][3](0), 3, 290); },
@@ -145,7 +150,7 @@ const azulD = () => dragaoLuis(1, { el: J.corD, rei: J.rei, humor: 'calmo', ox: 
 /* ---------- O que muda na aldeia ---------- */
 const poeMuro = v => { if (J.obras.muralha < 1) return; for (const l of NOMES_L) J.vila.lados[l].v = v; guarda(); if (!M || M.i >= 0 || M.lugar || M.academia) return; M.muro = fazMuro(); for (const t of M.muro.torres) if (!M.obst.some(o => o.torre && Math.hypot(o.x - t.x, o.y - t.y) < 4)) M.obst.push({ x: t.x, y: t.y, r: 21, tipo: 'nada', torre: 1 }); poeGuardas(); };
 const EFEITO = {
-  parte() { poeMuro(0.3); treme(16); Som.toca('bum'); }, repara() { poeMuro(1); Som.toca('evolui'); clareia(0.7, '#ffe27a'); J.moedas += 20; }, leva() { J.saga.ines = 1; if (M && M.gente) M.gente = M.gente.filter(p => p.quem !== 'princesa'); }, volta() { J.saga.ines = 0; }, abre() { J.saga.ninho = 1; },
+  parte() { poeMuro(0.2); treme(16); Som.toca('bum'); }, repara() { J.saga.m = 0; if (J.obras.muralha < 1) { J.obras.muralha = 1; refazMuro(); } poeMuro(1); if (window.MURO3) MURO3.fimObra(); Som.toca('evolui'); clareia(0.7, '#ffe27a'); J.moedas += 20; }, leva() { J.saga.ines = 1; if (M && M.gente) M.gente = M.gente.filter(p => p.quem !== 'princesa'); }, volta() { J.saga.ines = 0; }, abre() { J.saga.ninho = 1; },
 };
 { const P = PESSOAL.find(p => p.quem === 'princesa'), q0 = P.quando; P.quando = () => q0() && !(J.saga && J.saga.ines); const B = { quem: 'conde', x: -300, y: 352, nivel: 40, raio: 30, quando: () => !!J.feitos['cap' + (PRIMEIRO + 9)] }; PESSOAL.push(B); }
 /* o fim de um ataque: a história do ataque acaba, e depois a nossa continua */
@@ -156,7 +161,9 @@ const RAIDE = { on: null }; { const R = REACOES.raideFim ? REACOES : REACOES_V, 
 const ROTA_S = { raizes: ['raizes', 'musgo'], mar: ['mar', 'gelo'], gelo: ['gelo', 'tempestade'], ninho: ['torre', 'poco', 'final'] };
 const gruta = id => { if (!naSaga() || saga().v !== id) return null; return { passeio: true, des: { n: passoAgora().faz.n }, saga: 1, rota: ROTA_S[id] }; };
 const desce = () => setTimeout(() => { if (estado === 'voo' && VOO.fase !== 'gruta') aterra(null, () => { if (estado === 'jogo') novidades(); }); }, 2200);
-const feitoVoo = () => { marca(); desce(); }, feitaCorrida = () => { if (naSaga() && saga().r) { marca(); desce(); } };
+/* capítulo 28: quem entra no ninho fica no ninho. Não aterra em casa para lá voltar logo a seguir */
+const pousa9 = onde => setTimeout(() => { if (estado !== 'voo') return; if (VOO.fase === 'gruta' || VOO.fase === 'entra') { pousa9(onde); return; } saiVoo(); estado = 'jogo'; mostra('hud'); largaTudo(); Som.toca('aterra'); criarCampo(onde); mostraLugar(); acabaPasso(); const vai9 = () => { const P = passoAgora(); if (!M || M.lugar !== onde || !P) return; if (M.parado || conversa || !$('fundo').hidden) { setTimeout(vai9, 400); return; } saga().a = 1; guarda(); FAZ[P.faz.t](P.faz, P); }; setTimeout(vai9, 1100); }, 900);
+const feitoVoo = () => { const P = passoAgora(), onde = P && P.faz.fica; marca(); if (onde) pousa9(onde); else desce(); }, feitaCorrida = () => { if (naSaga() && saga().r) { marca(); desce(); } };
 const ninhoAberto = () => !!(J && ((J.saga && J.saga.ninho) || J.feitos['cap' + (PRIMEIRO + 6)]));
 const seta = P => { if (!naSaga()) return null; if (saga().r && P) { /* a corrida mais perto que ainda não se ganhou; se já se ganharam todas, a mais perto */ const l = corridas(), por = l.filter(c => !(J.voo3 && J.voo3.p || []).includes(c.k)), o = (por.length ? por : l).map(c => c.l[0]).sort((a, b) => Math.hypot(a.x - P.x, a.z - P.z) - Math.hypot(b.x - P.x, b.z - P.z))[0]; return [o.x, o.y, o.z, '#ffd84a', 'race']; } if (!saga().v) return null; const E = ARENA[saga().v] || ENTRADAS[saga().v]; return E ? [E.x, E.y, E.z, '#ffd84a', 'mission'] : null; };
 
@@ -200,7 +207,7 @@ window.PODER9M = (p, f, gr, q, vis) => { if (p === 'penas') for (let j = 0; j < 
 const RISCOS = []; Object.assign(REACOES_V, { pena9({ x, y, de }) { faiscas(x, y - 16, 7, ['#7a5cd0', '#efe4ff', '#2a2038'], 170, 5); Som.toca('disparo'); RISCOS.push({ x, y, de, t: relogio }); } });
 { const r0 = REACOES.poder; REACOES.poder = ev => { r0(ev); if (ev.p === 'penas') Som.toca('p_vento'); if (ev.p === 'aldeia') { Som.toca('p_cura'); const L = M.luis; for (const r of [120, 190, 250]) anel(L.x, L.y - 20, r, '#ffb52e', 0.7, 14); treme(12); } }; }
 /* as penas a voar, do herói até ao inimigo */
-export function passaSaga() { if (!RISCOS.length || !G.camara) return; const F = FX.F; for (let i = RISCOS.length - 1; i >= 0; i--) { const q = RISCOS[i], f = (relogio - q.t) / 0.22; if (f >= 1 || f < 0) { RISCOS.splice(i, 1); continue; } const x = lerp(q.de.x, q.x, f), y = lerp(q.de.y, q.y, f); F.usa('sg.pena', PENA, x * U, FX.H(x, y) + 0.8 + Math.sin(f * Math.PI) * 0.7, y * U, Math.atan2(q.x - q.de.x, q.y - q.de.y), 1.7, { tinta: 0.02, sombra: false }); } }
+export function passaSaga() { pintaBilhete(); if (!RISCOS.length || !G.camara) return; const F = FX.F; for (let i = RISCOS.length - 1; i >= 0; i--) { const q = RISCOS[i], f = (relogio - q.t) / 0.22; if (f >= 1 || f < 0) { RISCOS.splice(i, 1); continue; } const x = lerp(q.de.x, q.x, f), y = lerp(q.de.y, q.y, f); F.usa('sg.pena', PENA, x * U, FX.H(x, y) + 0.8 + Math.sin(f * Math.PI) * 0.7, y * U, Math.atan2(q.x - q.de.x, q.y - q.de.y), 1.7, { tinta: 0.02, sombra: false }); } }
 
 /* ---------- Começar já num destes capítulos (comeco3.js) ---------- */
 /* põe um jogo do capítulo 20 no princípio do capítulo n */

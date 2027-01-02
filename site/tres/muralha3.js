@@ -10,13 +10,14 @@
 import { TAU, TINTA, lim, lerp, suave, semente } from './base.js';
 import { U } from './chao.js';
 import { FORMAS } from './formas.js';
+import { GENTE as G3 } from './gente.js';
 import { bandeira } from './cenario.js';
 import { FX, grao3 } from './efeitos3.js';
 import { MUNDO } from './mundo3.js';
 import { pessoa3, PULA } from './vivos.js';
 import { rotulo, desenhoEm } from './sobre.js';
 import { cena, podeCena, CENA } from './cena3.js';
-import { ECRA } from './motor3.js';
+import { ECRA, CAM } from './motor3.js';
 
 const H = (x, y) => FX.H(x, y), PD = FORMAS.pedra(), GM = FORMAS.gema(), L1 = { luz: 1, fino: 1 }, JAN = { luz: 0.8, fino: 1 };
 /* altura do muro e do chão das torres (onde os arqueiros estão), por nível; o nível 0 são as ruínas */
@@ -83,10 +84,10 @@ const SM = { chave: '', pecas: [], velhas: [], er: null, M: null, v: 0 }; export
 const nivelM = () => J.obras.muralha, nivelV = () => (SM.M === M ? SM.v : nivelM()), chaveM = () => nivelV() + NOMES_L.map(l => (nivelV() ? estragoM(vMuro(l)) : 0)).join('');
 /* que pedaço de ruína está em cada troço */
 export const classeR = q => PADRAO_R[(q.k + (q.k / 12 | 0) * 5) % 12];
-function poeNivel(L0, n, pre, inteira) {
+function poeNivel(L0, n, pre, inteira, outra) {
   const l = [], OP = { fura: 1 }; for (const q of M.muro.l) {
-    const nm = muroEm(q.x, q.y), ry = Math.atan2(nm.nx, nm.ny), e = [q.dt ? 0.94 : 0.62, 1, 1], x = q.x * U, z = q.y * U, y = H(q.x, q.y) - 0.12, an = Math.atan2(q.x, -q.y); let ch, faz; if (!n) { const c = classeR(q), v = q.k % 3; ch = `0.${c}.${v}`; faz = ruina(c, v); } else { const d = inteira ? 0 : estragoM(vMuro(q.lado)), k = q.k % 6; ch = `${n}.${d}.${k}`; faz = troco(n, d, k); }
-    l.push([L0.poe(pre + ch, faz, x, y, z, ry, e, OP), e[0], an, x, y, z]); if (n > 1 && q.k % 7 === 3 && vMuro(q.lado) > 0.25) l.push([L0.poe(pre + 't.' + n, tocha(n), x, y, z, ry, 1, { sombra: false, tinta: 0.03 }), 1, an, x, y, z]);
+    const nm = muroEm(q.x, q.y), ry = Math.atan2(nm.nx, nm.ny), e = [q.dt ? 0.94 : 0.62, 1, 1], x = q.x * U, z = q.y * U, y = H(q.x, q.y) - 0.12, an = Math.atan2(q.x, -q.y); let ch, faz; if (!n) { const c = classeR(q), v = q.k % 3; ch = `0.${c}.${v}`; faz = ruina(c, v); } else { const d = inteira ? 0 : estragoM(vMuro(q.lado)), k = q.k % 6; ch = `${n}.${d}.${k}`; faz = troco(n, d, k); } if (outra) [ch, faz] = outra(q);
+    l.push([L0.poe(pre + ch, faz, x, y, z, ry, e, OP), e[0], an, x, y, z]); if (n > 1 && !outra && q.k % 7 === 3 && (inteira || vMuro(q.lado) > 0.25)) l.push([L0.poe(pre + 't.' + n, tocha(n), x, y, z, ry, 1, { sombra: false, tinta: 0.03 }), 1, an, x, y, z]);
   } return l;
 }
 const limpaL = (L0, pre) => { for (const k of [...L0.t.keys()]) if (k.startsWith(pre)) L0.tira(k); };
@@ -96,6 +97,19 @@ export function ergue(dura = 3.2, lado = 'S', depois) { const P = PORTAS[lado], 
 const volta = (a, b) => { let d = Math.abs(a - b) % TAU; if (d > Math.PI) d = TAU - d; return d / Math.PI; }, faseE = an => { const E = SM.er; return E ? lim((E.t - volta(an, E.a0) * E.dura * 0.72) / (E.dura * 0.28), 0, 1) : 1; }, cresce = f => (f >= 1 ? 1 : f <= 0.2 ? 0.001 : (q => 1 - Math.pow(1 - q, 3) + Math.sin(q * Math.PI) * 0.18)((f - 0.2) / 0.8)), encolhe = f => Math.max(0.001, 1 - f / 0.42);
 function acabaErgue() { const E = SM.er; SM.er = null; if (MUNDO.lotes) { limpaL(MUNDO.lotes, 'muv.'); for (const q of SM.pecas) { q[0].f9 = undefined; q[0].e = [q[1], 1, 1]; MUNDO.lotes.muda(q[0]); } } SM.velhas = []; if (E && E.depois) E.depois(); }
 export const pressaMuro = () => { if (SM.er) acabaErgue(); if (SM.M === M && SM.v !== nivelM() && MUNDO.lotes) { SM.v = nivelM(); poeMuro(MUNDO.lotes); } };
+/* ---------- Capítulo 22: a muralha partida sobe um quarto por cada resposta certa ----------
+   q = 0 partida, 1 a 3 quartos já feitos, 4 inteira. Fica assim até fimObra() (ou até se mudar de sítio) */
+const meia = (n, q, k) => m => {
+  const r = semente(n * 31 + q * 7 + k), h = ALTO_M[n] * q / 4, pau = n < 3, [a, b] = pau ? ['#7a4f31', '#b07a4c'] : PEDRA3[n]; m.cx(0, 0.2, 0, 1.03, 0.42, pau ? 0.72 : 1.0, pau ? [VELHA[0], VELHA[1]] : a);
+  if (pau) for (const x of [-0.34, 0, 0.34]) { const y = h + 0.1 + (r() - 0.5) * 0.24; m.cil(x, y / 2, 0, 0.18, y, [a, b], { s: 7, k: 0.96 }).cil(x, y + 0.01, 0, 0.15, 0.03, '#e3b878', { s: 7 }); } else { m.cx(0, h / 2, 0, 1.02, h, 0.74, [a, b]); for (const x of [-0.34, 0, 0.34]) if (r() < 0.62) m.cx(x, h + 0.13, 0, 0.3, 0.26, 0.66, [b, PEDRA3[n][2]], { r: [0, (r() - 0.5) * 0.1, 0] }); for (const s of [1, -1]) for (let i = 0; i < 2 + q; i++) m.cx(-0.34 + r() * 0.68, 0.3 + r() * h * 0.8, s * 0.375, 0.3, 0.18, 0.03, i % 2 ? a : PEDRA3[n][2], { fino: 1 }); }
+  if (k % 3 === 0) { for (const x of [-0.42, 0.42]) m.cil(x, (h + 1.0) / 2, -0.72, 0.045, h + 1.0, '#c98a5a', { s: 6 }); m.cx(0, Math.max(0.5, h - 0.35), -0.66, 1.05, 0.07, 0.4, '#e3b878'); }
+};
+export function obraMuro(q, ja) { const L0 = MUNDO.lotes; if (!L0 || !M || M.i >= 0 || !M.muro) return; if (SM.M !== M) poeMuro(L0); if (SM.er) acabaErgue(); const n = Math.max(1, nivelM()), antes = SM.ob ? SM.ob.q : 0; limpaL(L0, 'mur.'); SM.ob = { q, n, t: ja ? 9 : 0, de: q > 0 && q > antes ? antes / q : 1, som: 0 }; SM.chave = '';
+  SM.pecas = q > 3 ? poeNivel(L0, n, 'mur.', 1) : poeNivel(L0, n, 'mur.', 0, o => (q > 0 ? [`o${n}.${q}.${o.k % 6}`, meia(n, q, o.k % 6)] : nivelM() ? [`${n}.2.${o.k % 6}`, troco(n, 2, o.k % 6)] : [`0.${classeR(o)}.${o.k % 3}`, ruina(classeR(o), o.k % 3)])); passaObra(0, L0); }
+export const fimObra = () => { if (!SM.ob) return; SM.ob = null; SM.chave = ''; if (SM.M === M) SM.v = nivelM(); };
+/* quanto já se fez, guardado com a história */
+const feitoS = () => (J.saga && J.saga.c === 22 && !J.saga.p && J.livro ? J.saga.m || 0 : 0);
+function passaObra(dt, L0) { const O = SM.ob; if (!O || O.t > 2.2) return; O.t += dt; const P = PORTAS.S, a0 = Math.atan2(P.x + 130, -P.y); for (const q of SM.pecas) { const [p, ex, an, x, y, z] = q, v = Math.min(1, Math.abs(Math.atan2(Math.sin(an - a0), Math.cos(an - a0))) / Math.PI), f = lim((O.t - v * 0.9) / 0.55, 0, 1), s = lerp(O.de, 1, 1 - Math.pow(1 - f, 3)) + (O.de < 1 ? Math.sin(f * Math.PI) * 0.1 : 0); if (p.f9 === s) continue; if (O.de < 1 && f > 0 && f < 0.5 && Math.random() < 0.14) grao3(x + (Math.random() - 0.5), y + 0.4 + Math.random(), z + (Math.random() - 0.5), 0.8 + Math.random() * 1.6, 0.7, 0.14, Math.random() < 0.5 ? '#d8cbbd' : '#ffe9b0', 3); p.f9 = s; p.e = [ex, Math.max(0.001, s), 1]; L0.muda(p); } if (O.de < 1 && O.t - O.som > 0.26 && O.t < 1.1) { O.som = O.t; Som.toca('obra'); treme(2); } }
 function passaErgue(dt, L0) {
   const E = SM.er; if (!E) return; E.t += dt; for (const [l, fn] of [[SM.velhas, encolhe], [SM.pecas, cresce]]) for (const q of l) { const [p, ex, an, x, y, z] = q, f = faseE(an), s = fn(f); if (p.f9 === s) continue; if (fn === cresce && s > 0.001 && !(p.f9 > 0.001) && Math.random() < 0.7) for (let i = 0; i < 3; i++) grao3(x + (Math.random() - 0.5), y + 0.2, z + (Math.random() - 0.5), 1 + Math.random() * 1.8, 0.8, 0.18, i ? '#d8cbbd' : '#ffe9b0', 3); p.f9 = s; p.e = [ex, s, 1]; L0.muda(p); }
   if (E.t - E.som > 0.24 && E.t < E.dura) { E.som = E.t; Som.toca('obra'); treme(2.5); } if (E.t > E.dura * 1.03) acabaErgue();
@@ -103,7 +117,7 @@ function passaErgue(dt, L0) {
 
 /* ---------- A cada quadro: torres, portões, arqueiros e a ronda ---------- */
 const RONDA = []; export function muralha3(t, dt, V, ve, L) {
-  if (SM.v !== nivelM() && !SM.er && (M.raide || nivelM() < SM.v || estado !== 'jogo')) pressaMuro(); if (SM.M !== M || SM.chave !== chaveM()) poeMuro(MUNDO.lotes); const n = nivelV(), F = FX.F, E = SM.er;
+  if (SM.ob && SM.M !== M) SM.ob = null; if (!SM.ob && feitoS() && !CENA.on) obraMuro(feitoS(), 1); if (SM.ob) passaObra(dt, MUNDO.lotes); else { if (SM.v !== nivelM() && !SM.er && (M.raide || nivelM() < SM.v || estado !== 'jogo')) pressaMuro(); if (SM.M !== M || SM.chave !== chaveM()) poeMuro(MUNDO.lotes); } const n = nivelV(), F = FX.F, E = SM.er;
   const poeT = (o, n9, s) => { if (s < 0.01) return; const P = PORTAS[o.lado]; F.usa(`torreM.${n9}.${o.porta ? 0 : 1}`, torreM(n9, !o.porta), o.x * U, H(o.x, o.y) - 0.06, o.y * U, !n9 ? o.x * 0.7 + o.y : o.porta ? Math.atan2(P.nx, P.ny) : 0, [1, s, 1], { tinta: 0.045, fura: 1 }); };
   for (const o of M.muro.torres) if (ve(o, 26)) { const f = faseE(Math.atan2(o.x, -o.y)); poeT(o, n, cresce(f)); if (E) poeT(o, E.de, encolhe(f)); }
   for (const l of NOMES_L) if (ve(PORTAS[l], 26)) portao3(l, n, t, L); if (!n || E) return;
@@ -144,8 +158,37 @@ export function cenaMuro(depois) {
     { s: 2.2, corta: 1, de: f => [x + lerp(1.9, 1.2, f), H(L.x, L.y) + 1.2, z + 3.3], para: () => [x, H(L.x, L.y) + 1.05, z], fov: 48, r: 1.2, heroi: () => ({ acena: 1, humor: 'feliz' }), faz: () => { L.dx = 0; L.dy = 1; Som.toca('evolui'); }, passa: (f, dt) => { for (let i = 0; i < 2; i++) if (Math.random() < dt * 40) grao3(x + (Math.random() - 0.5) * 3.4, H(L.x, L.y) + 2.9 + Math.random(), z - 0.6 + (Math.random() - 0.5) * 2.4, -0.4, 1.6, 0.045, ['#ffd23c', '#ff5a8f', '#5fd0ff', '#8fe05a'][Math.floor(Math.random() * 4)], 1.1); } },
   ], { gente: () => ({ palmas: 1, humor: 'feliz' }), fim: () => { pressaMuro(); guarda(); if (depois) depois(); } });
 }
+/* ---------- As cenas do capítulo 22 ---------- */
+const TR9 = an => { const p = noAnel(an), c = Math.hypot(p[3], p[5]) || 1; return [p[3], p[4] + 0.12, p[5], -p[3] / c, -p[5] / c]; };      // um troço e para que lado fica a aldeia
+const PEDRA9 = m => m.cx(0, 0, 0, 0.52, 0.4, 0.5, ['#b9b3c4', '#ece7f2']), OBREIROS = [{}, {}, {}, {}, {}];
+if (!G3.sombra22) G3.sombra22 = { nome: '', estilo: 'capuz', sombra: '#0c0614', roupa: '#2a2340', roupa2: '#14101f', pele: '#0c0614', luva: '#0c0614', saia: 1, cinto: '#5a4a80', alto: 1.15 };
+const pov = (V, k, quem, p, s) => pessoa3(V, OBREIROS[k], quem, { anda: 0, kr: 14, x: p[0] / U, y: p[2] / U, alto: p[1] - H(p[0] / U, p[2] / U), ...s });
+/* o sítio das cenas: a oeste do portão sul, entre as casas e longe das árvores. Quem por ali passeia sai da frente */
+const X22 = -7.1, semGente = () => { const l = (M.gente || []).concat(M.povo || []).filter(p => !p.fora); for (const p of l) p.fora = true; return () => { for (const p of l) p.fora = false; }; };
+/* 1. De noite, sem fazer barulho, as sombras passam e as pedras caem. 2. De manhã, a aldeia olha para o buraco */
+export function cenaNoite22(depois) {
+  const D9 = window.DIA3 && DIA3.DIA, f0 = D9 ? D9.forca : null, pz = PORTAS.S.y * U, y0 = H(0, PORTAS.S.y), X = X22, N = Array.from({ length: 9 }, (_, i) => [X - 1.9 + i * 0.5, 2.1 + (i % 3) * 0.5, pz - 0.1, -0.9 - (i * 7 % 5) * 0.55, 0.5 + (i * 5 % 4) * 0.5, (i * 3 % 5) * 0.09]); let caiu = 0;
+  const volta9 = semGente(), cai = () => { if (caiu) return; caiu = 1; obraMuro(0); Som.toca('bum'); treme(12); for (let i = 0; i < 26; i++) grao3(X + (Math.random() - 0.5) * 6, y0 + Math.random() * 1.8, pz - Math.random() * 1.6, 0.8 + Math.random() * 2, 1.1, 0.26, i % 2 ? '#8d869c' : '#c9bfae', 1.6); };
+  cena([
+    { s: 1.9 / 0.66, corta: 1, fov: 54, r: 0, som: 'p_vento', de: f => [X - lerp(0.9, 0.4, f), y0 + 1.0, pz - lerp(8.0, 7.4, f)], para: f => [X - 0.1, y0 + lerp(2.5, 1.5, suave(f)), pz], faz: () => { if (D9) { D9.forca = 1; D9.n = 1; D9.f = -1; } obraMuro(4, 1); CAM.corte = 1; }, passa: f => { if (f > 0.5) cai(); },
+      pinta: (f, t, dt, V) => { const q = CENA.t; for (const k of [0, 1, 2]) pov(V, k, k === 1 ? 'conde' : 'sombra22', [X - 1.9 + k * 1.5 + q * 0.5, y0 + Math.max(2.4, ALTO_M[Math.max(1, nivelM())] - 0.1) + 0.25 + Math.sin(q * 5 + k) * 0.12 + Math.max(0, f - 0.55) * 7, pz - 0.2], { rumo: 2.6, ar: 1, vy: -2, humor: 'raiva', aponta: k === 1 && f > 0.35 ? 1 : 0, sombra: 0 }); const c = Math.max(0, q - 0.96); if (c > 0) N.forEach(([x, y, z, vz, vx, at], i) => { const e = Math.max(0, c - at), yy = y0 + Math.max(0.2, y - 6.5 * e * e); FX.F.usa('m22.pedra', PEDRA9, x + vx * Math.min(e, 0.55), yy, z + vz * Math.min(e, 0.62), i + Math.min(e, 0.6) * 5, 0.8 + i % 3 * 0.15, { rx: Math.min(e, 0.6) * (3 + i % 4), tinta: 0.03 }); }); } },
+    { s: 1.5 / 0.66, corta: 1, fov: 52, r: 0, som: 'sino', de: f => [X + 0.1, y0 + lerp(1.6, 2.0, f), pz - lerp(7.4, 7.9, f)], para: () => [X - 0.1, y0 + 1.15, pz + 0.4], faz: () => { cai(); if (D9) { D9.forca = D9.n = 0.42; D9.f = -1; } }, passa: f => { if (D9) D9.forca = D9.n = lerp(0.42, 0.12, f); }, heroi: () => ({ humor: 'medo' }),
+      pinta: (f, t, dt, V) => { pov(V, 0, 'ferreira', [X - 1.35, y0, pz - 2.3], { rumo: 0.35, humor: 'medo', aponta: 0 }); pov(V, 1, 'guarda', [X + 1.1, y0, pz - 2.1], { rumo: -0.3, humor: 'medo', aponta: f > 0.25 ? 1 : 0 }); pov(V, 3, 'menina', [X - 0.1, y0, pz - 2.8], { rumo: 0.05, humor: 'triste' }); N.forEach(([x, y, z, vz, vx], i) => FX.F.usa('m22.pedra', PEDRA9, x + vx * 0.55, y0 + 0.2, z + vz * 0.62, i + 3, 0.8 + i % 3 * 0.15, { rx: 0.6 * (3 + i % 4), tinta: 0.03 })); } },
+  ], { corte: 1, gente: o => (OBREIROS.includes(o) ? null : undefined), fim: () => { if (D9) { D9.forca = f0; D9.n = f0 === null ? DIA3.noiteDe(J.tempo) : f0; D9.f = -1; } volta9(); fimObra(); if (depois) depois(); } });
+}
+/* k quartos feitos: sobe mais um. No quarto, a câmara voa ao longo da muralha, e a criança põe a última pedra */
+export function cenaQuarto(k, depois) {
+  const pz = PORTAS.S.y * U, y0 = H(0, PORTAS.S.y), X = X22, n = Math.max(1, nivelM()), h = ALTO_M[n], L = M.luis, antes = [L.x, L.y, L.dx, L.dy], poeH = () => { L.x = (X - 1.4) / U; L.y = (pz - 1.9) / U; L.vx = L.vy = 0; L.dx = 0.5; L.dy = 0.86; }, gente = (V, festa) => { pov(V, 0, 'ferreira', [X - 0.3, y0, pz - 1.4], festa ? { rumo: 2.6, palmas: 1, humor: 'feliz' } : { rumo: 0.1, trabalha: 'martelo', humor: 'feliz' }); pov(V, 1, 'guarda', [X + 0.85, y0, pz - 1.6], festa ? { rumo: 3.1, festa: 1, humor: 'feliz' } : { rumo: -0.1, levanta: (CENA.t * 1.1) % 1, humor: 'feliz' }); pov(V, 3, 'menina', [X + 1.7, y0, pz - 2.4], festa ? { rumo: -2.6, festa: 1, humor: 'feliz' } : { rumo: -0.6, palmas: 1, humor: 'feliz' }); }, pe = TR9(Math.atan2(X, -pz)), volta9 = semGente();
+  const voa = f => { const q = lim(f * 1.7, 0, 1), a = [X - 1.36, y0 + 2.15, pz - 1.75]; return [lerp(a[0], pe[0], q), lerp(a[1], y0 + h + 0.25, q) + Math.sin(q * Math.PI) * 1.2, lerp(a[2], pe[2], q)]; }, l = [
+    { s: 1.35 / 0.66, corta: 1, fov: 52, r: 0, de: f => [X + lerp(0.2, 0.5, f), y0 + lerp(1.6, 1.9, f), pz - lerp(8.0, 7.6, f)], para: () => [X - 0.3, y0 + 1.5, pz - 0.6], faz: () => { poeH(); obraMuro(k); }, heroi: () => (CENA.t < 0.75 ? { levanta: lim(CENA.t / 0.75, 0.01, 1), humor: 'feliz' } : { humor: 'feliz', festa: 1 }), pinta: (f, t, dt, V) => gente(V, f > 0.75) }];
+  if (k > 3) {
+    l.push({ s: 1.9 / 0.66, corta: 1, fov: 58, r: 0, longe: 60, som: 'asa', de: f => [lerp(-4.3, X + 0.7, f), y0 + lerp(2.9, 2.0, f), pz - lerp(4.6, 7.2, f)], para: f => [lerp(-6.6, X - 0.1, f), y0 + lerp(1.8, 1.6, f), pz], pinta: (f, t, dt, V) => gente(V, 1) },
+      { s: 0.9 / 0.66, corta: 1, fov: 46, r: 0, toca: 'Mais uma!', espera: () => !CENA.tocou, de: f => [X + 0.1, y0 + 1.6, pz - lerp(7.7, 7.3, f)], para: () => [X - 0.72, y0 + 1.7, pz - 0.5], heroi: () => ({ levanta: 0.6, humor: 'feliz' }), pinta: (f, t, dt, V) => { gente(V, 0); const p = voa(0); FX.F.usa('m22.pedra', PEDRA9, p[0], p[1] + Math.sin(t * 6) * 0.04, p[2], 0.4, 1, { tinta: 0.03 }); } },
+      { s: 1.7 / 0.66, corta: 1, fov: 50, r: 0, de: f => [X + lerp(0.1, 0.3, f), y0 + lerp(1.6, 2.1, f), pz - lerp(7.4, 8.1, f)], para: f => [X - 0.45, y0 + lerp(1.75, 2.0, f), pz - 0.3], heroi: () => (CENA.t < 0.5 ? { golpe: { n: 2, f: lim(CENA.t / 0.4, 0, 1) }, humor: 'feliz' } : { festa: 1, humor: 'feliz' }), passa: f => { if (f > 0.6 && !l.pos) { l.pos = 1; Som.toca('encaixa'); treme(5); clareia(0.4, '#ffe27a'); for (let i = 0; i < 24; i++) grao3(pe[0] + (Math.random() - 0.5) * 2, y0 + h + 0.5, pe[2] + (Math.random() - 0.5), 1 + Math.random() * 2.4, 1, 0.1, ['#ffd23c', '#ff5a8f', '#5fd0ff', '#8fe05a'][i % 4], 4); } }, pinta: (f, t, dt, V) => { gente(V, f > 0.6); const p = voa(f); FX.F.usa('m22.pedra', PEDRA9, p[0], p[1], p[2], 0.4 + f * 5, 1, { tinta: 0.03 }); } }); }
+  cena(l, { corte: 1, gente: o => (OBREIROS.includes(o) ? null : undefined), fim: () => { volta9(); if (M && M.luis === L) [L.x, L.y, L.dx, L.dy] = antes; if (depois) depois(); } });
+}
 /* a cada passo: se a muralha melhorou e está tudo calmo, mostra-se */
-export function vigiaMuro(dt) { if (SM.er) { if (SM.M === M && !pausado) passaErgue(dt, MUNDO.lotes); else if (SM.M !== M) SM.er = null; } if (!M || M.i >= 0 || M.academia || M.lugar || SM.M !== M || SM.er || SM.v >= nivelM() || M.raide || !podeCena()) return; cenaMuro(); }
+export function vigiaMuro(dt) { if (SM.er) { if (SM.M === M && !pausado) passaErgue(dt, MUNDO.lotes); else if (SM.M !== M) SM.er = null; } if (!M || M.i >= 0 || M.academia || M.lugar || SM.M !== M || SM.er || SM.ob || SM.v >= nivelM() || M.raide || !podeCena()) return; cenaMuro(); }
 /* ---------- A primeira paliçada: nasce no dia em que a aldeia ganha nome (ou quando se volta a uma aldeia sem muralha) ---------- */
 function primeira(linhas, depois) { if (M.feito9m) { if (depois) depois(); return; } M.feito9m = 1; const m9 = M; fala(linhas, () => { if (M !== m9 || !M.muro) return; J.obras.muralha = Math.max(1, J.obras.muralha); for (const l of NOMES_L) J.vila.lados[l].v = 1; refazMuro(); confereAldeia(); guarda(); if (podeCena()) cenaMuro(() => { dica('A aldeia já tem muralha! Fala com o Guarda para a fazeres mais forte.', 6); if (depois) depois(); }); else if (depois) depois(); }); }
 const semMuro = () => M && M.i < 0 && !M.academia && !M.lugar && !M.raide && !nivelM();
@@ -154,5 +197,5 @@ GUIAO.muro3a = [['guarda', 'Uma aldeia com nome merece uma muralha! A antiga cai
 GUIAO.muro3b = [['guarda', '{N}! Toda a gente se juntou para levantar a nossa muralha. Vem ver!'], ['luis', 'Todos juntos? Então vamos a isso!']];
 /* frases novas, para a gravação das vozes (voz3/colhe3.cjs) */
 window.TEXTOS3 = (window.TEXTOS3 || []).concat([...GUIAO.muro3a, ...GUIAO.muro3b].map(([q, t]) => [t, q]), MURO_N.map(n => [n.nome]), NOMES_L.map(l => [`Vêm pelo ${LADOS[l]}! A muralha está em ruínas: corre para as casas!`]), [['A aldeia já tem muralha! Fala com o Guarda para a fazeres mais forte.'], ['Muralha em ruínas: os bandidos entram por todo o lado']]);
-window.MURO3 = { picos: PICOS, ergue, SM, cenaMuro, pressaMuro };
+window.MURO3 = { picos: PICOS, ergue, SM, cenaMuro, pressaMuro, obraMuro, fimObra, cenaNoite22, cenaQuarto };
 export { ruina as ruina9 };

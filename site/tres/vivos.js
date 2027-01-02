@@ -22,6 +22,10 @@ import { marca9, silhueta, ordena9 } from './destaque3.js';
 const H = (x, y) => FX.H(x, y), rumo2 = (dx, dy) => Math.atan2(dx, dy);
 /* o que se salta sem querer: as pedras baixas das ruínas da muralha (muralha3.js diz a altura) */
 export const PULA = { f: () => 0 };
+/* quem perde e é gente não rebenta: ajoelha-se. Os chefes ficam de joelhos até se falar com eles; os outros levantam-se e vão para casa.
+   CAIDOS.limpa = 1: uma cena vai mostrar essa pessoa, e quem estava de joelhos sai */
+export const CAIDOS = { limpa: 0 };
+const eGente = b => b.tipo === 'pessoa' || !b.tipo;
 export class Vivos {
   constructor(pai) { this.g = new T.Group(); pai.add(this.g); this.m = new Map(); this.q = 0; this.fora = []; this.feitos = 0; this.dt = 0; this.teto = 2; }
   comeca(dt) { this.q++; this.feitos = 0; this.dt = dt; }
@@ -39,13 +43,24 @@ export class Vivos {
   }
   /* quem deixou de ser chamado sai. Os vencidos caem primeiro */
   acaba(dt) {
-    for (const [o, v] of this.m) if (v.q !== this.q) { this.m.delete(o); if (o.morto && v.morre !== false && o.esp && this.fora.length < 6) { const L = M && M.luis, a = L ? Math.atan2(o.y - L.y, o.x - L.x) : 0, gr = chefao(o); v.t = 0; v.dura = gr ? 1.5 : 0.8; v.gr = gr; v.y0 = H(o.x, o.y); v.vx = Math.cos(a) * (gr ? 0.7 : 4.2); v.vz = Math.sin(a) * (gr ? 0.7 : 4.2); v.vy = gr ? 1.6 : 4.6; v.cs = coresDe(o); this.fora.push(v); } else this.solta(v); }
+    for (const [o, v] of this.m) if (v.q !== this.q) { this.m.delete(o); if (o.morto && v.morre !== false && o.esp && this.fora.length < 6) { const L = M && M.luis, a = L ? Math.atan2(o.y - L.y, o.x - L.x) : 0, gr = chefao(o); v.t = 0; v.dura = gr ? 1.5 : 0.8; v.gr = gr; v.y0 = H(o.x, o.y); v.vx = Math.cos(a) * (gr ? 0.7 : 4.2); v.vz = Math.sin(a) * (gr ? 0.7 : 4.2); v.vy = gr ? 1.6 : 4.6; v.cs = coresDe(o); v.gente = eGente(v.b) && o.esp !== 'espelho'; if (v.gente) { v.dura = gr ? 7 : 2.5; v.vx *= 0.35; v.vz *= 0.35; v.vy = 0; v.foge = Math.atan2(Math.cos(a), Math.sin(a)); v.eu = v.chave.split('.').slice(0, 2).join('.'); } this.fora.push(v); } else this.solta(v); }
+    if (CAIDOS.limpa) { CAIDOS.limpa = 0; this.fora = this.fora.filter(v => { if (v.gente) this.solta(v); return !v.gente; }); }
     /* os pequenos voam para trás com a pancada; os grandes tremem, tombam e só depois rebentam em pedaços */
     for (const v of this.fora) {
-      v.t += dt; const b = v.b, f = v.t / v.dura; animaBicho(b, dt, { morto: v.gr ? lim((v.t - 0.35) * 1.5, 0, 1) : Math.min(1, v.t * 3), passo: 0, anda: 0 }); v.vy -= dt * 14; b.position.x += v.vx * dt; b.position.z += v.vz * dt; const ch = H(b.position.x / U, b.position.z / U); b.position.y += v.vy * dt; if (b.position.y < ch) { b.position.y = ch; if (v.vy < -2.2 && !v.gr) { v.vy *= -0.32; v.vx *= 0.5; v.vz *= 0.5; } else { v.vy = 0; v.vx *= Math.max(0, 1 - dt * 7); v.vz *= Math.max(0, 1 - dt * 7); } }
+      if (v.gente) { this.ajoelha(v, dt); continue; } v.t += dt; const b = v.b, f = v.t / v.dura; animaBicho(b, dt, { morto: v.gr ? lim((v.t - 0.35) * 1.5, 0, 1) : Math.min(1, v.t * 3), passo: 0, anda: 0 }); v.vy -= dt * 14; b.position.x += v.vx * dt; b.position.z += v.vz * dt; const ch = H(b.position.x / U, b.position.z / U); b.position.y += v.vy * dt; if (b.position.y < ch) { b.position.y = ch; if (v.vy < -2.2 && !v.gr) { v.vy *= -0.32; v.vx *= 0.5; v.vz *= 0.5; } else { v.vy = 0; v.vx *= Math.max(0, 1 - dt * 7); v.vz *= Math.max(0, 1 - dt * 7); } }
       if (v.gr && v.t < 0.7) b.position.x += Math.sin(v.t * 70) * 0.05 * (1 - v.t); if (f > 0.7) { if (!v.po) { v.po = 1; for (let i = 0; i < (v.gr ? 34 : 9); i++) grao3(b.position.x + (Math.random() - 0.5) * (v.gr ? 2 : 0.7), b.position.y + 0.2 + Math.random() * (v.gr ? 1.6 : 0.6), b.position.z + (Math.random() - 0.5) * (v.gr ? 2 : 0.7), 1.5 + Math.random() * (v.gr ? 4.5 : 2), 0.5 + Math.random() * 0.5, (v.gr ? 0.17 : 0.09) * (0.6 + Math.random()), i % 3 ? v.cs[i % v.cs.length] : '#ffffff', 7); } b.scale.multiplyScalar(Math.max(0.01, 1 - dt * 11)); }
       b.mat.userData.uDor.value = v.gr ? Math.max(0, 0.45 + Math.sin(v.t * 30) * 0.3 - v.t * 0.3) : Math.max(0, 0.8 - v.t * 3); if (f >= 1) { v.foi = 1; this.solta(v); }
     } this.fora = this.fora.filter(v => !v.foi);
+  }
+  /* uma pancada, os joelhos no chão, e no fim vai-se embora a correr. Enquanto se fala ou se vê uma cena, quem está de joelhos espera */
+  ajoelha(v, dt) {
+    const b = v.b, foge = v.dura - 1.3, espera = v.gr && v.t > 1 && v.t < foge && (conversa || (M && M.parado)); if (!espera) v.t += dt; const corre = v.t > foge, K = Math.max(0, 1 - dt * 6);
+    if (v.gr && v.t > 0.6) for (const q of this.m.values()) if (q !== v && q.q === this.q && q.chave.startsWith(v.eu + '.')) { v.foi = 1; this.solta(v); return; }      // já está outra vez de pé, noutro sítio
+    if (corre) { v.vx = Math.sin(v.foge) * 5.4; v.vz = Math.cos(v.foge) * 5.4; v.rumo = v.rumo + difAng(v.rumo, v.foge) * chega(dt, 12); v.passo += dt * 17; } else { v.vx *= K; v.vz *= K; }
+    b.position.x += v.vx * dt; b.position.z += v.vz * dt; b.position.y = H(b.position.x / U, b.position.z / U); if (v.gr && v.t < 0.4) b.position.x += Math.sin(v.t * 70) * 0.04; b.rotation.set(0, v.rumo, 0);
+    animaPessoa(b, dt, corre ? { anda: 1.15, passo: v.passo, humor: 'medo' } : v.t < 0.28 ? { dor: 1, humor: 'medo', anda: 0, passo: 0 } : { ajoelha: 1, humor: v.gr ? 'triste' : 'medo', anda: 0, passo: 0 });
+    b.mat.userData.uDor.value = Math.max(0, 0.7 - v.t * 2.4); const r = v.dura - v.t; if (r < 0.3) b.scale.multiplyScalar(Math.max(0.01, 1 - dt * 12)); else FX.F.sombra(b.position.x, b.position.y, b.position.z, 0.36 * (b.scale.x / (b.e0.x || 1)));
+    if (r <= 0) { v.foi = 1; this.solta(v); }
   }
   larga() { for (const v of this.m.values()) this.solta(v); for (const v of this.fora) this.solta(v); this.m.clear(); this.fora = []; }
 }

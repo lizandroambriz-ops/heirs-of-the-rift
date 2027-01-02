@@ -146,3 +146,8 @@ junta9('8j-capitulos.js', [
     "if (n === PRECISA_E && !J.feitos.azrakh) { ganha('forca', 60); guarda(); const boneco9 = () => fala(GUIAO.boneco, () => dica('Vai até ao meio da arena para lutares com o Boneco de Pau!', 6)); quandoDer(() => { if (J.feitos.miraVi) boneco9(); else fala(GUIAO.miraChega, () => { cumpre('miraVi'); quandoDer(boneco9, 1); }, 'barco'); }, 1); } else if (!J.feitos.azrakh) dica(n > PRECISA_E ? 'O Boneco de Pau espera por ti, no meio da arena!' : n === PRECISA_E - 1 ? 'Já só falta uma prova!' : `Já fizeste ${n} de 3 provas.`, 4);"],
   ['`Exame ${provasN()}/5`', '`Exame ${provasN()}/3`'],
 ]);
+
+/* ---------- Etapa 2: entre uma resposta certa e a pergunta seguinte pode ver-se o que ela fez (a muralha do capítulo 22) ---------- */
+junta9('7b-enigmas.js', [
+  ['const segue9 = () => { if (!vale()) return; q.feita = false; if (q.ronda >= q.rondas) fimE(true); else novaRondaE(true); }', 'const vai9 = () => { if (!vale()) return; q.feita = false; if (q.ronda >= q.rondas) fimE(true); else novaRondaE(true); }, segue9 = () => { if (!vale()) return; if (q.op && q.op.entre) q.op.entre(vai9); else vai9(); }'],
+]);

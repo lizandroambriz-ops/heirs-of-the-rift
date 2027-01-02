@@ -92,3 +92,6 @@ junta9('1i-licoes.js', [
 ]);
 junta9('1c-longe.js', [["'Continente do Brasil', 'América',", "'Continente do Brasil', 'América do Sul',"]]);
 junta9('7d-jogos.js', [["['O cão', 'A vaca', 'O coelho']", "/*SD*/['The dog', 'The cow', 'The rabbit']"]]);
+
+/* ---------- Etapa 2: o bilhete da Inês vem em português, e as casas decimais levam ponto ---------- */
+junta9('tres/licoes3.js', [['const ALHEIA = 0;', 'const ALHEIA = 1;'], ["String(v).replace('.', ',')", 'String(v)']]);

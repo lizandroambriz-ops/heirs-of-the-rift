@@ -26,7 +26,7 @@ import { TUNEL, passaTunel } from './tunel3.js';
 import { CENA, camaraCena, furoCena, pintaCena, longeCena } from './cena3.js';
 
 export let V = null;
-export function fazVista() { FX.q = 1; FX.F = new Fila(G.cena); FX.mantas = new Mantas(G.cena); FX.soltos = new T.Group(); G.cena.add(FX.soltos); V = new Vivos(G.cena); poeAltura((x, y) => FX.H(x, y)); window.V3 = V; window.FX3 = FX; window.MUNDO3 = MUNDO; window.G3 = G; window.CAM3 = CAM; window.ECRA3 = ECRA; }
+export function fazVista() { FX.q = 1; FX.F = new Fila(G.cena); FX.mantas = new Mantas(G.cena); FX.soltos = new T.Group(); G.cena.add(FX.soltos); V = window.VIVOS3 = new Vivos(G.cena); poeAltura((x, y) => FX.H(x, y)); window.V3 = V; window.FX3 = FX; window.MUNDO3 = MUNDO; window.G3 = G; window.CAM3 = CAM; window.ECRA3 = ECRA; }
 /* mudou de lugar: ficam livres os bonecos de antes e constrói-se o sítio novo */
 export function novoMundo() { V.larga(); FX.F.larga(); FX.anelM && FX.anelM.removeFromParent(); FX.grao = []; for (const o of FX.soltos.children.slice()) { o.traverse(q => { if (q.geometry) q.geometry.dispose(); if (q.material) q.material.dispose(); }); FX.soltos.remove(o); } SALTO.y = SALTO.vy = 0; CAM.cena = CAM.volta = null; CAM.livre = 0; constroi3(); V.teto = 40; CAM.yaw = 0; const L = M.luis; L.dx = 0; L.dy = -1; }
 /* esconde o mundo inteiro (para as cenas, o duelo, a multidão...) */

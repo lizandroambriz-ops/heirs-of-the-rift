@@ -21,7 +21,8 @@ import { pessoaL } from './lugares3.js';
 import { azr3 } from './aldeia3.js';
 import { FORMAS } from './formas.js';
 import { ARENA, ENTRADAS } from './ilhas3.js';
-import { VOO, aterra } from './voo3.js';
+import { VOO, aterra, saiVoo } from './voo3.js';
+import { BIL, comecaBilhete, pintaBilhete } from './licoes3.js';
 import { corridas } from './ceu3.js';
 
 export const PRIMEIRO = 21;
@@ -32,13 +33,13 @@ export const LIVRO2 = [
     { faz: { t: 'chefe', txt: 'O capitão das penas ficou para trás, e não quer sair.', esp: 'armadura', nome: 'Capitão das Penas', vida: 52, golpes: ['corteG', 'investe', 'onda'], cortes: [0.5], n: 0 }, depois: [['mestra', 'Um irmão zangado é mais perigoso do que um exército. Temos de estar prontos.']] },
   ] },
   { nome: 'A Muralha Partida', etapa: 'Reconstruir', resumo: 'O Conde partiu a muralha de noite. {N} fez as contas, a aldeia trabalhou, e ela ficou de pé outra vez.', passos: [
-    { q: 'ferreira', dica: 'Fala com a Ferreira. A muralha está partida!', chega: 'parte', antes: [['ferreira', 'Vieram de noite, sem fazer barulho. Olha o que fizeram à nossa muralha!'], ['luis', 'Então vamos reconstruí-la. Quantos tijolos são precisos?']], faz: { t: 'licao', c: 17, h: 'matematica', titulo: 'Os tijolos da muralha' }, depois: [['ferreira', 'Contas certas, muralha direita! Já está de pé.']], fim: 'repara' },
+    { q: 'ferreira', dica: 'Fala com a Ferreira. A muralha está partida!', chega: 'parte', cena: 'noite', antes: [['ferreira', 'Vieram de noite, sem fazer barulho. Olha o que fizeram à nossa muralha!'], ['luis', 'Então vamos reconstruí-la. Quantos tijolos são precisos?']], faz: { t: 'enigma', e: 'tijolos', h: 'matematica', titulo: 'Os tijolos da muralha', sobe: 1 }, depois: [['ferreira', 'Contas certas, muralha direita! Já está de pé.']], fim: 'repara' },
     { q: 'guarda', dica: 'Fala com o Guarda. Eles vão voltar!', antes: [['guarda', 'Eles vêm aí outra vez. Desta vez, estamos à espera deles!']], faz: { t: 'raide', lado: 'S', txt: 'Protege a aldeia! Não deixes arder nenhuma casa.' } },
     { q: 'mestra', dica: 'Fala com a Mestra Aurora.', antes: [['mestra', 'Uma aldeia também se reconstrói com ideias. Ajudas-me a arrumar os livros?']], faz: { t: 'licao', c: 18, h: 'cultura', titulo: 'Os livros da aldeia' }, depois: [['menina', 'Ficou ainda mais bonita do que antes!']] },
   ] },
   { nome: 'A Princesa Desaparece', etapa: 'O plano da Inês', resumo: 'O Conde levou a Inês. Mas foi ela que se deixou apanhar, para descobrir onde ele se esconde.', passos: [
     { q: 'princesa', outra: 'mestra', dica: 'Fala com a Princesa Inês. Ela tem um plano.', antes: [['princesa', 'O Conde anda à minha procura. Quer usar-me para te apanhar.'], ['luis', 'Desta vez, ninguém te leva!'], ['princesa', 'Eu tenho um plano. Confias em mim?'], ['luis', 'Sempre.']], faz: { t: 'luta', txt: 'São muitos! A Inês luta ao teu lado.', deles: ['diabrete', 'espectro', 'aguia', 'espectro', 'diabrete'], nossos: ['princesa'], n: -3, cena: 'leva', usa: [1, 2] }, depois: [['', 'O Conde desceu do céu, agarrou a Inês e levou-a. E ela... piscou-te o olho.'], ['conde', 'A princesa é minha!'], ['princesa', 'Segue as minhas poções, {N}!']], fim: 'leva' },
-    { antes: [['mira', 'Look! She left a note, in English!']], faz: { t: 'licao', c: 16, h: 'ingles', titulo: 'O bilhete da Inês' }, depois: [['mira', 'She let him catch her. She wants to find his nest!'], ['luis', 'A Inês não foi raptada. A Inês está a espiar!']] },
+    { antes: [['mira', 'Look! She left a note, in English!']], faz: { t: 'bilhete', txt: 'Lê o bilhete da Inês e vai aonde ele diz.' }, depois: [['mira', 'She let him catch her. She wants to find his nest!'], ['luis', 'A Inês não foi raptada. A Inês está a espiar!']] },
   ] },
   { nome: 'O Rasto das Poções', etapa: 'Seguir as pistas', resumo: 'A voar, {N} encontrou as três poções que a Inês deixou cair. Elas apontavam para o mesmo sítio.', passos: [
     { q: 'cacador', outra: 'guarda', dica: 'Fala com o Caçador. Ele viu qualquer coisa a brilhar.', antes: [['cacador', 'Vi uma coisa a brilhar na Ilha das Raízes. Parecia uma poção!']], faz: { t: 'voo', ilha: 'raizes', n: 105, txt: 'Voa até à Ilha das Raízes e entra na toca.' }, depois: [['luis', 'Uma poção verde da Inês! E tem um número colado: 1.']] },
@@ -47,20 +48,20 @@ export const LIVRO2 = [
     { faz: { t: 'enigma', e: 'labirinto', h: 'logica', titulo: 'O mapa das três poções' }, depois: [['luis', 'É ali! Um ninho gigante, no meio das nuvens!']] },
   ] },
   { nome: 'O Segredo do Barão', etapa: 'Um poder novo', resumo: 'O Barão contou a verdade: o Conde pensa que ele morreu. E ensinou a {N} a Chuva de Penas.', passos: [
-    { q: 'baraoB', outra: 'mestra', dica: 'Fala com o Barão, na cozinha. Ele está a chorar.', antes: [['baraoB', 'Não é da cebola. É do meu irmão mais novo.'], ['baraoB', 'Ele viu-me cair na fenda. Pensa que eu morri. E pensa que a culpa é tua.'], ['luis', 'Então vamos dizer-lhe a verdade!'], ['baraoB', 'Ele não vai acreditar. Mas posso ensinar-te o golpe da nossa família.']], faz: { t: 'enigma', e: 'padrao', h: 'logica', titulo: 'O brasão dos Corvos' } },
+    { q: 'baraoB', outra: 'mestra', dica: 'Fala com o Barão, na cozinha. Ele está a chorar.', antes: [['baraoB', 'Não é da cebola. É do meu irmão mais novo.'], ['baraoB', 'Ele viu-me cair na fenda. Pensa que eu morri. E pensa que a culpa é tua.'], ['luis', 'Então vamos dizer-lhe a verdade!'], ['baraoB', 'Ele não vai acreditar. Mas posso ensinar-te o golpe da nossa família.'], ['luis', 'Já tentei com toda a força, e as penas voaram para trás!'], ['baraoB', 'Não é com força. É com a ordem certa. Olha para o nosso brasão!']], faz: { t: 'enigma', e: 'padrao', h: 'logica', titulo: 'O brasão dos Corvos' } },
     { faz: { t: 'poder', p: 'penas' } },
     { faz: { t: 'luta', txt: 'Experimenta a Chuva de Penas! O Barão luta contigo.', deles: ['olho', 'olho', 'diabrete', 'morcego', 'morcego', 'olho'], nossos: ['baraoB'], n: -4 }, depois: [['baraoB', 'Muito bem! O meu irmão nunca acertou tantas à primeira.']] },
   ] },
   { nome: 'O Outro Eu', etapa: 'Quem és tu?', resumo: 'O Conde mandou uma cópia de {N}. Era igual por fora, mas não sabia responder a nada.', passos: [
-    { q: 'menina', dica: 'Fala com a Bia. Ela diz que te viu em dois sítios!', antes: [['menina', '{N}! Como é que estás aqui, se estás ali?'], ['luis', 'Ali onde?!'], ['', 'Do outro lado da praça estava alguém igualzinho a {N}.'], ['guarda', 'Quem é o verdadeiro? O verdadeiro sabe pensar!']], faz: { t: 'enigma', e: 'detetive', h: 'logica', titulo: 'Quem é o verdadeiro?' }, depois: [['menina', 'És tu! O outro nem sabe as tabuadas!']] },
+    { q: 'menina', dica: 'Fala com a Bia. Ela diz que te viu em dois sítios!', antes: [['menina', '{N}! Como é que estás aqui, se estás ali?'], ['luis', 'Ali onde?!'], ['', 'Do outro lado da praça estava alguém igualzinho a {N}.'], ['guarda', 'Quem é o verdadeiro? O verdadeiro sabe pensar!']], faz: { t: 'enigma', e: 'eus', h: 'logica', titulo: 'Quem é o verdadeiro?' }, depois: [['menina', 'És tu! O outro nem sabe as tabuadas!']] },
     { faz: { t: 'chefe', txt: 'A cópia tem os teus golpes. Mas não tem a tua cabeça!', esp: 'aluno', quem: 'copia', nome: 'A Cópia', vida: 60, golpes: ['some', 'corteG', 'gira', 'tiro3'], cortes: [0.66, 0.33], n: 1, cena: 'copia', usa: [0] }, depois: [['', 'A cópia partiu-se em mil penas pretas.'], ['mestra', 'Um espelho mágico... O Conde não sabe fazer isto. Alguém o está a ajudar.']] },
   ] },
   { nome: 'A Corrida contra o Corvo', etapa: 'Mais depressa', resumo: '{N} ganhou uma corrida no céu, e as portas do ninho abriram-se.', passos: [
     { q: 'marinheira', outra: 'guarda', dica: 'Fala com a Marinheira. O caminho do ninho está fechado.', antes: [['marinheira', 'O ninho do Conde só se abre a quem voa mais depressa do que um corvo.'], ['luis', 'Então ainda bem que eu tenho um dragão!']], faz: { t: 'argolasS', txt: 'Ganha uma corrida de argolas no céu. Procura uma argola azul!' }, depois: [['marinheira', 'Que voo! Até as gaivotas bateram palmas.']] },
-    { faz: { t: 'licao', c: 15, h: 'matematica', titulo: 'As contas do vento' }, depois: [['marinheira', 'Agora já sabes de que lado sopra o vento. O ninho está aberto!']], fim: 'abre' },
+    { antes: [['luis', 'O vento empurra-me para trás, por mais força que eu faça!'], ['marinheira', 'Então não faças mais força. Muda de altura! Lá em cima o vento é outro.']], faz: { t: 'enigma', e: 'vento', h: 'matematica', titulo: 'As contas do vento' }, depois: [['marinheira', 'Agora já sabes de que lado sopra o vento. O ninho está aberto!']], fim: 'abre' },
   ] },
   { nome: 'O Ninho do Conde', etapa: 'A toca do corvo', resumo: '{N} entrou no ninho gigante, no meio das nuvens, e venceu os guardas do Conde.', passos: [
-    { q: 'guarda', dica: 'Fala com o Guarda. Está na hora de ir ao ninho!', antes: [['guarda', 'O ninho fica no meio das nuvens, a oeste. Ninguém voltou de lá.'], ['luis', 'Eu volto. E não volto sozinh{o|a}!']], faz: { t: 'voo', ilha: 'ninho', n: 120, txt: 'Voa até ao Ninho do Conde e entra por cima.' } },
+    { q: 'guarda', dica: 'Fala com o Guarda. Está na hora de ir ao ninho!', antes: [['guarda', 'O ninho fica no meio das nuvens, a oeste. Ninguém voltou de lá.'], ['luis', 'Eu volto. E não volto sozinh{o|a}!']], faz: { t: 'voo', ilha: 'ninho', fica: 'ninho', n: 120, txt: 'Voa até ao Ninho do Conde e entra por cima.' } },
     { faz: { t: 'luta', onde: 'ninho', txt: 'Os guardas do ninho estão à tua espera.', deles: ['armadura', 'aguia', 'cavaleiro', 'aguia'], n: -2 }, depois: [['conde', 'Chegaste até aqui? Então vem buscar a princesa... se conseguires!']] },
   ] },
   { nome: 'A Fuga da Inês', etapa: 'Os dois juntos', resumo: 'A Inês já tinha aberto a porta sozinha. Lutaram os dois juntos, e voltaram para defender a aldeia.', passos: [
@@ -74,7 +75,7 @@ export const LIVRO2 = [
   ] },
 ];
 const DEPOIS2 = LIVRO2.length, ULTIMO = PRIMEIRO + DEPOIS2 - 1, fichaC = n => LIVRO2[n - PRIMEIRO];
-const saga = () => { const n = capAgora(); if (!J.saga) J.saga = { c: n, p: 0, a: 0, f: 0, v: '', r: 0 }; const s = J.saga; if (n >= PRIMEIRO && s.c !== n) Object.assign(s, { c: n, p: 0, a: 0, f: 0, v: '', r: 0, ce: 0 }); return s; };
+const saga = () => { const n = capAgora(); if (!J.saga) J.saga = { c: n, p: 0, a: 0, f: 0, v: '', r: 0 }; const s = J.saga; if (n >= PRIMEIRO && s.c !== n) Object.assign(s, { c: n, p: 0, a: 0, f: 0, v: '', r: 0, ce: 0, b: 0, m: 0 }); return s; };
 const naSaga = () => !!J && !!J.livro && !J.extra && capAgora() >= PRIMEIRO, passoAgora = () => { const s = saga(); return fichaC(s.c) && fichaC(s.c).passos[s.p]; };
 const haPessoa = q => !!M && !!M.gente && M.gente.some(p => p.quem === q && !p.fora), comQuem = P => (!P.q || haPessoa(P.q) || !P.outra ? P.q : P.outra);
 
@@ -83,15 +84,15 @@ for (const [k, C] of LIVRO2.entries()) {
   const n = PRIMEIRO + k; CAPITULOS[n] = C.nome; RESUMO_CAP[n] = C.resumo; FEITO_C[n] = () => J.feitos['cap' + n];
   CAPS_V[n] = {
     novidades: () => { if (!naSaga()) return false; comecaDaqui(); return true; }, aSeguir: () => { const P = passoAgora(); return !naSaga() || !P ? '' : saga().f ? 'Volta à aldeia e conta o que aconteceu.' : P.dica || P.faz.txt || ''; },
-    sinal: q => { const P = passoAgora(); return !!P && !saga().f && !!J.feitos['tit' + n] && q === (comQuem(P) || 'mestra'); }, fala: q => { const P = passoAgora(); if (!P || saga().f || !J.feitos['tit' + n] || q !== (comQuem(P) || 'mestra')) return false; correPasso(); return true; },
-    sitio: () => (naSaga() && J.feitos['tit' + n] && !saga().f ? [`Capítulo ${n}`, () => { if (M.i < 0 && !M.lugar && !M.academia) { M.parado = null; correPasso(); } else vaiVila(); }] : null),
+    sinal: q => { const P = passoAgora(); return !!P && P.faz.t !== 'bilhete' && !saga().f && !!J.feitos['tit' + n] && q === (comQuem(P) || 'mestra'); }, fala: q => { const P = passoAgora(); if (!P || saga().f || !J.feitos['tit' + n] || P.faz.t === 'bilhete' || q !== (comQuem(P) || 'mestra')) return false; correPasso(); return true; },
+    sitio: () => (naSaga() && J.feitos['tit' + n] && !saga().f && !BIL.on ? [`Capítulo ${n}`, () => { if (M.i < 0 && !M.lugar && !M.academia) { M.parado = null; correPasso(); } else vaiVila(); }] : null),
   };
 }
 
 /* ---------- A máquina dos passos ---------- */
 /* Na aldeia: mostra o título, acaba o que ficou a meio, ou diz com quem se fala */
 function comecaDaqui() {
-  const s = saga(), n = s.c, P = passoAgora(); if (!P) return; if (!J.feitos['tit' + n]) { abreCap(n); if (P.chega) EFEITO[P.chega](); quandoLivre(3200, () => dica(P.dica, 7), -1); return; }
+  const s = saga(), n = s.c, P = passoAgora(); if (!P) return; if (!J.feitos['tit' + n]) { abreCap(n); if (P.chega) EFEITO[P.chega](); const diz9 = () => dica(P.dica, 7); quandoLivre(3200, () => { if (P.cena && window.MURO3 && !DOIS && !(REDE && REDE.sala) && J.obras.muralha > 0) MURO3.cenaNoite22(diz9); else diz9(); }, -1); return; }
   if (s.f) { acabaPasso(); return; } if (!P.q || s.v || s.r) { quandoLivre(700, correPasso, -1); return; } dica(P.dica, 7);
 }
 function correPasso() {
@@ -106,7 +107,7 @@ function mostra9(F) { const P = passoAgora(); if (!F.cena || !window.JORNADA3 ||
 function ultima9(P, segue9) { const l = P.depois, fim = l[l.length - 1]; fala(l.slice(0, -1), () => { const dita = () => fala([fim], segue9); if (!window.JORNADA3 || !M || M.i >= 0 || DOIS || (REDE && REDE.sala)) { dita(); return; } const m9 = M, t0 = relogio; M.parado = 'fala'; /* com as conversas curtas, isto corre logo que a conversa começa: a cena espera que o balão acabe. Se entretanto se mudar de sítio, fica tudo para quando se voltar à aldeia */
   const vai = () => { if (M !== m9) return; if (window.RITMO3 && RITMO3.RAD.q && relogio - t0 < 45) { M.parado = 'fala'; setTimeout(vai, 200); return; } M.parado = null; criarCampo('ninho'); mostraLugar(); JORNADA3.cenaLivro(P.ultima, [fim], segue9, dita); }; vai(); }); }
 function acabaPasso() {
-  const P = passoAgora(), segue9 = () => { const s = saga(); if (P.fim) EFEITO[P.fim](); Object.assign(s, { p: s.p + 1, a: 0, f: 0, v: '', r: 0, ce: 0 }); guarda(); if (s.p >= fichaC(s.c).passos.length) fimCapitulo(s.c); else { const Q = passoAgora(); if (Q.q) dica(Q.dica, 7); else quandoLivre(600, correPasso, -1); } };
+  const P = passoAgora(), segue9 = () => { const s = saga(); if (P.fim) EFEITO[P.fim](); Object.assign(s, { p: s.p + 1, a: 0, f: 0, v: '', r: 0, ce: 0, b: 0, m: 0 }); guarda(); if (s.p >= fichaC(s.c).passos.length) fimCapitulo(s.c); else { const Q = passoAgora(); if (Q.q) dica(Q.dica, 7); else quandoLivre(600, correPasso, -1); } };
   marca(); const resto = P.depois && P.depois.slice(saga().ce || 0); if (P.ultima) ultima9(P, segue9); else if (resto && resto.length) fala(resto, segue9); else segue9();
 }
 function fimCapitulo(n) {
@@ -115,7 +116,7 @@ function fimCapitulo(n) {
 }
 /* o cartão antes de uma luta, de um voo ou de um ataque */
 function cartao(F, titulo, sim, vai, pinta, esc = 3.6, y = 316) {
-  M.parado = 'carta'; const outra = () => cartao(F, titulo, sim, vai, pinta, esc, y); abre({ titulo, corpo: `${pinta ? '<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas>' : ''}<p>${F.txt}</p>`, botoes: [[sim, () => { segue(); vai(); }], ['Escolher arma e poderes', () => cartaMochila(outra), 'outro'], ['Ainda não', () => { segue(); const P = passoAgora(); dica(P && P.dica ? P.dica : 'Quando quiseres continuar, abre o mapa.', 6); }, 'outro']] }); if (pinta) pintaEm($('cRetrato'), pinta, esc, 220, y);
+  M.parado = 'carta'; const outra = () => cartao(F, titulo, sim, vai, pinta, esc, y); abre({ titulo, corpo: `${pinta ? '<canvas class="retrato" id="cRetrato" width="440" height="340"></canvas>' : ''}<p>${F.txt}</p>`, botoes: [[sim, () => { segue(); vai(); }], ['Escolher arma e poderes', () => cartaMochila(outra), 'outro'], ['Ainda não', () => { segue(); if (M && M.lugar) vaiVila(); const P = passoAgora(); dica(P && P.dica ? P.dica : 'Quando quiseres continuar, abre o mapa.', 6); }, 'outro']] }); if (pinta) pintaEm($('cRetrato'), pinta, esc, 220, y);
 }
 const maisVezes = () => { J.feitos.tentouS = (J.feitos.tentouS || 0) + 1; guarda(); }, naoDeu = () => { M.parado = null; dica('Não faz mal! Abre o mapa quando quiseres tentar outra vez.', 6); };
 const nivelS = d => Math.max(1, meuNivel() + (d || 0)), TITULO_C = () => `Capítulo ${saga().c}`;
@@ -123,6 +124,8 @@ const nivelS = d => Math.max(1, meuNivel() + (d || 0)), TITULO_C = () => `Capít
 const sobe = () => 1 + (saga().c - PRIMEIRO) * 0.05;
 const inimigo = (F, k) => { const esp = F.deles[k], C = CORPOS[esp]; return { esp, nome: '', nivel: nivelS(F.n), vida: lim(C.vida, 8, 19) * 1.05 * sobe(), murro: 0.62 * sobe(), golpes: C.golpes, perto: C.perto, r: C.r }; };
 const AMIGO_S = { princesa: () => ({ quem: 'princesa', nome: 'Inês', nivel: nivelS(0), vida: 28, golpes: ['onda', 'tiro3', 'corte'], perto: 125, bate: 1 }), baraoB: () => ({ quem: 'baraoB', nome: 'Barão', nivel: nivelS(0), vida: 30, golpes: ['corteG', 'gira'], perto: 76, r: 21, bate: 1 }) };
+/* capítulo 22: cada resposta certa levanta um quarto da muralha, à vista (muralha3.js). saga().m = quartos já feitos: não se perdem */
+const entreM = segue9 => { const s = saga(), q = enigma; s.m = Math.min(4, (s.m || 0) + 1); guarda(); if (!q || estado !== 'jogo' || M.i >= 0 || M.lugar) { segue9(); return; } $('enigma').hidden = true; M.parado = null; const m9 = M; MURO3.cenaQuarto(s.m, () => { if (M !== m9 || enigma !== q) return; $('enigma').hidden = false; M.parado = 'enigma'; segue9(); }); };
 const FAZ = {
   nada() { acabaPasso(); },
   luta(F) {
@@ -134,7 +137,9 @@ const FAZ = {
     cartao(F, F.nome, 'Lutar', vai, () => (F.quem ? gente(1, { quem: F.quem, armado: 1, humor: 'raiva', ox: 0.2, oy: 0, vira: 1 }) : BICHOS[F.esp](1, { humor: 'raiva', ox: 0.2, oy: 0, vira: 1 })), F.quem ? 4.2 : 3.4);
   },
   licao(F) { licao(F.c, F.h, g2 => { if (!g2) { naoDeu(); return; } J.enigmas++; ganha(F.h, 28); acabaPasso(); }, { titulo: F.titulo, rondas: 4 }); },
-  enigma(F) { abreEnigma(F.e, grauLicao(18, F.h), g2 => { if (!g2) { naoDeu(); return; } J.enigmas++; ganha(F.h, 28); acabaPasso(); }, { titulo: F.titulo, semPontos: true, ...(F.msg ? { msg: F.msg } : {}) }); },
+  /* o bilhete da Inês: lê-se, e vai-se lá a pé (licoes3.js). saga().b = em que frase vai */
+  bilhete() { M.parado = null; if (BIL.on && BIL.M === M) return; comecaBilhete(saga().b || 0, () => { J.enigmas++; ganha('ingles', 28); acabaPasso(); }); },
+  enigma(F) { const sobe9 = F.sobe && window.MURO3 && !DOIS && !(REDE && REDE.sala); abreEnigma(F.e, grauLicao(18, F.h), g2 => { if (!g2) { naoDeu(); return; } J.enigmas++; ganha(F.h, 28); acabaPasso(); }, { titulo: F.titulo, semPontos: true, ...(F.msg ? { msg: F.msg } : {}), ...(F.sobe ? { ja: saga().m || 0, entre: sobe9 ? entreM : null } : {}) }); },
   voo(F) { const s = saga(); s.v = F.ilha; guarda(); cartao(F, TITULO_C(), 'Voar!', () => { if (window.VOAR3) VOAR3(); }, () => azulD(), 4.2, 300); },
   argolasS(F) { const s = saga(); s.r = 1; guarda(); cartao(F, TITULO_C(), 'Voar!', () => { if (window.VOAR3) VOAR3(); }, () => azulD(), 4.2, 300); },
   raide(F) { cartao(F, TITULO_C(), 'Defender!', () => { RAIDE.on = M; comecaRaide(Math.max(3, J.raides), F.lado); }, () => COISAS[`pH.${Math.max(1, J.obras.muralha)}.1`][3](0), 3, 290); },
@@ -145,7 +150,7 @@ const azulD = () => dragaoLuis(1, { el: J.corD, rei: J.rei, humor: 'calmo', ox: 
 /* ---------- O que muda na aldeia ---------- */
 const poeMuro = v => { if (J.obras.muralha < 1) return; for (const l of NOMES_L) J.vila.lados[l].v = v; guarda(); if (!M || M.i >= 0 || M.lugar || M.academia) return; M.muro = fazMuro(); for (const t of M.muro.torres) if (!M.obst.some(o => o.torre && Math.hypot(o.x - t.x, o.y - t.y) < 4)) M.obst.push({ x: t.x, y: t.y, r: 21, tipo: 'nada', torre: 1 }); poeGuardas(); };
 const EFEITO = {
-  parte() { poeMuro(0.3); treme(16); Som.toca('bum'); }, repara() { poeMuro(1); Som.toca('evolui'); clareia(0.7, '#ffe27a'); J.moedas += 20; }, leva() { J.saga.ines = 1; if (M && M.gente) M.gente = M.gente.filter(p => p.quem !== 'princesa'); }, volta() { J.saga.ines = 0; }, abre() { J.saga.ninho = 1; },
+  parte() { poeMuro(0.2); treme(16); Som.toca('bum'); }, repara() { J.saga.m = 0; if (J.obras.muralha < 1) { J.obras.muralha = 1; refazMuro(); } poeMuro(1); if (window.MURO3) MURO3.fimObra(); Som.toca('evolui'); clareia(0.7, '#ffe27a'); J.moedas += 20; }, leva() { J.saga.ines = 1; if (M && M.gente) M.gente = M.gente.filter(p => p.quem !== 'princesa'); }, volta() { J.saga.ines = 0; }, abre() { J.saga.ninho = 1; },
 };
 { const P = PESSOAL.find(p => p.quem === 'princesa'), q0 = P.quando; P.quando = () => q0() && !(J.saga && J.saga.ines); const B = { quem: 'conde', x: -300, y: 352, nivel: 40, raio: 30, quando: () => !!J.feitos['cap' + (PRIMEIRO + 9)] }; PESSOAL.push(B); }
 /* o fim de um ataque: a história do ataque acaba, e depois a nossa continua */
@@ -156,7 +161,9 @@ const RAIDE = { on: null }; { const R = REACOES.raideFim ? REACOES : REACOES_V, 
 const ROTA_S = { raizes: ['raizes', 'musgo'], mar: ['mar', 'gelo'], gelo: ['gelo', 'tempestade'], ninho: ['torre', 'poco', 'final'] };
 const gruta = id => { if (!naSaga() || saga().v !== id) return null; return { passeio: true, des: { n: passoAgora().faz.n }, saga: 1, rota: ROTA_S[id] }; };
 const desce = () => setTimeout(() => { if (estado === 'voo' && VOO.fase !== 'gruta') aterra(null, () => { if (estado === 'jogo') novidades(); }); }, 2200);
-const feitoVoo = () => { marca(); desce(); }, feitaCorrida = () => { if (naSaga() && saga().r) { marca(); desce(); } };
+/* capítulo 28: quem entra no ninho fica no ninho. Não aterra em casa para lá voltar logo a seguir */
+const pousa9 = onde => setTimeout(() => { if (estado !== 'voo') return; if (VOO.fase === 'gruta' || VOO.fase === 'entra') { pousa9(onde); return; } saiVoo(); estado = 'jogo'; mostra('hud'); largaTudo(); Som.toca('aterra'); criarCampo(onde); mostraLugar(); acabaPasso(); const vai9 = () => { const P = passoAgora(); if (!M || M.lugar !== onde || !P) return; if (M.parado || conversa || !$('fundo').hidden) { setTimeout(vai9, 400); return; } saga().a = 1; guarda(); FAZ[P.faz.t](P.faz, P); }; setTimeout(vai9, 1100); }, 900);
+const feitoVoo = () => { const P = passoAgora(), onde = P && P.faz.fica; marca(); if (onde) pousa9(onde); else desce(); }, feitaCorrida = () => { if (naSaga() && saga().r) { marca(); desce(); } };
 const ninhoAberto = () => !!(J && ((J.saga && J.saga.ninho) || J.feitos['cap' + (PRIMEIRO + 6)]));
 const seta = P => { if (!naSaga()) return null; if (saga().r && P) { /* a corrida mais perto que ainda não se ganhou; se já se ganharam todas, a mais perto */ const l = corridas(), por = l.filter(c => !(J.voo3 && J.voo3.p || []).includes(c.k)), o = (por.length ? por : l).map(c => c.l[0]).sort((a, b) => Math.hypot(a.x - P.x, a.z - P.z) - Math.hypot(b.x - P.x, b.z - P.z))[0]; return [o.x, o.y, o.z, '#ffd84a', 'corrida']; } if (!saga().v) return null; const E = ARENA[saga().v] || ENTRADAS[saga().v]; return E ? [E.x, E.y, E.z, '#ffd84a', 'missão'] : null; };
 
@@ -200,7 +207,7 @@ window.PODER9M = (p, f, gr, q, vis) => { if (p === 'penas') for (let j = 0; j < 
 const RISCOS = []; Object.assign(REACOES_V, { pena9({ x, y, de }) { faiscas(x, y - 16, 7, ['#7a5cd0', '#efe4ff', '#2a2038'], 170, 5); Som.toca('disparo'); RISCOS.push({ x, y, de, t: relogio }); } });
 { const r0 = REACOES.poder; REACOES.poder = ev => { r0(ev); if (ev.p === 'penas') Som.toca('p_vento'); if (ev.p === 'aldeia') { Som.toca('p_cura'); const L = M.luis; for (const r of [120, 190, 250]) anel(L.x, L.y - 20, r, '#ffb52e', 0.7, 14); treme(12); } }; }
 /* as penas a voar, do herói até ao inimigo */
-export function passaSaga() { if (!RISCOS.length || !G.camara) return; const F = FX.F; for (let i = RISCOS.length - 1; i >= 0; i--) { const q = RISCOS[i], f = (relogio - q.t) / 0.22; if (f >= 1 || f < 0) { RISCOS.splice(i, 1); continue; } const x = lerp(q.de.x, q.x, f), y = lerp(q.de.y, q.y, f); F.usa('sg.pena', PENA, x * U, FX.H(x, y) + 0.8 + Math.sin(f * Math.PI) * 0.7, y * U, Math.atan2(q.x - q.de.x, q.y - q.de.y), 1.7, { tinta: 0.02, sombra: false }); } }
+export function passaSaga() { pintaBilhete(); if (!RISCOS.length || !G.camara) return; const F = FX.F; for (let i = RISCOS.length - 1; i >= 0; i--) { const q = RISCOS[i], f = (relogio - q.t) / 0.22; if (f >= 1 || f < 0) { RISCOS.splice(i, 1); continue; } const x = lerp(q.de.x, q.x, f), y = lerp(q.de.y, q.y, f); F.usa('sg.pena', PENA, x * U, FX.H(x, y) + 0.8 + Math.sin(f * Math.PI) * 0.7, y * U, Math.atan2(q.x - q.de.x, q.y - q.de.y), 1.7, { tinta: 0.02, sombra: false }); } }
 
 /* ---------- Começar já num destes capítulos (comeco3.js) ---------- */
 /* põe um jogo do capítulo 20 no princípio do capítulo n */

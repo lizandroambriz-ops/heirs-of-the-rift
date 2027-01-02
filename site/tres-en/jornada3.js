@@ -18,7 +18,7 @@ import { CENA, cena, podeCena } from './cena3.js';
 import { TUNEL } from './tunel3.js';
 import { EST } from './estrada3.js';
 import { brilho } from './cinema3.js';
-import { PAT9, posa9, pessoa3 } from './vivos.js';
+import { PAT9, posa9, pessoa3, CAIDOS } from './vivos.js';
 import { rasgao3 } from './coisas3.js';
 import { GENTE as G3 } from './gente.js';
 import { vidro } from './fila.js';
@@ -113,7 +113,7 @@ function filme9(l, fim) {
   let q = 0; const L = M.luis, m9 = M, antes = ONDE9 || [L.x, L.y, L.dx, L.dy, 0]; poeCaras(); cena(l.map(p => { const q0 = q, d = p.d, faz = p.faz; q += d; return { corta: 1, r: 0, ...p, s: d / 0.66, ...(p.leg && !p.espera ? { espera: lida9(p.leg) } : {}), faz: () => { Q0 = q0; QD = d; if (faz) faz(); } }; }), { corte: 1, fim: () => { L.alt = 0; LUZES.uOnda.value.w = 0; if (M === m9) [L.x, L.y, L.dx, L.dy, L.alt] = antes; if (fim) fim(); } });
 }
 /* limpa o campo de luta: só fica quem a cena chama */
-const limpo9 = () => { M.monstros = []; M.amigos = []; M.anel = null; M.peleja = null; M.tiros = []; M.marcas = []; M.ondas = []; M.pessoas = []; };
+const limpo9 = () => { CAIDOS.limpa = 1; M.monstros = []; M.amigos = []; M.anel = null; M.peleja = null; M.tiros = []; M.marcas = []; M.ondas = []; M.pessoas = []; };
 export const LIVRO9 = {
   /* 23. O Conde leva a Inês, e ela pisca o olho. f = as frases: [quem, texto] */
   leva(f, fim) {
@@ -176,7 +176,7 @@ export const LIVRO9 = {
   },
   /* 10. O Barão cai na própria fenda, e alguém vê */
   queda(f, fim) {
-    const g = M.guarda; if (!g) { if (fim) fim(); return; } M.monstros = M.monstros.filter(m => m !== g); g.dorme = false; const gx = g.x * U, gz = g.y * U, y0 = H(g.x, g.y), R = { x: g.x, y: g.y - 1.7 / U }, B = {}, K = {}; heroi9(gx - 0.95, gz + 1.9, 0.3, -1);
+    const g = M.guarda; if (!g) { if (fim) fim(); return; } CAIDOS.limpa = 1; M.monstros = M.monstros.filter(m => m !== g); g.dorme = false; const gx = g.x * U, gz = g.y * U, y0 = H(g.x, g.y), R = { x: g.x, y: g.y - 1.7 / U }, B = {}, K = {}; heroi9(gx - 0.95, gz + 1.9, 0.3, -1);
     const pinta = (e, t, dt, V) => { const q = q9(), ab = suave(passa(0.35, 1.1, q)) * (1 - passa(3.05, 3.2, q)); if (ab > 0.01) { rasgao3(R, R.x, R.y, 1.75, 0.62, t, ab); brilho(gx, y0 + 1.6, gz - 1.6, 2.6 * ab, '#ff3f8c', 0.6); } const k = Math.pow(passa(1.9, 3.05, q), 2); if (q < 3.05) ator(V, B, 'barao', { p: [gx, y0 + k * 1.1, gz + lerp(0.1, -1.55, Math.max(k, passa(1.2, 1.9, q) * 0.25))], rumo: 0.05, tonto: q < 1.2 ? 1 : 0, aponta: q > 1.3 ? 1 : 0, humor: 'medo', e: Math.max(0.03, 1 - k * 0.96), armado: 0 });
       if (q > 3.0) { const c = passa(3.05, 4.1, q), a = c * 9; FX.F.usa('k.coroa', m => { m.cil(0, 0, 0, 0.2, 0.1, '#ffd23c', { k: 1.12, s: 12 }); for (let i = 0; i < 6; i++) { const z = i / 6 * Math.PI * 2; m.cone(Math.sin(z) * 0.2, 0.1, Math.cos(z) * 0.2, 0.06, 0.15, '#ffd23c', { s: 5 }); } }, gx + lerp(-0.5, 0.35, suave(c)), y0 + 0.2 + Math.abs(Math.sin(c * 8)) * 0.16 * (1 - c), gz + 0.6, a, 1.1, { rx: 1.45 * (1 - c * 0.35), tinta: 0.02 }); }
       if (q > 3.9) { const j = passa(5.2, 5.9, q), px = gx + 1.6 + j * 3, pz = gz - 6.4 - j * 2; ator(V, K, 'conde', { p: [px, y0 + 3.5 + j * 2.5, pz], rumo: -0.25 + j * 1.8, humor: 'triste', ar: j > 0 ? 1 : 0, vy: -3 }); brilho(px, y0 + 4.4, pz - 0.8, 2.6, '#2fb8a8', 0.35); for (let i = 0; i < 9; i++) { const h = (CENA.tt * 0.25 + i * 0.13) % 1; pena9(px - 1.4 + i * 0.34, y0 + 4.6 - h * 3.4, pz + 1.4 + (i % 3) * 0.7, CENA.tt, i, 1.2); } } };
