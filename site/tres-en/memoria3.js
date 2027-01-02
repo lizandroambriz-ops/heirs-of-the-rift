@@ -39,7 +39,7 @@ export function estrelasDe(txt) {
   if ((m = t.match(/^(\d+) \+ (\d+)$/))) { const a = +m[1], b = +m[2], s = a + b; return [s <= 5 ? 's5' : s <= 10 ? 's10' : a % 10 === 0 && b % 10 === 0 && s <= 100 ? 'sd' : s <= 20 ? 's20' : s <= 100 ? 's100' : 's1000']; }
   if ((m = t.match(/^(\d+) − (\d+)$/))) { const a = +m[1], b = +m[2]; return [a < b ? 'nega' : a <= 5 ? 't5' : a <= 10 ? 't10' : a <= 20 ? 't20' : 't100']; }
   if ((m = t.match(/^(\d+) × (\d+)$/))) { const a = +m[1], b = +m[2]; if (a > 10 || b > 10) return ['gran']; return [...new Set([a, b])].filter(n => n > 1).map(n => 'x' + n); }
-  if (/^\d+ ÷ \d+$/.test(t)) return ['divi']; if (/^\d+ × \? = \d+$/.test(t)) return ['falt']; if (/^\d+ × \d+ \+ \d+$/.test(t)) return ['duas']; if (/^\(\d+ \+ \d+\) × \d+$/.test(t)) return ['pare']; if (/^\d+²( − |$)/.test(t)) return ['quad']; if (/^\d+% /.test(t)) return ['perc']; if (/^1\/\d+ /.test(t)) return ['quar']; if (/^\d+\/\d+ /.test(t)) return ['frac']; if (/^(metade de|half of) /.test(t)) return ['meta']; return [];
+  if (/^\d+ ÷ \d+$/.test(t)) return ['divi']; if (/^\d+ × \? (\+ \d+ )?= \d+$/.test(t)) return ['falt']; if (/^\d+ × \d+ \+ \d+$/.test(t)) return ['duas']; if (/^\(\d+ \+ \d+\) × \d+$/.test(t)) return ['pare']; if (/^\d+²( − |$)/.test(t)) return ['quad']; if (/^\d+% /.test(t)) return ['perc']; if (/^1\/\d+ /.test(t)) return ['quar']; if (/^\d+\/\d+ /.test(t)) return ['frac']; if (/^(metade de|half of) /.test(t)) return ['meta']; return [];
 }
 
 /* ---------- O que se guarda ---------- */
