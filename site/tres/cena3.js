@@ -11,6 +11,7 @@
        corta    1 = corta logo; se não, desliza do plano anterior
        faz()    uma vez, no começo; passa(f, dt) a cada passo; pinta(f, t, dt, V) a cada quadro
        leg      legenda em baixo; tit, sub: título grande
+       toca     texto de um botão grande: o plano espera por um toque (com «espera»), e sem ele continua na mesma
        fala     [[quem, frase]...]: o plano espera que a conversa acabe
      }
    ===================================================================== */
@@ -20,8 +21,8 @@ import { CAM, plano, largaPlano, furo, fechaFuro, ECRA } from './motor3.js';
 export const CENA = { on: false, l: [], k: -1, t: 0, f: 0, M: null, op: {}, p: null, gente: null, heroi: null, olha: new T.Vector3(), n: 0 };
 const el = id => document.getElementById(id); let cx = null;
 function caixa() {
-  if (cx) return cx; cx = document.createElement('div'); cx.id = 'cena3'; cx.hidden = true; cx.innerHTML = '<i></i><i></i><div class="tit9"><b></b><span></span></div><p role="status"></p><button type="button" aria-label="Saltar a cena">Saltar <u></u></button>'; document.body.append(cx);
-  cx.querySelector('button').onclick = ev => { ev.stopPropagation(); Som.toca('toque'); saltaCena(); }; return cx;
+  if (cx) return cx; cx = document.createElement('div'); cx.id = 'cena3'; cx.hidden = true; cx.innerHTML = '<i></i><i></i><div class="tit9"><b></b><span></span></div><p role="status"></p><button type="button" aria-label="Saltar a cena">Saltar <u></u></button>'; { const b = document.createElement('button'); b.type = 'button'; b.className = 'toca9'; b.hidden = true; cx.append(b); } document.body.append(cx);
+  cx.querySelector('button').onclick = ev => { ev.stopPropagation(); Som.toca('toque'); saltaCena(); }; cx.querySelector('.toca9').onclick = ev => { ev.stopPropagation(); toca9(); }; return cx;
 }
 const poeTexto = p => { const c = caixa(), q = c.querySelector('p'), t9 = c.querySelector('.tit9'); const leg = p.leg ? adapta(p.leg) : ''; q.textContent = leg; q.classList.toggle('ve', !!leg); t9.classList.toggle('ve', !!p.tit); if (p.tit) { t9.querySelector('b').textContent = adapta(p.sub || ''); t9.querySelector('span').textContent = adapta(p.tit); } if ((leg || p.tit) && Voz.auto && !p.mudo) lerV((p.tit ? [{ t: t9.querySelector('span').textContent }] : []).concat(leg ? [{ t: leg, q: p.q }] : []), { peso: 3 }); };
 /* Pode-se começar uma cena agora? */
@@ -31,11 +32,15 @@ export function cena(l, op = {}) {
   Object.assign(CENA, { on: true, l, k: -1, t: 0, f: 0, M, op, p: null, gente: op.gente || null, heroi: op.heroi || null, n: CENA.n + 1, tt: 0 }); M.parado = 'cena'; largaTudo(); calaDica(); M.olha = null; const c = caixa(); c.hidden = false; void c.offsetWidth; c.classList.add('ve'); document.body.classList.add('emcena'); if (op.musica) Som.musica(op.musica); segue9();
 }
 function segue9() {
-  CENA.k++; CENA.t = 0; CENA.f = 0; const p = CENA.p = CENA.l[CENA.k]; if (!p) { acaba(); return; } CENA.gente = p.gente || CENA.op.gente || null; CENA.heroi = p.heroi || CENA.op.heroi || null; if (p.corta || !CENA.k && !p.desliza) CAM.corte = 1; CENA.de0 = G.camara.position.toArray(); CENA.pa0 = CAM.olha ? CAM.olha.toArray() : [0, 1, 0]; CENA.fov0 = G.camara.fov; poeTexto(p); if (p.som) Som.toca(p.som); if (p.faz) p.faz(); if (p.fala) fala(p.fala, () => { if (CENA.on && CENA.M === M) M.parado = 'cena'; });
+  CENA.k++; CENA.t = 0; CENA.f = 0; CENA.tocou = 0; const p = CENA.p = CENA.l[CENA.k], b9 = caixa().querySelector('.toca9'); b9.hidden = !(p && p.toca); if (p && p.toca) b9.textContent = adapta(p.toca); if (!p) { acaba(); return; } CENA.gente = p.gente || CENA.op.gente || null; CENA.heroi = p.heroi || CENA.op.heroi || null; if (p.corta || !CENA.k && !p.desliza) CAM.corte = 1; CENA.de0 = G.camara.position.toArray(); CENA.pa0 = CAM.olha ? CAM.olha.toArray() : [0, 1, 0]; CENA.fov0 = G.camara.fov; poeTexto(p); if (p.som) Som.toca(p.som); if (p.faz) p.faz(); if (p.fala) fala(p.fala, () => { if (CENA.on && CENA.M === M) M.parado = 'cena'; });
 }
 /* todas as cenas correm um pouco mais depressa do que foram escritas: ninguém quer esperar para voltar a jogar */
 const RAPIDO = 0.66;
-document.addEventListener('pointerdown', ev => { if (!CENA.on || conversa || (CENA.tt || 0) < 0.8 || (ev.target.closest && ev.target.closest('#cena3 button, #radio'))) return; ev.preventDefault(); ev.stopPropagation(); saltaCena(); }, true);
+document.addEventListener('pointerdown', ev => { if (!CENA.on || conversa || (ev.target.closest && ev.target.closest('#cena3 button, #radio'))) return; ev.preventDefault(); ev.stopPropagation(); if ((CENA.tt || 0) < 0.8 || CENA.t < 0.45) return; planoSeguinte(); }, true);
+/* um toque mostra o plano seguinte (o botão «Saltar» é que acaba a cena). O plano que se deixa fica como ficaria no fim */
+export function planoSeguinte() { const p = CENA.p; if (!CENA.on || !p) return; if (p.toca && !CENA.tocou) { toca9(); return; } CENA.f = 1; if (p.passa) p.passa(1, 0, CENA.t); if (CENA.on && CENA.p === p) { if (Voz.aLer) Voz.para(); segue9(); } }
+/* um plano com «toca» espera (pouco) por um toque da criança: aparece um botão grande e, com o toque ou sem ele, a história continua */
+function toca9() { const p = CENA.p; if (!p || !p.toca || CENA.tocou) return; CENA.tocou = 1; Som.toca('certo'); segue9(); }
 /* a cada passo do jogo (avanca, em principal.js) */
 export function passaCena(dt) {
   if (!CENA.on) return; if (CENA.M !== M || (estado !== 'jogo' && estado !== 'duelo')) { limpa(); return; } if (pausado) return; const p = CENA.p; if (!conversa && M.parado !== 'cena') { if (M.parado) { limpa(); return; } M.parado = 'cena'; }

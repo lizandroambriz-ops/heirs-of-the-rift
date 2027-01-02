@@ -967,7 +967,7 @@ function trabalhaV() {
 
 /* ---------- Ataques: de sete em sete minutos, mais ou menos. Avisam antes, e dizem de que lado vêm ---------- */
 const AVISO_A = 75, entreAtaques = () => entre(390, 470);
-const podeAtacar = () => J.vila.aberta && J.feitos.treino && J.raides >= 1 && !cap5On() && !(J.fechadas === 2 && !J.feitos.rapto) && !(J.fechadas > TORRE && !J.feitos.pais) && !(J.fechadas === CORACAO && !J.feitos.cerco) && !J.feitos.fim2;
+const podeAtacar = () => J.vila.aberta && J.feitos.treino && J.raides >= 1 && !cap5On() && !(J.fechadas === 2 && !J.feitos.rapto) && !(J.fechadas > TORRE && !J.feitos.pais) && !(J.fechadas === CORACAO && !J.feitos.cerco) && (!J.feitos.fim2 || !!J.feitos.cap30);
 const faltaAtaque = () => (J.vila.proxAt ? J.vila.proxAt - J.tempo : 1e9);
 function marcaAtaque(t) { const V = J.vila; V.proxAt = J.tempo + (t || entreAtaques()); V.ladoAt = escolhe(NOMES_L.filter(l => l !== V.ladoAt)); V.avisou = 0; }
 function relogioAtaque() {
@@ -8309,7 +8309,7 @@ const REACOES_V = {
   pocaoE({ p }) { const L = M.luis, q = POCOES[p]; anel(L.x, L.y - 10, 120, q.cor, 0.7, 13); faiscas(L.x, L.y - 20, 28, [q.cor, q.luz, '#ffffff'], 240, 6); letreiro(q.nome + '!', L.x, L.y - 104, q.luz, 25, 1.3); Som.toca('bebe'); if (p === 'dragao') { treme(16); clareia(0.7, CORES_D[L.corD][1]); Som.toca('rugeD'); } else Som.toca('poder'); },
   missao({ id }) { if (estadoM(id) !== 1) return; const [n, max] = quantoM(id), L = M.luis; if (n >= max) { quandoDer(() => dica(`Missão pronta: ${MISSOES[id].nome}! ${M.i < 0 ? 'Vai ter com' : 'Na vila, fala com'} ${artigo(MISSOES[id].de)} ${nomeV(MISSOES[id].de)}.`, 6)); Som.toca('evolui'); } else if (max > 1) { letreiro(`${MISSOES[id].nome}: ${n}/${max}`, L.x, L.y - 124, '#ffe27a', 18, 1.1); if (n % 5 === 0 || max < 6) Som.toca('chave'); } },
   cabra({ x, y }) { Som.toca('cabra'); faiscas(x, y - 12, 14, ['#ffffff', '#f3e8d4'], 170, 5); letreiro('Já para casa!', x, y - 58, '#ffffff', 21, 1.2); },
-  ola({ p }) { if (!M.parado && Math.random() < 0.75 && !sinalM(p.quem)) balao(p, escolhe(OLAS())); }, soldadoCai({ s }) { faiscas(s.x, s.y - 14, 10, ['#b8c2d0', '#ffffff'], 150, 4); Som.toca('bate', 1); },
+  ola({ p }) { if (!M.parado && !M.raide && Math.random() < 0.75 && !sinalM(p.quem)) balao(p, escolhe(OLAS())); }, soldadoCai({ s }) { faiscas(s.x, s.y - 14, 10, ['#b8c2d0', '#ffffff'], 150, 4); Som.toca('bate', 1); },
   faiscaR({ x0, y0, x, y }) { enfs.push({ tipo: 'salto', x: x0, y: y0, x1: x - x0, y1: y - y0, vida: 0.26, max: 0.26, s: Math.random() * 1e6 | 0 }); Som.toca('trovao'); },
 };
 const artigo = q => (['mira', 'mestra', 'ferreira', 'menina', 'avo', 'nzinga', 'marinheira', 'princesa', 'mae', 'ines'].includes(q) ? 'a' : 'o');
@@ -9617,7 +9617,7 @@ Object.assign(REACOES_V, {
   levantou({ m }) { letreiro('De pé outra vez!', m.x, m.y - 86, '#8fe05a', 22, 1.3); anel(m.x, m.y - 10, 70, '#8fe05a', 0.5, 8); Som.toca('cura'); },
   tombou({ m, por }) { faiscas(m.x, m.y - 14, 30, ['#ffffff', '#ffd84a'], 260, 6); anel(m.x, m.y - 8, 70, '#ffffff', 0.4); Som.toca('grande'); letreiro(`${por && por.nome ? por.nome : 'Alguém'} venceu ${m.nome}!`, m.x, m.y - 84, '#ffffff', 19, 1.6); },
   pelejaFim({ ganhou }) {
-    const L = M.luis, P = M.peleja; if (ganhou) { treme(14); clareia(0.8); Som.toca('grande'); letreiro(M.andar ? `Andar ${M.andar} feito!` : P.todos ? 'Ficaste de pé!' : 'A tua equipa venceu!', L.x, L.y - 124, '#ffe27a', 32, 2); faiscas(L.x, L.y - 30, 44, ['#ffd23c', '#ffffff', '#8fe05a'], 280, 6); } else { faiscas(L.x, L.y - 20, 30, ['#ffffff', '#ffc22e', '#2d6fd2'], 230, 5); treme(12); clareia(0.5, '#ff4a4a'); Som.toca('perde'); }
+    const L = M.luis, P = M.peleja; if (ganhou) { treme(14); clareia(0.8); Som.toca('grande'); letreiro(M.andar ? `Andar ${M.andar} feito!` : P.todos || !(P.nossos || []).length ? 'Ficaste de pé!' : 'A tua equipa venceu!', L.x, L.y - 124, '#ffe27a', 32, 2); faiscas(L.x, L.y - 30, 44, ['#ffd23c', '#ffffff', '#8fe05a'], 280, 6); } else { faiscas(L.x, L.y - 20, 30, ['#ffffff', '#ffc22e', '#2d6fd2'], 230, 5); treme(12); clareia(0.5, '#ff4a4a'); Som.toca('perde'); }
     const m9 = M; if (ganhou) M.parado = 'fala'; setTimeout(() => { if (M !== m9 || M.peleja !== P) return; M.peleja = null; M.anel = null; (ganhou ? P.vence : P.perde)(); }, 1400);
   },
   portaS({ x, y }) { treme(10); Som.toca('aterra'); Som.toca('bau'); faiscas(x, y - 40, 34, ['#ffe27a', '#ffffff', '#c4b694'], 260, 6); anel(x, y - 30, 120, '#ffe27a', 0.7, 12); },

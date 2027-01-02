@@ -1,5 +1,11 @@
 /* O que muda nas partes do 2D quando vêm para o 3D. Cada remendo tem de encontrar o seu sítio: se o 2D mudar, o montar.cjs avisa. */
 exports.js = {
+  /* depois do capítulo 30 os bandidos voltam a atacar a aldeia (entre o 21 e o 30 quem manda nos ataques é a saga) */
+  '1e-vila.js': [["!(J.fechadas === CORACAO && !J.feitos.cerco) && !J.feitos.fim2;", "!(J.fechadas === CORACAO && !J.feitos.cerco) && (!J.feitos.fim2 || !!J.feitos.cap30);"]],
+  /* durante um ataque ninguém diz que a vila está bonita */
+  '8b-aldeia.js': [["ola({ p }) { if (!M.parado &&", "ola({ p }) { if (!M.parado && !M.raide &&"]],
+  /* quem luta sozinho não lê «a tua equipa» */
+  '8k-lugares.js': [["P.todos ? 'Ficaste de pé!'", "P.todos || !(P.nossos || []).length ? 'Ficaste de pé!'"]],
   '8d-niveis.js': [['return q ? `Ganha-se no nível', 'return PODERES[p] && PODERES[p].ilha ? MAGIAS3.ondeT(p) : PODERES[p] && PODERES[p].cap ? `Ganha-se na história, no capítulo ${PODERES[p].cap}.` : q ? `Ganha-se no nível'], ['J.equip.filter(Boolean).length > 2', 'J.equip.filter(Boolean).length > 4']],
   '7-historia.js': [['escolher a tua arma e três poderes.', 'escolher a tua arma e cinco poderes.'], ['Só podes levar uma arma e três poderes.', 'Só podes levar uma arma e cinco poderes.']],
   /* errar numa pergunta não magoa: ver site/tres/pergunta3.js */

@@ -611,3 +611,6 @@ Fenda dos Robôs	Robot Rift
 Fenda do Metal	Metal Rift
 Laboratório do Doutor Frasquinho	Doctor Flask's Laboratory
 Fenda da Lua	Moon Rift
+@1i-licoes.js
+Um milhão escreve-se 1.000.000.	One million is written 1,000,000.
+Mil escreve-se 1.000.	One thousand is written 1,000.

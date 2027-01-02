@@ -108,5 +108,7 @@ function setaLivre(P) {
 /* quando a história acaba, a aldeia diz o que ainda há para descobrir */
 const MUITAS = 'Tens magias novas na mochila! Escolhe as tuas preferidas.';
 const CONVITE = 'Voa e procura as fendas perdidas! Cada uma guarda uma magia e uma arma.'; { const n0 = novidades; novidades = (...a) => { const r = n0(...a); if (J && J.livro && !capAgora() && J.feitos.fim2 && M && M.i < 0 && !M.parado && !conversa && abertas().length) quandoLivre(2600, () => dica(CONVITE, 7), -1); return r; }; }
+/* no mapa, depois do capítulo 30: em vez de mandar outra vez para os finais do capítulo 20, diz-se o que ainda há para fazer */
+{ const a0 = aSeguir; aSeguir = () => (J && J.livro && J.feitos.cap30 && !J.extra && !capAgora() && abertas().length ? CONVITE : a0()); }
 if (!window.TEXTOS3) window.TEXTOS3 = []; window.TEXTOS3.push([CONVITE, ''], [MUITAS, '']); regista({ ...MAGIAS });
 window.MAGIAS3 = { MAGIAS, PREM, get DA() { return Object.fromEntries(Object.entries(PREM).map(([id, l]) => [id, l[0].find(p => !arma9(p))])); }, ganha: ganhaIlha, abertas, falta: id => deve9(id, 9).length > 0, armas: armas9, ondeT, setaLivre, onde, convite: CONVITE, VIS }; void lim;

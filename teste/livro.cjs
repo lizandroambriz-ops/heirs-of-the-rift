@@ -1,0 +1,31 @@
+// As cenas dos capítulos 10, 23, 26 e 30 (LIVRO9, em jornada3.js) e o que se consertou com elas. node teste/livro.cjs     LINGUA=en também serve
+// Cada cena tem de acabar sozinha, com toques e com «Saltar» em qualquer altura, deixar o herói onde estava, e não repetir nem perder frases.
+const abre = require('../robos/teste/nav.js'), fs = require('fs'), path = require('path');
+(async () => {
+  let mal = 0; const base = JSON.parse(fs.readFileSync(path.join(__dirname, '../site/tres/capitulos3.json'), 'utf8')), diz = (ok, t, r) => { if (!ok) mal++; console.log(ok ? ' ok ' : 'MAL ', t, r === undefined ? '' : JSON.stringify(r).slice(0, 400)); };
+  for (const voz of [false, true]) {
+    const { p, erros, fim } = await abre({ w: 820, h: 1180, dpr: 1, voz, vozMs: 0 });
+    await p.evaluate(b => {
+      window.requestAnimationFrame = () => 0; ECRA3.lentos = -1e9; window.B9 = b; window.corre = (s, c) => { for (let i = 0; i < s * 30; i++) { avanca(1 / 30); if (i % 5 === 0) pinta1(1 / 6); if (c && c()) return i / 30; } return s; };
+      window.limpa9 = () => { conversa = null; $('dialogo').hidden = true; if (!$('fundo').hidden) fecha(); if (M) M.parado = null; };
+      window.jogo9 = n => { J = carrega(JSON.parse(JSON.stringify(B9[Math.min(n, 20) - 1]))); J.livro = 20; J.idade3 = 8; J.nome = 'Weza'; J.heroi = J.heroi || { p: 3, c: 1, f: '' }; if (n > 20) SAGA3.poeNaSaga(n); };
+      window.comeca9 = nome => { window.FIM = 0; if (nome === 'queda') { jogo9(10); J.fechadas = 3; J.feitos.mundo3 = 1; entraFenda(3); corre(2.4); limpa9(); M.monstros = []; M.brechas.forEach(q => { q.fechada = true; }); const q = M.guarda; M.luis.x = q.x - 40; M.luis.y = q.y + 80; window.L9 = [M.luis.x, M.luis.y]; fala(GUIAO.baraoFim, () => { FIM++; }); return; }
+        jogo9(20); const q = SAGA3.LIVRO2.flatMap(c => c.passos).find(x => x.faz.cena === nome || x.ultima === nome); SAGA3.criarCampo(q.faz.onde || (nome === 'rainha' ? 'ninho' : 'campo')); mostraLugar(); corre(2); limpa9(); window.L9 = [M.luis.x, M.luis.y]; JORNADA3.cenaLivro(nome, nome === 'rainha' ? [q.depois[2]] : q.faz.usa.map(i => q.depois[i]), () => { FIM++; }, () => { FIM = -9; }); };
+      window.toque9 = () => document.body.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, cancelable: true, clientX: 200, clientY: 500 }));
+      window.estado9 = () => ({ on: CENA3.CENA.on, fim: FIM, parado: M.parado, longe: Math.hypot(M.luis.x - L9[0], M.luis.y - L9[1]) | 0, alt: M.luis.alt || 0, cor: CENA3.CENA.on ? 0 : undefined });
+    }, base);
+    for (const n of ['queda', 'leva', 'copia', 'irmaos', 'rainha']) {
+      const bom = r => !r.on && r.fim === 1 && r.longe < 30 && !r.alt && r.parado !== 'cena';
+      const a = await p.evaluate(n9 => { comeca9(n9); const on = CENA3.CENA.on, k = CENA3.CENA.l.length, ditas = []; let u = ''; const t = corre(60, () => { const q = document.querySelector('#cena3 p').textContent; if (q && q !== u) ditas.push(u = q); return !CENA3.CENA.on; }); return { comecou: on, k, t: Math.round(t * 10) / 10, ditas, ...estado9() }; }, n); diz(a.comecou && bom(a) && a.t < 32 && a.ditas.length && !a.ditas.some(t => /\{|undefined/.test(t)), `${n}${voz ? ' (com voz)' : ''}: até ao fim`, a);
+      const b = await p.evaluate(n9 => { comeca9(n9); const k = CENA3.CENA.l.length; corre(1); let t = 1, toques = 0, ks = [0]; while (CENA3.CENA.on && t < 40) { const k0 = CENA3.CENA.k; toque9(); toques++; if (CENA3.CENA.on && CENA3.CENA.k > k0 + 1) ks.push('salto'); corre(0.6); t += 0.6; } return { k, toques, ks, ...estado9() }; }, n); diz(bom(b) && b.toques <= b.k + 1 && b.ks.length === 1, `${n}: um toque, um plano`, b);
+      const c = await p.evaluate(n9 => { const o = []; for (const s of [0.1, 0.9, 1.7, 2.6, 3.6, 5, 7]) { comeca9(n9); corre(s); if (CENA3.CENA.on) CENA3.saltaCena(); corre(0.3); const e = estado9(); if (e.on || e.fim !== 1 || e.longe > 60 || JORNADA3.ONDA.w) o.push([s, e, JORNADA3.ONDA.w]); } return o; }, n); diz(!c.length, `${n}: «Saltar» em sete alturas`, c);
+    }
+    /* na história: o que se viu não se ouve outra vez, e quem fecha o jogo a meio ouve tudo na aldeia */
+    const h = await p.evaluate(() => { const o = {}; for (const [n, cap, passo] of [['leva', 23, 0], ['copia', 26, 1], ['irmaos', 30, 0]]) for (const fechou of [0, 1]) { jogo9(cap); J.feitos['tit' + cap] = 1; Object.assign(SAGA3.saga(), { p: passo, a: 1 }); const P = SAGA3.passoAgora(); SAGA3.criarCampo(P.faz.onde); mostraLugar(); corre(2); limpa9(); const f0 = fala, ditas = []; fala = (l, d, q) => { ditas.push(...l.map(x => x[1])); if (d) d(); }; try { Object.assign(SAGA3.saga(), { f: 1 }); if (fechou) SAGA3.acabaPasso(); else { JORNADA3.cenaLivro(n, P.faz.usa.map(i => P.depois[i]), () => { SAGA3.saga().ce = Math.max(...P.faz.usa) + 1; SAGA3.acabaPasso(); }, () => {}); CENA3.saltaCena(); } } finally { fala = f0; } const conta = P.depois.filter(x => ditas.includes(x[1])).length; o[n + fechou] = [conta, P.depois.length, SAGA3.saga().p === passo + 1 || SAGA3.saga().c !== cap]; } return o; });
+    diz(h.leva0[0] === 0 && h.copia0[0] === 1 && h.irmaos0[0] === 2 && ['leva1', 'copia1', 'irmaos1'].every(k => h[k][0] === h[k][1]) && Object.values(h).every(x => x[2]), 'frases depois da cena, e sem a cena', h);
+    /* depois do capítulo 30: a aldeia volta a ser atacada, e o mapa já não manda para o capítulo 20 */
+    const d = await p.evaluate(() => { jogo9(30); J.feitos.cap30 = 1; J.feitos.tit30 = 1; J.feitos.fim2 = 1; J.raides = 5; J.vila.aberta = true; vaiVila(); corre(2); limpa9(); const o = { cap: capAgora(), ataca: podeAtacar(), diz: aSeguir() }; J.vila.proxAt = J.tempo + 2; let t = 0; for (; t < 90 && !M.raide; t += 0.5) { corre(0.5); if (conversa) { conversa.n = 999; proximaFala(); } if (!$('fundo').hidden) { const q = [...document.querySelectorAll('#cartao .bt')].pop(); if (q) q.click(); } } o.ataque = !!M.raide; o.t = t; delete J.feitos.cap30; o.antes = podeAtacar(); return o; }); diz(!d.cap && d.ataca && d.ataque && !d.antes && d.diz.length > 10 && !/20/.test(d.diz), 'depois do capítulo 30 o mundo continua acordado', d);
+    diz(!erros.length, 'sem erros', erros.slice(0, 2)); await fim();
+  }
+  console.log(mal ? `LIVRO: ${mal} problemas` : 'LIVRO: tudo bem'); process.exit(mal ? 1 : 0);
+})();

@@ -113,7 +113,7 @@ export function empunha(b, k, lam, mao = 'maoD') { const o = b.ossos[mao]; if (b
    o passo (C), que se soma direto, sem atraso; e os impulsos (aterrar, travar, levar um golpe). Os pés ficam sempre no chão:
    a altura do corpo calcula-se pelas pernas.
    e = { anda 0–1,2, passo em radianos, ar, vy, plana, golpe: { n 0–4, f 0–1 }, prepara 0–1, rebola 0–1, humor, fala, ouve, acena, danca, palmas,
-         festa, levanta, ajoelha, aponta, morto, mira, senta, dorme, dor, tonto, poder, junto, olhaY, trabalha, retrato } */
+         festa, levanta, ajoelha, aponta, morto, mira, senta, dorme, dor, tonto, poder, junto, abraca, olhaY, trabalha, retrato } */
 const CANAIS = ['rx', 'ry', 'rz', 'rX', 'rY', 'rZ', 'hy', 'tx', 'ty', 'tz', 'cx', 'cy', 'cz', 'ex', 'ey', 'ez', 'ee', 'dx', 'dy', 'dz', 'de', 'pe', 'pd', 'po', 'pp', 'je', 'jd', 'fe', 'fd', 'mx', 'mz', 'nx'];
 const zeros = () => { const o = {}; for (const n of CANAIS) o[n] = 0; return o; }, q = zeros(), C = zeros();
 const novoS = () => ({ P: zeros(), V: zeros(), a: 0, a0: 0, giro: 0, ry0: undefined, sq: 0, sv: 0, k1: 0.1, v1: 0, k2: 0.05, v2: 0, k3: 0, v3: 0, kz: 0, vz: 0, h: 0, hv: 0, ar: 0, fid: -1, fidF: 0, fidT: 2 + Math.random() * 5, dor: 0, g: 0, gn: 0, novo: 1 });
@@ -183,6 +183,7 @@ export function animaPessoa(b, dt, e) {
   if (e.senta) { q.pe = q.pd = -1.5; q.je = q.jd = 1.1; q.fe = q.fd = 0.2; q.po = 0.22; q.pp = -0.22; q.rY = -0.2; q.ex = -0.55; q.ee = -0.75; if (!gen && !e.acena) { q.dx = -0.55; q.de = -0.75; } }
   if (e.dorme) { q.rx = -1.5; q.rY = -0.22; q.cx = 0; q.pe = q.pd = 0; q.je = q.jd = 0.1; }
   if (e.poder) { q.ez = 2.35; q.dz = -2.35; q.ex = q.dx = -0.35; q.ee = q.de = -0.65; if (gen) { la = null; q.mx = 0.2; } q.tx = -0.24; q.cx = -0.4; q.rY += 0.04; q.pe = -0.3; q.je = 0.35; q.pd = -0.1; q.jd = 0.3; q.po = 0.22; q.pp = -0.22; q.fe = q.fd = -0.1; k = 24; z = 0.6; }
+  if (e.abraca) { /* um abraço: os braços à volta do outro, a cabeça de lado e um balanço pequenino */ q.ex = -1.5; q.dx = -1.25; q.ee = q.de = -0.55; q.ez = -0.42; q.dz = 0.42; q.ey = -0.35; q.dy = 0.35; q.tx = 0.14; q.cx = 0.2; q.cz = 0.16 + Math.sin(t * 1.8) * 0.04; q.tz = Math.sin(t * 1.8) * 0.05; if (gen) la = null; }
   if (e.junto) { q.ex = q.dx = -0.95; q.ee = q.de = -0.95; q.ez = -0.2; q.dz = 0.2; }
   if (e.retrato) { la = null; q.dx = -0.3; q.dz = -0.44; q.de = -1.3; q.mx = -1.4; q.ex = 0.1; q.ez = 0.62; q.ee = -1.35; q.ey = -0.9; }
   if (la !== null) q.mx = la - q.dx - q.de;      // a arma aponta sempre para onde deve, mexa-se o braço como se mexer
