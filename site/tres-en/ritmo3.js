@@ -40,7 +40,7 @@ const palavras = t => t.replace(/\{[^}|]*\|/g, '').split(/\s+/).filter(Boolean).
 export function corta9(t, max = 15) { let f = 0, r = '', q = ''; for (let i = 0; i < t.length; i++) { const c = t[i]; q += c; if (c === '{') f++; if (c === '}') f--; if (!f && /[.!?…]/.test(c) && (i + 1 >= t.length || (/\s/.test(t[i + 1]) && /[\p{Lu}{«]/u.test(t[i + 2] || 'A')))) { if (r && palavras(r + q) > max) return r.trim(); r += q; q = ''; } } return (r + q).trim(); }
 export function escolhe9(l, nome) {
   if (nome === 'chegada') return CHEGADA9; const p = PICA[nome]; if (p && l.length > p.length) { const r = p.map(i => l[i]).filter(Boolean); if (r.length) return r.map(([q, t]) => [q, corta9(t, 22)]); }
-  if (l.length > 2) { const resto = l.slice(1).filter(([q]) => q !== 'luis'); l = [l[0], resto[resto.length - 1] || l[l.length - 1]]; } return l.map(([q, t]) => [q, corta9(t)]);
+  if (l.length > 2 && !(typeof capAgora === 'function' && capAgora() > 20)) { const resto = l.slice(1).filter(([q]) => q !== 'luis'); l = [l[0], resto[resto.length - 1] || l[l.length - 1]]; } return l.map(([q, t]) => [q, corta9(t)]);
 }
 
 /* ---------- O balão: falas com o jogo a correr ---------- */
@@ -55,20 +55,27 @@ function segue9() {
 }
 /* o balão fica onde estaria a dica, e a dica desce para baixo dele */
 function poeTopo() { const c = caixa(), d = el('dica'); document.body.style.setProperty('--radio', c.offsetHeight + 'px'); const base = CENA.on ? (H > W ? 78 : 14) : parseFloat(getComputedStyle(d).top) || 124; if (base !== RAD.topo) { RAD.topo = base; c.style.top = base + 'px'; } }
-export function diz9(l) { if (!l.length) return; RAD.l = l.map(q => q.slice()); if (!RAD.q || RAD.t > 1.2) segue9(); }
+export function diz9(l) { if (!l.length) return; RAD.l = RAD.l.concat(l.map(q => q.slice())).slice(-8); if (!RAD.q) segue9(); }
 let tk = 0;
+let TOQUE9 = -9, comeu9 = -9; document.addEventListener('pointerdown', ev => { TOQUE9 = relogio; /* com um cartão à espera, um toque em qualquer sítio passa a frase; esse toque não carrega no cartão que aparece */ if (!RAD.espera || (ev.target.closest && ev.target.closest('#radio'))) return; ev.preventDefault(); ev.stopPropagation(); if (RAD.q && RAD.t > 0.6) { comeu9 = performance.now(); segue9(); if (!RAD.q) espera9(0); } }, true); document.addEventListener('click', ev => { if (ev.isTrusted && performance.now() - comeu9 < 450) { ev.preventDefault(); ev.stopPropagation(); } }, true); const espera9 = v => { if (RAD.espera === v) return; RAD.espera = v; document.body.classList.toggle('falaprimeiro9', !!v); };
+{ const s9 = document.createElement('style'); s9.textContent = 'body.falaprimeiro9 #fundo, body.falaprimeiro9 #enigma { visibility: hidden !important; pointer-events: none !important; } body.falaprimeiro9 #radio { z-index: 99; }'; document.head.append(s9); }
 function passaRadio(dt) {
-  if (!RAD.q) return; if ((estado !== 'jogo' && estado !== 'multidao') || !el('fundo').hidden || enigma || conversa) { RAD.fora += dt; if (RAD.fora > 0.12 || pausado) cala9(); return; } RAD.fora = 0; if (pausado) return;
+  if (!RAD.q) { espera9(0); return; } const tapa9 = !el('fundo').hidden || !!enigma; if (!tapa9) espera9(0); else if (!RAD.espera && !pausado && !conversa && (estado === 'jogo' || estado === 'multidao' || enigma) && relogio - TOQUE9 > 0.35) espera9(1);
+  if (RAD.espera) { RAD.fora = 0; RAD.t += dt; if ((RAD.lida && RAD.t > RAD.min) || RAD.t > 4 + RAD.min * 3) segue9(); /* se o som do aparelho parar a meio, a voz nunca diz que acabou: ao fim deste tempo segue-se na mesma */ if (!RAD.q) espera9(0); return; }
+  if ((estado !== 'jogo' && estado !== 'multidao') || !el('fundo').hidden || enigma || conversa) { RAD.fora += dt; if (RAD.fora > 0.12 || pausado) cala9(); return; } RAD.fora = 0; if (pausado) return;
   RAD.t += dt; if ((tk += dt) > 0.25) { tk = 0; poeTopo(); } if (RAD.lida && RAD.t > RAD.min) segue9();
 }
 
 /* ---------- As conversas ---------- */
 const f0 = fala; fala = (l, depois, fundo) => {
   if (!l || !l.length || !curto()) { f0(l, depois, fundo); return; } const nome = nomeDaConversa(l), c = escolhe9(l, nome);
-  if (fundo || GRANDES.includes(nome) || CENA.on || estado !== 'jogo' || !M) { cala9(); f0(c, depois, fundo); if (conversa) conversa.auto = 1; return; }
+  if (fundo || GRANDES.includes(nome) || CENA.on || estado !== 'jogo' || !M) { cala9(); palco9(l, nome, depois, fundo); if (conversa) conversa.auto = 1; return; }
   /* o que a conversa ia fazer no fim faz-se no passo seguinte, com o mundo parado até lá, como se se passassem as falas todas */
   M.parado = 'fala'; calaDica(); el('dialogo').hidden = true; RAD.fns.push({ f: depois, M }); diz9(c);
 };
+const quais9 = (l, nome, c) => { const p = PICA[nome]; if (p && l.length > p.length) return p.filter(i => l[i]); if (l.length < 3) return l.map((q, i) => i); return [0, l.map(q => q[0] + corta9(q[1])).lastIndexOf(c[1].join(''))]; };
+let SO9 = null; const prox0 = proximaFala; proximaFala = () => { const c = conversa; if (c && SO9) { c.so = SO9; SO9 = null; } if (c && c.so && !(c.k >= 0 && c.n < c.linhas[c.k][1].length)) { const i = c.k < 0 ? 0 : c.so.indexOf(c.k) + 1; c.k = (i < c.so.length ? c.so[i] : c.linhas.length) - 1; c.n = 1e9; } prox0(); };
+const palco9 = (l, nome, depois, fundo) => { const c = escolhe9(l, nome); if (nome === 'chegada' || nome === 'volta19') { f0(c, depois, fundo); return; } const cheia = l.slice(); SO9 = quais9(l, nome, c); SO9.forEach((i, j) => { cheia[i] = c[j]; }); f0(cheia, depois, fundo); };
 /* as cenas e os momentos grandes avançam sozinhos, quando a voz acaba (ou quando já houve tempo de ler) */
 function passaAuto(dt) {
   const c = conversa; if (c && c.auto) { const t = c.linhas[c.k][1]; if (c.kA !== c.k) { c.kA = c.k; c.tA = 0; } c.tA += dt; const n = palavras(t), voz = Voz.auto && Voz.aLer === 4; if (c.n >= t.length && !voz && c.tA > (Voz.auto ? 0.8 + n * 0.18 : 1.1 + n * 0.3) && !pausado) proximaFala(); return; }

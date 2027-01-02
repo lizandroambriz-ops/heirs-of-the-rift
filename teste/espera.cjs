@@ -1,0 +1,20 @@
+// Um cartão que espera pela fala (ritmo3.js) abre-se sempre: quando a voz acaba, com um toque em qualquer sítio, e mesmo que o som do aparelho pare a meio. node teste/espera.cjs
+const abre = require('../robos/teste/nav.js'), fs = require('fs'), path = require('path');
+(async () => {
+  let mal = 0; const base = JSON.parse(fs.readFileSync(path.join(__dirname, '../site/tres/capitulos3.json'), 'utf8'))[19], diz = (ok, t, r) => { if (!ok) mal++; console.log(ok ? ' ok ' : 'MAL ', t, JSON.stringify(r)); };
+  const { p, erros, fim } = await abre({ w: 820, h: 1180, dpr: 1, voz: true });
+  const r = await p.evaluate(async base => {
+    window.requestAnimationFrame = () => 0; ECRA3.lentos = -1e9; const esp = ms => new Promise(q => setTimeout(q, ms)), o = {}, L = [['mestra', 'Temos de falar os dois, com muita calma, sobre o que aconteceu ontem à noite.'], ['guarda', 'Eu também vou.']];
+    const comeca = async voz => { Voz.finge(voz); J = carrega(JSON.parse(JSON.stringify(base))); J.livro = 20; J.idade3 = 8; J.nome = 'Weza'; J.heroi = { p: 3, c: 1, f: '' }; vaiVila(); for (let i = 0; i < 90; i++) avanca(1 / 30); conversa = null; $('dialogo').hidden = true; if (!$('fundo').hidden) fecha(); M.parado = null; pausado = false; RITMO3.diz9(L); avanca(1 / 30); for (let i = 0; i < 20; i++) avanca(1 / 30); abre({ titulo: 'Arma nova!', corpo: '<p>Teste</p>', botoes: [['Boa!', () => { window.CARREGOU = 1; fecha(); }]] }); M.parado = 'carta'; for (let i = 0; i < 3; i++) avanca(1 / 30); }, presa = () => document.body.classList.contains('falaprimeiro9');
+    const conta = async (lim, faz) => { let t = 0; while (presa() && t < lim) { if (faz) faz(t); avanca(1 / 30); t += 1 / 30; if (Math.round(t * 30) % 10 === 0) await esp(1); } return Math.round(t * 10) / 10; };
+    await comeca(() => Promise.resolve()); o.normal = { esperou: presa(), t: await conta(60), abriu: !presa() && !$('fundo').hidden };
+    await comeca(() => new Promise(() => {})); o.somParado = { esperou: presa(), t: await conta(90), abriu: !presa() && !$('fundo').hidden };
+    await comeca(() => new Promise(() => {})); let n = 0; o.toques = { esperou: presa(), t: await conta(60, t => { if (t > (n + 1) * 0.9) { n++; document.body.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, cancelable: true, clientX: 300, clientY: 900 })); } }), n, abriu: !presa() && !$('fundo').hidden };
+    return o;
+  }, base);
+  diz(r.normal.esperou && r.normal.abriu && r.normal.t < 12, 'a voz acaba', r.normal); diz(r.somParado.esperou && r.somParado.abriu && r.somParado.t < 32, 'o som pára a meio', r.somParado); diz(r.toques.esperou && r.toques.abriu && r.toques.n <= 3 && r.toques.t < 5, 'com toques em qualquer sítio', r.toques);
+  /* um toque a sério: passa a frase e não carrega no botão que aparece por baixo do dedo */
+  await p.evaluate(() => { window.CARREGOU = 0; fecha(); M.parado = null; }); await p.evaluate(async () => { RITMO3.diz9([['guarda', 'Eu também vou.']]); for (let i = 0; i < 20; i++) avanca(1 / 30); abre({ titulo: 'Arma nova!', corpo: '<p>Teste</p>', botoes: [['Boa!', () => { window.CARREGOU = 1; fecha(); }]] }); M.parado = 'carta'; for (let i = 0; i < 30; i++) avanca(1 / 30); });
+  const b = await p.evaluate(() => { const q = document.querySelector('#cartao .botoes .bt').getBoundingClientRect(); return [q.left + q.width / 2, q.top + q.height / 2, document.body.classList.contains('falaprimeiro9')]; }); await p.touchscreen.tap(b[0], b[1]); await p.waitForTimeout(150); const a1 = await p.evaluate(() => { avanca(1 / 30); return [CARREGOU, document.body.classList.contains('falaprimeiro9'), $('fundo').hidden]; }); await p.waitForTimeout(500); await p.touchscreen.tap(b[0], b[1]); await p.waitForTimeout(150); const a2 = await p.evaluate(() => CARREGOU);
+  diz(b[2] && a1[0] === 0 && !a1[1] && !a1[2] && a2 === 1, 'o dedo não carrega sem querer no cartão', { a1, a2, esperava: b[2] }); diz(!erros.length, 'sem erros', erros.slice(0, 2)); await fim(); console.log(mal ? `ESPERA: ${mal} problemas` : 'ESPERA: tudo bem'); process.exit(mal ? 1 : 0);
+})();

@@ -56,7 +56,7 @@ export const LIVRO2 = [
     { faz: { t: 'chefe', txt: 'The copy has your moves. But it doesn\'t have your brain!', esp: 'aluno', quem: 'copia', nome: 'The Copy', vida: 60, golpes: ['some', 'corteG', 'gira', 'tiro3'], cortes: [0.66, 0.33], n: 1 }, depois: [['', 'The copy broke into a thousand black feathers.'], ['mestra', 'A magic mirror... The Count can\'t do this. Someone is helping him.']] },
   ] },
   { nome: 'The Race against the Raven', etapa: 'Faster', resumo: '{N} won a race in the sky, and the doors of the nest opened.', passos: [
-    { q: 'marinheira', outra: 'guarda', dica: 'Talk to the Sailor. The way to the nest is closed.', antes: [['marinheira', 'The Count\'s nest only opens for someone who flies faster than a raven.'], ['luis', 'Then it\'s a good thing I have a dragon!']], faz: { t: 'race', txt: 'Win a ring race in the sky. Look for a blue ring!' }, depois: [['marinheira', 'What a flight! Even the seagulls clapped.']] },
+    { q: 'marinheira', outra: 'guarda', dica: 'Talk to the Sailor. The way to the nest is closed.', antes: [['marinheira', 'The Count\'s nest only opens for someone who flies faster than a raven.'], ['luis', 'Then it\'s a good thing I have a dragon!']], faz: { t: 'argolasS', txt: 'Win a ring race in the sky. Look for a blue ring!' }, depois: [['marinheira', 'What a flight! Even the seagulls clapped.']] },
     { faz: { t: 'licao', c: 15, h: 'matematica', titulo: 'The wind sums' }, depois: [['marinheira', 'Now you know which way the wind blows. The nest is open!']], fim: 'abre' },
   ] },
   { nome: 'The Count\'s Nest', etapa: 'The raven\'s den', resumo: '{N} went into the giant nest in the clouds, and beat the Count\'s guards.', passos: [
@@ -130,7 +130,7 @@ const FAZ = {
   licao(F) { licao(F.c, F.h, g2 => { if (!g2) { naoDeu(); return; } J.enigmas++; ganha(F.h, 28); acabaPasso(); }, { titulo: F.titulo, rondas: 4 }); },
   enigma(F) { abreEnigma(F.e, grauLicao(18, F.h), g2 => { if (!g2) { naoDeu(); return; } J.enigmas++; ganha(F.h, 28); acabaPasso(); }, { titulo: F.titulo, semPontos: true, ...(F.msg ? { msg: F.msg } : {}) }); },
   voo(F) { const s = saga(); s.v = F.ilha; guarda(); cartao(F, TITULO_C(), 'Fly!', () => { if (window.VOAR3) VOAR3(); }, () => azulD(), 4.2, 300); },
-  corrida(F) { const s = saga(); s.r = 1; guarda(); cartao(F, TITULO_C(), 'Fly!', () => { if (window.VOAR3) VOAR3(); }, () => azulD(), 4.2, 300); },
+  argolasS(F) { const s = saga(); s.r = 1; guarda(); cartao(F, TITULO_C(), 'Fly!', () => { if (window.VOAR3) VOAR3(); }, () => azulD(), 4.2, 300); },
   raide(F) { cartao(F, TITULO_C(), 'Defend!', () => { RAIDE.on = M; comecaRaide(Math.max(3, J.raides), F.lado); }, () => COISAS[`pH.${Math.max(1, J.obras.muralha)}.1`][3](0), 3, 290); },
   poder(F) { const ja = J.poderes.includes(F.p); recebePoder(F.p); marca(); cartaPoder(F.p, () => quandoLivre(300, acabaPasso, -1)); void ja; },
 };
