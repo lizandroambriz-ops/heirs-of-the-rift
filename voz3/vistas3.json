@@ -645,7 +645,7 @@
   "t": "Quantos anos tens?",
   "como": "inteira",
   "onde": "carta Quantos anos tens?",
-  "n": 3
+  "n": 4
  },
  {
   "voz": "n",
@@ -1356,6 +1356,3912 @@
   "t": "O que estás a jogar agora também fica guardado.",
   "como": "falta",
   "onde": "carta Outros jogos",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "há cinco provas de entrada",
+  "t": "Há cinco provas de entrada.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "escolhe três as que quiseres",
+  "t": "Escolhe três, as que quiseres!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "isso logo se vê darian",
+  "t": "Isso logo se vê, Darian.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "três provas feitas",
+  "t": "Três provas feitas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "s",
+  "en": 0,
+  "k": "falta a última o boneco de pau",
+  "t": "Falta a última: o Boneco de Pau.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "escolhe três provas",
+  "t": "Escolhe três provas!",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "as setas mostram onde são",
+  "t": "As setas mostram onde são.",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "exame já fizeste zero de três provas",
+  "t": "Exame: já fizeste zero de três provas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "segue as setas",
+  "t": "Segue as setas!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "exame já fizeste um de três provas",
+  "t": "Exame: já fizeste um de três provas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "exame já fizeste dois de três provas",
+  "t": "Exame: já fizeste dois de três provas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "já fizeste um de três provas",
+  "t": "Já fizeste um de três provas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o boneco de pau espera por ti no meio da arena",
+  "t": "O Boneco de Pau espera por ti, no meio da arena!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "na academia n passou as provas e conheceu o darian e a mira",
+  "t": "Na Academia, {N} passou as provas e conheceu o Darian e a Mira.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "e da sua sombra saiu o azrakh",
+  "t": "E da sua sombra saiu o Azrakh!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a mira disse segue em frente",
+  "t": "A Mira disse: segue em frente.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "o animal mais rápido em terra",
+  "t": "O animal mais rápido em terra",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "palanca negra gigante",
+  "t": "Palanca-negra-gigante",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a rainha njinga",
+  "t": "A rainha Njinga",
+  "como": "montada",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma crisálida fechada",
+  "t": "Uma crisálida fechada",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "a crisálida abre se",
+  "t": "A crisálida abre-se",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "molhar as mãos",
+  "t": "Molhar as mãos",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "esfregar com sabão",
+  "t": "Esfregar com sabão",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "passar por água",
+  "t": "Passar por água",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "pô lo na panela com água",
+  "t": "Pô-lo na panela com água",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "esperar que coza",
+  "t": "Esperar que coza",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque",
+  "t": "porque",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "como se diz porque em inglês ?",
+  "t": "Como se diz porque em inglês?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 1,
+  "k": "because",
+  "t": "because",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quer dizer porque",
+  "t": "quer dizer porque.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada caixa tem dois peixes",
+  "t": "Cada caixa tem dois peixes.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos há em duas caixas ?",
+  "t": "Quantos há em duas caixas?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 10
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada cesta tem duas maçãs",
+  "t": "Cada cesta tem duas maçãs.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas há em duas cestas ?",
+  "t": "Quantas há em duas cestas?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 10
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada ninho tem dois ovos",
+  "t": "Cada ninho tem dois ovos.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos há em dois ninhos ?",
+  "t": "Quantos há em dois ninhos?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 10
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada saco tem duas laranjas",
+  "t": "Cada saco tem duas laranjas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas há em dois sacos ?",
+  "t": "Quantas há em dois sacos?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 10
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada árvore tem duas bananas",
+  "t": "Cada árvore tem duas bananas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas há em duas árvores ?",
+  "t": "Quantas há em duas árvores?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 10
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada caixa tem três peixes",
+  "t": "Cada caixa tem três peixes.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos há em três caixas ?",
+  "t": "Quantos há em três caixas?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 8
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada cesta tem três maçãs",
+  "t": "Cada cesta tem três maçãs.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas há em três cestas ?",
+  "t": "Quantas há em três cestas?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 8
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada ninho tem três ovos",
+  "t": "Cada ninho tem três ovos.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos há em três ninhos ?",
+  "t": "Quantos há em três ninhos?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 8
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada saco tem três laranjas",
+  "t": "Cada saco tem três laranjas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas há em três sacos ?",
+  "t": "Quantas há em três sacos?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 8
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada árvore tem três bananas",
+  "t": "Cada árvore tem três bananas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas há em três árvores ?",
+  "t": "Quantas há em três árvores?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 8
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada caixa tem quatro peixes",
+  "t": "Cada caixa tem quatro peixes.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos há em quatro caixas ?",
+  "t": "Quantos há em quatro caixas?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 6
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada cesta tem quatro maçãs",
+  "t": "Cada cesta tem quatro maçãs.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas há em quatro cestas ?",
+  "t": "Quantas há em quatro cestas?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 6
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada ninho tem quatro ovos",
+  "t": "Cada ninho tem quatro ovos.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos há em quatro ninhos ?",
+  "t": "Quantos há em quatro ninhos?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 6
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada saco tem quatro laranjas",
+  "t": "Cada saco tem quatro laranjas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas há em quatro sacos ?",
+  "t": "Quantas há em quatro sacos?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 6
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada árvore tem quatro bananas",
+  "t": "Cada árvore tem quatro bananas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas há em quatro árvores ?",
+  "t": "Quantas há em quatro árvores?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 6
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada caixa tem cinco peixes",
+  "t": "Cada caixa tem cinco peixes.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos há em cinco caixas ?",
+  "t": "Quantos há em cinco caixas?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada cesta tem cinco maçãs",
+  "t": "Cada cesta tem cinco maçãs.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas há em cinco cestas ?",
+  "t": "Quantas há em cinco cestas?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada ninho tem cinco ovos",
+  "t": "Cada ninho tem cinco ovos.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantos há em cinco ninhos ?",
+  "t": "Quantos há em cinco ninhos?",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada saco tem cinco laranjas",
+  "t": "Cada saco tem cinco laranjas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas há em cinco sacos ?",
+  "t": "Quantas há em cinco sacos?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada árvore tem cinco bananas",
+  "t": "Cada árvore tem cinco bananas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quantas há em cinco árvores ?",
+  "t": "Quantas há em cinco árvores?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 5
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada caixa tem seis peixes",
+  "t": "Cada caixa tem seis peixes.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada cesta tem seis maçãs",
+  "t": "Cada cesta tem seis maçãs.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada ninho tem seis ovos",
+  "t": "Cada ninho tem seis ovos.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada saco tem seis laranjas",
+  "t": "Cada saco tem seis laranjas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada árvore tem seis bananas",
+  "t": "Cada árvore tem seis bananas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 4
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada caixa tem sete peixes",
+  "t": "Cada caixa tem sete peixes.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada cesta tem sete maçãs",
+  "t": "Cada cesta tem sete maçãs.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada ninho tem sete ovos",
+  "t": "Cada ninho tem sete ovos.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada saco tem sete laranjas",
+  "t": "Cada saco tem sete laranjas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada árvore tem sete bananas",
+  "t": "Cada árvore tem sete bananas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada caixa tem oito peixes",
+  "t": "Cada caixa tem oito peixes.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada cesta tem oito maçãs",
+  "t": "Cada cesta tem oito maçãs.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada ninho tem oito ovos",
+  "t": "Cada ninho tem oito ovos.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada saco tem oito laranjas",
+  "t": "Cada saco tem oito laranjas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada árvore tem oito bananas",
+  "t": "Cada árvore tem oito bananas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 3
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada caixa tem nove peixes",
+  "t": "Cada caixa tem nove peixes.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada cesta tem nove maçãs",
+  "t": "Cada cesta tem nove maçãs.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada ninho tem nove ovos",
+  "t": "Cada ninho tem nove ovos.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada saco tem nove laranjas",
+  "t": "Cada saco tem nove laranjas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada árvore tem nove bananas",
+  "t": "Cada árvore tem nove bananas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada caixa tem dez peixes",
+  "t": "Cada caixa tem dez peixes.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada cesta tem dez maçãs",
+  "t": "Cada cesta tem dez maçãs.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada ninho tem dez ovos",
+  "t": "Cada ninho tem dez ovos.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada saco tem dez laranjas",
+  "t": "Cada saco tem dez laranjas.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cada árvore tem dez bananas",
+  "t": "Cada árvore tem dez bananas.",
+  "como": "montada",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena uma dezena e uma unidade",
+  "t": "uma centena, uma dezena e uma unidade.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas uma dezena e uma unidade",
+  "t": "duas centenas, uma dezena e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas uma dezena e uma unidade",
+  "t": "três centenas, uma dezena e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas uma dezena e uma unidade",
+  "t": "quatro centenas, uma dezena e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas uma dezena e uma unidade",
+  "t": "cinco centenas, uma dezena e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas uma dezena e uma unidade",
+  "t": "seis centenas, uma dezena e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas uma dezena e uma unidade",
+  "t": "sete centenas, uma dezena e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas uma dezena e uma unidade",
+  "t": "oito centenas, uma dezena e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas uma dezena e uma unidade",
+  "t": "nove centenas, uma dezena e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "i",
+  "en": 1,
+  "k": "go straight on",
+  "t": "Go straight on!",
+  "como": "inteira",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quanto valem ao todo ?",
+  "t": "Quanto valem ao todo?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "em que reino viveu kimpa vita ?",
+  "t": "Em que reino viveu Kimpa Vita?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena quatro dezenas e cinco unidades",
+  "t": "uma centena, quatro dezenas e cinco unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas uma dezena e oito unidades",
+  "t": "cinco centenas, uma dezena e oito unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas cinco dezenas e uma unidade",
+  "t": "cinco centenas, cinco dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas uma dezena e oito unidades",
+  "t": "duas centenas, uma dezena e oito unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas sete dezenas e uma unidade",
+  "t": "seis centenas, sete dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas uma dezena e quatro unidades",
+  "t": "seis centenas, uma dezena e quatro unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas uma dezena e três unidades",
+  "t": "três centenas, uma dezena e três unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas uma dezena e cinco unidades",
+  "t": "nove centenas, uma dezena e cinco unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas uma dezena e duas unidades",
+  "t": "nove centenas, uma dezena e duas unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena nove dezenas e uma unidade",
+  "t": "uma centena, nove dezenas e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas uma dezena e sete unidades",
+  "t": "nove centenas, uma dezena e sete unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas nove dezenas e uma unidade",
+  "t": "seis centenas, nove dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena três dezenas e cinco unidades",
+  "t": "uma centena, três dezenas e cinco unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas uma dezena e duas unidades",
+  "t": "três centenas, uma dezena e duas unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena oito dezenas e sete unidades",
+  "t": "uma centena, oito dezenas e sete unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas quatro dezenas e uma unidade",
+  "t": "cinco centenas, quatro dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena uma dezena e sete unidades",
+  "t": "uma centena, uma dezena e sete unidades.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas uma dezena e cinco unidades",
+  "t": "oito centenas, uma dezena e cinco unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena duas dezenas e seis unidades",
+  "t": "uma centena, duas dezenas e seis unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena duas dezenas e duas unidades",
+  "t": "uma centena, duas dezenas e duas unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas uma dezena e três unidades",
+  "t": "sete centenas, uma dezena e três unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas uma dezena e sete unidades",
+  "t": "duas centenas, uma dezena e sete unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas uma dezena e seis unidades",
+  "t": "quatro centenas, uma dezena e seis unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas uma dezena e três unidades",
+  "t": "cinco centenas, uma dezena e três unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas uma dezena e quatro unidades",
+  "t": "sete centenas, uma dezena e quatro unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas nove dezenas e uma unidade",
+  "t": "sete centenas, nove dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena duas dezenas e oito unidades",
+  "t": "uma centena, duas dezenas e oito unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas uma dezena e cinco unidades",
+  "t": "quatro centenas, uma dezena e cinco unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas sete dezenas e uma unidade",
+  "t": "três centenas, sete dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas oito dezenas e uma unidade",
+  "t": "sete centenas, oito dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena três dezenas e seis unidades",
+  "t": "uma centena, três dezenas e seis unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas uma dezena e nove unidades",
+  "t": "seis centenas, uma dezena e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas uma dezena e quatro unidades",
+  "t": "cinco centenas, uma dezena e quatro unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas nove dezenas e uma unidade",
+  "t": "duas centenas, nove dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena nove dezenas e quatro unidades",
+  "t": "uma centena, nove dezenas e quatro unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas quatro dezenas e uma unidade",
+  "t": "duas centenas, quatro dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena oito dezenas e oito unidades",
+  "t": "uma centena, oito dezenas e oito unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas oito dezenas e uma unidade",
+  "t": "quatro centenas, oito dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena seis dezenas e sete unidades",
+  "t": "uma centena, seis dezenas e sete unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas uma dezena e nove unidades",
+  "t": "duas centenas, uma dezena e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas uma dezena e nove unidades",
+  "t": "sete centenas, uma dezena e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena cinco dezenas e uma unidade",
+  "t": "uma centena, cinco dezenas e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena quatro dezenas e sete unidades",
+  "t": "uma centena, quatro dezenas e sete unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena uma dezena e seis unidades",
+  "t": "uma centena, uma dezena e seis unidades.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena sete dezenas e seis unidades",
+  "t": "uma centena, sete dezenas e seis unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas uma dezena e três unidades",
+  "t": "nove centenas, uma dezena e três unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena nove dezenas e nove unidades",
+  "t": "uma centena, nove dezenas e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas uma dezena e duas unidades",
+  "t": "duas centenas, uma dezena e duas unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena cinco dezenas e oito unidades",
+  "t": "uma centena, cinco dezenas e oito unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena nove dezenas e sete unidades",
+  "t": "uma centena, nove dezenas e sete unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena cinco dezenas e cinco unidades",
+  "t": "uma centena, cinco dezenas e cinco unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena seis dezenas e cinco unidades",
+  "t": "uma centena, seis dezenas e cinco unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas uma dezena e quatro unidades",
+  "t": "quatro centenas, uma dezena e quatro unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas sete dezenas e uma unidade",
+  "t": "sete centenas, sete dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena quatro dezenas e uma unidade",
+  "t": "uma centena, quatro dezenas e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas três dezenas e uma unidade",
+  "t": "oito centenas, três dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas uma dezena e nove unidades",
+  "t": "nove centenas, uma dezena e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas uma dezena e cinco unidades",
+  "t": "sete centenas, uma dezena e cinco unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena três dezenas e uma unidade",
+  "t": "uma centena, três dezenas e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas duas dezenas e uma unidade",
+  "t": "sete centenas, duas dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas quatro dezenas e uma unidade",
+  "t": "quatro centenas, quatro dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena seis dezenas e seis unidades",
+  "t": "uma centena, seis dezenas e seis unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas sete dezenas e uma unidade",
+  "t": "oito centenas, sete dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas uma dezena e nove unidades",
+  "t": "oito centenas, uma dezena e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena duas dezenas e cinco unidades",
+  "t": "uma centena, duas dezenas e cinco unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas uma dezena e seis unidades",
+  "t": "sete centenas, uma dezena e seis unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena seis dezenas e uma unidade",
+  "t": "uma centena, seis dezenas e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas três dezenas e uma unidade",
+  "t": "quatro centenas, três dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena cinco dezenas e sete unidades",
+  "t": "uma centena, cinco dezenas e sete unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas uma dezena e oito unidades",
+  "t": "quatro centenas, uma dezena e oito unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena nove dezenas e duas unidades",
+  "t": "uma centena, nove dezenas e duas unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas uma dezena e oito unidades",
+  "t": "seis centenas, uma dezena e oito unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas cinco dezenas e uma unidade",
+  "t": "duas centenas, cinco dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas uma dezena e sete unidades",
+  "t": "três centenas, uma dezena e sete unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena quatro dezenas e duas unidades",
+  "t": "uma centena, quatro dezenas e duas unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas seis dezenas e uma unidade",
+  "t": "sete centenas, seis dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena sete dezenas e duas unidades",
+  "t": "uma centena, sete dezenas e duas unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas cinco dezenas e uma unidade",
+  "t": "três centenas, cinco dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas uma dezena e oito unidades",
+  "t": "sete centenas, uma dezena e oito unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas uma dezena e duas unidades",
+  "t": "cinco centenas, uma dezena e duas unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena sete dezenas e cinco unidades",
+  "t": "uma centena, sete dezenas e cinco unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas oito dezenas e uma unidade",
+  "t": "seis centenas, oito dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena duas dezenas e uma unidade",
+  "t": "uma centena, duas dezenas e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas duas dezenas e uma unidade",
+  "t": "quatro centenas, duas dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas sete dezenas e uma unidade",
+  "t": "cinco centenas, sete dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas sete dezenas e uma unidade",
+  "t": "nove centenas, sete dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas quatro dezenas e uma unidade",
+  "t": "oito centenas, quatro dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas cinco dezenas e uma unidade",
+  "t": "seis centenas, cinco dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas uma dezena e nove unidades",
+  "t": "quatro centenas, uma dezena e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas sete dezenas e uma unidade",
+  "t": "duas centenas, sete dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena sete dezenas e nove unidades",
+  "t": "uma centena, sete dezenas e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena três dezenas e três unidades",
+  "t": "uma centena, três dezenas e três unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas seis dezenas e uma unidade",
+  "t": "nove centenas, seis dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena uma dezena e oito unidades",
+  "t": "uma centena, uma dezena e oito unidades.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas duas dezenas e uma unidade",
+  "t": "oito centenas, duas dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas uma dezena e cinco unidades",
+  "t": "cinco centenas, uma dezena e cinco unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas nove dezenas e uma unidade",
+  "t": "nove centenas, nove dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena uma dezena e duas unidades",
+  "t": "uma centena, uma dezena e duas unidades.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena quatro dezenas e quatro unidades",
+  "t": "uma centena, quatro dezenas e quatro unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena quatro dezenas e nove unidades",
+  "t": "uma centena, quatro dezenas e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena sete dezenas e uma unidade",
+  "t": "uma centena, sete dezenas e uma unidade.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas duas dezenas e uma unidade",
+  "t": "duas centenas, duas dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas cinco dezenas e uma unidade",
+  "t": "sete centenas, cinco dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena seis dezenas e oito unidades",
+  "t": "uma centena, seis dezenas e oito unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas três dezenas e uma unidade",
+  "t": "duas centenas, três dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena duas dezenas e quatro unidades",
+  "t": "uma centena, duas dezenas e quatro unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas seis dezenas e uma unidade",
+  "t": "seis centenas, seis dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares oito centenas e uma dezena nove mil oitocentos e dez",
+  "t": "nove milhares, oito centenas e uma dezena: nove mil oitocentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar oito centenas e sete dezenas mil oitocentos e setenta",
+  "t": "um milhar, oito centenas e sete dezenas: mil oitocentos e setenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar duas centenas e duas dezenas mil duzentos e vinte",
+  "t": "um milhar, duas centenas e duas dezenas: mil duzentos e vinte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares sete centenas e uma dezena nove mil setecentos e dez",
+  "t": "nove milhares, sete centenas e uma dezena: nove mil setecentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares nove centenas e uma dezena sete mil novecentos e dez",
+  "t": "sete milhares, nove centenas e uma dezena: sete mil novecentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares uma centena e cinco dezenas oito mil cento e cinquenta",
+  "t": "oito milhares, uma centena e cinco dezenas: oito mil cento e cinquenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar três centenas e nove dezenas mil trezentos e noventa",
+  "t": "um milhar, três centenas e nove dezenas: mil trezentos e noventa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares uma centena e nove dezenas sete mil cento e noventa",
+  "t": "sete milhares, uma centena e nove dezenas: sete mil cento e noventa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar quatro centenas e uma dezena mil quatrocentos e dez",
+  "t": "um milhar, quatro centenas e uma dezena: mil quatrocentos e dez.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares oito centenas e uma dezena dois mil oitocentos e dez",
+  "t": "dois milhares, oito centenas e uma dezena: dois mil oitocentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares uma centena e três dezenas seis mil cento e trinta",
+  "t": "seis milhares, uma centena e três dezenas: seis mil cento e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar três centenas e seis dezenas mil trezentos e sessenta",
+  "t": "um milhar, três centenas e seis dezenas: mil trezentos e sessenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares uma centena e oito dezenas quatro mil cento e oitenta",
+  "t": "quatro milhares, uma centena e oito dezenas: quatro mil cento e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares nove centenas e uma dezena três mil novecentos e dez",
+  "t": "três milhares, nove centenas e uma dezena: três mil novecentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar quatro centenas e três dezenas mil quatrocentos e trinta",
+  "t": "um milhar, quatro centenas e três dezenas: mil quatrocentos e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares três centenas e uma dezena seis mil trezentos e dez",
+  "t": "seis milhares, três centenas e uma dezena: seis mil trezentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar uma centena e sete dezenas mil cento e setenta",
+  "t": "um milhar, uma centena e sete dezenas: mil cento e setenta.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares cinco centenas e uma dezena sete mil quinhentos e dez",
+  "t": "sete milhares, cinco centenas e uma dezena: sete mil quinhentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares uma centena e cinco dezenas seis mil cento e cinquenta",
+  "t": "seis milhares, uma centena e cinco dezenas: seis mil cento e cinquenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares cinco centenas e uma dezena nove mil quinhentos e dez",
+  "t": "nove milhares, cinco centenas e uma dezena: nove mil quinhentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares uma centena e oito dezenas seis mil cento e oitenta",
+  "t": "seis milhares, uma centena e oito dezenas: seis mil cento e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares uma centena e três dezenas nove mil cento e trinta",
+  "t": "nove milhares, uma centena e três dezenas: nove mil cento e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares oito centenas e uma dezena três mil oitocentos e dez",
+  "t": "três milhares, oito centenas e uma dezena: três mil oitocentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares uma centena e quatro dezenas cinco mil cento e quarenta",
+  "t": "cinco milhares, uma centena e quatro dezenas: cinco mil cento e quarenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares sete centenas e uma dezena três mil setecentos e dez",
+  "t": "três milhares, sete centenas e uma dezena: três mil setecentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar seis centenas e nove dezenas mil seiscentos e noventa",
+  "t": "um milhar, seis centenas e nove dezenas: mil seiscentos e noventa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares quatro centenas e uma dezena cinco mil quatrocentos e dez",
+  "t": "cinco milhares, quatro centenas e uma dezena: cinco mil quatrocentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares nove centenas e uma dezena nove mil novecentos e dez",
+  "t": "nove milhares, nove centenas e uma dezena: nove mil novecentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares cinco centenas e uma dezena cinco mil quinhentos e dez",
+  "t": "cinco milhares, cinco centenas e uma dezena: cinco mil quinhentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares uma centena e duas dezenas sete mil cento e vinte",
+  "t": "sete milhares, uma centena e duas dezenas: sete mil cento e vinte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar sete centenas e oito dezenas mil setecentos e oitenta",
+  "t": "um milhar, sete centenas e oito dezenas: mil setecentos e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar seis centenas e duas dezenas mil seiscentos e vinte",
+  "t": "um milhar, seis centenas e duas dezenas: mil seiscentos e vinte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares uma centena e uma dezena três mil cento e dez",
+  "t": "três milhares, uma centena e uma dezena: três mil cento e dez.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares uma centena e três dezenas dois mil cento e trinta",
+  "t": "dois milhares, uma centena e três dezenas: dois mil cento e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar duas centenas e uma dezena mil duzentos e dez",
+  "t": "um milhar, duas centenas e uma dezena: mil duzentos e dez.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar três centenas e uma dezena mil trezentos e dez",
+  "t": "um milhar, três centenas e uma dezena: mil trezentos e dez.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar quatro centenas e oito dezenas mil quatrocentos e oitenta",
+  "t": "um milhar, quatro centenas e oito dezenas: mil quatrocentos e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar três centenas e duas dezenas mil trezentos e vinte",
+  "t": "um milhar, três centenas e duas dezenas: mil trezentos e vinte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar nove centenas e seis dezenas mil novecentos e sessenta",
+  "t": "um milhar, nove centenas e seis dezenas: mil novecentos e sessenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar três centenas e cinco dezenas mil trezentos e cinquenta",
+  "t": "um milhar, três centenas e cinco dezenas: mil trezentos e cinquenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar quatro centenas e quatro dezenas mil quatrocentos e quarenta",
+  "t": "um milhar, quatro centenas e quatro dezenas: mil quatrocentos e quarenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar duas centenas e quatro dezenas mil duzentos e quarenta",
+  "t": "um milhar, duas centenas e quatro dezenas: mil duzentos e quarenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar cinco centenas e nove dezenas mil quinhentos e noventa",
+  "t": "um milhar, cinco centenas e nove dezenas: mil quinhentos e noventa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares uma centena e quatro dezenas dois mil cento e quarenta",
+  "t": "dois milhares, uma centena e quatro dezenas: dois mil cento e quarenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar três centenas e sete dezenas mil trezentos e setenta",
+  "t": "um milhar, três centenas e sete dezenas: mil trezentos e setenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar cinco centenas e sete dezenas mil quinhentos e setenta",
+  "t": "um milhar, cinco centenas e sete dezenas: mil quinhentos e setenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares uma centena e sete dezenas três mil cento e setenta",
+  "t": "três milhares, uma centena e sete dezenas: três mil cento e setenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar três centenas e três dezenas mil trezentos e trinta",
+  "t": "um milhar, três centenas e três dezenas: mil trezentos e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares três centenas e uma dezena cinco mil trezentos e dez",
+  "t": "cinco milhares, três centenas e uma dezena: cinco mil trezentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar uma centena e uma dezena mil cento e dez",
+  "t": "um milhar, uma centena e uma dezena: mil cento e dez.",
+  "como": "salta 3",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar sete centenas e nove dezenas mil setecentos e noventa",
+  "t": "um milhar, sete centenas e nove dezenas: mil setecentos e noventa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares uma centena e oito dezenas dois mil cento e oitenta",
+  "t": "dois milhares, uma centena e oito dezenas: dois mil cento e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares cinco centenas e uma dezena seis mil quinhentos e dez",
+  "t": "seis milhares, cinco centenas e uma dezena: seis mil quinhentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares três centenas e uma dezena oito mil trezentos e dez",
+  "t": "oito milhares, três centenas e uma dezena: oito mil trezentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar quatro centenas e seis dezenas mil quatrocentos e sessenta",
+  "t": "um milhar, quatro centenas e seis dezenas: mil quatrocentos e sessenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares uma centena e nove dezenas oito mil cento e noventa",
+  "t": "oito milhares, uma centena e nove dezenas: oito mil cento e noventa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar oito centenas e três dezenas mil oitocentos e trinta",
+  "t": "um milhar, oito centenas e três dezenas: mil oitocentos e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar cinco centenas e duas dezenas mil quinhentos e vinte",
+  "t": "um milhar, cinco centenas e duas dezenas: mil quinhentos e vinte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar cinco centenas e cinco dezenas mil quinhentos e cinquenta",
+  "t": "um milhar, cinco centenas e cinco dezenas: mil quinhentos e cinquenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar nove centenas e uma dezena mil novecentos e dez",
+  "t": "um milhar, nove centenas e uma dezena: mil novecentos e dez.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares uma centena e cinco dezenas nove mil cento e cinquenta",
+  "t": "nove milhares, uma centena e cinco dezenas: nove mil cento e cinquenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares uma centena e nove dezenas dois mil cento e noventa",
+  "t": "dois milhares, uma centena e nove dezenas: dois mil cento e noventa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar seis centenas e oito dezenas mil seiscentos e oitenta",
+  "t": "um milhar, seis centenas e oito dezenas: mil seiscentos e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares uma centena e quatro dezenas quatro mil cento e quarenta",
+  "t": "quatro milhares, uma centena e quatro dezenas: quatro mil cento e quarenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares oito centenas e uma dezena quatro mil oitocentos e dez",
+  "t": "quatro milhares, oito centenas e uma dezena: quatro mil oitocentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares seis centenas e uma dezena seis mil seiscentos e dez",
+  "t": "seis milhares, seis centenas e uma dezena: seis mil seiscentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar duas centenas e nove dezenas mil duzentos e noventa",
+  "t": "um milhar, duas centenas e nove dezenas: mil duzentos e noventa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares uma centena e sete dezenas oito mil cento e setenta",
+  "t": "oito milhares, uma centena e sete dezenas: oito mil cento e setenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar três centenas e oito dezenas mil trezentos e oitenta",
+  "t": "um milhar, três centenas e oito dezenas: mil trezentos e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares uma centena e cinco dezenas cinco mil cento e cinquenta",
+  "t": "cinco milhares, uma centena e cinco dezenas: cinco mil cento e cinquenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares uma centena e oito dezenas sete mil cento e oitenta",
+  "t": "sete milhares, uma centena e oito dezenas: sete mil cento e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares oito centenas e uma dezena seis mil oitocentos e dez",
+  "t": "seis milhares, oito centenas e uma dezena: seis mil oitocentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares sete centenas e uma dezena oito mil setecentos e dez",
+  "t": "oito milhares, sete centenas e uma dezena: oito mil setecentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares uma centena e seis dezenas nove mil cento e sessenta",
+  "t": "nove milhares, uma centena e seis dezenas: nove mil cento e sessenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares duas centenas e uma dezena sete mil duzentos e dez",
+  "t": "sete milhares, duas centenas e uma dezena: sete mil duzentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares uma centena e três dezenas oito mil cento e trinta",
+  "t": "oito milhares, uma centena e três dezenas: oito mil cento e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares uma centena e seis dezenas dois mil cento e sessenta",
+  "t": "dois milhares, uma centena e seis dezenas: dois mil cento e sessenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar nove centenas e nove dezenas mil novecentos e noventa",
+  "t": "um milhar, nove centenas e nove dezenas: mil novecentos e noventa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar nove centenas e duas dezenas mil novecentos e vinte",
+  "t": "um milhar, nove centenas e duas dezenas: mil novecentos e vinte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares sete centenas e uma dezena sete mil setecentos e dez",
+  "t": "sete milhares, sete centenas e uma dezena: sete mil setecentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares seis centenas e uma dezena dois mil seiscentos e dez",
+  "t": "dois milhares, seis centenas e uma dezena: dois mil seiscentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar cinco centenas e três dezenas mil quinhentos e trinta",
+  "t": "um milhar, cinco centenas e três dezenas: mil quinhentos e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares uma centena e quatro dezenas oito mil cento e quarenta",
+  "t": "oito milhares, uma centena e quatro dezenas: oito mil cento e quarenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar cinco centenas e oito dezenas mil quinhentos e oitenta",
+  "t": "um milhar, cinco centenas e oito dezenas: mil quinhentos e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar oito centenas e duas dezenas mil oitocentos e vinte",
+  "t": "um milhar, oito centenas e duas dezenas: mil oitocentos e vinte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares oito centenas e uma dezena cinco mil oitocentos e dez",
+  "t": "cinco milhares, oito centenas e uma dezena: cinco mil oitocentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar duas centenas e três dezenas mil duzentos e trinta",
+  "t": "um milhar, duas centenas e três dezenas: mil duzentos e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar sete centenas e seis dezenas mil setecentos e sessenta",
+  "t": "um milhar, sete centenas e seis dezenas: mil setecentos e sessenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar sete centenas e uma dezena mil setecentos e dez",
+  "t": "um milhar, sete centenas e uma dezena: mil setecentos e dez.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares duas centenas e uma dezena nove mil duzentos e dez",
+  "t": "nove milhares, duas centenas e uma dezena: nove mil duzentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares uma centena e sete dezenas sete mil cento e setenta",
+  "t": "sete milhares, uma centena e sete dezenas: sete mil cento e setenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar uma centena e duas dezenas mil cento e vinte",
+  "t": "um milhar, uma centena e duas dezenas: mil cento e vinte.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares uma centena e seis dezenas oito mil cento e sessenta",
+  "t": "oito milhares, uma centena e seis dezenas: oito mil cento e sessenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares três centenas e uma dezena três mil trezentos e dez",
+  "t": "três milhares, três centenas e uma dezena: três mil trezentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares quatro centenas e uma dezena nove mil quatrocentos e dez",
+  "t": "nove milhares, quatro centenas e uma dezena: nove mil quatrocentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "para multiplicar por cem cada algarismo anda duas casas para a esquerda",
+  "t": "Para multiplicar por cem, cada algarismo anda duas casas para a esquerda.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 77
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "que comunidade junta os nove países que falam português ?",
+  "t": "Que comunidade junta os nove países que falam português?",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "ele não a acabou mas um dos seus cinco barcos chegou",
+  "t": "Ele não a acabou, mas um dos seus cinco barcos chegou.",
+  "como": "falta",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "até que idade és criança na convenção dos direitos da criança ?",
+  "t": "Até que idade és criança, na Convenção dos Direitos da Criança?",
+  "como": "falta",
+  "onde": "voo",
+  "n": 2
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante três horas e depois mais três quilómetros",
+  "t": "Andas sete quilómetros por hora durante três horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante duas horas e depois mais quatro quilómetros",
+  "t": "Andas oito quilómetros por hora durante duas horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante quatro horas e depois mais oito quilómetros",
+  "t": "Andas nove quilómetros por hora durante quatro horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante duas horas e depois mais nove quilómetros",
+  "t": "Andas oito quilómetros por hora durante duas horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante três horas e depois mais quatro quilómetros",
+  "t": "Andas nove quilómetros por hora durante três horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante quatro horas e depois mais sete quilómetros",
+  "t": "Andas seis quilómetros por hora durante quatro horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante três horas e depois mais oito quilómetros",
+  "t": "Andas oito quilómetros por hora durante três horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante quatro horas e depois mais seis quilómetros",
+  "t": "Andas quatro quilómetros por hora durante quatro horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante três horas e depois mais sete quilómetros",
+  "t": "Andas oito quilómetros por hora durante três horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante quatro horas e depois mais quatro quilómetros",
+  "t": "Andas seis quilómetros por hora durante quatro horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante três horas e depois mais seis quilómetros",
+  "t": "Andas quatro quilómetros por hora durante três horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante quatro horas e depois mais oito quilómetros",
+  "t": "Andas seis quilómetros por hora durante quatro horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante três horas e depois mais nove quilómetros",
+  "t": "Andas cinco quilómetros por hora durante três horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante três horas e depois mais cinco quilómetros",
+  "t": "Andas oito quilómetros por hora durante três horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante duas horas e depois mais oito quilómetros",
+  "t": "Andas sete quilómetros por hora durante duas horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante duas horas e depois mais seis quilómetros",
+  "t": "Andas sete quilómetros por hora durante duas horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante quatro horas e depois mais três quilómetros",
+  "t": "Andas nove quilómetros por hora durante quatro horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante duas horas e depois mais oito quilómetros",
+  "t": "Andas cinco quilómetros por hora durante duas horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante quatro horas e depois mais três quilómetros",
+  "t": "Andas seis quilómetros por hora durante quatro horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante duas horas e depois mais três quilómetros",
+  "t": "Andas sete quilómetros por hora durante duas horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante duas horas e depois mais nove quilómetros",
+  "t": "Andas seis quilómetros por hora durante duas horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante três horas e depois mais quatro quilómetros",
+  "t": "Andas sete quilómetros por hora durante três horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante duas horas e depois mais sete quilómetros",
+  "t": "Andas quatro quilómetros por hora durante duas horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante três horas e depois mais três quilómetros",
+  "t": "Andas nove quilómetros por hora durante três horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante quatro horas e depois mais quatro quilómetros",
+  "t": "Andas quatro quilómetros por hora durante quatro horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante três horas e depois mais cinco quilómetros",
+  "t": "Andas seis quilómetros por hora durante três horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante três horas e depois mais seis quilómetros",
+  "t": "Andas seis quilómetros por hora durante três horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante duas horas e depois mais cinco quilómetros",
+  "t": "Andas cinco quilómetros por hora durante duas horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante quatro horas e depois mais três quilómetros",
+  "t": "Andas sete quilómetros por hora durante quatro horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante quatro horas e depois mais sete quilómetros",
+  "t": "Andas oito quilómetros por hora durante quatro horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante duas horas e depois mais cinco quilómetros",
+  "t": "Andas oito quilómetros por hora durante duas horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante duas horas e depois mais quatro quilómetros",
+  "t": "Andas quatro quilómetros por hora durante duas horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante três horas e depois mais quatro quilómetros",
+  "t": "Andas seis quilómetros por hora durante três horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante três horas e depois mais nove quilómetros",
+  "t": "Andas nove quilómetros por hora durante três horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante duas horas e depois mais três quilómetros",
+  "t": "Andas cinco quilómetros por hora durante duas horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante três horas e depois mais cinco quilómetros",
+  "t": "Andas nove quilómetros por hora durante três horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante quatro horas e depois mais quatro quilómetros",
+  "t": "Andas sete quilómetros por hora durante quatro horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante quatro horas e depois mais cinco quilómetros",
+  "t": "Andas sete quilómetros por hora durante quatro horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante duas horas e depois mais três quilómetros",
+  "t": "Andas quatro quilómetros por hora durante duas horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante duas horas e depois mais quatro quilómetros",
+  "t": "Andas seis quilómetros por hora durante duas horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante quatro horas e depois mais oito quilómetros",
+  "t": "Andas quatro quilómetros por hora durante quatro horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante duas horas e depois mais nove quilómetros",
+  "t": "Andas nove quilómetros por hora durante duas horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante três horas e depois mais seis quilómetros",
+  "t": "Andas oito quilómetros por hora durante três horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante quatro horas e depois mais quatro quilómetros",
+  "t": "Andas cinco quilómetros por hora durante quatro horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante quatro horas e depois mais sete quilómetros",
+  "t": "Andas sete quilómetros por hora durante quatro horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante duas horas e depois mais sete quilómetros",
+  "t": "Andas nove quilómetros por hora durante duas horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante três horas e depois mais seis quilómetros",
+  "t": "Andas cinco quilómetros por hora durante três horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante duas horas e depois mais seis quilómetros",
+  "t": "Andas nove quilómetros por hora durante duas horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante duas horas e depois mais seis quilómetros",
+  "t": "Andas quatro quilómetros por hora durante duas horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante quatro horas e depois mais sete quilómetros",
+  "t": "Andas quatro quilómetros por hora durante quatro horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante quatro horas e depois mais nove quilómetros",
+  "t": "Andas quatro quilómetros por hora durante quatro horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante quatro horas e depois mais cinco quilómetros",
+  "t": "Andas nove quilómetros por hora durante quatro horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante duas horas e depois mais oito quilómetros",
+  "t": "Andas quatro quilómetros por hora durante duas horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante três horas e depois mais oito quilómetros",
+  "t": "Andas nove quilómetros por hora durante três horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante quatro horas e depois mais nove quilómetros",
+  "t": "Andas nove quilómetros por hora durante quatro horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante duas horas e depois mais oito quilómetros",
+  "t": "Andas seis quilómetros por hora durante duas horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante três horas e depois mais cinco quilómetros",
+  "t": "Andas sete quilómetros por hora durante três horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante duas horas e depois mais sete quilómetros",
+  "t": "Andas sete quilómetros por hora durante duas horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante duas horas e depois mais cinco quilómetros",
+  "t": "Andas sete quilómetros por hora durante duas horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante três horas e depois mais nove quilómetros",
+  "t": "Andas quatro quilómetros por hora durante três horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante três horas e depois mais quatro quilómetros",
+  "t": "Andas oito quilómetros por hora durante três horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante duas horas e depois mais nove quilómetros",
+  "t": "Andas sete quilómetros por hora durante duas horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante quatro horas e depois mais sete quilómetros",
+  "t": "Andas nove quilómetros por hora durante quatro horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante duas horas e depois mais seis quilómetros",
+  "t": "Andas oito quilómetros por hora durante duas horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante quatro horas e depois mais cinco quilómetros",
+  "t": "Andas seis quilómetros por hora durante quatro horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante três horas e depois mais seis quilómetros",
+  "t": "Andas sete quilómetros por hora durante três horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante duas horas e depois mais oito quilómetros",
+  "t": "Andas oito quilómetros por hora durante duas horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante três horas e depois mais oito quilómetros",
+  "t": "Andas seis quilómetros por hora durante três horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante duas horas e depois mais três quilómetros",
+  "t": "Andas oito quilómetros por hora durante duas horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante três horas e depois mais nove quilómetros",
+  "t": "Andas sete quilómetros por hora durante três horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante três horas e depois mais oito quilómetros",
+  "t": "Andas quatro quilómetros por hora durante três horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante três horas e depois mais nove quilómetros",
+  "t": "Andas oito quilómetros por hora durante três horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante três horas e depois mais sete quilómetros",
+  "t": "Andas quatro quilómetros por hora durante três horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante três horas e depois mais quatro quilómetros",
+  "t": "Andas quatro quilómetros por hora durante três horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante duas horas e depois mais sete quilómetros",
+  "t": "Andas seis quilómetros por hora durante duas horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante três horas e depois mais oito quilómetros",
+  "t": "Andas sete quilómetros por hora durante três horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante quatro horas e depois mais seis quilómetros",
+  "t": "Andas sete quilómetros por hora durante quatro horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante quatro horas e depois mais três quilómetros",
+  "t": "Andas cinco quilómetros por hora durante quatro horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante três horas e depois mais três quilómetros",
+  "t": "Andas quatro quilómetros por hora durante três horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante duas horas e depois mais cinco quilómetros",
+  "t": "Andas seis quilómetros por hora durante duas horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante três horas e depois mais sete quilómetros",
+  "t": "Andas cinco quilómetros por hora durante três horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante três horas e depois mais cinco quilómetros",
+  "t": "Andas cinco quilómetros por hora durante três horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante quatro horas e depois mais cinco quilómetros",
+  "t": "Andas cinco quilómetros por hora durante quatro horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante duas horas e depois mais seis quilómetros",
+  "t": "Andas cinco quilómetros por hora durante duas horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante três horas e depois mais sete quilómetros",
+  "t": "Andas nove quilómetros por hora durante três horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante três horas e depois mais cinco quilómetros",
+  "t": "Andas quatro quilómetros por hora durante três horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante quatro horas e depois mais seis quilómetros",
+  "t": "Andas cinco quilómetros por hora durante quatro horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante três horas e depois mais três quilómetros",
+  "t": "Andas seis quilómetros por hora durante três horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante duas horas e depois mais oito quilómetros",
+  "t": "Andas nove quilómetros por hora durante duas horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante duas horas e depois mais quatro quilómetros",
+  "t": "Andas nove quilómetros por hora durante duas horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante quatro horas e depois mais seis quilómetros",
+  "t": "Andas oito quilómetros por hora durante quatro horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante duas horas e depois mais quatro quilómetros",
+  "t": "Andas sete quilómetros por hora durante duas horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante quatro horas e depois mais cinco quilómetros",
+  "t": "Andas quatro quilómetros por hora durante quatro horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante duas horas e depois mais seis quilómetros",
+  "t": "Andas seis quilómetros por hora durante duas horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante quatro horas e depois mais seis quilómetros",
+  "t": "Andas seis quilómetros por hora durante quatro horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante duas horas e depois mais nove quilómetros",
+  "t": "Andas cinco quilómetros por hora durante duas horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante duas horas e depois mais cinco quilómetros",
+  "t": "Andas quatro quilómetros por hora durante duas horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante duas horas e depois mais sete quilómetros",
+  "t": "Andas oito quilómetros por hora durante duas horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante duas horas e depois mais sete quilómetros",
+  "t": "Andas cinco quilómetros por hora durante duas horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante quatro horas e depois mais nove quilómetros",
+  "t": "Andas cinco quilómetros por hora durante quatro horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante quatro horas e depois mais quatro quilómetros",
+  "t": "Andas oito quilómetros por hora durante quatro horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante três horas e depois mais nove quilómetros",
+  "t": "Andas seis quilómetros por hora durante três horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante quatro horas e depois mais três quilómetros",
+  "t": "Andas quatro quilómetros por hora durante quatro horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas quatro quilómetros por hora durante duas horas e depois mais nove quilómetros",
+  "t": "Andas quatro quilómetros por hora durante duas horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante quatro horas e depois mais nove quilómetros",
+  "t": "Andas oito quilómetros por hora durante quatro horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante três horas e depois mais quatro quilómetros",
+  "t": "Andas cinco quilómetros por hora durante três horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante duas horas e depois mais três quilómetros",
+  "t": "Andas seis quilómetros por hora durante duas horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante quatro horas e depois mais sete quilómetros",
+  "t": "Andas cinco quilómetros por hora durante quatro horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante quatro horas e depois mais seis quilómetros",
+  "t": "Andas nove quilómetros por hora durante quatro horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante três horas e depois mais oito quilómetros",
+  "t": "Andas cinco quilómetros por hora durante três horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante duas horas e depois mais cinco quilómetros",
+  "t": "Andas nove quilómetros por hora durante duas horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante quatro horas e depois mais oito quilómetros",
+  "t": "Andas sete quilómetros por hora durante quatro horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante três horas e depois mais três quilómetros",
+  "t": "Andas cinco quilómetros por hora durante três horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante três horas e depois mais seis quilómetros",
+  "t": "Andas nove quilómetros por hora durante três horas, e depois mais seis quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante três horas e depois mais sete quilómetros",
+  "t": "Andas sete quilómetros por hora durante três horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante duas horas e depois mais três quilómetros",
+  "t": "Andas nove quilómetros por hora durante duas horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante quatro horas e depois mais cinco quilómetros",
+  "t": "Andas oito quilómetros por hora durante quatro horas, e depois mais cinco quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas sete quilómetros por hora durante quatro horas e depois mais nove quilómetros",
+  "t": "Andas sete quilómetros por hora durante quatro horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante três horas e depois mais três quilómetros",
+  "t": "Andas oito quilómetros por hora durante três horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas nove quilómetros por hora durante quatro horas e depois mais quatro quilómetros",
+  "t": "Andas nove quilómetros por hora durante quatro horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "porque em inglês",
+  "t": "porque em inglês",
+  "como": "salta 1",
+  "onde": "voo",
   "n": 1
  },
  {
@@ -14375,24 +18281,6 @@
  {
   "voz": "n",
   "en": 0,
-  "k": "que comunidade junta os nove países que falam português ?",
-  "t": "Que comunidade junta os nove países que falam português?",
-  "como": "salta 2",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
-  "k": "até que idade és criança na convenção dos direitos da criança ?",
-  "t": "Até que idade és criança, na Convenção dos Direitos da Criança?",
-  "como": "falta",
-  "onde": "voo",
-  "n": 1
- },
- {
-  "voz": "n",
-  "en": 0,
   "k": "a heroína vivia feliz com a mãe e o pai",
   "t": "A heroína vivia feliz com a mãe e o pai.",
   "como": "salta 1",
@@ -14631,6 +18519,2067 @@
   "t": "Pausa: P.",
   "como": "inteira",
   "onde": "carta Como se joga",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena três dezenas e sete unidades",
+  "t": "uma centena, três dezenas e sete unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas cinco dezenas e uma unidade",
+  "t": "quatro centenas, cinco dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas uma dezena e seis unidades",
+  "t": "nove centenas, uma dezena e seis unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas duas dezenas e uma unidade",
+  "t": "nove centenas, duas dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena duas dezenas e sete unidades",
+  "t": "uma centena, duas dezenas e sete unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena oito dezenas e três unidades",
+  "t": "uma centena, oito dezenas e três unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena nove dezenas e três unidades",
+  "t": "uma centena, nove dezenas e três unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena três dezenas e quatro unidades",
+  "t": "uma centena, três dezenas e quatro unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena oito dezenas e duas unidades",
+  "t": "uma centena, oito dezenas e duas unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas quatro dezenas e uma unidade",
+  "t": "seis centenas, quatro dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas uma dezena e quatro unidades",
+  "t": "três centenas, uma dezena e quatro unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena seis dezenas e nove unidades",
+  "t": "uma centena, seis dezenas e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas oito dezenas e uma unidade",
+  "t": "cinco centenas, oito dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas uma dezena e sete unidades",
+  "t": "cinco centenas, uma dezena e sete unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas quatro dezenas e uma unidade",
+  "t": "nove centenas, quatro dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas oito dezenas e uma unidade",
+  "t": "duas centenas, oito dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas uma dezena e seis unidades",
+  "t": "cinco centenas, uma dezena e seis unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas três dezenas e uma unidade",
+  "t": "seis centenas, três dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas uma dezena e nove unidades",
+  "t": "cinco centenas, uma dezena e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena cinco dezenas e seis unidades",
+  "t": "uma centena, cinco dezenas e seis unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena uma dezena e nove unidades",
+  "t": "uma centena, uma dezena e nove unidades.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena nove dezenas e oito unidades",
+  "t": "uma centena, nove dezenas e oito unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas nove dezenas e uma unidade",
+  "t": "cinco centenas, nove dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas nove dezenas e uma unidade",
+  "t": "oito centenas, nove dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena oito dezenas e quatro unidades",
+  "t": "uma centena, oito dezenas e quatro unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas seis dezenas e uma unidade",
+  "t": "cinco centenas, seis dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas uma dezena e seis unidades",
+  "t": "três centenas, uma dezena e seis unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas uma dezena e quatro unidades",
+  "t": "oito centenas, uma dezena e quatro unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas uma dezena e cinco unidades",
+  "t": "três centenas, uma dezena e cinco unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas uma dezena e duas unidades",
+  "t": "quatro centenas, uma dezena e duas unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas três dezenas e uma unidade",
+  "t": "cinco centenas, três dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena três dezenas e oito unidades",
+  "t": "uma centena, três dezenas e oito unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas sete dezenas e uma unidade",
+  "t": "quatro centenas, sete dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena uma dezena e três unidades",
+  "t": "uma centena, uma dezena e três unidades.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas uma dezena e quatro unidades",
+  "t": "duas centenas, uma dezena e quatro unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas nove dezenas e uma unidade",
+  "t": "três centenas, nove dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena uma dezena e quatro unidades",
+  "t": "uma centena, uma dezena e quatro unidades.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas duas dezenas e uma unidade",
+  "t": "seis centenas, duas dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena cinco dezenas e nove unidades",
+  "t": "uma centena, cinco dezenas e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena três dezenas e nove unidades",
+  "t": "uma centena, três dezenas e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena oito dezenas e nove unidades",
+  "t": "uma centena, oito dezenas e nove unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena duas dezenas e três unidades",
+  "t": "uma centena, duas dezenas e três unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas três dezenas e uma unidade",
+  "t": "nove centenas, três dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas seis dezenas e uma unidade",
+  "t": "oito centenas, seis dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena três dezenas e duas unidades",
+  "t": "uma centena, três dezenas e duas unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas seis dezenas e uma unidade",
+  "t": "três centenas, seis dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena uma dezena e cinco unidades",
+  "t": "uma centena, uma dezena e cinco unidades.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas uma dezena e três unidades",
+  "t": "quatro centenas, uma dezena e três unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas oito dezenas e uma unidade",
+  "t": "nove centenas, oito dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas uma dezena e oito unidades",
+  "t": "oito centenas, uma dezena e oito unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas uma dezena e três unidades",
+  "t": "seis centenas, uma dezena e três unidades.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares uma centena e seis dezenas cinco mil cento e sessenta",
+  "t": "cinco milhares, uma centena e seis dezenas: cinco mil cento e sessenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar quatro centenas e cinco dezenas mil quatrocentos e cinquenta",
+  "t": "um milhar, quatro centenas e cinco dezenas: mil quatrocentos e cinquenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar sete centenas e duas dezenas mil setecentos e vinte",
+  "t": "um milhar, sete centenas e duas dezenas: mil setecentos e vinte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares oito centenas e uma dezena sete mil oitocentos e dez",
+  "t": "sete milhares, oito centenas e uma dezena: sete mil oitocentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares uma centena e oito dezenas oito mil cento e oitenta",
+  "t": "oito milhares, uma centena e oito dezenas: oito mil cento e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares nove centenas e uma dezena cinco mil novecentos e dez",
+  "t": "cinco milhares, nove centenas e uma dezena: cinco mil novecentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar oito centenas e quatro dezenas mil oitocentos e quarenta",
+  "t": "um milhar, oito centenas e quatro dezenas: mil oitocentos e quarenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares uma centena e duas dezenas seis mil cento e vinte",
+  "t": "seis milhares, uma centena e duas dezenas: seis mil cento e vinte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares cinco centenas e uma dezena oito mil quinhentos e dez",
+  "t": "oito milhares, cinco centenas e uma dezena: oito mil quinhentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares uma centena e oito dezenas cinco mil cento e oitenta",
+  "t": "cinco milhares, uma centena e oito dezenas: cinco mil cento e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar oito centenas e seis dezenas mil oitocentos e sessenta",
+  "t": "um milhar, oito centenas e seis dezenas: mil oitocentos e sessenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar sete centenas e sete dezenas mil setecentos e setenta",
+  "t": "um milhar, sete centenas e sete dezenas: mil setecentos e setenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares uma centena e oito dezenas nove mil cento e oitenta",
+  "t": "nove milhares, uma centena e oito dezenas: nove mil cento e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares três centenas e uma dezena dois mil trezentos e dez",
+  "t": "dois milhares, três centenas e uma dezena: dois mil trezentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar quatro centenas e nove dezenas mil quatrocentos e noventa",
+  "t": "um milhar, quatro centenas e nove dezenas: mil quatrocentos e noventa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares uma centena e sete dezenas quatro mil cento e setenta",
+  "t": "quatro milhares, uma centena e sete dezenas: quatro mil cento e setenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares uma centena e cinco dezenas dois mil cento e cinquenta",
+  "t": "dois milhares, uma centena e cinco dezenas: dois mil cento e cinquenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares duas centenas e uma dezena cinco mil duzentos e dez",
+  "t": "cinco milhares, duas centenas e uma dezena: cinco mil duzentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares nove centenas e uma dezena quatro mil novecentos e dez",
+  "t": "quatro milhares, nove centenas e uma dezena: quatro mil novecentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares uma centena e nove dezenas seis mil cento e noventa",
+  "t": "seis milhares, uma centena e nove dezenas: seis mil cento e noventa.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar seis centenas e três dezenas mil seiscentos e trinta",
+  "t": "um milhar, seis centenas e três dezenas: mil seiscentos e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares uma centena e três dezenas três mil cento e trinta",
+  "t": "três milhares, uma centena e três dezenas: três mil cento e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar seis centenas e cinco dezenas mil seiscentos e cinquenta",
+  "t": "um milhar, seis centenas e cinco dezenas: mil seiscentos e cinquenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares uma centena e três dezenas quatro mil cento e trinta",
+  "t": "quatro milhares, uma centena e três dezenas: quatro mil cento e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares cinco centenas e uma dezena dois mil quinhentos e dez",
+  "t": "dois milhares, cinco centenas e uma dezena: dois mil quinhentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar cinco centenas e seis dezenas mil quinhentos e sessenta",
+  "t": "um milhar, cinco centenas e seis dezenas: mil quinhentos e sessenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares uma centena e quatro dezenas nove mil cento e quarenta",
+  "t": "nove milhares, uma centena e quatro dezenas: nove mil cento e quarenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares quatro centenas e uma dezena oito mil quatrocentos e dez",
+  "t": "oito milhares, quatro centenas e uma dezena: oito mil quatrocentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares três centenas e uma dezena sete mil trezentos e dez",
+  "t": "sete milhares, três centenas e uma dezena: sete mil trezentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares uma centena e três dezenas cinco mil cento e trinta",
+  "t": "cinco milhares, uma centena e três dezenas: cinco mil cento e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares seis centenas e uma dezena quatro mil seiscentos e dez",
+  "t": "quatro milhares, seis centenas e uma dezena: quatro mil seiscentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares uma centena e duas dezenas nove mil cento e vinte",
+  "t": "nove milhares, uma centena e duas dezenas: nove mil cento e vinte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares uma centena e seis dezenas sete mil cento e sessenta",
+  "t": "sete milhares, uma centena e seis dezenas: sete mil cento e sessenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares uma centena e sete dezenas seis mil cento e setenta",
+  "t": "seis milhares, uma centena e sete dezenas: seis mil cento e setenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar nove centenas e três dezenas mil novecentos e trinta",
+  "t": "um milhar, nove centenas e três dezenas: mil novecentos e trinta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar duas centenas e seis dezenas mil duzentos e sessenta",
+  "t": "um milhar, duas centenas e seis dezenas: mil duzentos e sessenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares quatro centenas e uma dezena seis mil quatrocentos e dez",
+  "t": "seis milhares, quatro centenas e uma dezena: seis mil quatrocentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares seis centenas e uma dezena sete mil seiscentos e dez",
+  "t": "sete milhares, seis centenas e uma dezena: sete mil seiscentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares uma centena e quatro dezenas três mil cento e quarenta",
+  "t": "três milhares, uma centena e quatro dezenas: três mil cento e quarenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares seis centenas e uma dezena oito mil seiscentos e dez",
+  "t": "oito milhares, seis centenas e uma dezena: oito mil seiscentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar oito centenas e oito dezenas mil oitocentos e oitenta",
+  "t": "um milhar, oito centenas e oito dezenas: mil oitocentos e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar nove centenas e quatro dezenas mil novecentos e quarenta",
+  "t": "um milhar, nove centenas e quatro dezenas: mil novecentos e quarenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar uma centena e nove dezenas mil cento e noventa",
+  "t": "um milhar, uma centena e nove dezenas: mil cento e noventa.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares sete centenas e uma dezena quatro mil setecentos e dez",
+  "t": "quatro milhares, sete centenas e uma dezena: quatro mil setecentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares quatro centenas e uma dezena sete mil quatrocentos e dez",
+  "t": "sete milhares, quatro centenas e uma dezena: sete mil quatrocentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares uma centena e sete dezenas dois mil cento e setenta",
+  "t": "dois milhares, uma centena e sete dezenas: dois mil cento e setenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares seis centenas e uma dezena nove mil seiscentos e dez",
+  "t": "nove milhares, seis centenas e uma dezena: nove mil seiscentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar nove centenas e cinco dezenas mil novecentos e cinquenta",
+  "t": "um milhar, nove centenas e cinco dezenas: mil novecentos e cinquenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares uma centena e cinco dezenas sete mil cento e cinquenta",
+  "t": "sete milhares, uma centena e cinco dezenas: sete mil cento e cinquenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares uma centena e uma dezena cinco mil cento e dez",
+  "t": "cinco milhares, uma centena e uma dezena: cinco mil cento e dez.",
+  "como": "salta 2",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares sete centenas e uma dezena cinco mil setecentos e dez",
+  "t": "cinco milhares, sete centenas e uma dezena: cinco mil setecentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares nove centenas e uma dezena oito mil novecentos e dez",
+  "t": "oito milhares, nove centenas e uma dezena: oito mil novecentos e dez.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar duas centenas e oito dezenas mil duzentos e oitenta",
+  "t": "um milhar, duas centenas e oito dezenas: mil duzentos e oitenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar seis centenas e quatro dezenas mil seiscentos e quarenta",
+  "t": "um milhar, seis centenas e quatro dezenas: mil seiscentos e quarenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar quatro centenas e duas dezenas mil quatrocentos e vinte",
+  "t": "um milhar, quatro centenas e duas dezenas: mil quatrocentos e vinte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar três centenas e quatro dezenas mil trezentos e quarenta",
+  "t": "um milhar, três centenas e quatro dezenas: mil trezentos e quarenta.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares uma centena e duas dezenas cinco mil cento e vinte",
+  "t": "cinco milhares, uma centena e duas dezenas: cinco mil cento e vinte.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante quatro horas e depois mais oito quilómetros",
+  "t": "Andas oito quilómetros por hora durante quatro horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante duas horas e depois mais quatro quilómetros",
+  "t": "Andas cinco quilómetros por hora durante duas horas, e depois mais quatro quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante quatro horas e depois mais nove quilómetros",
+  "t": "Andas seis quilómetros por hora durante quatro horas, e depois mais nove quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas cinco quilómetros por hora durante quatro horas e depois mais oito quilómetros",
+  "t": "Andas cinco quilómetros por hora durante quatro horas, e depois mais oito quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas seis quilómetros por hora durante três horas e depois mais sete quilómetros",
+  "t": "Andas seis quilómetros por hora durante três horas, e depois mais sete quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "andas oito quilómetros por hora durante quatro horas e depois mais três quilómetros",
+  "t": "Andas oito quilómetros por hora durante quatro horas, e depois mais três quilómetros.",
+  "como": "salta 1",
+  "onde": "voo",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar uma centena e três dezenas mil cento e trinta",
+  "t": "um milhar, uma centena e três dezenas: mil cento e trinta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar uma centena e quatro dezenas mil cento e quarenta",
+  "t": "um milhar, uma centena e quatro dezenas: mil cento e quarenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar uma centena e cinco dezenas mil cento e cinquenta",
+  "t": "um milhar, uma centena e cinco dezenas: mil cento e cinquenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar uma centena e seis dezenas mil cento e sessenta",
+  "t": "um milhar, uma centena e seis dezenas: mil cento e sessenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar uma centena e oito dezenas mil cento e oitenta",
+  "t": "um milhar, uma centena e oito dezenas: mil cento e oitenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar duas centenas e cinco dezenas mil duzentos e cinquenta",
+  "t": "um milhar, duas centenas e cinco dezenas: mil duzentos e cinquenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar duas centenas e sete dezenas mil duzentos e setenta",
+  "t": "um milhar, duas centenas e sete dezenas: mil duzentos e setenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena duas dezenas e nove unidades",
+  "t": "uma centena, duas dezenas e nove unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena quatro dezenas e três unidades",
+  "t": "uma centena, quatro dezenas e três unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena quatro dezenas e seis unidades",
+  "t": "uma centena, quatro dezenas e seis unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar quatro centenas e sete dezenas mil quatrocentos e setenta",
+  "t": "um milhar, quatro centenas e sete dezenas: mil quatrocentos e setenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena quatro dezenas e oito unidades",
+  "t": "uma centena, quatro dezenas e oito unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar cinco centenas e uma dezena mil quinhentos e dez",
+  "t": "um milhar, cinco centenas e uma dezena: mil quinhentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena cinco dezenas e duas unidades",
+  "t": "uma centena, cinco dezenas e duas unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena cinco dezenas e três unidades",
+  "t": "uma centena, cinco dezenas e três unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena cinco dezenas e quatro unidades",
+  "t": "uma centena, cinco dezenas e quatro unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar cinco centenas e quatro dezenas mil quinhentos e quarenta",
+  "t": "um milhar, cinco centenas e quatro dezenas: mil quinhentos e quarenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar seis centenas e uma dezena mil seiscentos e dez",
+  "t": "um milhar, seis centenas e uma dezena: mil seiscentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena seis dezenas e duas unidades",
+  "t": "uma centena, seis dezenas e duas unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena seis dezenas e três unidades",
+  "t": "uma centena, seis dezenas e três unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena seis dezenas e quatro unidades",
+  "t": "uma centena, seis dezenas e quatro unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar seis centenas e seis dezenas mil seiscentos e sessenta",
+  "t": "um milhar, seis centenas e seis dezenas: mil seiscentos e sessenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar seis centenas e sete dezenas mil seiscentos e setenta",
+  "t": "um milhar, seis centenas e sete dezenas: mil seiscentos e setenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena sete dezenas e três unidades",
+  "t": "uma centena, sete dezenas e três unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar sete centenas e três dezenas mil setecentos e trinta",
+  "t": "um milhar, sete centenas e três dezenas: mil setecentos e trinta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena sete dezenas e quatro unidades",
+  "t": "uma centena, sete dezenas e quatro unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar sete centenas e quatro dezenas mil setecentos e quarenta",
+  "t": "um milhar, sete centenas e quatro dezenas: mil setecentos e quarenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar sete centenas e cinco dezenas mil setecentos e cinquenta",
+  "t": "um milhar, sete centenas e cinco dezenas: mil setecentos e cinquenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena sete dezenas e sete unidades",
+  "t": "uma centena, sete dezenas e sete unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena sete dezenas e oito unidades",
+  "t": "uma centena, sete dezenas e oito unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena oito dezenas e uma unidade",
+  "t": "uma centena, oito dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar oito centenas e uma dezena mil oitocentos e dez",
+  "t": "um milhar, oito centenas e uma dezena: mil oitocentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena oito dezenas e cinco unidades",
+  "t": "uma centena, oito dezenas e cinco unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar oito centenas e cinco dezenas mil oitocentos e cinquenta",
+  "t": "um milhar, oito centenas e cinco dezenas: mil oitocentos e cinquenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena oito dezenas e seis unidades",
+  "t": "uma centena, oito dezenas e seis unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar oito centenas e nove dezenas mil oitocentos e noventa",
+  "t": "um milhar, oito centenas e nove dezenas: mil oitocentos e noventa.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena nove dezenas e cinco unidades",
+  "t": "uma centena, nove dezenas e cinco unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "uma centena nove dezenas e seis unidades",
+  "t": "uma centena, nove dezenas e seis unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar nove centenas e sete dezenas mil novecentos e setenta",
+  "t": "um milhar, nove centenas e sete dezenas: mil novecentos e setenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "um milhar nove centenas e oito dezenas mil novecentos e oitenta",
+  "t": "um milhar, nove centenas e oito dezenas: mil novecentos e oitenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares uma centena e uma dezena dois mil cento e dez",
+  "t": "dois milhares, uma centena e uma dezena: dois mil cento e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares uma centena e duas dezenas dois mil cento e vinte",
+  "t": "dois milhares, uma centena e duas dezenas: dois mil cento e vinte.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas uma dezena e três unidades",
+  "t": "duas centenas, uma dezena e três unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas uma dezena e cinco unidades",
+  "t": "duas centenas, uma dezena e cinco unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas uma dezena e seis unidades",
+  "t": "duas centenas, uma dezena e seis unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares duas centenas e uma dezena dois mil duzentos e dez",
+  "t": "dois milhares, duas centenas e uma dezena: dois mil duzentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares quatro centenas e uma dezena dois mil quatrocentos e dez",
+  "t": "dois milhares, quatro centenas e uma dezena: dois mil quatrocentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "duas centenas seis dezenas e uma unidade",
+  "t": "duas centenas, seis dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares sete centenas e uma dezena dois mil setecentos e dez",
+  "t": "dois milhares, sete centenas e uma dezena: dois mil setecentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "dois milhares nove centenas e uma dezena dois mil novecentos e dez",
+  "t": "dois milhares, nove centenas e uma dezena: dois mil novecentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares uma centena e duas dezenas três mil cento e vinte",
+  "t": "três milhares, uma centena e duas dezenas: três mil cento e vinte.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares uma centena e cinco dezenas três mil cento e cinquenta",
+  "t": "três milhares, uma centena e cinco dezenas: três mil cento e cinquenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares uma centena e seis dezenas três mil cento e sessenta",
+  "t": "três milhares, uma centena e seis dezenas: três mil cento e sessenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas uma dezena e oito unidades",
+  "t": "três centenas, uma dezena e oito unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares uma centena e oito dezenas três mil cento e oitenta",
+  "t": "três milhares, uma centena e oito dezenas: três mil cento e oitenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas uma dezena e nove unidades",
+  "t": "três centenas, uma dezena e nove unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares uma centena e nove dezenas três mil cento e noventa",
+  "t": "três milhares, uma centena e nove dezenas: três mil cento e noventa.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas duas dezenas e uma unidade",
+  "t": "três centenas, duas dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares duas centenas e uma dezena três mil duzentos e dez",
+  "t": "três milhares, duas centenas e uma dezena: três mil duzentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas três dezenas e uma unidade",
+  "t": "três centenas, três dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas quatro dezenas e uma unidade",
+  "t": "três centenas, quatro dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares quatro centenas e uma dezena três mil quatrocentos e dez",
+  "t": "três milhares, quatro centenas e uma dezena: três mil quatrocentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares cinco centenas e uma dezena três mil quinhentos e dez",
+  "t": "três milhares, cinco centenas e uma dezena: três mil quinhentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três milhares seis centenas e uma dezena três mil seiscentos e dez",
+  "t": "três milhares, seis centenas e uma dezena: três mil seiscentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "três centenas oito dezenas e uma unidade",
+  "t": "três centenas, oito dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares uma centena e uma dezena quatro mil cento e dez",
+  "t": "quatro milhares, uma centena e uma dezena: quatro mil cento e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares uma centena e duas dezenas quatro mil cento e vinte",
+  "t": "quatro milhares, uma centena e duas dezenas: quatro mil cento e vinte.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares uma centena e cinco dezenas quatro mil cento e cinquenta",
+  "t": "quatro milhares, uma centena e cinco dezenas: quatro mil cento e cinquenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares uma centena e seis dezenas quatro mil cento e sessenta",
+  "t": "quatro milhares, uma centena e seis dezenas: quatro mil cento e sessenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas uma dezena e sete unidades",
+  "t": "quatro centenas, uma dezena e sete unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares uma centena e nove dezenas quatro mil cento e noventa",
+  "t": "quatro milhares, uma centena e nove dezenas: quatro mil cento e noventa.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares duas centenas e uma dezena quatro mil duzentos e dez",
+  "t": "quatro milhares, duas centenas e uma dezena: quatro mil duzentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares três centenas e uma dezena quatro mil trezentos e dez",
+  "t": "quatro milhares, três centenas e uma dezena: quatro mil trezentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares quatro centenas e uma dezena quatro mil quatrocentos e dez",
+  "t": "quatro milhares, quatro centenas e uma dezena: quatro mil quatrocentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro milhares cinco centenas e uma dezena quatro mil quinhentos e dez",
+  "t": "quatro milhares, cinco centenas e uma dezena: quatro mil quinhentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas seis dezenas e uma unidade",
+  "t": "quatro centenas, seis dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "quatro centenas nove dezenas e uma unidade",
+  "t": "quatro centenas, nove dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares uma centena e sete dezenas cinco mil cento e setenta",
+  "t": "cinco milhares, uma centena e sete dezenas: cinco mil cento e setenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares uma centena e nove dezenas cinco mil cento e noventa",
+  "t": "cinco milhares, uma centena e nove dezenas: cinco mil cento e noventa.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco centenas duas dezenas e uma unidade",
+  "t": "cinco centenas, duas dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "cinco milhares seis centenas e uma dezena cinco mil seiscentos e dez",
+  "t": "cinco milhares, seis centenas e uma dezena: cinco mil seiscentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares uma centena e uma dezena seis mil cento e dez",
+  "t": "seis milhares, uma centena e uma dezena: seis mil cento e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas uma dezena e duas unidades",
+  "t": "seis centenas, uma dezena e duas unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares uma centena e quatro dezenas seis mil cento e quarenta",
+  "t": "seis milhares, uma centena e quatro dezenas: seis mil cento e quarenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas uma dezena e cinco unidades",
+  "t": "seis centenas, uma dezena e cinco unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas uma dezena e seis unidades",
+  "t": "seis centenas, uma dezena e seis unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares uma centena e seis dezenas seis mil cento e sessenta",
+  "t": "seis milhares, uma centena e seis dezenas: seis mil cento e sessenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis centenas uma dezena e sete unidades",
+  "t": "seis centenas, uma dezena e sete unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares duas centenas e uma dezena seis mil duzentos e dez",
+  "t": "seis milhares, duas centenas e uma dezena: seis mil duzentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares sete centenas e uma dezena seis mil setecentos e dez",
+  "t": "seis milhares, sete centenas e uma dezena: seis mil setecentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "seis milhares nove centenas e uma dezena seis mil novecentos e dez",
+  "t": "seis milhares, nove centenas e uma dezena: seis mil novecentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares uma centena e uma dezena sete mil cento e dez",
+  "t": "sete milhares, uma centena e uma dezena: sete mil cento e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas uma dezena e duas unidades",
+  "t": "sete centenas, uma dezena e duas unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares uma centena e três dezenas sete mil cento e trinta",
+  "t": "sete milhares, uma centena e três dezenas: sete mil cento e trinta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete milhares uma centena e quatro dezenas sete mil cento e quarenta",
+  "t": "sete milhares, uma centena e quatro dezenas: sete mil cento e quarenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas uma dezena e sete unidades",
+  "t": "sete centenas, uma dezena e sete unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas três dezenas e uma unidade",
+  "t": "sete centenas, três dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "sete centenas quatro dezenas e uma unidade",
+  "t": "sete centenas, quatro dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares uma centena e uma dezena oito mil cento e dez",
+  "t": "oito milhares, uma centena e uma dezena: oito mil cento e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas uma dezena e duas unidades",
+  "t": "oito centenas, uma dezena e duas unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares uma centena e duas dezenas oito mil cento e vinte",
+  "t": "oito milhares, uma centena e duas dezenas: oito mil cento e vinte.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas uma dezena e três unidades",
+  "t": "oito centenas, uma dezena e três unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas uma dezena e seis unidades",
+  "t": "oito centenas, uma dezena e seis unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas uma dezena e sete unidades",
+  "t": "oito centenas, uma dezena e sete unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares duas centenas e uma dezena oito mil duzentos e dez",
+  "t": "oito milhares, duas centenas e uma dezena: oito mil duzentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas cinco dezenas e uma unidade",
+  "t": "oito centenas, cinco dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito centenas oito dezenas e uma unidade",
+  "t": "oito centenas, oito dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "oito milhares oito centenas e uma dezena oito mil oitocentos e dez",
+  "t": "oito milhares, oito centenas e uma dezena: oito mil oitocentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares uma centena e uma dezena nove mil cento e dez",
+  "t": "nove milhares, uma centena e uma dezena: nove mil cento e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas uma dezena e quatro unidades",
+  "t": "nove centenas, uma dezena e quatro unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares uma centena e sete dezenas nove mil cento e setenta",
+  "t": "nove milhares, uma centena e sete dezenas: nove mil cento e setenta.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas uma dezena e oito unidades",
+  "t": "nove centenas, uma dezena e oito unidades.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares uma centena e nove dezenas nove mil cento e noventa",
+  "t": "nove milhares, uma centena e nove dezenas: nove mil cento e noventa.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove milhares três centenas e uma dezena nove mil trezentos e dez",
+  "t": "nove milhares, três centenas e uma dezena: nove mil trezentos e dez.",
+  "como": "salta 1",
+  "onde": "valor das casas",
+  "n": 1
+ },
+ {
+  "voz": "n",
+  "en": 0,
+  "k": "nove centenas cinco dezenas e uma unidade",
+  "t": "nove centenas, cinco dezenas e uma unidade.",
+  "como": "salta 1",
+  "onde": "valor das casas",
   "n": 1
  }
 ]

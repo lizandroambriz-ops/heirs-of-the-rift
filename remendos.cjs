@@ -116,7 +116,7 @@ junta9('1i-licoes.js', [
   ['`${m} milhares, ${c} centenas e ${d} dezenas: ${numero(v)}.`', "`${um9(m, 'milhar')}, ${um9(c, 'centena')} e ${um9(d, 'dezena')}: ${numero(v)}.`"],
   ['MAT[6] = gr => tabuadaL([2, 5, 10], gr);', "const um9 = (n, w) => `${n} ${n === 1 ? w : w.endsWith('r') ? w + 'es' : w + 's'}`;\nMAT[6] = gr => tabuadaL([2, 5, 10], gr);"],
   ['Até ${n + r} faltam ${r}.`', "Até ${n + r} ${r === 1 ? 'falta' : 'faltam'} ${r}.`"],
-  ['juntas dois zeros: ${numero(n * 100)}.', 'cada algarismo anda duas casas para a esquerda: ${numero(n * 100)}.'],
+  ['juntas dois zeros: ${numero(n * 100)}.', 'cada algarismo anda duas casas para a esquerda. ${numero(n * 100)}.'],
 ]);
 junta9('1c-longe.js', [["'O animal mais rápido', 'Chita'", "'O animal mais rápido em terra', 'Chita'"]]);
 junta9('1g-perguntas.js', [["'Palanca-negra', ['Zebra'", "'Palanca-negra-gigante', ['Zebra'"]]);

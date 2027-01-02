@@ -633,7 +633,7 @@ Começou em 1519. Ele não a acabou, mas um dos seus cinco barcos chegou.	It beg
 Em que reino viveu Kimpa Vita?	In which kingdom did Kimpa Vita live?
 Quantos são os pontos cardeais?	How many main points does a compass have?
 {0} × {1} = {2}. Até {3} {4} {5}.	{0} × {1} = {2}. To get to {3} you need {5} more.
-Para multiplicar por 100, cada algarismo anda duas casas para a esquerda: {0}.	To multiply by 100, each digit moves two places to the left: {0}.
+Para multiplicar por 100, cada algarismo anda duas casas para a esquerda. {0}.	To multiply by 100, each digit moves two places to the left. {0}.
 América do Sul	South America
 @1c-longe.js
 O animal mais rápido em terra	The fastest animal on land
@@ -666,9 +666,9 @@ Escolhe três provas! As setas mostram onde são.	Pick three tests! The arrows s
 Já fizeste {0} de 3 provas.	You have done {0} of 3 tests.
 Exame {0}/3	Exam {0}/3
 @1m-ultimos.js
-Século XII: Portugal é um reino	XII (12th century): Portugal is a kingdom
-Século XV: Diogo Cão chega ao Congo	XV (15th century): Diogo Cão reaches the Congo
-Século XVII: a rainha Njinga	XVII (17th century): Queen Njinga
-Século XIX: o Brasil fica independente	XIX (19th century): Brazil becomes independent
-Século XX: Angola fica independente	XX (20th century): Angola becomes independent
-Século XXI: a paz em Angola	XXI (21st century): peace in Angola
+Século XII: Portugal é um reino	XII, 12th century: Portugal is a kingdom
+Século XV: Diogo Cão chega ao Congo	XV, 15th century: Diogo Cão reaches the Congo
+Século XVII: a rainha Njinga	XVII, 17th century: Queen Njinga
+Século XIX: o Brasil fica independente	XIX, 19th century: Brazil becomes independent
+Século XX: Angola fica independente	XX, 20th century: Angola becomes independent
+Século XXI: a paz em Angola	XXI, 21st century: peace in Angola
