@@ -6980,4 +6980,7 @@
 "tres/saga3.js::Já tentei com toda a força, e as penas voaram para trás!":"I tried with all my strength, and the feathers flew backwards!",
 "tres/saga3.js::Não é com força. É com a ordem certa. Olha para o nosso brasão!":"It is not about strength. It is about the right order. Look at our crest!",
 "tres/saga3.js::O vento empurra-me para trás, por mais força que eu faça!":"The wind pushes me back, however hard I try!",
-"tres/saga3.js::Então não faças mais força. Muda de altura! Lá em cima o vento é outro.":"Then don't push harder. Change height! Up there the wind is different."}
+"tres/saga3.js::Então não faças mais força. Muda de altura! Lá em cima o vento é outro.":"Then don't push harder. Change height! Up there the wind is different.",
+"tres/licoes3.js::O buraco tem ${0} metros de largura e ${1} e meio de altura. Cada metro quadrado leva ${2} tijolos. Quantos são ao todo?":"The hole is ${0} metres wide and ${1} and a half metres high. Each square metre takes ${2} bricks. How many is that in all?",
+"tres/licoes3.js::São ${0} metros quadrados. ${0} × ${1} = ${2}.":"That is ${0} square metres. ${0} × ${1} = ${2}.",
+"tres/licoes3.js::São ${0} metros quadrados. ${1} × ${2} = ${3}.":"That is ${0} square metres. ${1} × ${2} = ${3}."}
