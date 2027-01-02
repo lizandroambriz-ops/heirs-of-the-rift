@@ -26,8 +26,10 @@ const aqui9 = () => (M ? `${capAgora()}.${M.i}.${M.lugar || ''}.${M.sala || 0}` 
 [1.46, 1.65, 1.8, 1.95, 2, 2, 2.5, 2.7].forEach((v, i) => { MURRO[i] = v; });
 /* quantos atacam ao mesmo tempo */
 [2, 2, 3, 3, 4, 4, 5, 6].forEach((v, i) => { const a = DIFS[i].fichas; Object.defineProperty(DIFS[i], 'fichas', { get: () => (so() && J ? Math.max(1, v + [-1, -1, 0, 1][agora9()]) : a) }); });
+/* em dragão os golpes tiravam metade, e os chefes do capítulo 10 em diante só faziam cócegas (12 % da vida). Contra eles, as escamas tapam menos: um golpe normal tira perto de um quarto */
+const escama9 = m => (m && M.luis.dragao > 0 && m.nivel && (m === M.chefe || m.ajuda9) && capAgora() > 9 && agora9() > 1 ? 1.5 : 1);
 export const TETO = 0.45; window.TETO9 = () => (so() && J ? Math.max(1, Math.floor(vidaMax() * TETO)) : 1e9);
-{ const f0 = fereLuis; fereLuis = (dano, m, emp) => { if (!so()) return f0(dano, m, emp); const z9 = M.azar; if (grande()) M.azar = 0; /* dos 9 anos em diante ninguém bate mais devagar por ter pena: ensina-se */ let r; try { ultimo9 = m ? { m, g: m.acao ? m.acao.nome : m.g9 || '', esp: m.esp || '', chao: !m.esp } : null; r = f0(dano * BATE[agora9()], m, emp); } finally { if (M) M.azar = Math.max(M.azar, z9); } return r; }; }
+{ const f0 = fereLuis; fereLuis = (dano, m, emp) => { if (!so()) return f0(dano, m, emp); const z9 = M.azar; if (grande()) M.azar = 0; /* dos 9 anos em diante ninguém bate mais devagar por ter pena: ensina-se */ let r; try { ultimo9 = m ? { m, g: m.acao ? m.acao.nome : m.g9 || '', esp: m.esp || '', chao: !m.esp } : null; r = f0(dano * BATE[agora9()] * escama9(m), m, emp); } finally { if (M) M.azar = Math.max(M.azar, z9); } return r; }; }
 /* o aviso: nunca mais curto do que uma criança consegue responder */
 const PISO = 0.8, curto9 = a => a.G.modo === 'some' || a.G.modo === 'invoca';
 const aviso9 = (d, nome) => d * AVISA[agora9()] * (J.qd && J.qd.g === nome && nome ? 1.35 : 1);
@@ -93,12 +95,20 @@ export function poeChao(m, tipo, n, A) {
 /* as armadilhas da arena também apanham os inimigos: vale a pena levá-los para lá */
 function apanha9(a) { if (!(a.tipo === 'lamina' || a.fase === 'ativo')) return; for (const m of M.monstros) { if (m.aliado || m.morto || m.nasce > 0 || m.alt > 10 || m.voa || !(Math.hypot(m.x - a.x, m.y - a.y) < a.r + m.r * 0.5) || (m.arm9 || 0) > M.tempo) continue; m.arm9 = M.tempo + 1.6; m.vida -= m.vidaMax * (m.chefao || m === M.chefe ? 0.03 : 0.22); m.dor = 0.2; m.pop = 0.14; if (m !== M.chefe) { m.tonto = Math.max(m.tonto || 0, 1); m.acao = null; } faiscas(m.x, m.y - 10, 10, ['#ffe27a', '#ffffff'], 200, 5); Som.toca('acerta'); if (!J.dicas.armadilha9) umaVez('armadilha9', 'Os inimigos também caem nas armadilhas!', 5); if (m.vida <= 0 && !m.esc) vence(m); } }
 
+/* no fim de cada dez capítulos o chefe chama ajudantes sempre que muda: o golpe é do mesmo tamanho, mas há mais para ver */
+const AJUDA9 = { 10: 'morcego', 20: 'olho', 30: 'morcego' }, pico9 = { m: null, f: 0, t: 0 };
+function chama9(dt) {
+  const m = M.chefe; if (!m || m.morto || m.amigo && !m.prova || !AJUDA9[capAgora()] || DOIS || M.mem) { pico9.m = null; return; } if (pico9.m !== m) { pico9.m = m; pico9.f = m.fase || 0; pico9.t = 0; return; }
+  if ((m.fase || 0) > pico9.f) { pico9.f = m.fase; pico9.t = 1.4; } if (!(pico9.t > 0) || m.esc || (pico9.t -= dt) > 0) return; const n = [1, 1, 3, 4][agora9()], A = M.anel || m, L = M.luis, vivos = M.monstros.filter(q => q.ajuda9 && !q.morto).length;
+  for (let k = vivos; k < n + (agora9() > 1 && m.fase > 1 ? 1 : 0); k++) { const a = Math.atan2(m.y - L.y, m.x - L.x) + (k - n / 2) * 0.9, r = (A.r || 200) * 0.7, q = criarBicho(AJUDA9[capAgora()], Math.max(1, meuNivel() - 4), A.x + Math.cos(a) * r, A.y + Math.sin(a) * r, { alerta: true, preso: true, nasce: 0.6, ajuda9: 1, murro: m.murro ? Math.min(0.8, m.murro) : 0.8 }); q.vidaMax = q.vida = Math.max(3, q.vidaMax * 0.5); } Som.toca('asa');
+}
+
 /* ---------- A cada passo ---------- */
 let arena9 = null, calma9 = 0, pediu9 = 0;
 export function passaLuta(dt) {
   if (!J || !M || !so() || estado !== 'jogo' || pausado) return; const P = M.peleja, L = M.luis; if (JUSTO.cd > 0) JUSTO.cd -= dt; if (JUSTO.forte > 0) JUSTO.forte -= dt;
   if (M.parado || conversa) { calma9 = 0; return; } for (const a of M.armadilhas) if (a.luta9) apanha9(a);
-  if (P && P.vem9 > 0 && (P.vem9 -= dt) <= 0 && !P.fim) { P.vem9 = 0; novaOnda(P); }
+  chama9(dt); if (P && P.vem9 > 0 && (P.vem9 -= dt) <= 0 && !P.fim) { P.vem9 = 0; novaOnda(P); }
   /* o começo de cada luta a sério: diz-se que o vento abrandou, e ensina-se a esquiva uma vez */
   if (M.anel && M.anel !== arena9) { arena9 = M.anel; calma9 = 0; if (caiu9() > 1) letreiro('O vento abrandou.', L.x, L.y - 150, '#bfe0ff', 26, 1.8); } if (!M.anel) arena9 = null;
   if (arena9 && !J.dicas.justo9 && J.feitos.azrakh) { calma9 += dt; if (calma9 > 5) umaVez('justo9', 'Esquiva no último instante! O tempo fica lento, e o golpe a seguir é mais forte.', 7); }
