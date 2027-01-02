@@ -1067,7 +1067,7 @@ function comeResposta(n, x, y) { if (DOIS) return; J.comeu = (J.comeu || 0) + n;
 
 /* ---------- O exame de entrada: quatro salas e o circuito, por qualquer ordem. No fim, o Boneco de Pau ---------- */
 const PROVAS_E = ['logica', 'matematica', 'ingles', 'cultura', 'forca'];
-const passouE = h => !!J.feitos['ex_' + h], provasN = () => PROVAS_E.filter(passouE).length, faltaBoneco = () => provasN() >= PROVAS_E.length && !J.feitos.azrakh;
+const passouE = h => !!J.feitos['ex_' + h], provasN = () => PROVAS_E.filter(passouE).length, PRECISA_E = 3, faltaBoneco = () => provasN() >= PRECISA_E && !J.feitos.azrakh;
 
 /* ---------- Os colegas: têm a cara das personagens que se podem escolher, mas nunca a do herói ---------- */
 const COLEGAS = [10, 5, 4, 7, 2, 3];                                    // Kael, Sofia, Kilu, Mei, Tiago e Weza
@@ -1824,7 +1824,7 @@ const HIST18 = [
   [1, 'The history of Angola, in order.', ['1482: Diogo Cão reaches the mouth of the River Congo', '1576: the city of Luanda is born', '1624: Njinga becomes queen', '1975: Angola becomes independent', '2002: peace arrives'], 'That is more than five hundred years of history!'],
   [1, 'The history of Portugal, in order.', ['1143: Portugal is a kingdom', '1500: Cabral reaches Brazil', '1755: the great Lisbon earthquake', '1910: Portugal becomes a republic', '1974: the 25th of April'], 'Portugal is almost nine hundred years old.'],
   [1, 'The history of the world, in order.', ['1492: Columbus reaches America', '1789: the French Revolution', '1903: the first aeroplane flies', '1969: someone walks on the Moon'], 'Only 66 years passed between the first aeroplane and the Moon!'],
-  [2, 'Read the centuries and put them in order.', ['12th century: Portugal is a kingdom', '15th century: Diogo Cão reaches the Congo', '17th century: Queen Njinga', '19th century: Brazil becomes independent', '20th century: Angola becomes independent', '21st century: peace in Angola'], 'From the 12th century to the 21st: now you can put the centuries in order!'],
+  [2, 'Read the centuries and put them in order.', ['XII (12th century): Portugal is a kingdom', 'XV (15th century): Diogo Cão reaches the Congo', 'XVII (17th century): Queen Njinga', 'XIX (19th century): Brazil becomes independent', 'XX (20th century): Angola becomes independent', 'XXI (21st century): peace in Angola'], 'XII, XV, XVII, XIX, XX, XXI: now you can read Roman numerals!'],
   [2, 'The Kingdom of Kongo, century by century.', ['14th century: the Kingdom of Kongo is born', '15th century: Diogo Cão\'s ships arrive', '16th century: Luanda is born', '20th century: independence'], 'Mbanza Congo, the capital of the kingdom, is a World Heritage Site.'],
   [2, 'The world, century by century.', ['5th century: the Western Roman Empire falls', '14th century: Mansa Musa, the golden king of Mali', '15th century: Gutenberg prints books', '18th century: the French Revolution', '20th century: someone walks on the Moon'], 'V is 5, X is 10 and I is 1.'],
 ];
@@ -7529,7 +7529,7 @@ Object.assign(GUIAO, {
   chegaAca: () => [
     ['mestra', 'Welcome to the Academy, {N}! Here you train your strength and your mind. Always both together.'], ['c0', 'Look at {his|her} shadow! Are those wings?!'], ['c1', 'And it has eyes! I\'m not sitting next to {him|her}!'],
     ['darian', 'What nonsense. It\'s only a shadow. Sit here with me! I\'m Darian, the strongest in the Academy.'], ['luis', 'Thanks, Darian. I\'m {N}.'], ['darian', 'We\'re going to be best friends! I just don\'t like studying. If I\'m already strong, why do I need books?'],
-    ['mestra', 'We\'ll see about that, Darian. The entrance exam has five tests. You can do them in any order you like.'],
+    ['mestra', 'We\'ll see about that, Darian. There are five entrance tests. Pick three, any you like!'],
   ],
   miraChega: [
     ['mira', 'Olá! Olá!'], ['luis', 'Hello! Did you come from the sea, in that boat?'], ['mira', 'Olá! Chamo-me Mira!'], ['luis', 'She only speaks Portuguese. I\'ll try to work out what she\'s saying!'],
@@ -7540,7 +7540,7 @@ Object.assign(GUIAO, {
   },
   pistaComeca: [['gigante', 'GOLIAS SAYS RUN! Get the eight flags, in order. And watch out for the sacks!']],
   pistaFim: [['gigante', 'GOLIAS LIKES IT! Fast legs, sharp mind!'], ['darian', 'Not bad! Almost as fast as me.']],
-  boneco: [['mestra', 'Five tests done! Only the last one is left: the Wooden Dummy.'], ['gigante', 'GOLIAS MADE THE DUMMY. DUMMY SPINS AND HITS! When it gets dizzy, attack!'], ['darian', 'Go, {N}! Finish it off!']],
+  boneco: [['mestra', 'Three tests done! Only the last one is left: the Wooden Dummy.'], ['gigante', 'GOLIAS MADE THE DUMMY. DUMMY SPINS AND HITS! When it gets dizzy, attack!'], ['darian', 'Go, {N}! Finish it off!']],
   bonecoNao: ['The Wooden Dummy is still standing. But it\'s getting tired!'],
   azrakh: [
     ['sombra9', 'YUM! What delicious answers! Are there any more?'], ['luis', 'Who said that?! Was it... my shadow?'], ['azrakh', 'My name is Azrakh. I hid in your shadow on the day the sky opened.'], ['luis', 'You eat... answers?'],
@@ -9411,8 +9411,8 @@ function cartaAcademia() {
 
 /* ---------- Capítulo 2: A Academia ---------- */
 function vaiAcademia() {
-  if (!J.feitos.sombra) return; Som.toca('portal'); criarAcademia(); enfeita(); estado = 'jogo'; mostra('hud'); clareia(1, '#ffffff'); Som.musica(musicaDaqui()); calaDica(); guarda(); const d9 = () => { if (faltaBoneco()) dica('The Wooden Dummy is waiting for you, in the middle of the arena!', 5); else if (!J.feitos.azrakh) dica(`Exam: ${provasN()} of 5 tests done. Follow the arrows!`, 5); else dica('You can train in the rooms and race on Golias\'s track.', 5); };
-  if (!J.feitos.aca) { tituloCap(2); M.parado = 'carta'; setTimeout(() => { if (M && M.academia) fala(GUIAO.chegaAca(), () => { cumpre('aca'); dica('Five tests, in any order you like. The arrows show you where they are!', 6); }, 'recreio'); }, 2300); } else d9();
+  if (!J.feitos.sombra) return; Som.toca('portal'); criarAcademia(); enfeita(); estado = 'jogo'; mostra('hud'); clareia(1, '#ffffff'); Som.musica(musicaDaqui()); calaDica(); guarda(); const d9 = () => { if (faltaBoneco()) dica('The Wooden Dummy is waiting for you, in the middle of the arena!', 5); else if (!J.feitos.azrakh) dica(`Exam: ${provasN()} of 3 tests done. Follow the arrows!`, 5); else dica('You can train in the rooms and race on Golias\'s track.', 5); };
+  if (!J.feitos.aca) { tituloCap(2); M.parado = 'carta'; setTimeout(() => { if (M && M.academia) fala(GUIAO.chegaAca(), () => { cumpre('aca'); dica('Pick three tests! The arrows show you where they are.', 6); }, 'recreio'); }, 2300); } else d9();
 }
 const TXT_SALA = { logica: 'Find the pairs and spot the odd one out.', matematica: 'Five sums, adding and taking away, up to 20.', ingles: 'A chat with Mira. She only speaks Portuguese!', cultura: 'The days, the months and the seasons of the year.' };
 const EXAME = { matematica: [perguntaAte20, 'Sums up to 20'], ingles: [perguntaMira, 'A chat with Mira'], cultura: [perguntaCalendario, 'Days, months and seasons'] };
@@ -9432,7 +9432,7 @@ function comecaExame(h) {
 }
 function provaFeita(h) {
   const L = M.luis, n = provasN(); Som.toca('evolui'); letreiro(`${HAB[h].nome}: test done!`, L.x, L.y - 112, HAB[h].luz, 27, 2); faiscas(L.x, L.y - 26, 26, [HAB[h].cor, HAB[h].luz, '#ffffff'], 230, 6); anel(L.x, L.y - 12, 110, HAB[h].luz, 0.7, 10); guarda();
-  if (n > 4 && !J.feitos.azrakh) quandoDer(() => fala(GUIAO.boneco, () => dica('Go to the middle of the arena to fight the Wooden Dummy!', 6)), 1); else if (!J.feitos.azrakh) dica(n === 4 ? 'Only one test left!' : `You have done ${n} of 5 tests.`, 4);
+  if (n === PRECISA_E && !J.feitos.azrakh) { ganha('forca', 60); guarda(); const boneco9 = () => fala(GUIAO.boneco, () => dica('Go to the middle of the arena to fight the Wooden Dummy!', 6)); quandoDer(() => { if (J.feitos.miraVi) boneco9(); else fala(GUIAO.miraChega, () => { cumpre('miraVi'); quandoDer(boneco9, 1); }, 'barco'); }, 1); } else if (!J.feitos.azrakh) dica(n > PRECISA_E ? 'The Wooden Dummy is waiting for you, in the middle of the arena!' : n === PRECISA_E - 1 ? 'Only one test left!' : `You have done ${n} of 3 tests.`, 4);
 }
 /* A pista do Golias: no exame, basta chegar ao fim; depois joga-se pelo recorde */
 function falaGolias() {
@@ -9600,7 +9600,7 @@ function setasCap(alvos) {
   for (const p of M.gente) if (!p.fora && pedeVisita(p.quem)) alvos.push([p, '#ffd84a', nomeV(p.quem).split(',')[0]]); if ((J.feitos.porCapitulos && temAcademia() && !J.feitos.azrakh) || podeTorneio()) alvos.push([ARCO_A, '#cdb4ff', podeTorneio() ? 'Cup' : 'Academy']);
 }
 /* O que se lê no canto, durante o exame e o torneio */
-const textoAca = () => (M.chefe ? '' : M.pista ? `Flags ${M.pista.k}/8 · ${Math.max(0, Math.ceil(M.pista.max - M.pista.t))} s` : M.festa ? 'Cup' : J.feitos.azrakh ? 'Academy' : faltaBoneco() ? 'Last test!' : `Exam ${provasN()}/5`);
+const textoAca = () => (M.chefe ? '' : M.pista ? `Flags ${M.pista.k}/8 · ${Math.max(0, Math.ceil(M.pista.max - M.pista.t))} s` : M.festa ? 'Cup' : J.feitos.azrakh ? 'Academy' : faltaBoneco() ? 'Last test!' : `Exam ${provasN()}/3`);
 
 /* ===== 8k-lugares.js ===== */
 /* =====================================================================
@@ -9799,7 +9799,7 @@ function setasLivro(alvos) { if (!J.livro || M.i >= 0) return; const c = capV();
 /* O que aconteceu em cada um. Só se lê depois de o capítulo estar feito */
 const RESUMO_CAP = ['',
   'The sky tore open above the village. {N} got Dad\'s sword, helped three neighbours and saw a shadow move all by itself.',
-  'At the Academy, {N} passed five tests and met Darian and Mira. And out of the shadow came Azrakh!',
+  'At the Academy, {N} passed the tests and met Darian and Mira. And out of the shadow came Azrakh!',
   'The first rift is closed. Flowers are growing in the village.',
   'Eight students, and only one champion\'s cape. {N} won it with a sword and a brain.',
   'Four groups of bandits, one at each gate. But the village had a plan, and it stayed standing.',

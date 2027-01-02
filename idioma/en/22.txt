@@ -640,8 +640,6 @@ O animal mais rápido em terra	The fastest animal on land
 América do Sul	South America
 @1g-perguntas.js
 Palanca-negra-gigante	Giant sable antelope
-@1m-ultimos.js
-XII, XV, XVII, XIX, XX, XXI: já lês números romanos!	From the 12th century to the 21st: now you can put the centuries in order!
 @2i-lugares.js
 Go straight on!	Segue em frente!
 Segue em frente!	Go straight on!
@@ -657,3 +655,20 @@ Esfregar com sabão	Rub with soap
 Passar por água	Rinse with water
 Pô-lo na panela com água	Put it in a pan of water
 Esperar que coza	Wait for it to cook
+@7g-capitulos.js
+Isso logo se vê, Darian. Há cinco provas de entrada. Escolhe três, as que quiseres!	We'll see about that, Darian. There are five entrance tests. Pick three, any you like!
+Três provas feitas! Falta a última: o Boneco de Pau.	Three tests done! Only the last one is left: the Wooden Dummy.
+@8l-livro.js
+Na Academia, {N} passou as provas e conheceu o Darian e a Mira. E da sua sombra saiu o Azrakh!	At the Academy, {N} passed the tests and met Darian and Mira. And out of the shadow came Azrakh!
+@8j-capitulos.js
+Exame: já fizeste {0} de 3 provas. Segue as setas!	Exam: {0} of 3 tests done. Follow the arrows!
+Escolhe três provas! As setas mostram onde são.	Pick three tests! The arrows show you where they are.
+Já fizeste {0} de 3 provas.	You have done {0} of 3 tests.
+Exame {0}/3	Exam {0}/3
+@1m-ultimos.js
+Século XII: Portugal é um reino	XII (12th century): Portugal is a kingdom
+Século XV: Diogo Cão chega ao Congo	XV (15th century): Diogo Cão reaches the Congo
+Século XVII: a rainha Njinga	XVII (17th century): Queen Njinga
+Século XIX: o Brasil fica independente	XIX (19th century): Brazil becomes independent
+Século XX: Angola fica independente	XX (20th century): Angola becomes independent
+Século XXI: a paz em Angola	XXI (21st century): peace in Angola

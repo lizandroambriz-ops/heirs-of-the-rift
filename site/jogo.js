@@ -1067,7 +1067,7 @@ function comeResposta(n, x, y) { if (DOIS) return; J.comeu = (J.comeu || 0) + n;
 
 /* ---------- O exame de entrada: quatro salas e o circuito, por qualquer ordem. No fim, o Boneco de Pau ---------- */
 const PROVAS_E = ['logica', 'matematica', 'ingles', 'cultura', 'forca'];
-const passouE = h => !!J.feitos['ex_' + h], provasN = () => PROVAS_E.filter(passouE).length, faltaBoneco = () => provasN() >= PROVAS_E.length && !J.feitos.azrakh;
+const passouE = h => !!J.feitos['ex_' + h], provasN = () => PROVAS_E.filter(passouE).length, PRECISA_E = 3, faltaBoneco = () => provasN() >= PRECISA_E && !J.feitos.azrakh;
 
 /* ---------- Os colegas: têm a cara das personagens que se podem escolher, mas nunca a do herói ---------- */
 const COLEGAS = [10, 5, 4, 7, 2, 3];                                    // Kael, Sofia, Kilu, Mei, Tiago e Weza
@@ -7494,7 +7494,7 @@ Object.assign(GUIAO, {
   chegaAca: () => [
     ['mestra', 'Bem-vind{o|a} à Academia, {N}! Aqui treina-se a força e treina-se o saber. Sempre os dois juntos.'], ['c0', 'Olhem para a sombra {dele|dela}! Aquilo são asas?!'], ['c1', 'E tem olhos! Eu não me sento ao pé {dele|dela}!'],
     ['darian', 'Que disparate. É só uma sombra. Senta-te aqui comigo! Eu sou o Darian, o mais forte da Academia.'], ['luis', 'Obrigad{o|a}, Darian. Eu sou {o|a} {N}.'], ['darian', 'Vamos ser os melhores amigos! Só não gosto de estudar. Se já sou forte, para que preciso de livros?'],
-    ['mestra', 'Isso logo se vê, Darian. O exame de entrada tem cinco provas. Podes fazê-las pela ordem que quiseres.'],
+    ['mestra', 'Isso logo se vê, Darian. Há cinco provas de entrada. Escolhe três, as que quiseres!'],
   ],
   miraChega: [
     ['mira', 'Hello! Hello!'], ['luis', 'Olá! Vieste do mar, nesse barco?'], ['mira', 'Hello! My name is Mira!'], ['luis', 'Ela só fala inglês. Vou tentar perceber o que ela diz!'],
@@ -7505,7 +7505,7 @@ Object.assign(GUIAO, {
   },
   pistaComeca: [['gigante', 'GOLIAS MANDA CORRER! Apanha as oito bandeiras, por ordem. E cuidado com os sacos!']],
   pistaFim: [['gigante', 'GOLIAS GOSTA! Pernas rápidas, cabeça atenta!'], ['darian', 'Nada mau! Quase tão rápid{o|a} como eu.']],
-  boneco: [['mestra', 'Cinco provas feitas! Falta a última: o Boneco de Pau.'], ['gigante', 'GOLIAS FEZ O BONECO. BONECO RODA E BATE! Quando ele ficar tonto, ataca!'], ['darian', 'Força, {N}! Acaba com ele!']],
+  boneco: [['mestra', 'Três provas feitas! Falta a última: o Boneco de Pau.'], ['gigante', 'GOLIAS FEZ O BONECO. BONECO RODA E BATE! Quando ele ficar tonto, ataca!'], ['darian', 'Força, {N}! Acaba com ele!']],
   bonecoNao: ['O Boneco de Pau ficou de pé. Mas já está mais cansado!'],
   azrakh: [
     ['sombra9', 'NHAM! Que respostas tão boas! Há mais?'], ['luis', 'Quem falou?! Foi... a minha sombra?'], ['azrakh', 'Chamo-me Azrakh. Escondi-me na tua sombra no dia em que o céu se abriu.'], ['luis', 'Tu comes... respostas?'],
@@ -9376,8 +9376,8 @@ function cartaAcademia() {
 
 /* ---------- Capítulo 2: A Academia ---------- */
 function vaiAcademia() {
-  if (!J.feitos.sombra) return; Som.toca('portal'); criarAcademia(); enfeita(); estado = 'jogo'; mostra('hud'); clareia(1, '#ffffff'); Som.musica(musicaDaqui()); calaDica(); guarda(); const d9 = () => { if (faltaBoneco()) dica('O Boneco de Pau espera por ti, no meio da arena!', 5); else if (!J.feitos.azrakh) dica(`Exame: já fizeste ${provasN()} de 5 provas. Segue as setas!`, 5); else dica('Podes treinar nas salas e correr na pista do Golias.', 5); };
-  if (!J.feitos.aca) { tituloCap(2); M.parado = 'carta'; setTimeout(() => { if (M && M.academia) fala(GUIAO.chegaAca(), () => { cumpre('aca'); dica('Cinco provas, pela ordem que quiseres. As setas mostram onde são!', 6); }, 'recreio'); }, 2300); } else d9();
+  if (!J.feitos.sombra) return; Som.toca('portal'); criarAcademia(); enfeita(); estado = 'jogo'; mostra('hud'); clareia(1, '#ffffff'); Som.musica(musicaDaqui()); calaDica(); guarda(); const d9 = () => { if (faltaBoneco()) dica('O Boneco de Pau espera por ti, no meio da arena!', 5); else if (!J.feitos.azrakh) dica(`Exame: já fizeste ${provasN()} de 3 provas. Segue as setas!`, 5); else dica('Podes treinar nas salas e correr na pista do Golias.', 5); };
+  if (!J.feitos.aca) { tituloCap(2); M.parado = 'carta'; setTimeout(() => { if (M && M.academia) fala(GUIAO.chegaAca(), () => { cumpre('aca'); dica('Escolhe três provas! As setas mostram onde são.', 6); }, 'recreio'); }, 2300); } else d9();
 }
 const TXT_SALA = { logica: 'Encontra os pares e descobre o intruso.', matematica: 'Cinco contas de somar e de subtrair, até 20.', ingles: 'Uma conversa com a Mira. Ela só fala inglês!', cultura: 'Os dias, os meses e as estações do ano.' };
 const EXAME = { matematica: [perguntaAte20, 'Contas até 20'], ingles: [perguntaMira, 'Conversa com a Mira'], cultura: [perguntaCalendario, 'Dias, meses e estações'] };
@@ -9397,7 +9397,7 @@ function comecaExame(h) {
 }
 function provaFeita(h) {
   const L = M.luis, n = provasN(); Som.toca('evolui'); letreiro(`${HAB[h].nome}: prova feita!`, L.x, L.y - 112, HAB[h].luz, 27, 2); faiscas(L.x, L.y - 26, 26, [HAB[h].cor, HAB[h].luz, '#ffffff'], 230, 6); anel(L.x, L.y - 12, 110, HAB[h].luz, 0.7, 10); guarda();
-  if (n > 4 && !J.feitos.azrakh) quandoDer(() => fala(GUIAO.boneco, () => dica('Vai até ao meio da arena para lutares com o Boneco de Pau!', 6)), 1); else if (!J.feitos.azrakh) dica(n === 4 ? 'Já só falta uma prova!' : `Já fizeste ${n} de 5 provas.`, 4);
+  if (n === PRECISA_E && !J.feitos.azrakh) { ganha('forca', 60); guarda(); const boneco9 = () => fala(GUIAO.boneco, () => dica('Vai até ao meio da arena para lutares com o Boneco de Pau!', 6)); quandoDer(() => { if (J.feitos.miraVi) boneco9(); else fala(GUIAO.miraChega, () => { cumpre('miraVi'); quandoDer(boneco9, 1); }, 'barco'); }, 1); } else if (!J.feitos.azrakh) dica(n > PRECISA_E ? 'O Boneco de Pau espera por ti, no meio da arena!' : n === PRECISA_E - 1 ? 'Já só falta uma prova!' : `Já fizeste ${n} de 3 provas.`, 4);
 }
 /* A pista do Golias: no exame, basta chegar ao fim; depois joga-se pelo recorde */
 function falaGolias() {
@@ -9565,7 +9565,7 @@ function setasCap(alvos) {
   for (const p of M.gente) if (!p.fora && pedeVisita(p.quem)) alvos.push([p, '#ffd84a', nomeV(p.quem).split(',')[0]]); if ((J.feitos.porCapitulos && temAcademia() && !J.feitos.azrakh) || podeTorneio()) alvos.push([ARCO_A, '#cdb4ff', podeTorneio() ? 'Torneio' : 'Academia']);
 }
 /* O que se lê no canto, durante o exame e o torneio */
-const textoAca = () => (M.chefe ? '' : M.pista ? `Bandeiras ${M.pista.k}/8 · ${Math.max(0, Math.ceil(M.pista.max - M.pista.t))} s` : M.festa ? 'Torneio' : J.feitos.azrakh ? 'Academia' : faltaBoneco() ? 'Última prova!' : `Exame ${provasN()}/5`);
+const textoAca = () => (M.chefe ? '' : M.pista ? `Bandeiras ${M.pista.k}/8 · ${Math.max(0, Math.ceil(M.pista.max - M.pista.t))} s` : M.festa ? 'Torneio' : J.feitos.azrakh ? 'Academia' : faltaBoneco() ? 'Última prova!' : `Exame ${provasN()}/3`);
 
 /* ===== 8k-lugares.js ===== */
 /* =====================================================================
@@ -9764,7 +9764,7 @@ function setasLivro(alvos) { if (!J.livro || M.i >= 0) return; const c = capV();
 /* O que aconteceu em cada um. Só se lê depois de o capítulo estar feito */
 const RESUMO_CAP = ['',
   'O céu rasgou-se por cima da aldeia. {N} recebeu a espada do pai, ajudou três vizinhos e viu a sua sombra mexer-se sozinha.',
-  'Na Academia, {N} passou cinco provas e conheceu o Darian e a Mira. E da sua sombra saiu o Azrakh!',
+  'Na Academia, {N} passou as provas e conheceu o Darian e a Mira. E da sua sombra saiu o Azrakh!',
   'A primeira fenda está fechada. Na aldeia já nascem flores.',
   'Oito alunos, e uma só capa de campe{ão|ã}. {N} ganhou-a com a espada e com a cabeça.',
   'Quatro grupos de bandidos, um em cada portão. Mas a aldeia tinha um plano, e ficou de pé.',

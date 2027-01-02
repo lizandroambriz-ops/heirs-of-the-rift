@@ -130,3 +130,19 @@ junta9('7i-licoes.js', [
   ["'Abrir a torneira', 'Pôr sabão', 'Esfregar bem', 'Secar na toalha'", "'Molhar as mãos', 'Esfregar com sabão', 'Passar por água', 'Secar na toalha'"],
   ["'Pôr água na panela', 'Acender o lume', 'Esperar que ferva', 'Tirar a casca'", "'Pô-lo na panela com água', 'Acender o lume', 'Esperar que coza', 'Tirar a casca'"],
 ]);
+
+/* ---------- Etapa 1: um começo mais leve. Das cinco provas da Academia escolhem-se três ----------
+   Quem já tinha três ou mais feitas passa logo ao Boneco de Pau. Quem não escolhe o inglês conhece a Mira na mesma, antes do Boneco */
+junta9('1f-capitulos.js', [["faltaBoneco = () => provasN() >= PROVAS_E.length && !J.feitos.azrakh;", "PRECISA_E = 3, faltaBoneco = () => provasN() >= PRECISA_E && !J.feitos.azrakh;"]]);
+junta9('7g-capitulos.js', [
+  ['O exame de entrada tem cinco provas. Podes fazê-las pela ordem que quiseres.', 'Há cinco provas de entrada. Escolhe três, as que quiseres!'],
+  ['Cinco provas feitas! Falta a última: o Boneco de Pau.', 'Três provas feitas! Falta a última: o Boneco de Pau.'],
+]);
+junta9('8l-livro.js', [['{N} passou cinco provas e conheceu', '{N} passou as provas e conheceu']]);
+junta9('8j-capitulos.js', [
+  ['de 5 provas. Segue as setas!', 'de 3 provas. Segue as setas!'],
+  ['Cinco provas, pela ordem que quiseres. As setas mostram onde são!', 'Escolhe três provas! As setas mostram onde são.'],
+  ["if (n > 4 && !J.feitos.azrakh) quandoDer(() => fala(GUIAO.boneco, () => dica('Vai até ao meio da arena para lutares com o Boneco de Pau!', 6)), 1); else if (!J.feitos.azrakh) dica(n === 4 ? 'Já só falta uma prova!' : `Já fizeste ${n} de 5 provas.`, 4);",
+    "if (n === PRECISA_E && !J.feitos.azrakh) { ganha('forca', 60); guarda(); const boneco9 = () => fala(GUIAO.boneco, () => dica('Vai até ao meio da arena para lutares com o Boneco de Pau!', 6)); quandoDer(() => { if (J.feitos.miraVi) boneco9(); else fala(GUIAO.miraChega, () => { cumpre('miraVi'); quandoDer(boneco9, 1); }, 'barco'); }, 1); } else if (!J.feitos.azrakh) dica(n > PRECISA_E ? 'O Boneco de Pau espera por ti, no meio da arena!' : n === PRECISA_E - 1 ? 'Já só falta uma prova!' : `Já fizeste ${n} de 3 provas.`, 4);"],
+  ['`Exame ${provasN()}/5`', '`Exame ${provasN()}/3`'],
+]);

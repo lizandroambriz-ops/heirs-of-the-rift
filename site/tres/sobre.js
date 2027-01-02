@@ -42,12 +42,19 @@ export function desenhaSinais(t) { const l = marcas4; marcas4 = []; for (const [
 
 /* ---------- Setas: para onde ir e de onde vem o perigo ----------
    Dentro do ecrã e longe, um bico a apontar para baixo; fora do ecrã, uma seta à beira */
+/* Na aldeia, em sossego, há uma seta só: a da história. As outras coisas têm o seu sinal por cima da pessoa, e estão no mapa.
+   A ordem: um ataque que aí vem (um aviso antigo, de quando já não há ataques, não conta); quem tem a história para contar; a Academia, o capítulo ou a fenda a seguir; e só depois o resto */
+const PESO9 = ([, cor, txt]) => (txt === 'ataque' ? (podeAtacar() ? 0 : 6) : txt === 'Enigmas' ? 5 : cor === '#ffd84a' && txt !== 'missão' ? 1 : cor === '#cdb4ff' ? 2 : cor === '#ff9cc2' ? 3 : 4);
+export const umaSeta = alvos => { if (alvos.length < 2 || !M || M.i >= 0 || M.lugar || M.academia || M.raide || M.treino) return alvos; const L = M.luis, d = o => Math.hypot(o.x - L.x, o.y - L.y); return [alvos.slice().sort((a, b) => PESO9(a) - PESO9(b) || d(a[0]) - d(b[0]))[0]]; };
+/* os botões de lutar estão no canto de baixo, à direita: uma seta nunca fica por baixo deles */
+let CANTO9 = null, tC9 = -9; const canto = () => { if (relogio - tC9 > 0.5 || relogio < tC9) { tC9 = relogio; CANTO9 = null; for (const b of document.querySelectorAll('#hud .acoes button')) { if (b.hidden) continue; const r = b.getBoundingClientRect(); if (!r.width) continue; CANTO9 = CANTO9 ? [Math.min(CANTO9[0], r.left), Math.min(CANTO9[1], r.top)] : [r.left, r.top]; } } return CANTO9; };
 export function setas3(alvos) {
+  alvos = umaSeta(alvos); const C9 = canto(), foge = (x, y) => (C9 && x > C9[0] - 22 && y > C9[1] - 26 ? C9[1] - 26 : y);
   const postas = [], c = Math.cos(CAM.yaw), s = Math.sin(CAM.yaw), L = M.luis, W1 = ECRA.W, H1 = ECRA.H, x0 = 34, x1 = W1 - 34, y0 = H1 < 480 ? 62 : dicaT > 0 ? 200 : 134, y1 = H1 - (ECRA.alto ? 40 : 30);
   for (const [o, cor, txt] of alvos) {
     const p = noEcra(o.x * U, ALTO(o.x, o.y) + 1.1, o.y * U), dx = (o.x - L.x) * U, dz = (o.y - L.y) * U, d = Math.hypot(dx, dz), q = Math.sin(relogio * 6) * 2.5; if (p.d > 0.5 && p.x > x0 - 8 && p.x < x1 + 8 && p.y > y0 - 60 && p.y < y1) {
-      if (d < 6.5) continue; const t2 = noEcra(o.x * U, ALTO(o.x, o.y) + 2.6, o.y * U), k = limT(12 / d, 0.62, 1), y = Math.max(y0 - 40, t2.y) + q; if (postas.some(z => Math.hypot(z[0] - t2.x, z[1] - y) < 40)) continue; postas.push([t2.x, y]); bico(t2.x, y, Math.PI / 2, cor, k); if (txt) numeroCena(txt, limT(t2.x, 40, W1 - 40), y - 26 * k, 16, cor); continue; }
-    const rx = dx * c - dz * s, fz = dx * s + dz * c, n = Math.hypot(rx, fz) || 1, ux = rx / n, uy = fz / n, cx = W1 / 2, cy = (y0 + y1) / 2, k = Math.min((x1 - x0) / 2 / Math.abs(ux || 1e-3), (y1 - y0) / 2 / Math.abs(uy || 1e-3)), x = cx + ux * k, y = cy + uy * k, an = Math.atan2(uy, ux); if (postas.some(z => Math.hypot(z[0] - x, z[1] - y) < 46)) continue; postas.push([x, y]); bico(x + Math.cos(an) * q, y + Math.sin(an) * q, an, cor, 1);
+      if (d < 6.5) continue; const t2 = noEcra(o.x * U, ALTO(o.x, o.y) + 2.6, o.y * U), k = limT(12 / d, 0.62, 1), y = foge(t2.x, Math.max(y0 - 40, t2.y)) + q; if (postas.some(z => Math.hypot(z[0] - t2.x, z[1] - y) < 40)) continue; postas.push([t2.x, y]); bico(t2.x, y, Math.PI / 2, cor, k); if (txt) numeroCena(txt, limT(t2.x, 40, W1 - 40), y - 26 * k, 16, cor); continue; }
+    const rx = dx * c - dz * s, fz = dx * s + dz * c, n = Math.hypot(rx, fz) || 1, ux = rx / n, uy = fz / n, cx = W1 / 2, cy = (y0 + y1) / 2, k = Math.min((x1 - x0) / 2 / Math.abs(ux || 1e-3), (y1 - y0) / 2 / Math.abs(uy || 1e-3)), x = cx + ux * k, y = foge(x, cy + uy * k), an = Math.atan2(uy, ux); if (postas.some(z => Math.hypot(z[0] - x, z[1] - y) < 46)) continue; postas.push([x, y]); bico(x + Math.cos(an) * q, y + Math.sin(an) * q, an, cor, 1);
     if (txt) { g.font = '800 17px Grenze, Georgia, serif'; const w = g.measureText(txt).width / 2 + 6; numeroCena(txt, limT(x - Math.cos(an) * (18 + w), w + 4, W1 - w - 4), y - Math.sin(an) * 26, 17, cor); }
   }
 }
