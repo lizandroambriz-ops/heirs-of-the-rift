@@ -151,3 +151,9 @@ junta9('8j-capitulos.js', [
 junta9('7b-enigmas.js', [
   ['const segue9 = () => { if (!vale()) return; q.feita = false; if (q.ronda >= q.rondas) fimE(true); else novaRondaE(true); }', 'const vai9 = () => { if (!vale()) return; q.feita = false; if (q.ronda >= q.rondas) fimE(true); else novaRondaE(true); }, segue9 = () => { if (!vale()) return; if (q.op && q.op.entre) q.op.entre(vai9); else vai9(); }'],
 ]);
+
+/* ---------- Etapa 3: nenhum golpe tira mais de 45 % da vida, e o segundo de dois golpes seguidos também avisa (luta3.js) ---------- */
+junta9('2-mundo.js', [
+  ["const v = Math.max(1, Math.round(dano * folga * (gi ? 0.5 : 1) * (L.efeito.pedra > 0 ? 0.5 : 1) * murroAqui() * (m ? pesoDano(m.nivel, m.chefao || chefao(m)) : 1) * dif().dano * (m && m.elite ? 1.15 : 1) * ((m && m.murro) || 1)));", "const v = Math.min(window.TETO9 ? TETO9() : 1e9, Math.max(1, Math.round(dano * folga * (gi ? 0.5 : 1) * (L.efeito.pedra > 0 ? 0.5 : 1) * murroAqui() * (m ? pesoDano(m.nivel, m.chefao || chefao(m)) : 1) * dif().dano * (m && m.elite ? 1.15 : 1) * ((m && m.murro) || 1))));"],
+  ['a.dur = G.prep * 0.6 / m.ritmo; return; }', 'a.dur = window.AVISO2 ? AVISO2(G.prep * 0.6 / m.ritmo, m) : G.prep * 0.6 / m.ritmo; return; }'],
+]);

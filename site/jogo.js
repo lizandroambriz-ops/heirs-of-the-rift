@@ -2236,7 +2236,7 @@ function agir(m, dt, d) {
     if (a.t < a.dur) return;
     if (G.modo === 'pulo' || G.modo === 'salta') { m.alt = 0; aperta(m); if (G.modo === 'salta') { if (dist(m, L) < m.r + 30) acerta(L, dano, m, 1.4); diz('aterra', { m }); } }
     if (G.modo === 'some') { m.some = 0; const s = L.vira; m.x = L.x - (L.dx || s) * 56; m.y = L.y - (L.dy || 0) * 56; aperta(m); m.acao = null; diz('aparece', { m }); inicia(m, G.segue, 0.95); return; }
-    if (a.vez + 1 < (G.vezes || 1)) { a.vez++; a.fase = 'prep'; a.t = 0; a.dur = G.prep * 0.6 / m.ritmo; return; }
+    if (a.vez + 1 < (G.vezes || 1)) { a.vez++; a.fase = 'prep'; a.t = 0; a.dur = window.AVISO2 ? AVISO2(G.prep * 0.6 / m.ritmo, m) : G.prep * 0.6 / m.ritmo; return; }
     a.fase = 'rec'; a.t = 0; a.dur = G.rec / m.ritmo; m.vx = m.vy = 0; return;
   }
   m.humor = 'cansado'; if (a.t >= a.dur) { m.acao = null; m.cd = chefao(m) ? entre(0.2, 0.6) : entre(0.6, 1.4); }
@@ -2394,7 +2394,7 @@ function fereLuis(dano, m, forcaEmp) {
   if (m && m.aliado) return false; const L = M.luis, gi = L.gigante > 0 || L.dragao > 0; if (L.invul > 0 || L.estrela > 0 || L.esq || M.parado || L.vida <= 0) return false;
   if (L.pedraE) { L.pedraE = false; L.invul = 0.9; diz('pedraParte', {}); return false; }      // a pedra do elemental leva o golpe por ele
   const folga = 1 - Math.min(5, M.azar) * 0.06;                  // quem já caiu várias vezes nesta fenda leva menos dano
-  const v = Math.max(1, Math.round(dano * folga * (gi ? 0.5 : 1) * (L.efeito.pedra > 0 ? 0.5 : 1) * murroAqui() * (m ? pesoDano(m.nivel, m.chefao || chefao(m)) : 1) * dif().dano * (m && m.elite ? 1.15 : 1) * ((m && m.murro) || 1)));
+  const v = Math.min(window.TETO9 ? TETO9() : 1e9, Math.max(1, Math.round(dano * folga * (gi ? 0.5 : 1) * (L.efeito.pedra > 0 ? 0.5 : 1) * murroAqui() * (m ? pesoDano(m.nivel, m.chefao || chefao(m)) : 1) * dif().dano * (m && m.elite ? 1.15 : 1) * ((m && m.murro) || 1))));
   L.vida = M.mem ? Math.max(1, L.vida - v) : L.vida - v; L.invul = 0.8; L.golpe = null; L.fila = false;
   if (m && m.x !== undefined && !gi) { const d = dist(m, L) || 1; L.ex += (L.x - m.x) / d * 240 * (forcaEmp || 1); L.ey += (L.y - m.y) / d * 240 * (forcaEmp || 1); }
   M.pausaT = Math.max(M.pausaT, 0.06); diz('dor', { v });

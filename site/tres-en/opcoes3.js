@@ -35,6 +35,7 @@ const linha = (id, nome, ops, v) => `<div class="defL"><b id="dq-${id}">${nome}<
 export function cartaDefs(volta = () => {}) {
   const capa = estado === 'capa', S = W3.SOM3, mus = !Som.ligado ? 0 : S ? (S.P.mus > 0.7 ? 1 : S.P.mus > 0.05 ? 0.4 : 0) : 1, efe = !Som.ligado ? 0 : S ? (S.P.efe ? 1 : 0) : 1, l = [];
   if (HA.length > 1) l.push(linha('ling', 'Language', HA.map(q => [LINGUAS[q], q]), AQUI9)); l.push(linha('cam', 'Camera', DISTANCIAS, perto9()), linha('mus', 'Music', [['Loud', 1], ['Quiet', 0.4], ['Off', 0]], mus), linha('efe', 'Sounds', [['On', 1], ['Off', 0]], efe)); if (Voz.ha) l.push(linha('voz', 'Read aloud', [['On', 1], ['Off', 0]], Voz.quer ? 1 : 0)); if (W3.RITMO3) l.push(linha('fala', 'Talking', [['Short', 1], ['Full', 0]], W3.RITMO3.RITMO.curto ? 1 : 0));
+  if (!capa && W3.LUTA3 && J && !DOIS) l.push(linha('vento', 'Strength', [['Breeze', 1], ['Wind', 2], ['Thunder', 3]], W3.LUTA3.vento()));
   const outra = fn => () => { fecha(); fn(); }, de9 = () => cartaDefs(volta), bts = [];
   if (capa) { bts.push(['Two players', outra(() => abreDois()), 'outro meio'], ['Choose chapter', outra(() => { Som.arranca(); perguntaVoz(W3.SEI3); }), 'outro meio']); if (!el('bDeNovo').hidden) bts.push(['Start again', outra(() => el('bDeNovo').onclick()), 'outro meio']); if (!el('bConta').hidden) bts.push(['Other games', outra(() => el('bConta').onclick()), 'outro meio']); if (W3.PASSA3) bts.push(['Move to another device', outra(() => W3.PASSA3.cartaPassa(de9)), 'outro meio']); }
   else if (W3.LUZ3 && J && !DOIS) bts.push(['Age and time', outra(() => W3.LUZ3.cartaLuz(de9)), 'outro meio']);
@@ -43,7 +44,7 @@ export function cartaDefs(volta = () => {}) {
   for (const b of el('cartao').querySelectorAll('.segS button')) b.onclick = () => { const g9 = b.parentNode, d = g9.dataset.d, q = b.dataset.q; if (b.classList.contains('on') && d !== 'ling') return; for (const o of g9.children) { o.classList.toggle('on', o === b); o.setAttribute('aria-checked', o === b); } escolhe9(d, q, volta); Som.toca('toque'); };
 }
 function escolhe9(d, q, volta) {
-  if (d === 'ling') mudaLingua(q, () => cartaDefs(volta)); else if (d === 'cam') zoom(+q, true); else if (d === 'fala') W3.RITMO3.mudaRitmo(q === '1'); else if (d === 'voz') { Voz.para(); if (q === '1' && !Som.ligado) mudaSom9(true); ligaVoz(q === '1'); if (q === '1') vozCartao(true); }
+  if (d === 'ling') mudaLingua(q, () => cartaDefs(volta)); else if (d === 'cam') zoom(+q, true); else if (d === 'vento') { J.vento = +q; J.limpos = 0; guarda(); } else if (d === 'fala') W3.RITMO3.mudaRitmo(q === '1'); else if (d === 'voz') { Voz.para(); if (q === '1' && !Som.ligado) mudaSom9(true); ligaVoz(q === '1'); if (q === '1') vozCartao(true); }
   else if (d === 'mus' || d === 'efe') { const S = W3.SOM3; if (!S) { mudaSom9(+q > 0); return; } if (+q > 0 && !Som.ligado) { if (d === 'mus') S.P.efe = 0; else S.P.mus = 0; mudaSom9(true); } S.P[d] = +q; S.guarda(); }
 }
 const mudaSom9 = v => { if (Som.ligado !== v) mudaSom(); };

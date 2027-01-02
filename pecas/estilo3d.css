@@ -191,3 +191,6 @@
 #bilhete9{position:fixed;z-index:6;left:41%;top:calc(max(10px,env(safe-area-inset-top)) + 92px);transform:translateX(-50%) rotate(-1deg);width:max-content;max-width:min(72vw,440px);background:#fff3d2;color:#3a2438;border-radius:6px 14px 8px 12px;box-shadow:0 0 0 3px var(--tinta),0 6px 0 rgba(28,19,32,.35);padding:9px 52px 10px 14px;text-align:left;font-size:19px;line-height:1.2}#bilhete9[hidden]{display:none}#bilhete9 b{display:block;font-weight:800}#bilhete9 span{display:block;font-size:16px;color:#8a4a6a;margin-top:3px}#bilhete9 span[hidden]{display:none}#bilhete9 .ouve9{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;background:#2d6fd2;box-shadow:0 0 0 3px var(--tinta);display:grid;place-items:center;padding:0}#bilhete9 .ouve9 svg{width:26px;height:26px}
 @media (prefers-reduced-motion:reduce){.sopV{animation:none;opacity:.85}}
 .opsE.tres9{grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,430px)}
+
+/* quem caiu vê o golpe (luta3.js) */
+.caiu9{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:12px;align-items:center;margin:2px 0 10px;padding:10px 12px;background:#3a2456;border-radius:14px;box-shadow:inset 0 0 0 3px #6f56a4;text-align:left}.caiu9 svg{width:100%;height:auto;display:block}.caiu9 b{font-size:18px;line-height:1.2;color:#fff}

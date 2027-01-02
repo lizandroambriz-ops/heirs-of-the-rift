@@ -763,3 +763,51 @@ Já tentei com toda a força, e as penas voaram para trás!	I tried with all my 
 Não é com força. É com a ordem certa. Olha para o nosso brasão!	It is not about strength. It is about the right order. Look at our crest!
 O vento empurra-me para trás, por mais força que eu faça!	The wind pushes me back, however hard I try!
 Então não faças mais força. Muda de altura! Lá em cima o vento é outro.	Then don't push harder. Change height! Up there the wind is different.
+@tres/luta3.js
+Brisa	Breeze
+Vento	Wind
+Trovão	Thunder
+Mesmo a tempo!	Just in time!
+Ele salta para cima de ti. Quando se encolher, sai do sítio!	It leaps on you. When it crouches, move away!
+Ele vem a voar baixinho. Foge para o lado!	It swoops down low. Dodge to the side!
+Ele corre a direito. Foge para o lado!	It charges in a straight line. Dodge to the side!
+Ele cai onde tu estavas. Sai do círculo vermelho!	It lands where you were. Leave the red circle!
+Ele bate de perto. Recua um passo!	It strikes up close. Take a step back!
+São dois golpes seguidos. Espera pelo segundo!	There are two blows in a row. Wait for the second one!
+O golpe é grande, mas lento. Foge para trás dele!	The blow is big, but slow. Get behind it!
+Ele roda e anda atrás de ti. Afasta-te até ele parar!	It spins and follows you. Keep away until it stops!
+A nuvem faz mal. Sai lá de dentro!	The cloud hurts. Get out of it!
+Os tiros vêm a direito. Anda para o lado!	The shots fly straight. Move to the side!
+Ele aponta com a linha vermelha. Sai da linha!	It aims with the red line. Get off the line!
+O leque abre ao longe. Há espaço entre os tiros!	The fan spreads out far away. There is room between the shots!
+Os tiros saem em roda. Passa entre dois!	The shots go out in a ring. Slip between two of them!
+Cai nos círculos vermelhos. Nunca fiques no mesmo sítio!	It falls on the red circles. Never stay in the same place!
+As raízes vêm atrás de ti. Continua a andar!	The roots come after you. Keep moving!
+O raio vai a direito. Sai da linha vermelha!	The beam goes straight. Get off the red line!
+A onda vem pelo chão. Salta por cima!	The wave comes along the ground. Jump over it!
+O sopro é largo. Corre para trás dele!	The breath is wide. Run behind it!
+Foi uma armadilha do chão. Ela avisa antes de magoar!	It was a trap in the floor. It warns you before it hurts!
+<p>O vento abrandou.</p>	<p>The wind has dropped.</p>
+O vento abrandou.	The wind has dropped.
+<p>Da próxima vez, esse golpe avisa mais cedo.</p>	<p>Next time, that blow will warn you sooner.</p>
+Da próxima vez, esse golpe avisa mais cedo.	Next time, that blow will warn you sooner.
+Quase!	Almost!
+Onda {0} de {1}!	Wave {0} of {1}!
+Onda {0} de 3!	Wave {0} of 3!
+Última onda!	Last wave!
+Os inimigos também caem nas armadilhas!	Enemies get caught in the traps too!
+Esquiva no último instante! O tempo fica lento, e o golpe a seguir é mais forte.	Dodge at the last moment! Time slows down, and your next blow is stronger.
+Este vento é pouco para ti. Queres mais?	This wind is too weak for you. Want more?
+Os golpes são um pouco mais fortes, e avisam mais depressa.	The blows are a little stronger, and they warn you for less time.
+Os golpes avisam menos tempo, e atacam mais ao mesmo tempo.	The blows warn you for less time, and more enemies attack at once.
+<p>{0}</p><p>Podes voltar atrás nas Definições.</p>	<p>{0}</p><p>You can change back in the Settings.</p>
+Podes voltar atrás nas Definições.	You can change back in the Settings.
+Quero mais!	I want more!
+Assim está bem	This is fine
+Força	Strength
+Olha, um velho conhecido! Agora cai num instante.	Look, an old acquaintance! Now it falls in no time.
+@tres/opcoes3.js
+Força	Strength
+Brisa	Breeze
+Vento	Wind
+Trovão	Thunder

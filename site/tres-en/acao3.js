@@ -77,8 +77,8 @@ export function batalhaChegada(fim) {
 /* o Rei Gosma, quando cai, parte-se em gosmas pequenas */
 { const v0 = REACOES.vitoria; REACOES.vitoria = ev => { v0(ev); const m = ev && ev.m; if (!m || !m.rei9 || !M) return; letreiro('It broke up!', m.x, m.y - 80, '#a6f56b', 28, 1.2); treme(12); for (let k = 0; k < 5; k++) { const a = k / 5 * TAU, q = criarBicho('gosma', Math.max(1, m.nivel - 1), m.x + Math.cos(a) * 18, m.y + Math.sin(a) * 18, { emb: 1, alerta: true, visao: 900, nasce: 0.12, murro: 0.45 }); q.vidaMax = q.vida = 1.6; q.ex = Math.cos(a) * 330; q.ey = Math.sin(a) * 330; } }; }
 /* na chegada ninguém perde: abaixo de um terço da vida, cada golpe só tira um ponto. E os outros avisos esperam pela sua vez */
-/* os golpes são do tamanho de quem joga: aos 5 e 6 anos as mãos ainda são lentas, e cair três vezes seguidas faz largar o jogo. Quem já caiu nesta fenda também leva menos. Não mexe nos jogos a dois nem em quem não disse a idade */
-const leve9 = () => { const a = (J && J.idade3) || 0; return !a || a > 10 || DOIS || (REDE && REDE.sala) ? 1 : (a < 7 ? 0.6 : a < 9 ? 0.9 : 1) * Math.pow(0.86, Math.min(3, (M && M.azar) || 0)); };
+/* até aos 8 anos, quem já caiu nesta fenda leva menos. O tamanho do golpe conforme a idade é a força do vento (luta3.js). Não mexe nos jogos a dois nem em quem não disse a idade */
+const leve9 = () => { const a = (J && J.idade3) || 0; return !a || a > 8 || DOIS || (REDE && REDE.sala) ? 1 : Math.pow(0.86, Math.min(3, (M && M.azar) || 0)); };
 { const f0 = fereLuis; fereLuis = (dano, m, emp) => f0(dano * leve9(), m, emp); }
 const chega9 = () => !!(M && M.ataque9 && M.ataque9.chegada), segura9 = () => !!(M && M.ataque9 && M.ataque9.ganha9 !== undefined && idade9() < 10); /* a luta que se ganhou a pensar também não faz cair ninguém pequeno */
 { const f0 = fereLuis; fereLuis = (dano, m, emp) => { if (!chega9() && !segura9()) return f0(dano, m, emp); const L = M.luis; if (L.vida < 6) L.vida = 6; return f0(L.vida < vidaMax() * 0.34 ? 0.01 : dano, m, emp); }; const u0 = umaVez; umaVez = (k, txt, dura) => (chega9() ? false : u0(k, txt, dura)); }
