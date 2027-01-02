@@ -189,7 +189,7 @@ export const LIVRO9 = {
   },
 };
 /* uma cena que falhe nunca pode prender a história: nesse caso diz-se o que se dizia antes */
-export const cenaLivro = (nome, frases, fim, semCena) => { if (!LIVRO9[nome] || !sozinho() || CENA.on || conversa) { semCena(); return; } const n = CENA.n, L = M.luis; ONDE9 = [L.x, L.y, L.dx, L.dy, 0]; /* onde estava antes da cena: volta para lá no fim */ try { LIVRO9[nome](frases, fim); } catch (x) { console.error('cena ' + nome, x); } if (CENA.n === n) semCena(); };
+export const cenaLivro = (nome, frases, fim, semCena) => { if (!LIVRO9[nome] || !sozinho() || CENA.on || conversa) { semCena(); return; } if (window.RITMO3) RITMO3.cala9(); /* nenhum balão antigo por cima da cena */ const n = CENA.n, L = M.luis; ONDE9 = [L.x, L.y, L.dx, L.dy, 0]; /* onde estava antes da cena: volta para lá no fim */ try { LIVRO9[nome](frases, fim); } catch (x) { console.error('cena ' + nome, x); } if (CENA.n === n) semCena(); };
 { const f0 = fala; fala = (l, depois, fundo) => { if (l && l === GUIAO.baraoFim && M && M.i === 3 && estado === 'jogo') { cenaLivro('queda', l, depois, () => f0(l, depois, fundo)); return; } f0(l, depois, fundo); }; }
 /* a cada passo do jogo (principal.js): a armadura nova espera por um momento calmo */
 let calma9 = 0; export function vigiaJornada(dt) {

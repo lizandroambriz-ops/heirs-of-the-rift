@@ -536,3 +536,18 @@ pronto, o III e o IV estão só planeados (em baixo).
 
 **Testado:** a lista toda: a história do princípio ao fim nas duas línguas, os capítulos 21 a 30 (robô médio, robô fraco de 6 anos, e em inglês), voo, grutas, ação, percurso, som, vozes, ecrãs, jogos à sorte, dois aparelhos e os 118 jogos antigos. O `voz20.js` em inglês dá os mesmos 4 avisos de antes, que são do próprio teste.
 **Não testado:** um tablet a sério e crianças.
+
+## Etapa 2, primeira parte (2-1-2027): cinco cenas que antes só se diziam, e pequenos consertos
+
+**O que mudou**
+- **Cinco cenas novas** (`LIVRO9`, em `jornada3.js`), com as frases que já existiam e já estavam gravadas: o Barão cai na própria fenda e o Conde vê (10), o Conde leva a Inês e ela pisca o olho (23), a Cópia parte-se em penas (26; é a criança que lhe toca), os dois irmãos tiram as máscaras e abraçam-se (30), e a rainha acende-se no espelho (30).
+  - Num passo de `LIVRO2`, `faz.cena` diz que cena se vê depois da luta e `faz.usa` que frases de `depois` se ouvem nela. O resto diz-se na aldeia. `ultima` é a cena da última frase. Quem fecha o jogo a meio ouve tudo na aldeia, como dantes. A dois não há cenas.
+  - `filme9` faz os planos: `d` são segundos a sério, e `q9()` é o tempo da história, que pára à espera da voz. `ator()` traz quem não está no mundo. Gesto novo: `abraca`, em `bonecos.js`.
+- **Um toque mostra o plano seguinte** (`planoSeguinte`, em `cena3.js`). Antes, um toque sem querer acabava a cena toda. Um plano com `toca` mostra um botão grande; sem toque, a história continua na mesma.
+- **Depois do capítulo 30 a aldeia continua acordada:** os ataques voltam, e o mapa diz o que ainda há para fazer em vez de mandar para o capítulo 20.
+- **Textos que não batiam certo:** durante um ataque ninguém diz que a vila está bonita; quem luta sozinho já não lê «A tua equipa venceu!»; em inglês, mil escreve-se 1,000.
+
+**Teste novo:** `teste/livro.cjs` (também com `LINGUA=en`).
+
+**Falta desta etapa:** a muralha do capítulo 22; quem perde ajoelhar-se em vez de rebentar; lições que pertencem à história.
+**Falta da etapa 1:** juntar as vozes em menos ficheiros; 20 dos 21 erros das lições, porque quase todos precisam de voz nova; o começo mais leve e o ecrã mais limpo. Os golpes mais justos ficaram para a etapa 3: só saem com as primeiras coisas novas para ver nas lutas.
