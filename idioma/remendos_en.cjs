@@ -5,7 +5,7 @@
 exports.js = {
   '1i-licoes.js': [
     ['romano(s), [romano(s + 1), romano(s - 1), romano(s + 2)]', 'ord9(s), [ord9(s + 1), ord9(s - 1), ord9(s + 2)]'], ['É o século ${romano(s)}.', 'É o século ${ord9(s)}.'],
-    ['`${c} centenas, ${d} dezenas e ${u} unidades.`', "`${um9(c, 'hundred')}, ${um9(d, 'ten')} and ${um9(u, 'unit')}.`"], ['`${m} milhares, ${c} centenas e ${d} dezenas: ${numero(v)}.`', "`${um9(m, 'thousand')}, ${um9(c, 'hundred')} and ${um9(d, 'ten')}: ${numero(v)}.`"],
+    ["`${um9(c, 'centena')}, ${um9(d, 'dezena')} e ${um9(u, 'unidade')}.`", "`${um9(c, 'hundred')}, ${um9(d, 'ten')} and ${um9(u, 'unit')}.`"], ["`${um9(m, 'milhar')}, ${um9(c, 'centena')} e ${um9(d, 'dezena')}: ${numero(v)}.`", "`${um9(m, 'thousand')}, ${um9(c, 'hundred')} and ${um9(d, 'ten')}: ${numero(v)}.`"],
     [/const CONTRARIOS = \[\n[\s\S]*?\n\];/, `const CONTRARIOS = /*SD*/[
   [['hot', 'quente', 'frio'], ['big', 'grande', 'pequeno'], ['day', 'dia', 'noite'], ['yes', 'sim', 'não'], ['happy', 'feliz', 'triste'], ['up', 'cima', 'baixo']],
   [['fast', 'rápido', 'lento'], ['open', 'aberto', 'fechado'], ['new', 'novo', 'velho'], ['full', 'cheio', 'vazio'], ['tall', 'alto', 'baixo'], ['good', 'bom', 'mau'], ['clean', 'limpo', 'sujo']],
@@ -81,3 +81,14 @@ exports.js = {
   'tres/ceu3.js': [["'#ffc22e', 'argola']", "'#ffc22e', 'ring']"], ["'#ff7ab8', 'chave']", "'#ff7ab8', 'key']"], ["'#8fe8ff', 'corrida']", "'#8fe8ff', 'race']"]],
   'tres/opcoes3.js': [["'Português.', ", ''], ["['English', '', 1]", "['English', ''], ['Português', '', 1]"]],
 };
+
+/* ---------- Etapa 1: enganos que só havia em inglês ---------- */
+const junta9 = (p, l) => { exports.js[p] = (exports.js[p] || []).concat(l); };
+junta9('1i-licoes.js', [
+  ["const um9 = (n, w) => `${n} ${n === 1 ? w : w.endsWith('r') ? w + 'es' : w + 's'}`;\n", ''],   /* o inglês tem o seu */
+  ["'Fogo', ['Sal', 'Maio', 'Boa Vista']", "/*SD*/['Fogo'][0], /*SD*/['Sal', 'Maio', 'Boa Vista']"],   /* nomes de terras não passam pelo dicionário */
+  ["['Bragança', 'Guarda', 'Braga']", "/*SD*/['Bragança', 'Guarda', 'Braga']"],
+  ["'Em que continente fica o Brasil?', 'América',", "'Em que continente fica o Brasil?', 'América do Sul',"],
+]);
+junta9('1c-longe.js', [["'Continente do Brasil', 'América',", "'Continente do Brasil', 'América do Sul',"]]);
+junta9('7d-jogos.js', [["['O cão', 'A vaca', 'O coelho']", "/*SD*/['The dog', 'The cow', 'The rabbit']"]]);

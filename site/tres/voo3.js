@@ -183,7 +183,8 @@ function certoV(h) { const k = eventos.length, a = meuNivel(); acertou(h, 0, 0);
 /* ---------- Argolas: três a três, com contas ou com uma pergunta ---------- */
 const op = (t, f) => ({ t, f: n => Math.max(1, Math.round(f(n))) });
 function contasDe(n) {
-  const g = lim(Math.floor((nivelH('matematica') + jeito('matematica') - 1) / 3), 0, 3), r = inteiro, l = []; let k = 0;
+  /* as contas das argolas são do tamanho de quem joga (medida3.js), e não do nível, que sobe para todos */
+  const M9 = window.MEDIDA3, a9 = M9 && M9.mede() ? M9.alvo('matematica') : 0, g = a9 ? (a9 < 7.6 ? 0 : a9 < 9 ? 1 : a9 < 11.3 ? 2 : 3) : lim(Math.floor((nivelH('matematica') + jeito('matematica') - 1) / 3), 0, 3), r = inteiro, l = []; let k = 0;
   do {
     l.length = 0; if (g < 1) l.push(op(`+${k = r(4, 9)}`, x => x + k), (q => op(`+${q}`, x => x + q))(r(10, 16)), (q => op(`−${q}`, x => x - q))(r(2, 6))); else if (g < 2) { const a = Math.max(3, Math.round(n * entre(0.55, 1.5))); l.push(op('×2', x => x * 2), op(`+${a}`, x => x + a), (q => op(`−${q}`, x => x - q))(r(3, 9))); }
     else if (g < 3) { const a = r(3, 9), b = r(4, 9); l.push(op('×2', x => x * 2), op(`+${a}×${b}`, x => x + a * b), op('÷2', x => x / 2)); if (Math.random() < 0.4) l[2] = op(`+${Math.round(n * entre(0.7, 1.2))}`, (q => x => x + q)(Math.round(n * entre(0.7, 1.2)))); }

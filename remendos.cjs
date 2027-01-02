@@ -98,3 +98,35 @@ exports.corpo = [
   ['<button id="bP2" class="pod" data-t="3" aria-label="Poder 3" hidden><canvas width="116" height="116"></canvas><span></span></button>', '<button id="bP2" class="pod" data-t="3" aria-label="Poder 3" hidden><canvas width="116" height="116"></canvas><span></span></button><button id="bP3" class="pod" data-t="4" aria-label="Poder 4" hidden><canvas width="116" height="116"></canvas><span></span></button><button id="bP4" class="pod" data-t="5" aria-label="Poder 5" hidden><canvas width="116" height="116"></canvas><span></span></button>'],
   ['<claude-share></claude-share></div>\n</section>', '<claude-share></claude-share></div></div>\n</section>'],
   ['<button id="bAtaca" data-t="Espaço" aria-label="Atacar">', '<button id="bAtaca" data-t="Rato ou J" aria-label="Atacar">'], ['<button id="bEsquiva" data-t="Shift" aria-label="Esquivar">', '<button id="bSaltar" data-t="Espaço" aria-label="Saltar"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8 L52 30 H40 V44 H24 V30 H12 Z" fill="#fff" stroke="#1c1320" stroke-width="4" stroke-linejoin="round"/><path d="M16 54 Q32 47 48 54" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg></button>\n    <button id="bEsquiva" data-t="Shift" aria-label="Esquivar">'], ['<button class="fio" id="bSom1">Som: ligado</button>', '<button class="fio" id="bSom1">Som: ligado</button><button class="fio" id="bConta" hidden>Outros jogos</button>'], ['<canvas id="tela" role="img" aria-label="O jogo: Os Herdeiros das Fendas"></canvas>', '<canvas id="mundo3" aria-hidden="true"></canvas>\n<canvas id="tela" role="img" aria-label="O jogo: Os Herdeiros das Fendas, em 3D"></canvas>']];
+
+/* ---------- Etapa 1 (2-1-2027): 21 enganos que se ensinavam como certos ----------
+   A tradução inglesa destas frases está no fim de idioma/en/22.txt, e os enganos que só havia em inglês estão no fim de idioma/remendos_en.cjs */
+const junta9 = (p, l) => { exports.js[p] = (exports.js[p] || []).concat(l); };
+junta9('1i-licoes.js', [
+  ['porque sim=because', 'porque=because'],
+  ['e depois mais ${x}. Quantos quilómetros são?', 'e depois mais ${x} quilómetros. Quantos são ao todo?'],
+  /* «Uma cesta tem 3 maçãs. Quantas são ao todo, em 4?» */
+  ["const PORDEZ = [['Um pinguim', 'peixe', 'peixes'], ['Uma cesta', 'maca', 'maçãs'], ['Um ninho', 'ovo', 'ovos'], ['Um saco', 'laranja', 'laranjas'], ['Uma árvore', 'banana', 'bananas']];", "const PORDEZ = [['caixa', 'peixe', 'peixes', 'caixas'], ['cesta', 'maca', 'maçãs', 'cestas'], ['ninho', 'ovo', 'ovos', 'ninhos'], ['saco', 'laranja', 'laranjas', 'sacos'], ['árvore', 'banana', 'bananas', 'árvores']];"],
+  ["const [q, f, p] = escolhe(PORDEZ);", "const [q, f, p, qs] = escolhe(PORDEZ);"],
+  ["`${q} tem ${a} ${p}. Quantas são ao todo, em ${b}?`.replace('Quantas são', p.endsWith('as') || p.endsWith('ãs') ? 'Quantas são' : 'Quantos são')", "`Cada ${q} tem ${a} ${p}. ${p.endsWith('as') || p.endsWith('ãs') ? 'Quantas' : 'Quantos'} há em ${b} ${qs}?`"],
+  ['Quantas moedas valem ao todo?', 'Quanto valem ao todo?'],
+  ['mas o barco dele chegou.', 'mas um dos seus cinco barcos chegou.'],
+  ['De que reino foi líder Kimpa Vita?', 'Em que reino viveu Kimpa Vita?'],
+  ['`${c} centenas, ${d} dezenas e ${u} unidades.`', "`${um9(c, 'centena')}, ${um9(d, 'dezena')} e ${um9(u, 'unidade')}.`"],
+  ['`${m} milhares, ${c} centenas e ${d} dezenas: ${numero(v)}.`', "`${um9(m, 'milhar')}, ${um9(c, 'centena')} e ${um9(d, 'dezena')}: ${numero(v)}.`"],
+  ['MAT[6] = gr => tabuadaL([2, 5, 10], gr);', "const um9 = (n, w) => `${n} ${n === 1 ? w : w.endsWith('r') ? w + 'es' : w + 's'}`;\nMAT[6] = gr => tabuadaL([2, 5, 10], gr);"],
+  ['Até ${n + r} faltam ${r}.`', "Até ${n + r} ${r === 1 ? 'falta' : 'faltam'} ${r}.`"],
+  ['juntas dois zeros: ${numero(n * 100)}.', 'cada algarismo anda duas casas para a esquerda: ${numero(n * 100)}.'],
+]);
+junta9('1c-longe.js', [["'O animal mais rápido', 'Chita'", "'O animal mais rápido em terra', 'Chita'"]]);
+junta9('1g-perguntas.js', [["'Palanca-negra', ['Zebra'", "'Palanca-negra-gigante', ['Zebra'"]]);
+/* o relógio do chão e o caminho às escuras seguem a idade das perguntas que servem a quem joga, e não o nível */
+junta9('2i-lugares.js', [
+  ["gr = grauLicao(8, 'matematica'), ms = [[0, 30], [0, 15, 30], [15, 30, 10, 20, 5]][gr];", "D9 = window.MEDIDA3 && MEDIDA3.mede() ? MEDIDA3.degrau('matematica') : -1, gr = D9 < 0 ? grauLicao(8, 'matematica') : lim(D9 - 1, 0, 2), ms = D9 === 0 ? [0] : [[0, 30], [0, 15, 30], [15, 30, 10, 20, 5]][gr];"],
+  ["fazCaminho(grauLicao(8, 'ingles'))", "fazCaminho(window.MEDIDA3 && MEDIDA3.mede() ? lim(MEDIDA3.degrau('ingles') - 1, 0, 2) : grauLicao(8, 'ingles'))"],["'Go up!'", "'Go straight on!'"], ["'Vai para cima!'", "'Segue em frente!'"]]);
+junta9('7d-jogos.js', [['A rainha Nzinga', 'A rainha Njinga']]);
+junta9('7i-licoes.js', [
+  ["'Um casulo fechado', 'O casulo abre-se'", "'Uma crisálida fechada', 'A crisálida abre-se'"],
+  ["'Abrir a torneira', 'Pôr sabão', 'Esfregar bem', 'Secar na toalha'", "'Molhar as mãos', 'Esfregar com sabão', 'Passar por água', 'Secar na toalha'"],
+  ["'Pôr água na panela', 'Acender o lume', 'Esperar que ferva', 'Tirar a casca'", "'Pô-lo na panela com água', 'Acender o lume', 'Esperar que coza', 'Tirar a casca'"],
+]);
